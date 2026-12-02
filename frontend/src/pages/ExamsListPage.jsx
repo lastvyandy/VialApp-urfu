@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
-import { apiFetch } from '../api';
+import { getExams } from '../services/examService';
 import useQuickExam from '../hooks/useQuickExam';
 import ExamCard from '../components/exams/ExamCard';
 import LicenseClassSelector from '../components/common/LicenseClassSelector';
@@ -34,20 +34,21 @@ export default function ExamsListPage() {
 
   useEffect(() => {
     let active = true;
-    setLoading(true);
-    setError('');
 
-    apiFetch(`/tests/?clase_licencia=${encodeURIComponent(licenseClass)}`)
-      .then((data) => {
+    async function loadExams() {
+      setLoading(true);
+      setError('');
+      try {
+        const data = await getExams(licenseClass);
         if (active) setExams(data);
-      })
-      .catch((err) => {
+      } catch (err) {
         if (active) setError(err.message);
-      })
-      .finally(() => {
+      } finally {
         if (active) setLoading(false);
-      });
+      }
+    }
 
+    loadExams();
     return () => {
       active = false;
     };
@@ -146,12 +147,13 @@ export default function ExamsListPage() {
 
       {/* Grid de Exámenes */}
       {loading ? (
-        <div className="rounded-2xl border border-[#D7E4F6] bg-white p-12 text-center text-sm font-bold text-[#6C7B90]">
+        <div role="status" className="rounded-2xl border border-[#D7E4F6] bg-white p-12 text-center text-sm font-bold text-[#6C7B90]">
           {tr('Cargando simulaciones oficiales...', 'Loading official mock exams...')}
         </div>
       ) : error ? (
-        <div className="rounded-2xl border border-red-200 bg-red-50 p-6 text-sm font-bold text-red-600">
-          {error}
+        <div role="alert" className="rounded-2xl border border-red-200 bg-red-50 p-6 text-sm font-bold text-red-600">
+          <p>{tr('No se pudieron cargar los exámenes.', 'Unable to load exams.')}</p>
+          <p className="mt-1 text-xs">{error}</p>
         </div>
       ) : filteredExams.length === 0 ? (
         <div className="rounded-2xl border border-[#D7E4F6] bg-white p-12 text-center text-sm font-bold text-[#6C7B90]">

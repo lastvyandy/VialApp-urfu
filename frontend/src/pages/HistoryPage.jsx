@@ -2,17 +2,34 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, XCircle, Calendar, ArrowLeft } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import { apiFetch } from '../api';
+import { getExamHistory } from '../services/examService';
 
 export default function HistoryPage() {
   const { lang, tr, trLicense, trExamName } = useLanguage();
   const [history, setHistory] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
 
   useEffect(() => {
-    apiFetch('/users/me/tests')
-      .then((data) => setHistory(data))
-      .finally(() => setLoading(false));
+    let active = true;
+
+    async function loadHistory() {
+      setLoading(true);
+      setError('');
+      try {
+        const data = await getExamHistory();
+        if (active) setHistory(data);
+      } catch (err) {
+        if (active) setError(err.message);
+      } finally {
+        if (active) setLoading(false);
+      }
+    }
+
+    loadHistory();
+    return () => {
+      active = false;
+    };
   }, []);
 
   return (
@@ -39,8 +56,13 @@ export default function HistoryPage() {
       </div>
 
       {loading ? (
-        <div className="rounded-2xl bg-white p-8 text-center text-sm font-bold text-[#6C7B90]">
+        <div role="status" className="rounded-2xl bg-white p-8 text-center text-sm font-bold text-[#6C7B90]">
           {tr('Cargando historial...', 'Loading history...')}
+        </div>
+      ) : error ? (
+        <div role="alert" className="rounded-2xl bg-red-50 p-6 text-sm font-bold text-red-600">
+          <p>{tr('No se pudo cargar el historial.', 'Unable to load exam history.')}</p>
+          <p className="mt-1 text-xs">{error}</p>
         </div>
       ) : history.length === 0 ? (
         <div className="rounded-2xl border border-[#D7E4F6] bg-white p-8 text-center">

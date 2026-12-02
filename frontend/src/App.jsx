@@ -15,8 +15,25 @@ import ProfilePage from './pages/ProfilePage';
 import SubscriptionPage from './pages/SubscriptionPage';
 import AdminPage from './pages/AdminPage';
 
+function SessionError({ message }) {
+  const { tr } = useLanguage();
+  return (
+    <div role="alert" className="mx-auto mt-8 max-w-xl rounded-2xl bg-red-50 p-6 text-center text-sm font-bold text-red-600">
+      <p>{tr('No se pudo conectar con el servidor.', 'Unable to connect to the server.')}</p>
+      <p className="mt-2 text-xs">{message}</p>
+      <button
+        type="button"
+        onClick={() => window.location.reload()}
+        className="mt-4 rounded-xl bg-[#2457D6] px-4 py-2 text-white"
+      >
+        {tr('Reintentar', 'Retry')}
+      </button>
+    </div>
+  );
+}
+
 function PrivateRoute({ children }) {
-  const { user, loading } = useAuth();
+  const { user, loading, sessionError } = useAuth();
   const { tr } = useLanguage();
   if (loading) {
     return (
@@ -25,11 +42,12 @@ function PrivateRoute({ children }) {
       </div>
     );
   }
+  if (sessionError) return <SessionError message={sessionError} />;
   return user ? children : <Navigate to="/login" replace />;
 }
 
 function HomeOrLanding() {
-  const { user, loading } = useAuth();
+  const { user, loading, sessionError } = useAuth();
   const { tr } = useLanguage();
   if (loading) {
     return (
@@ -38,6 +56,7 @@ function HomeOrLanding() {
       </div>
     );
   }
+  if (sessionError) return <SessionError message={sessionError} />;
   return user ? <HomePage /> : <LandingPage />;
 }
 

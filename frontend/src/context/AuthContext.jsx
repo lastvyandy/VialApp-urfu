@@ -7,6 +7,7 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [token, setToken] = useState(() => localStorage.getItem('token'));
   const [loading, setLoading] = useState(true);
+  const [sessionError, setSessionError] = useState('');
   const [licenseClass, setLicenseClassState] = useState(
     () => localStorage.getItem('selectedLicenseClass') || 'Clase B'
   );
@@ -17,18 +18,27 @@ export function AuthProvider({ children }) {
   };
 
   const refreshUser = useCallback(async () => {
-    if (!localStorage.getItem('token')) return null;
+    const currentToken = localStorage.getItem('token');
+    if (!currentToken) return null;
     try {
       const userData = await apiFetch('/users/me');
+      if (localStorage.getItem('token') !== currentToken) return null;
+      setSessionError('');
       setUser(userData);
       if (userData.license_class) {
         setLicenseClassState(userData.license_class);
       }
       return userData;
-    } catch {
-      localStorage.removeItem('token');
-      setToken(null);
-      setUser(null);
+    } catch (err) {
+      if (localStorage.getItem('token') !== currentToken) return null;
+      if (err.status === 401) {
+        localStorage.removeItem('token');
+        setToken(null);
+        setUser(null);
+        setSessionError('');
+      } else {
+        setSessionError(err.message);
+      }
       return null;
     }
   }, []);
@@ -36,10 +46,16 @@ export function AuthProvider({ children }) {
   useEffect(() => {
     if (!token) {
       setUser(null);
+      setSessionError('');
       setLoading(false);
       return;
     }
-    refreshUser().finally(() => setLoading(false));
+    let active = true;
+    setLoading(true);
+    refreshUser().finally(() => {
+      if (active) setLoading(false);
+    });
+    return () => { active = false; };
   }, [token, refreshUser]);
 
   const login = async (usernameOrEmail, password) => {
@@ -60,6 +76,7 @@ export function AuthProvider({ children }) {
 
     const data = await res.json();
     localStorage.setItem('token', data.access_token);
+    setSessionError('');
     setToken(data.access_token);
   };
 
@@ -75,6 +92,7 @@ export function AuthProvider({ children }) {
     localStorage.removeItem('token');
     setToken(null);
     setUser(null);
+    setSessionError('');
   };
 
   return (
@@ -83,6 +101,7 @@ export function AuthProvider({ children }) {
         user,
         token,
         loading,
+        sessionError,
         login,
         register,
         logout,

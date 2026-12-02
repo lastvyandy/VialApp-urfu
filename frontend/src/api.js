@@ -20,14 +20,17 @@ export async function apiFetch(endpoint, options = {}) {
   });
 
   if (!response.ok) {
-    let errorMsg = 'Ocurrió un error en la solicitud';
+    let errorMsg = `HTTP error: ${response.status}`;
     try {
       const errData = await response.json();
-      errorMsg = errData.detail || errData.message || errorMsg;
+      const detail = errData.detail || errData.message;
+      if (typeof detail === 'string' && detail) errorMsg = detail;
     } catch {
       // ignore json parse error
     }
-    throw new Error(errorMsg);
+    const error = new Error(errorMsg);
+    error.status = response.status;
+    throw error;
   }
 
   return response.json();

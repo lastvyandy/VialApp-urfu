@@ -10,12 +10,17 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { apiFetch } from '../api';
+import { getExam } from '../services/examService';
 import ExamNavigator from '../components/exams/ExamNavigator';
 import QuestionCard from '../components/exams/QuestionCard';
 import ExamResult from '../components/exams/ExamResult';
 
 export default function ExamPage() {
   const { testId } = useParams();
+  return <ExamSession key={testId} testId={testId} />;
+}
+
+function ExamSession({ testId }) {
   const [searchParams] = useSearchParams();
   const initialMode = searchParams.get('mode') === 'study' ? 'study' : 'exam';
   const navigate = useNavigate();
@@ -42,22 +47,34 @@ export default function ExamPage() {
   
 
   useEffect(() => {
-    setLoading(true);
-    apiFetch(`/tests/${testId}`)
-      .then((data) => {
-        setExam(data);
+    let active = true;
+
+    async function loadExam() {
+      setLoading(true);
+      setError('');
+      try {
+        const data = await getExam(testId);
+        if (!active) return;
         const qs = data.questions || [];
+        setExam(data);
         setQuestions(qs);
         originalQuestionsRef.current = qs;
-        const totalDuration = qs.length <= 15 ? 15 * 60 : 45 * 60;
-        setTimeLeft(totalDuration);
-      })
-      .catch((err) => setError(err.message))
-      .finally(() => setLoading(false));
+        setTimeLeft(qs.length <= 15 ? 15 * 60 : 45 * 60);
+      } catch (err) {
+        if (active) setError(err.message);
+      } finally {
+        if (active) setLoading(false);
+      }
+    }
+
+    loadExam();
+    return () => {
+      active = false;
+    };
   }, [testId]);
 
   useEffect(() => {
-    if (currentMode !== 'exam' || resultData || reviewMode || loading || isErrorPractice) {
+    if (currentMode !== 'exam' || resultData || reviewMode || loading || error || !exam || questions.length === 0 || isErrorPractice) {
       clearInterval(timerRef.current);
       return;
     }
@@ -74,7 +91,7 @@ export default function ExamPage() {
     }, 1000);
 
     return () => clearInterval(timerRef.current);
-  }, [currentMode, resultData, reviewMode, loading, isErrorPractice]);
+  }, [currentMode, resultData, reviewMode, loading, error, exam, questions.length, isErrorPractice]);
 
   const handleTimeExpired = async () => {
     alert(
@@ -94,7 +111,7 @@ export default function ExamPage() {
 
   if (loading) {
     return (
-      <div className="p-10 text-center text-sm font-bold">
+      <div role="status" className="p-10 text-center text-sm font-bold">
         {tr('Cargando simulación...', 'Loading exam simulation...')}
       </div>
     );
@@ -102,7 +119,7 @@ export default function ExamPage() {
 
   if (error || !exam || questions.length === 0) {
     return (
-      <div className="mx-auto mt-8 max-w-xl rounded-2xl bg-red-50 p-6 text-center text-sm font-bold text-red-600">
+      <div role="alert" className="mx-auto mt-8 max-w-xl rounded-2xl bg-red-50 p-6 text-center text-sm font-bold text-red-600">
         {error || tr('No se encontraron preguntas para este examen.', 'No questions found for this exam.')}
       </div>
     );

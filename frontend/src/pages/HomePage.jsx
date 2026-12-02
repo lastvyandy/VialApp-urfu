@@ -14,6 +14,7 @@ import {
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { apiFetch } from '../api';
+import { getExams } from '../services/examService';
 import LicenseClassSelector from '../components/common/LicenseClassSelector';
 import useQuickExam from '../hooks/useQuickExam';
 
@@ -24,23 +25,33 @@ export default function HomePage() {
   const navigate = useNavigate();
   const [stats, setStats] = useState(null);
   const [recentExams, setRecentExams] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
   const { startingExpress, handleStartExpress } = useQuickExam(licenseClass);
 
   useEffect(() => {
     let active = true;
 
-    Promise.all([
-      apiFetch('/users/me/stats/avanzadas'),
-      apiFetch(`/tests/?clase_licencia=${encodeURIComponent(licenseClass)}`),
-    ])
-      .then(([statsData, examsData]) => {
+    async function loadHomeData() {
+      setLoading(true);
+      setError('');
+      try {
+        const [statsData, examsData] = await Promise.all([
+          apiFetch('/users/me/stats/avanzadas'),
+          getExams(licenseClass),
+        ]);
         if (active) {
           setStats(statsData);
           setRecentExams(examsData.slice(0, 2));
         }
-      })
-      .catch(() => {});
+      } catch (err) {
+        if (active) setError(err.message);
+      } finally {
+        if (active) setLoading(false);
+      }
+    }
 
+    loadHomeData();
     return () => {
       active = false;
     };
@@ -119,7 +130,16 @@ export default function HomePage() {
       </section>
 
       {/* Métricas del Estudiante */}
-      {summary && summary.total_tests > 0 ? (
+      {loading ? (
+        <div role="status" className="rounded-2xl border border-[#D7E4F6] bg-white p-8 text-center text-sm font-bold text-[#6C7B90]">
+          {tr('Cargando datos...', 'Loading data...')}
+        </div>
+      ) : error ? (
+        <div role="alert" className="rounded-2xl bg-red-50 p-6 text-sm font-bold text-red-600">
+          <p>{tr('No se pudieron cargar tus datos.', 'Unable to load your data.')}</p>
+          <p className="mt-1 text-xs">{error}</p>
+        </div>
+      ) : summary && summary.total_tests > 0 ? (
         <section className="space-y-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 text-base font-black text-[#173B63]">
@@ -251,7 +271,7 @@ export default function HomePage() {
       )}
 
       {/* Ensayos Destacados */}
-      {recentExams.length > 0 && (
+      {!loading && !error && recentExams.length > 0 && (
         <section className="space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-black text-[#173B63]">
