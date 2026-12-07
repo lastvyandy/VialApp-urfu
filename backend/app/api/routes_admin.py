@@ -4,7 +4,7 @@ from datetime import datetime, timedelta, timezone
 from pydantic import BaseModel
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select, func, case
 
 from app.core.database import get_db
 from app.core.security import get_current_user
@@ -47,7 +47,8 @@ async def get_admin_summary(
     total_results = await db.scalar(select(func.count()).select_from(TestResult)) or 0
 
     passed_results = await db.scalar(
-        select(func.count()).select_from(TestResult).where((TestResult.total_preguntas - TestResult.correctas) <= 2)
+        select(func.count()).select_from(TestResult).where(TestResult.total_preguntas > 0,
+            (TestResult.total_preguntas - TestResult.correctas) <= case((TestResult.total_preguntas <= 15, 1), else_=2))
     ) or 0
     tasa_aprobacion = round((passed_results / total_results) * 100) if total_results > 0 else 0
 
@@ -184,6 +185,8 @@ async def generate_bulk_exams(
     admin: User = Depends(require_admin),
     db: AsyncSession = Depends(get_db),
 ):
+    if clase_licencia not in ("Clase B", "Clase C") or not 10 <= num_questions <= 35:
+        raise HTTPException(status_code=400, detail="Selecciona una licencia válida y entre 10 y 35 preguntas")
     stmt = select(Question).where(Question.clase_licencia.contains(clase_licencia))
     if categoria and categoria != "Mixto":
         stmt = stmt.where(Question.categoria == categoria)
@@ -209,10 +212,10 @@ async def generate_bulk_exams(
         selected_qs = random.sample(matching_questions, num_questions)
 
         new_exam = Exam(
-            nombre=f"Ensayo Oficial #{next_number} - {clase_licencia}",
+            nombre=f"Ensayo #{next_number} - {clase_licencia}",
             clase_licencia=clase_licencia,
             categoria=categoria or "Mixto",
-            is_free=True,
+            is_free=False,
         )
         db.add(new_exam)
         await db.flush()

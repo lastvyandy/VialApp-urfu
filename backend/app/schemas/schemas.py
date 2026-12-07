@@ -51,6 +51,9 @@ class ExamListItem(BaseModel):
     clase_licencia: str
     categoria: str
     total_preguntas: int
+    is_free: bool
+    can_access: bool
+    last_passed: Optional[bool] = None
     completado: bool = False
     ultimo_puntaje: Optional[int] = None
     last_result_id: Optional[int] = None

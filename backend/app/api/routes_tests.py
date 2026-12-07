@@ -6,11 +6,22 @@ from sqlalchemy import select, func
 from sqlalchemy.orm import selectinload
 
 from app.core.database import get_db
-from app.core.security import get_current_user
+from app.core.security import get_current_user, has_active_premium
+from app.core.scoring import passed_exam
 from app.models.models import User, Exam, ExamQuestion, Question, TestResult
 from app.schemas.schemas import ExamListItem, SubmitTestRequest
 
 router = APIRouter(prefix="/api/v1/tests", tags=["Tests & Exams"])
+
+
+def can_access_exam(exam: Exam, user: User) -> bool:
+    return bool(exam.is_free or user.is_admin or has_active_premium(user))
+
+
+def require_exam_access(exam: Exam, user: User):
+    if not can_access_exam(exam, user):
+        raise HTTPException(status_code=403, detail="Este examen requiere acceso Premium")
+
 
 @router.get("/", response_model=List[ExamListItem])
 async def list_tests(
@@ -44,6 +55,9 @@ async def list_tests(
                 clase_licencia=ex.clase_licencia,
                 categoria=ex.categoria,
                 total_preguntas=len(ex.exam_questions),
+                is_free=ex.is_free,
+                can_access=can_access_exam(ex, current_user),
+                last_passed=passed_exam(prev.correctas, prev.total_preguntas) if prev else None,
                 completado=prev is not None,
                 ultimo_puntaje=prev.puntaje if prev else None,
                 last_result_id=prev.id if prev else None,
@@ -57,7 +71,9 @@ async def create_quick_exam(
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
-    """Crea un simulacro express de 10 preguntas aleatorias para demostraciones y práctica ágil."""
+    """Crea un simulacro express de 10 preguntas aleatorias."""
+    if clase_licencia not in ("Clase B", "Clase C"):
+        raise HTTPException(status_code=400, detail="Clase de licencia no válida")
     stmt = select(Question).where(Question.clase_licencia.contains(clase_licencia))
     result = await db.execute(stmt)
     matching_questions = result.scalars().all()
@@ -68,7 +84,7 @@ async def create_quick_exam(
     selected = random.sample(matching_questions, 10)
 
     count = await db.scalar(
-        select(func.count()).select_from(Exam).where(Exam.nombre.like(f"%Simulacro Express - {clase_licencia}%"))
+        select(func.count()).select_from(Exam).where(Exam.nombre.like(f"Simulacro Express #% - {clase_licencia}"))
     ) or 0
 
     exam = Exam(
@@ -103,6 +119,7 @@ async def get_test_detail(
 
     if not exam:
         raise HTTPException(status_code=404, detail="Examen no encontrado")
+    require_exam_access(exam, current_user)
 
     questions_out = []
     for eq in exam.exam_questions:
@@ -146,6 +163,7 @@ async def submit_test(
 
     if not exam:
         raise HTTPException(status_code=404, detail="Examen no encontrado")
+    require_exam_access(exam, current_user)
 
     answers_map = {item.question_id: sorted(item.respuestas) for item in payload.answers}
 
@@ -174,9 +192,7 @@ async def submit_test(
 
     puntaje = int((correctas / total_preguntas) * 100) if total_preguntas > 0 else 0
 
-    # Criterio CONASET: Máx 2 errores en 35 preguntas; máx 1 error en test express de 10 preguntas
-    max_errors = 1 if total_preguntas <= 15 else 2
-    aprobado = (total_preguntas - correctas) <= max_errors
+    aprobado = passed_exam(correctas, total_preguntas)
 
     test_result = TestResult(
         user_id=current_user.id,

@@ -32,7 +32,7 @@ async def seed_database():
                         nombre=f"Ensayo #{index + 1} - {license_class}",
                         clase_licencia=license_class,
                         categoria="Mixto",
-                        is_free=True,
+                        is_free=index == 0,
                     )
                     db.add(exam)
                     await db.flush()

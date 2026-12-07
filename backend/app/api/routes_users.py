@@ -6,7 +6,8 @@ from sqlalchemy import select, or_
 from sqlalchemy.orm import selectinload
 
 from app.core.database import get_db
-from app.core.security import get_password_hash, verify_password, create_access_token, get_current_user
+from app.core.security import get_password_hash, verify_password, create_access_token, get_current_user, has_active_premium
+from app.core.scoring import passed_exam
 from app.models.models import User, TestResult, Exam
 from app.schemas.schemas import UserCreate, UserResponse, Token
 
@@ -64,7 +65,7 @@ async def login(
 
 @router.get("/me", response_model=UserResponse)
 async def read_users_me(current_user: User = Depends(get_current_user)):
-    return current_user
+    return UserResponse.model_validate(current_user).model_copy(update={"is_premium": has_active_premium(current_user)})
 
 @router.get("/me/stats/avanzadas")
 async def get_my_advanced_stats(
@@ -92,7 +93,7 @@ async def get_my_advanced_stats(
                 "categorias": [],
             }
 
-        aprobados = sum(1 for r in history if (r.total_preguntas - r.correctas) <= 2)
+        aprobados = sum(1 for r in history if passed_exam(r.correctas, r.total_preguntas))
         promedio_puntaje = round(sum(r.puntaje for r in history) / total_tests)
 
         cat_totals = {}
