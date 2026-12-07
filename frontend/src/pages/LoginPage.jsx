@@ -27,21 +27,6 @@ export default function LoginPage() {
     }
   };
 
-  const handleDemoLogin = async (demoEmail, demoPass) => {
-    setEmail(demoEmail);
-    setPassword(demoPass);
-    setError('');
-    setSubmitting(true);
-    try {
-      await login(demoEmail, demoPass);
-      navigate('/');
-    } catch (err) {
-      setError(err.message);
-    } finally {
-      setSubmitting(false);
-    }
-  };
-
   return (
     <div className="mx-auto mt-12 max-w-md rounded-2xl border border-[#D7E4F6] bg-white p-6 shadow-sm">
       <h1 className="text-2xl font-black text-[#173B63]">
@@ -68,7 +53,7 @@ export default function LoginPage() {
         label={tr('Correo o Usuario', 'Email or Username')}
         value={email}
         onChange={setEmail}
-        placeholder="demo@vialapp.cl"
+        placeholder="usuario@correo.cl"
       />
 
       <TextInput
@@ -89,30 +74,6 @@ export default function LoginPage() {
             : tr('Entrar', 'Sign In')}
         </button>
       </form>
-
-      <div className="mt-4 space-y-2 border-t border-slate-100 pt-4">
-        <button
-          type="button"
-          onClick={() => handleDemoLogin('demo@vialapp.cl', '12345678')}
-          className="w-full rounded-xl border border-[#22B968] bg-[#E7F8EF] py-2.5 text-xs font-black text-[#148449] hover:bg-green-100"
-        >
-          {tr(
-            '⚡ Entrar con Cuenta Alumno Demo (demo@vialapp.cl)',
-            '⚡ Quick Login: Student Demo (demo@vialapp.cl)'
-          )}
-        </button>
-
-        <button
-          type="button"
-          onClick={() => handleDemoLogin('admin@vialapp.cl', 'admin123')}
-          className="w-full rounded-xl border border-purple-200 bg-purple-50 py-2.5 text-xs font-black text-purple-700 hover:bg-purple-100"
-        >
-          {tr(
-            '👑 Entrar como Administrador (admin@vialapp.cl)',
-            '👑 Quick Login: Administrator (admin@vialapp.cl)'
-          )}
-        </button>
-      </div>
 
       <p className="mt-4 text-center text-xs text-[#6C7B90]">
         {tr('¿No tienes cuenta?', "Don't have an account?")}{' '}

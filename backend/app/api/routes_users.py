@@ -1,5 +1,4 @@
 import secrets
-from datetime import datetime, timedelta, timezone
 from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -9,7 +8,7 @@ from sqlalchemy.orm import selectinload
 from app.core.database import get_db
 from app.core.security import get_password_hash, verify_password, create_access_token, get_current_user
 from app.models.models import User, TestResult, Exam
-from app.schemas.schemas import UserCreate, UserResponse, Token, SimulatedPaymentRequest
+from app.schemas.schemas import UserCreate, UserResponse, Token
 
 router = APIRouter(prefix="/api/v1/users", tags=["Users & Auth"])
 
@@ -65,34 +64,6 @@ async def login(
 
 @router.get("/me", response_model=UserResponse)
 async def read_users_me(current_user: User = Depends(get_current_user)):
-    return current_user
-
-@router.post("/me/checkout", response_model=UserResponse)
-async def process_simulated_checkout(
-    payload: SimulatedPaymentRequest,
-    current_user: User = Depends(get_current_user),
-    db: AsyncSession = Depends(get_db),
-):
-    plan_days = {
-        "daily": 1,
-        "biweekly": 15,
-        "monthly": 30,
-    }
-    days_to_add = plan_days.get(payload.plan_type, 30)
-
-    now = datetime.now(timezone.utc)
-    base_date = current_user.premium_until
-    if base_date and base_date.tzinfo is None:
-        base_date = base_date.replace(tzinfo=timezone.utc)
-
-    if base_date and base_date > now:
-        current_user.premium_until = base_date + timedelta(days=days_to_add)
-    else:
-        current_user.premium_until = now + timedelta(days=days_to_add)
-
-    current_user.is_premium = True
-    await db.commit()
-    await db.refresh(current_user)
     return current_user
 
 @router.get("/me/stats/avanzadas")

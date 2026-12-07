@@ -26,11 +26,6 @@ class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
 
-class SimulatedPaymentRequest(BaseModel):
-    plan_type: str  # "daily" | "biweekly" | "monthly"
-    card_holder: str
-    card_number: str
-
 class AnswerItem(BaseModel):
     question_id: int
     respuestas: List[str]

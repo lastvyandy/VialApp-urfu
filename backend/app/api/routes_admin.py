@@ -7,7 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func
 
 from app.core.database import get_db
-from app.core.security import get_current_user, get_password_hash
+from app.core.security import get_current_user
 from app.models.models import User, Question, Exam, ExamQuestion, TestResult
 
 router = APIRouter(prefix="/api/v1/admin", tags=["Admin"])
@@ -34,7 +34,6 @@ class UserAdminUpdate(BaseModel):
     is_admin: Optional[bool] = None
     premium_until: Optional[str] = None
     add_days: Optional[int] = None
-    reset_password: Optional[bool] = None
 
 @router.get("/summary")
 async def get_admin_summary(
@@ -152,9 +151,6 @@ async def update_user_admin(
                 user.is_premium = parsed > now
             except ValueError:
                 pass
-
-    if payload.reset_password:
-        user.password_hash = get_password_hash("12345678")
 
     await db.commit()
     await db.refresh(user)

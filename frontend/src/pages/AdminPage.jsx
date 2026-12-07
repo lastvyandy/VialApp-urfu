@@ -10,7 +10,6 @@ import {
   CheckCircle2,
   Calendar,
   Sparkles,
-  KeyRound,
   Trash2,
   Crown,
   Search,
@@ -603,23 +602,6 @@ const filteredUsers = useMemo(() => {
                               </button>
                             )}
 
-                            <button
-                              type="button"
-                              onClick={() =>
-                                handleUserUpdate(
-                                  u.id,
-                                  { reset_password: true },
-                                  tr(
-                                    `Contraseña de ${u.username} reseteada a: 12345678`,
-                                    `Password for ${u.username} reset to: 12345678`
-                                  )
-                                )
-                              }
-                              className="rounded-lg border border-slate-200 p-1 text-slate-500 hover:bg-slate-100"
-                              title={tr('Resetear clave a 12345678', 'Reset password to 12345678')}
-                            >
-                              <KeyRound className="h-3.5 w-3.5" />
-                            </button>
 
                             <button
                               type="button"
