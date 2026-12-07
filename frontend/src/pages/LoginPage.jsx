@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import TextInput from '../components/common/TextInput';
+import logo from '../assets/logoVertical.svg';
 
 export default function LoginPage() {
   const { login } = useAuth();
@@ -28,7 +29,8 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="mx-auto mt-12 max-w-md rounded-2xl border border-[#D7E4F6] bg-white p-6 shadow-sm">
+    <div className="mx-auto mt-12 max-w-md rounded-2xl border border-[#D7E4F6] bg-white p-6 shadow-sm sm:p-8">
+      <img src={logo} alt="VialApp" className="mx-auto mb-5 h-24 w-auto" />
       <h1 className="text-2xl font-black text-[#173B63]">
         {tr('Iniciar Sesión', 'Sign In')}
       </h1>

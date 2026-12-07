@@ -1,6 +1,5 @@
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import {
-  Car,
   FileText,
   History,
   BookOpen,
@@ -12,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
+import logo from '../assets/logoHorizontal.svg';
 
 export default function Navbar() {
   const { user, logout } = useAuth();
@@ -33,28 +33,15 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#D7E4F6] bg-white/95 backdrop-blur-md shadow-xs">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2.5">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-2.5">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2.5">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#2457D6] text-white shadow-xs">
-            <Car className="h-5 w-5" />
-          </div>
-          <div>
-            <div className="flex items-center gap-1.5 leading-none">
-              <span className="text-base font-black text-[#173B63]">VialApp</span>
-              <span className="rounded-md bg-[#EAF1FF] px-1.5 py-0.5 text-[10px] font-black text-[#2457D6]">
-                CHILE
-              </span>
-            </div>
-            <p className="text-[10px] font-semibold text-[#6C7B90]">
-              {tr('Simulador CONASET', 'CONASET Simulator')}
-            </p>
-          </div>
+        <Link to="/" className="shrink-0" aria-label="VialApp">
+          <img src={logo} alt="VialApp" className="h-11 w-auto sm:h-12" />
         </Link>
 
         {user ? (
-          <div className="flex items-center gap-2 sm:gap-4">
-            <nav className="flex items-center gap-1 sm:gap-1.5">
+          <div className="flex w-full flex-wrap items-center justify-between gap-2 lg:w-auto sm:gap-4">
+            <nav className="flex flex-wrap items-center gap-1 sm:gap-1.5">
               {navLinks.map(({ name, path, icon: Icon }) => (
                 <NavLink
                   key={path}
@@ -148,7 +135,7 @@ export default function Navbar() {
             </div>
           </div>
         ) : (
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             {/* Toggle Idioma Visitantes */}
             <button
               type="button"

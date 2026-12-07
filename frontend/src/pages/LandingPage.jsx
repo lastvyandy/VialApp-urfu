@@ -11,6 +11,7 @@ import {
   Car,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import QuestionImages from '../components/exams/QuestionImages';
 
 export default function LandingPage() {
   const { tr } = useLanguage();
@@ -24,22 +25,22 @@ export default function LandingPage() {
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2457D6]/10 px-3.5 py-1.5 text-xs font-black text-[#2457D6]">
               <Sparkles className="h-4 w-4" />
               {tr(
-                'Actualizado al Libro del Nuevo Conductor CONASET',
-                'Updated to the Official CONASET Driver Handbook'
+                'Preparación para licencias de conducir en Chile',
+                'Driving license preparation in Chile'
               )}
             </span>
 
             <h1 className="text-3xl font-black tracking-tight text-[#173B63] sm:text-5xl leading-[1.12]">
               {tr(
-                'Aprueba tu examen teórico de conducir a la primera.',
-                'Pass your driving theory exam on the first try.'
+                'Prepara tu examen de conducir con confianza.',
+                'Prepare for your driving test with confidence.'
               )}
             </h1>
 
             <p className="max-w-xl text-sm sm:text-base leading-relaxed text-[#516B88]">
               {tr(
-                'Simula el examen municipal para Licencia Clase B y Clase C con 35 preguntas oficiales, cronómetro real de 45 minutos, explicaciones paso a paso y un motor inteligente que refuerza tus errores.',
-                'Simulate the official municipal exam for Class B and Class C licenses with 35 official questions, a real 45-minute countdown timer, step-by-step explanations, and a smart error-reinforcement engine.'
+                'Practica para la licencia Clase B o C con preguntas ilustradas, simulacros cronometrados, explicaciones y refuerzo de errores.',
+                'Prepare for a Class B or C license with illustrated questions, timed practice exams, explanations and mistake review.'
               )}
             </p>
 
@@ -85,7 +86,7 @@ export default function LandingPage() {
                 </div>
                 <div>
                   <p className="text-xs font-black text-[#173B63]">
-                    {tr('Simulador Oficial CONASET', 'Official CONASET Simulator')}
+                    {tr('Práctica de conducción', 'Driving practice')}
                   </p>
                   <p className="text-[10px] font-semibold text-[#6C7B90]">
                     {tr('Licencia Clase B • Mixto', 'Class B License • Mixed')}
@@ -100,50 +101,40 @@ export default function LandingPage() {
 
             <div className="rounded-2xl bg-[#F4F7FB] p-4 space-y-2.5">
               <span className="rounded-md bg-white px-2 py-0.5 text-[10px] font-bold text-[#647084]">
-                {tr(
-                  'Pregunta 14 de 35 • Normas de Circulación',
-                  'Question 14 of 35 • Traffic Rules'
-                )}
+                {tr('Ejemplo del banco de preguntas', 'Question bank preview')}
               </span>
-              <p className="text-xs font-black text-[#172033]">
-                {tr(
-                  '¿Cuál es la distancia mínima que debe mantener respecto a un grifo para incendios al estacionar?',
-                  'What is the minimum distance you must keep from a fire hydrant when parking?'
-                )}
+              <p className="text-sm font-black text-[#172033]">
+                {tr('¿Cuáles de las siguientes condiciones o conductas aumentan el consumo de combustible y la contaminación?', 'Which of these conditions or behaviors increases fuel consumption and pollution?')}
               </p>
+              <QuestionImages number={10} />
               <div className="space-y-1.5 pt-1">
-                <div className="rounded-xl border border-[#D8E1EF] bg-white px-3 py-2 text-xs text-[#647084]">
-                  {tr('A) A menos de 2 metros', 'A) Less than 2 meters')}
-                </div>
-                <div className="flex items-center justify-between rounded-xl border border-[#14966F] bg-[#EAF8F1] px-3 py-2 text-xs font-bold text-[#0F6B50]">
-                  <span>
-                    {tr('B) A más de 5 metros de distancia', 'B) More than 5 meters away')}
-                  </span>
-                  <CheckCircle2 className="h-4 w-4 text-[#14966F]" />
-                </div>
-                <div className="rounded-xl border border-[#D8E1EF] bg-white px-3 py-2 text-xs text-[#647084]">
-                  {tr('C) A 10 metros exactos', 'C) Exactly 10 meters')}
-                </div>
+                {[
+                  tr('A) Salir en la marcha adecuada y acelerar suavemente', 'A) Start in the correct gear and accelerate smoothly'),
+                  tr('B) Llenar el tanque de combustible', 'B) Fill the fuel tank'),
+                  tr('C) Un mantenimiento deficiente del vehículo', 'C) Poor vehicle maintenance'),
+                ].map((answer) => (
+                  <div key={answer} className="rounded-xl border border-[#D8E1EF] bg-white px-3 py-2 text-xs text-[#516B88]">{answer}</div>
+                ))}
               </div>
             </div>
 
             <div className="grid grid-cols-3 gap-2 text-center pt-1">
               <div className="rounded-xl bg-[#F4F7FB] p-2.5">
-                <p className="text-base font-black text-[#2457D6]">+1,700</p>
+                <p className="text-base font-black text-[#2457D6]">855</p>
                 <p className="text-[10px] font-bold text-[#647084]">
                   {tr('Preguntas', 'Questions')}
                 </p>
               </div>
               <div className="rounded-xl bg-[#F4F7FB] p-2.5">
-                <p className="text-base font-black text-[#14966F]">94%</p>
+                <p className="text-base font-black text-[#14966F]">9</p>
                 <p className="text-[10px] font-bold text-[#647084]">
-                  {tr('Aprobación', 'Pass Rate')}
+                  {tr('Categorías', 'Categories')}
                 </p>
               </div>
               <div className="rounded-xl bg-[#F4F7FB] p-2.5">
-                <p className="text-base font-black text-[#173B63]">24/7</p>
+                <p className="text-base font-black text-[#173B63]">B / C</p>
                 <p className="text-[10px] font-bold text-[#647084]">
-                  {tr('Disponible', 'Available')}
+                  {tr('Licencias', 'Licenses')}
                 </p>
               </div>
             </div>
@@ -162,8 +153,8 @@ export default function LandingPage() {
           </h2>
           <p className="mx-auto max-w-2xl text-xs sm:text-sm text-[#6C7B90]">
             {tr(
-              'Diseñado específicamente con las métricas y reglas de evaluación exigidas por las direcciones de tránsito en Chile.',
-              'Specifically engineered with the metrics and grading rules required by Chilean traffic authorities.'
+              'Herramientas de estudio para practicar y evaluar tu progreso antes del examen de conducir.',
+              'Study tools to practice and track your progress before the driving test.'
             )}
           </p>
         </div>
@@ -174,12 +165,12 @@ export default function LandingPage() {
               <Clock className="h-5 w-5" />
             </div>
             <h3 className="text-sm font-black text-[#173B63]">
-              {tr('Modo Examen Real', 'Real Exam Mode')}
+              {tr('Simulacro cronometrado', 'Timed exam practice')}
             </h3>
             <p className="text-xs leading-relaxed text-[#6C7B90]">
               {tr(
-                '35 preguntas con temporizador oficial de 45 minutos y envío automático al expirar el tiempo.',
-                '35 questions with an official 45-minute timer and automatic submission when time expires.'
+                '35 preguntas con temporizador de 45 minutos y envío automático al expirar el tiempo.',
+                '35 questions with a 45-minute timer and automatic submission when time expires.'
               )}
             </p>
           </div>
@@ -193,8 +184,8 @@ export default function LandingPage() {
             </h3>
             <p className="text-xs leading-relaxed text-[#6C7B90]">
               {tr(
-                'Comprueba cada respuesta al instante y lee la fundamentación legal del Libro para la Conducción.',
-                'Check each answer instantly and read the official legal rationale from the Driver Handbook.'
+                'Comprueba cada respuesta al instante y lee la explicación de cada respuesta.',
+                'Check each answer instantly and read an explanation of each answer.'
               )}
             </p>
           </div>
@@ -242,8 +233,8 @@ export default function LandingPage() {
         </h2>
         <p className="mx-auto max-w-lg text-xs sm:text-sm text-blue-100">
           {tr(
-            'Crea tu cuenta gratuita en segundos o ingresa con la cuenta de demostración para explorar todos los módulos.',
-            'Create your free account in seconds or sign in with the demo account to explore all modules.'
+            'Crea tu cuenta gratuita y comienza a preparar tu examen de conducir.',
+            'Create a free account and start preparing for your driving test.'
           )}
         </p>
         <div className="flex justify-center gap-3 pt-2">
@@ -257,7 +248,7 @@ export default function LandingPage() {
             to="/login"
             className="rounded-xl bg-white/10 px-6 py-3 text-xs font-black text-white hover:bg-white/20 transition"
           >
-            {tr('Entrar con Cuenta Demo', 'Sign In with Demo Account')}
+            {tr('Iniciar sesión', 'Sign in')}
           </Link>
         </div>
       </section>
