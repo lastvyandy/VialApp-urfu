@@ -20,6 +20,7 @@ import {
 import { useLanguage } from '../context/LanguageContext';
 import { apiFetch } from '../api';
 import QuestionImages from '../components/exams/QuestionImages';
+import { QUESTION_CATEGORIES } from '../data/questionCategories';
 
 export default function AdminPage() {
   const { tr, trCategory, trLicense } = useLanguage();
@@ -226,8 +227,8 @@ const filteredUsers = useMemo(() => {
               </h1>
               <p className="text-xs font-semibold text-[#516B88]">
                 {tr(
-                  'Gestión avanzada de simuladores, banco CONASET y cuentas de estudiantes.',
-                  'Advanced management of mock exams, CONASET question bank, and student accounts.'
+                  'Gestión avanzada de simuladores, banco de preguntas y cuentas de estudiantes.',
+                  'Advanced management of mock exams, question bank, and student accounts.'
                 )}
               </p>
             </div>
@@ -291,12 +292,12 @@ const filteredUsers = useMemo(() => {
 
           <div className="rounded-2xl border border-[#DDE7F2] bg-white p-4 shadow-xs">
             <div className="flex items-center justify-between text-xs font-bold text-[#647084]">
-              <span>{tr('Preguntas Oficiales', 'Question Bank')}</span>
+              <span>{tr('Banco de preguntas', 'Question Bank')}</span>
               <FileQuestion className="h-4 w-4 text-[#148449]" />
             </div>
             <div className="mt-2 flex items-baseline gap-2">
               <span className="text-3xl font-black text-[#173B63]">{summary.total_questions}</span>
-              <span className="text-[11px] font-bold text-[#647084]">CONASET</span>
+              <span className="text-[11px] font-bold text-[#647084]">{tr('Ilustradas', 'Illustrated')}</span>
             </div>
           </div>
 
@@ -630,15 +631,15 @@ const filteredUsers = useMemo(() => {
             <Sparkles className="h-5 w-5 text-[#2457D6]" />
             <h2>
               {tr(
-                'Generador Masivo de Simulacros Oficiales CONASET (35 Preguntas)',
-                'Bulk Official CONASET Mock Exam Generator (35 Questions)'
+                'Generador de ensayos',
+                'Exam generator'
               )}
             </h2>
           </div>
           <p className="mt-1 text-xs text-[#6C7B90]">
             {tr(
               'Crea ensayos en lote mezclando aleatoriamente preguntas desde la base de datos sin límites restrictivos.',
-              'Batch-generate randomized official mock exams directly from the database.'
+              'Generate randomized practice exams directly from the database.'
             )}
           </p>
 
@@ -682,17 +683,11 @@ const filteredUsers = useMemo(() => {
                 className="mt-1 w-full rounded-xl border border-[#C7D8FA] px-3.5 py-2.5 text-xs font-bold focus:outline-none"
               >
                 <option value="Mixto">
-                  {tr('Mixto (Examen Oficial CONASET)', 'Mixed (Full CONASET Exam)')}
+                  {tr('Mixto (todas las categorías)', 'Mixed (all categories)')}
                 </option>
-                <option value="Normas y Señalización del Tránsito">
-                  {tr('Normas y Señalización', 'Traffic Rules & Signs')}
-                </option>
-                <option value="Funcionamiento y Mantenimiento del Vehículo">
-                  {tr('Mecánica del Vehículo', 'Vehicle Mechanics')}
-                </option>
-                <option value="La Persona en el Tránsito y Convivencia Vial">
-                  {tr('Convivencia Vial', 'Road Safety & Coexistence')}
-                </option>
+                {QUESTION_CATEGORIES.map((category) => (
+                  <option key={category.id} value={category.id}>{tr(category.es, category.en)}</option>
+                ))}
               </select>
             </div>
 
@@ -770,15 +765,9 @@ const filteredUsers = useMemo(() => {
               className="rounded-xl border border-[#C7D8FA] px-3 py-2 text-xs font-bold text-[#173B63] focus:outline-none"
             >
               <option value="Todas">{tr('Todas las categorías', 'All categories')}</option>
-              <option value="Normas y Señalización del Tránsito">
-                {tr('Normas de Tránsito', 'Traffic Rules')}
-              </option>
-              <option value="Funcionamiento y Mantenimiento del Vehículo">
-                {tr('Mecánica', 'Mechanics')}
-              </option>
-              <option value="La Persona en el Tránsito y Convivencia Vial">
-                {tr('Convivencia Vial', 'Road Coexistence')}
-              </option>
+              {QUESTION_CATEGORIES.map((category) => (
+                <option key={category.id} value={category.id}>{tr(category.es, category.en)}</option>
+              ))}
             </select>
           </div>
 

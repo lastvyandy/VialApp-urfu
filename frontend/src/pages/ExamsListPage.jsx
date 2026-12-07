@@ -11,18 +11,18 @@ import { getExams } from '../services/examService';
 import useQuickExam from '../hooks/useQuickExam';
 import ExamCard from '../components/exams/ExamCard';
 import LicenseClassSelector from '../components/common/LicenseClassSelector';
+import { QUESTION_CATEGORIES } from '../data/questionCategories';
 
 
 const CATEGORY_FILTERS = [
   { id: 'Todas', es: 'Todas las áreas', en: 'All Areas' },
   { id: 'Mixto', es: 'Mixto', en: 'Mixed' },
-  { id: 'Normas y Señalización del Tránsito', es: 'Normas de Tránsito', en: 'Traffic Rules' },
-  { id: 'Funcionamiento y Mantenimiento del Vehículo', es: 'Mecánica', en: 'Mechanics' },
-  { id: 'La Persona en el Tránsito y Convivencia Vial', es: 'Convivencia Vial', en: 'Road Coexistence' },
+  { id: 'Express (10 Preguntas)', es: 'Express', en: 'Express' },
+  ...QUESTION_CATEGORIES,
 ];
 
 export default function ExamsListPage() {
-  const { user, licenseClass, setLicenseClass } = useAuth();
+  const { licenseClass, setLicenseClass } = useAuth();
   const { tr } = useLanguage();
   const navigate = useNavigate();
   const [exams, setExams] = useState([]);
@@ -81,8 +81,8 @@ export default function ExamsListPage() {
               </h1>
               <p className="text-xs font-semibold text-[#516B88]">
                 {tr(
-                  'Ensayos oficiales de 35 preguntas con formato real y retroalimentación CONASET.',
-                  'Official 35-question mock exams with real timing and CONASET explanations.'
+                  'Ensayos de conducción con preguntas ilustradas, temporizador y explicaciones.',
+                  'Driving practice exams with illustrated questions, a timer and explanations.'
                 )}
               </p>
             </div>
@@ -148,7 +148,7 @@ export default function ExamsListPage() {
       {/* Grid de Exámenes */}
       {loading ? (
         <div role="status" className="rounded-2xl border border-[#D7E4F6] bg-white p-12 text-center text-sm font-bold text-[#6C7B90]">
-          {tr('Cargando simulaciones oficiales...', 'Loading official mock exams...')}
+          {tr('Cargando exámenes...', 'Loading exams...')}
         </div>
       ) : error ? (
         <div role="alert" className="rounded-2xl border border-red-200 bg-red-50 p-6 text-sm font-bold text-red-600">
@@ -164,16 +164,8 @@ export default function ExamsListPage() {
         </div>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filteredExams.map((exam, index) => {
-            const isFreeExam =
-              index === 0 ||
-              exam.nombre.includes('Express') ||
-              exam.nombre.includes('#1 ');
-
-            const isLocked =
-              !user?.is_premium &&
-              !user?.is_admin &&
-              !isFreeExam;
+          {filteredExams.map((exam) => {
+            const isLocked = !exam.can_access;
 
             return (
               <ExamCard

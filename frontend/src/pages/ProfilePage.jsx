@@ -157,11 +157,11 @@ export default function ProfilePage() {
               {user.is_premium
                 ? tr(
                     'Todos los ensayos, simulacros y revisiones pedagógicas habilitadas.',
-                    'All official mock exams, study modes, and explanations unlocked.'
+                    'All mock exams, study modes, and explanations unlocked.'
                   )
                 : tr(
-                    'Incluye el Ensayo #1 y Demo Express. Actualiza a Premium para desbloquear todo.',
-                    'Includes Mock Exam #1 and Express Demo. Upgrade to Premium to unlock all exams.'
+                    'Incluye el Ensayo #1 y el Ensayo Express. El acceso Premium lo habilita un administrador.',
+                    'Includes Mock Exam #1 and Express Exam. Premium access is granted by an administrator.'
                   )}
             </p>
           </div>

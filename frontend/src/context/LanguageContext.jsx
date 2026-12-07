@@ -12,6 +12,9 @@ const CATEGORY_EN_MAP = {
   'Siniestros de Tránsito, Factores de Riesgo y Primeros Auxilios': 'Accidents, Risk Factors & First Aid',
   'Conducción Eficiente y Medio Ambiente': 'Eco-Driving & Environment',
   'Otros Temas del Tránsito': 'Other Traffic Topics',
+  'Seguridad Vial y Elementos de Protección Personal': 'Road safety',
+  'Técnicas de Conducción y Control del Vehículo': 'Driving techniques',
+  'Usuarios Vulnerables en la Vía': 'Vulnerable road users',
   'Seguridad vial': 'Road Safety',
   'Conducción segura': 'Safe Driving',
   'Mecánica del vehículo': 'Vehicle Mechanics',
@@ -54,7 +57,7 @@ export function LanguageProvider({ children }) {
     if (!name) return '';
     if (lang === 'es') return name;
     return String(name)
-      .replace('Ensayo Oficial', 'Official Mock Exam')
+      .replace(/Ensayo(?: Oficial)?/, 'Mock Exam')
       .replace('Simulacro Express', 'Express Mock Exam')
       .replace('Clase', 'Class');
   };

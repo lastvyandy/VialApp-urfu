@@ -71,8 +71,8 @@ export default function HomePage() {
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2457D6]/10 px-3 py-1 text-xs font-black text-[#2457D6]">
               <Sparkles className="h-3.5 w-3.5" />
               {tr(
-                'Preparación Oficial Licencias de Conducir',
-                'Official Driver License Preparation'
+                'Preparación para licencias de conducir',
+                'Driving license preparation'
               )}
             </span>
 
@@ -82,8 +82,8 @@ export default function HomePage() {
 
             <p className="mt-2 text-sm leading-relaxed text-[#516B88]">
               {tr(
-                'Practica con las preguntas oficiales de la prueba teórica CONASET. Elige tu clase de licencia y realiza simulaciones cronometradas con corrección detallada.',
-                'Practice with official CONASET driving theory questions. Select your target license class and take timed mock exams with detailed explanations.'
+                'Practica con preguntas ilustradas. Elige tu clase de licencia y realiza ensayos cronometrados con corrección detallada.',
+                'Practice with illustrated questions. Select your target license class and take timed exams with detailed explanations.'
               )}
             </p>
 
@@ -97,8 +97,8 @@ export default function HomePage() {
                 <Sparkles className="h-4 w-4" />
                 <span>
                   {startingExpress
-                    ? tr('Generando demo...', 'Generating demo...')
-                    : tr('⚡ Demo Express (10 Preguntas)', '⚡ Express Demo (10 Questions)')}
+                    ? tr('Generando ensayo...', 'Generating exam...')
+                    : tr('⚡ Ensayo Express (10 preguntas)', '⚡ Express Exam (10 Questions)')}
                 </span>
               </button>
 
@@ -115,7 +115,7 @@ export default function HomePage() {
                 className="inline-flex items-center gap-2 rounded-2xl border border-[#C7D8FA] bg-white px-5 py-3 text-xs font-black text-[#2457D6] hover:bg-[#F4F7FF] transition"
               >
                 <BookOpen className="h-4 w-4" />
-                <span>{tr('Glosario Oficial', 'Official Glossary')}</span>
+                <span>{tr('Glosario vial', 'Driving glossary')}</span>
               </Link>
             </div>
           </div>
@@ -162,7 +162,7 @@ export default function HomePage() {
               </p>
               <p className="mt-2 text-3xl font-black text-[#173B63]">{summary.total_tests}</p>
               <p className="mt-1 text-[11px] text-[#6C7B90]">
-                {tr('Simulaciones oficiales rendidas', 'Official mock exams taken')}
+                {tr('Ensayos realizados', 'Practice exams taken')}
               </p>
             </div>
 
@@ -256,8 +256,8 @@ export default function HomePage() {
           </h2>
           <p className="mx-auto max-w-md text-xs text-[#6C7B90]">
             {tr(
-              'Comienza con tu primer ensayo oficial de 35 preguntas. El sistema registrará tus resultados y te indicará automáticamente en qué materias debes mejorar.',
-              'Start with your first 35-question official mock exam. The system will track your scores and automatically highlight which subjects you should reinforce.'
+              'Comienza con tu primer ensayo de 35 preguntas. El sistema registrará tus resultados y te indicará automáticamente en qué materias debes mejorar.',
+              'Start with your first 35-question mock exam. The system will track your scores and automatically highlight which subjects you should reinforce.'
             )}
           </p>
           <Link
@@ -296,17 +296,17 @@ export default function HomePage() {
                     {trExamName(exam.nombre)}
                   </h3>
                   <p className="text-xs text-[#6C7B90]">
-                    {exam.total_preguntas} {tr('preguntas', 'questions')} • 45 min
+                    {exam.total_preguntas} {tr('preguntas', 'questions')} • {exam.total_preguntas <= 15 ? 15 : 45} min
                   </p>
                 </div>
 
                 <button
                   type="button"
-                  onClick={() => navigate(`/test/${exam.id}?mode=exam`)}
+                  onClick={() => navigate(exam.can_access ? `/test/${exam.id}?mode=exam` : '/planes')}
                   className="flex items-center gap-1.5 rounded-xl bg-[#2457D6] px-4 py-2 text-xs font-black text-white hover:bg-blue-700 transition"
                 >
                   <Play className="h-3.5 w-3.5" />
-                  <span>{tr('Rendir', 'Start')}</span>
+                  <span>{exam.can_access ? tr('Rendir', 'Start') : 'Premium'}</span>
                 </button>
               </div>
             ))}
