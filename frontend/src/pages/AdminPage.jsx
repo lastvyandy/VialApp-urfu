@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { apiFetch } from '../api';
+import QuestionImages from '../components/exams/QuestionImages';
 
 export default function AdminPage() {
   const { tr, trCategory, trLicense } = useLanguage();
@@ -774,7 +775,7 @@ const filteredUsers = useMemo(() => {
               <Search className="absolute left-3.5 top-2.5 h-4 w-4 text-[#6C7B90]" />
               <input
                 type="text"
-                placeholder={tr('Buscar por texto de la pregunta...', 'Search question text...')}
+                placeholder={tr('Buscar por número o texto de la pregunta...', 'Search question number or text...')}
                 value={questionSearch}
                 onChange={(e) => setQuestionSearch(e.target.value)}
                 className="w-full rounded-xl border border-[#C7D8FA] py-2 pl-9 pr-3 text-xs font-medium focus:outline-none"
@@ -817,6 +818,8 @@ const filteredUsers = useMemo(() => {
                   <h3 className="mt-2 text-xs font-black text-[#173B63] leading-relaxed">
                     {q.texto}
                   </h3>
+
+                  <QuestionImages number={q.nro} />
 
                   <div className="mt-3 space-y-1">
                     {Object.entries(q.alternativas || {}).map(([letra, alt]) => {

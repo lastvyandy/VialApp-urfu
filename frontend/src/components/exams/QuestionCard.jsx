@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 
 import { useLanguage } from '../../context/LanguageContext';
+import QuestionImages from './QuestionImages';
 
 export default function QuestionCard({
   question,
@@ -32,6 +33,8 @@ export default function QuestionCard({
       <h2 className="text-lg sm:text-xl font-black leading-snug text-[#172033]">
         {question.texto}
       </h2>
+
+      <QuestionImages number={question.nro_pregunta} />
 
       {/* Alternativas */}
       <div className="mt-6 space-y-3">

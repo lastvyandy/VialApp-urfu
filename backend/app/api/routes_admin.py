@@ -243,10 +243,14 @@ async def list_questions_admin(
     stmt = select(Question)
     if categoria and categoria != "Todas":
         stmt = stmt.where(Question.categoria == categoria)
-    if search:
-        stmt = stmt.where(Question.texto.contains(search.strip()))
+    if search and search.strip():
+        query = search.strip()
+        if query.isascii() and query.isdecimal() and len(query) <= 9:
+            stmt = stmt.where(Question.nro_pregunta == int(query))
+        else:
+            stmt = stmt.where(Question.texto.contains(query))
 
-    result = await db.execute(stmt.limit(limit))
+    result = await db.execute(stmt.order_by(Question.nro_pregunta).limit(limit))
     qs = result.scalars().all()
     return [
         {

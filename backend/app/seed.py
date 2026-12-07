@@ -6,11 +6,43 @@ from app.core.database import async_session
 from app.core.security import get_password_hash
 from app.models.models import User, Question, Exam, ExamQuestion
 
+async def add_missing_questions(db, raw_questions):
+    existing = set((await db.scalars(select(Question.nro_pregunta))).all())
+    created = []
+
+    for item in raw_questions:
+        number = item.get("nro_pregunta")
+        if number in existing:
+            continue
+        question = Question(
+            nro_pregunta=number,
+            texto=item.get("texto", ""),
+            alternativas=item.get("alternativas", {}),
+            respuestas_correctas=item.get("respuestasCorrectas", []),
+            explicacion=item.get("Explicacion", ""),
+            clase_licencia=item.get("clase_licencia", "Clase B"),
+            categoria=item.get("categoria", "General"),
+        )
+        db.add(question)
+        created.append(question)
+        existing.add(number)
+
+    return created
+
+
 async def seed_database():
     async with async_session() as db:
-        # 1. Verificar si ya hay preguntas cargadas
+        # 1. Completar el banco existente sin modificar usuarios, exámenes ni resultados
+        json_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "final_preguntas_respuestasPT.json")
         q_count = await db.scalar(select(func.count()).select_from(Question))
         if q_count and q_count > 0:
+            if os.path.exists(json_path):
+                with open(json_path, "r", encoding="utf-8") as f:
+                    raw_questions = json.load(f)
+                created = await add_missing_questions(db, raw_questions)
+                if created:
+                    await db.commit()
+                    print(f"Banco de preguntas actualizado: {len(created)} preguntas añadidas.")
             return
 
         print("🌱 Inicializando semilla de datos para VialApp MVP...")
@@ -40,26 +72,14 @@ async def seed_database():
         )
         db.add_all([demo_user, admin_user])
 
-        # 3. Cargar preguntas desde final_preguntas_respuestasPT.json (200 preguntas para el MVP)
-        json_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), "final_preguntas_respuestasPT.json")
+        # 3. Cargar el banco completo de preguntas
         questions_created = []
 
         if os.path.exists(json_path):
             with open(json_path, "r", encoding="utf-8") as f:
                 raw_questions = json.load(f)
 
-            for item in raw_questions[:200]:
-                q = Question(
-                    nro_pregunta=item.get("nro_pregunta"),
-                    texto=item.get("texto", ""),
-                    alternativas=item.get("alternativas", {}),
-                    respuestas_correctas=item.get("respuestasCorrectas", []),
-                    explicacion=item.get("Explicacion", ""),
-                    clase_licencia=item.get("clase_licencia", "Clase B"),
-                    categoria=item.get("categoria", "General"),
-                )
-                db.add(q)
-                questions_created.append(q)
+            questions_created = await add_missing_questions(db, raw_questions)
         else:
             # Fallback en caso de que no esté el JSON: generamos 80 preguntas para cubrir los cortes
             for i in range(1, 81):
