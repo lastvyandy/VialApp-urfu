@@ -120,7 +120,7 @@ export default function LandingPage() {
 
             <div className="grid grid-cols-3 gap-2 text-center pt-1">
               <div className="rounded-xl bg-[#F4F7FB] p-2.5">
-                <p className="text-base font-black text-[#2457D6]">855</p>
+                <p className="text-base font-black text-[#2457D6]">864</p>
                 <p className="text-[10px] font-bold text-[#647084]">
                   {tr('Preguntas', 'Questions')}
                 </p>

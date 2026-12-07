@@ -9,16 +9,19 @@ test('the illustrated catalog has its expected image assets', () => {
   const numbers = Object.keys(index).map(Number).sort((a, b) => a - b);
   const paths = Object.values(index).flat();
 
-  assert.equal(numbers.length, 855);
-  assert.equal(new Set(paths).size, 810);
-  assert.equal(paths.length, 860);
+  assert.equal(numbers.length, 864);
+  assert.equal(new Set(paths).size, 821);
+  assert.equal(paths.length, 871);
 
   let checksum = 2166136261;
   for (const char of numbers.join(',')) {
     checksum = Math.imul(checksum ^ char.charCodeAt(0), 16777619) >>> 0;
   }
-  assert.equal(checksum, 1350306280);
+  assert.equal(checksum, 2704329343);
   assert.deepEqual(index[558], index[560]);
   assert.equal(index[1392].length, 2);
+  assert.equal(index[403].length, 2);
+  assert.equal(index[414].length, 2);
+  assert.equal(index[417].length, 1);
   assert.equal(index[1], undefined);
 });

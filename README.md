@@ -6,7 +6,7 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 
 ## Features
 
-- Illustrated question bank with 855 questions across nine categories.
+- Illustrated question bank with 864 questions across nine categories.
 - Timed practice exams, express exams and guided study with answer explanations.
 - Exam history, mistake review and progress statistics.
 - Spanish and English interface.
@@ -51,7 +51,7 @@ docker compose up -d --build
 - Frontend: http://localhost:5173
 - API documentation: http://localhost:8000/docs
 
-The 810 question images belong in `frontend/public/img/`, with their original filenames. The image index supports shared images and multiple images per question.
+The 821 question images belong in `frontend/public/img/`, with their original filenames. The image index supports shared images and multiple images per question.
 
 For a stable login session across backend restarts, set a private `SECRET_KEY` in a local `.env` file. If no key is supplied, the backend generates a temporary key on startup. Never commit the private key.
 

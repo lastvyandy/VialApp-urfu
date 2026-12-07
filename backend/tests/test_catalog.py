@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from sqlalchemy import select, func
+from sqlalchemy import select, func, delete
 from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker
 from sqlalchemy.orm import selectinload
 
@@ -25,22 +25,32 @@ class CatalogTests(unittest.IsolatedAsyncioTestCase):
 
             with patch.object(seed, "async_session", sessions):
                 await seed.seed_database()
+                async with sessions() as db:
+                    before = dict((await db.execute(select(Question.nro_pregunta, Question.id))).all())
+                    await db.execute(delete(Question).where(Question.nro_pregunta == 417))
+                    await db.commit()
                 await seed.seed_database()
+                await seed.seed_database()
+                async with sessions() as db:
+                    after = dict((await db.execute(select(Question.nro_pregunta, Question.id))).all())
+                    self.assertIn(417, after)
+                    self.assertEqual({n: i for n, i in before.items() if n != 417},
+                                     {n: i for n, i in after.items() if n != 417})
 
             async with sessions() as db:
                 questions = (await db.scalars(
                     select(Question).order_by(Question.nro_pregunta)
                 )).all()
-                self.assertEqual(len(questions), 855)
-                self.assertEqual(len({q.nro_pregunta for q in questions}), 855)
+                self.assertEqual(len(questions), 864)
+                self.assertEqual(len({q.nro_pregunta for q in questions}), 864)
                 self.assertEqual(len({q.categoria for q in questions}), 9)
-                self.assertEqual(sum("Clase B" in q.clase_licencia for q in questions), 695)
-                self.assertEqual(sum("Clase C" in q.clase_licencia for q in questions), 698)
+                self.assertEqual(sum("Clase B" in q.clase_licencia for q in questions), 701)
+                self.assertEqual(sum("Clase C" in q.clase_licencia for q in questions), 707)
 
                 checksum = 2166136261
                 for char in ",".join(str(q.nro_pregunta) for q in questions):
                     checksum = ((checksum ^ ord(char)) * 16777619) & 0xffffffff
-                self.assertEqual(checksum, 1350306280)
+                self.assertEqual(checksum, 2704329343)
 
                 for q in questions:
                     self.assertTrue(q.texto)
