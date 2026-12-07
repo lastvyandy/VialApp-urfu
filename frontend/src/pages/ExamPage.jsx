@@ -1,4 +1,4 @@
-import { useEffect, useState, useRef } from 'react';
+import { useEffect, useState, useRef, useCallback } from 'react';
 import { useParams, useSearchParams, useNavigate } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -43,7 +43,8 @@ function ExamSession({ testId }) {
 
   const [timeLeft, setTimeLeft] = useState(45 * 60);
   const [showExitConfirm, setShowExitConfirm] = useState(false);
-  const timerRef = useRef(null);
+  const submittingRef = useRef(false);
+  const autoSubmittedRef = useRef(false);
   
 
   useEffect(() => {
@@ -73,35 +74,52 @@ function ExamSession({ testId }) {
     };
   }, [testId]);
 
-  useEffect(() => {
-    if (currentMode !== 'exam' || resultData || reviewMode || loading || error || !exam || questions.length === 0 || isErrorPractice) {
-      clearInterval(timerRef.current);
-      return;
-    }
-
-    timerRef.current = setInterval(() => {
-      setTimeLeft((prev) => {
-        if (prev <= 1) {
-          clearInterval(timerRef.current);
-          handleTimeExpired();
-          return 0;
-        }
-        return prev - 1;
+  const handleSubmitExam = useCallback(async () => {
+    if (submittingRef.current || resultData || isErrorPractice) return;
+    submittingRef.current = true;
+    setSubmitting(true);
+    try {
+      const payload = {
+        mode: currentMode,
+        answers: Object.entries(answers).map(([qId, resp]) => ({
+          question_id: Number(qId),
+          respuestas: resp,
+        })),
+      };
+      const res = await apiFetch(`/tests/${testId}/submit`, {
+        method: 'POST',
+        body: JSON.stringify(payload),
       });
-    }, 1000);
+      setResultData(res);
+      setReviewMode(false);
+    } catch (err) {
+      alert(err.message);
+    } finally {
+      submittingRef.current = false;
+      setSubmitting(false);
+    }
+  }, [answers, currentMode, testId, resultData, isErrorPractice]);
 
-    return () => clearInterval(timerRef.current);
-  }, [currentMode, resultData, reviewMode, loading, error, exam, questions.length, isErrorPractice]);
+  const examActive =
+    currentMode === 'exam' && !resultData && !reviewMode && !loading &&
+    !error && !!exam && questions.length > 0 && !isErrorPractice;
+  const timerRunning = examActive && !submitting && timeLeft > 0;
 
-  const handleTimeExpired = async () => {
-    alert(
-      tr(
-        '⏱️ El tiempo ha finalizado. Tu examen se calificará con las respuestas marcadas.',
-        '⏱️ Time is up! Your exam will be graded with your selected answers.'
-      )
-    );
-    await handleSubmitExam();
-  };
+  useEffect(() => {
+    if (!timerRunning) return;
+    const timer = setInterval(() => setTimeLeft((prev) => Math.max(0, prev - 1)), 1000);
+    return () => clearInterval(timer);
+  }, [timerRunning]);
+
+  useEffect(() => {
+    if (!examActive || timeLeft !== 0 || submittingRef.current || autoSubmittedRef.current) return;
+    autoSubmittedRef.current = true;
+    alert(tr(
+      'El tiempo ha finalizado. Tu examen se calificará con las respuestas marcadas.',
+      'Time is up! Your exam will be graded with your selected answers.'
+    ));
+    void handleSubmitExam();
+  }, [examActive, timeLeft, handleSubmitExam, tr]);
 
   const formatTimer = (seconds) => {
     const mins = Math.floor(seconds / 60);
@@ -131,6 +149,7 @@ function ExamSession({ testId }) {
     reviewMode || (currentMode === 'study' && checkedQuestions[currentQ.id]);
 
   const toggleOption = (letter) => {
+    if (submitting || (currentMode === 'exam' && timeLeft === 0)) return;
     if (resultData && !reviewMode) return;
     if (reviewMode) return;
     if (currentMode === 'study' && checkedQuestions[currentQ.id]) return;
@@ -147,31 +166,8 @@ function ExamSession({ testId }) {
     });
   };
 
-  const handleSubmitExam = async () => {
-    setSubmitting(true);
-    clearInterval(timerRef.current);
-    try {
-      const payload = {
-        mode: currentMode,
-        answers: Object.entries(answers).map(([qId, resp]) => ({
-          question_id: Number(qId),
-          respuestas: resp,
-        })),
-      };
-      const res = await apiFetch(`/tests/${testId}/submit`, {
-        method: 'POST',
-        body: JSON.stringify(payload),
-      });
-      setResultData(res);
-      setReviewMode(false);
-    } catch (err) {
-      alert(err.message);
-    } finally {
-      setSubmitting(false);
-    }
-  };
-
   const handleReset = () => {
+    autoSubmittedRef.current = false;
     setQuestions(originalQuestionsRef.current);
     setAnswers({});
     setCheckedQuestions({});

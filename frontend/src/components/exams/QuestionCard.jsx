@@ -90,7 +90,7 @@ export default function QuestionCard({
 
           <div>
             <p className="font-black text-[#2457D6]">
-              {tr('Explicación Oficial:', 'Official Explanation:')}
+              {tr('Explicación:', 'Explanation:')}
             </p>
 
             <p className="mt-0.5 leading-relaxed">

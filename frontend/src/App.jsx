@@ -32,7 +32,7 @@ function SessionError({ message }) {
   );
 }
 
-function PrivateRoute({ children }) {
+function PrivateRoute({ children, adminOnly = false }) {
   const { user, loading, sessionError } = useAuth();
   const { tr } = useLanguage();
   if (loading) {
@@ -43,6 +43,7 @@ function PrivateRoute({ children }) {
     );
   }
   if (sessionError) return <SessionError message={sessionError} />;
+  if (user && adminOnly && !user.is_admin) return <Navigate to="/" replace />;
   return user ? children : <Navigate to="/login" replace />;
 }
 
@@ -114,7 +115,7 @@ export default function App() {
               <Route
                 path="/admin"
                 element={
-                  <PrivateRoute>
+                  <PrivateRoute adminOnly>
                     <AdminPage />
                   </PrivateRoute>
                 }
