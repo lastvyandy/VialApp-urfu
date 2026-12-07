@@ -3,13 +3,13 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
-    container_name: vialapp_mvp_backend
+    container_name: vialapp_backend
     ports:
       - "8000:8000"
     environment:
       - ENVIRONMENT=development
-      - DATABASE_URL=sqlite+aiosqlite:///./vialapp_mvp.db
-      - SECRET_KEY=mvp-secret-key-urfu-2026
+      - DATABASE_URL=sqlite+aiosqlite:///./vialapp.db
+      - SECRET_KEY=${SECRET_KEY:-}
       - CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173,http://localhost:8080
     volumes:
       - ./backend:/app
@@ -23,7 +23,7 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile
-    container_name: vialapp_mvp_frontend
+    container_name: vialapp_frontend
     ports:
       - "5173:5173"
     environment:
