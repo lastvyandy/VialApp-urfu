@@ -1,50 +1,55 @@
 from pathlib import Path
 import re
-from sqlalchemy import select, func
+from sqlalchemy import select, insert
+from sqlalchemy.orm import selectinload
 from app.core.database import async_session
+from app.core.exam_catalog import plan_catalog
 from app.models.models import Question, Exam, ExamQuestion
+
+
+async def load_questions(db):
+    catalog = Path(__file__).resolve().parents[1] / "data" / "questions.sql"
+    existing = set((await db.scalars(select(Question.nro_pregunta))).all())
+    connection = await db.connection()
+    for line in catalog.read_text(encoding="utf-8").splitlines():
+        if not line.strip() or line.startswith("--"):
+            continue
+        match = re.match(r"INSERT INTO questions \(.*?\) VALUES \((\d+), ", line)
+        if not match:
+            raise ValueError("Invalid question catalog row")
+        number = int(match.group(1))
+        if number not in existing:
+            await connection.exec_driver_sql(line)
+            existing.add(number)
+    await db.flush()
+
+
+async def ensure_exam_catalog(db):
+    questions = (await db.scalars(select(Question).order_by(Question.nro_pregunta))).all()
+    existing = (await db.scalars(select(Exam).options(
+        selectinload(Exam.exam_questions)
+    ).order_by(Exam.id))).all()
+    planned, access_updates = plan_catalog(questions, existing)
+    for exam, free in access_updates:
+        exam.is_free = free
+
+    new_exams = [
+        Exam(nombre=name, clase_licencia=license_class, categoria=category, is_free=free)
+        for name, license_class, category, free, _ in planned
+    ]
+    if new_exams:
+        db.add_all(new_exams)
+        await db.flush()
+        links = [
+            {"exam_id": exam.id, "question_id": question_id}
+            for exam, row in zip(new_exams, planned)
+            for question_id in row[4]
+        ]
+        await db.execute(insert(ExamQuestion), links)
 
 
 async def seed_database():
     async with async_session() as db:
-        catalog = Path(__file__).resolve().parents[1] / "data" / "questions.sql"
-        existing = set((await db.scalars(select(Question.nro_pregunta))).all())
-        connection = await db.connection()
-        for line in catalog.read_text(encoding="utf-8").splitlines():
-            if not line.strip() or line.startswith("--"):
-                continue
-            match = re.match(r"INSERT INTO questions \(.*?\) VALUES \((\d+), ", line)
-            if not match:
-                raise ValueError("Invalid question catalog row")
-            number = int(match.group(1))
-            if number not in existing:
-                await connection.exec_driver_sql(line)
-                existing.add(number)
-        await db.flush()
-
-        exam_count = await db.scalar(select(func.count()).select_from(Exam))
-        if not exam_count:
-            for license_class in ("Clase B", "Clase C"):
-                questions = (await db.scalars(
-                    select(Question)
-                    .where(Question.clase_licencia.contains(license_class))
-                    .order_by(Question.nro_pregunta)
-                    .limit(70)
-                )).all()
-                for index in range(2):
-                    selected = questions[index * 35:(index + 1) * 35]
-                    if len(selected) != 35:
-                        raise RuntimeError(f"No hay suficientes preguntas para {license_class}")
-                    exam = Exam(
-                        nombre=f"Ensayo #{index + 1} - {license_class}",
-                        clase_licencia=license_class,
-                        categoria="Mixto",
-                        is_free=index == 0,
-                    )
-                    db.add(exam)
-                    await db.flush()
-                    db.add_all([
-                        ExamQuestion(exam_id=exam.id, question_id=q.id)
-                        for q in selected
-                    ])
+        await load_questions(db)
+        await ensure_exam_catalog(db)
         await db.commit()

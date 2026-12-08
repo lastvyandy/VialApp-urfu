@@ -3,7 +3,7 @@ from typing import Optional, List
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func
-from sqlalchemy.orm import selectinload
+from sqlalchemy.orm import selectinload, load_only
 
 from app.core.database import get_db
 from app.core.security import get_current_user, has_active_premium
@@ -29,14 +29,18 @@ async def list_tests(
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
-    stmt = select(Exam).options(selectinload(Exam.exam_questions))
+    counts = select(ExamQuestion.exam_id, func.count(ExamQuestion.id).label('total')).group_by(ExamQuestion.exam_id).subquery()
+    stmt = select(Exam, func.coalesce(counts.c.total, 0)).outerjoin(counts, counts.c.exam_id == Exam.id)
     if clase_licencia:
         stmt = stmt.where(Exam.clase_licencia == clase_licencia)
 
     result = await db.execute(stmt.order_by(Exam.id))
-    exams = result.scalars().all()
+    exams = result.all()
 
-    res_stmt = select(TestResult).where(TestResult.user_id == current_user.id).order_by(TestResult.fecha.desc())
+    res_stmt = select(TestResult).options(load_only(
+        TestResult.id, TestResult.test_id, TestResult.correctas,
+        TestResult.total_preguntas, TestResult.puntaje, TestResult.fecha,
+    )).where(TestResult.user_id == current_user.id).order_by(TestResult.fecha.desc(), TestResult.id.desc())
     res_query = await db.execute(res_stmt)
     user_results = res_query.scalars().all()
 
@@ -46,7 +50,7 @@ async def list_tests(
             latest_by_exam[r.test_id] = r
 
     items = []
-    for ex in exams:
+    for ex, total in exams:
         prev = latest_by_exam.get(ex.id)
         items.append(
             ExamListItem(
@@ -54,7 +58,7 @@ async def list_tests(
                 nombre=ex.nombre,
                 clase_licencia=ex.clase_licencia,
                 categoria=ex.categoria,
-                total_preguntas=len(ex.exam_questions),
+                total_preguntas=total,
                 is_free=ex.is_free,
                 can_access=can_access_exam(ex, current_user),
                 last_passed=passed_exam(prev.correctas, prev.total_preguntas) if prev else None,
