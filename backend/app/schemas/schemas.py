@@ -1,4 +1,4 @@
-from typing import Optional, List, Dict, Any
+from typing import Optional, List, Dict, Any, Literal
 from datetime import datetime
 from pydantic import BaseModel, EmailStr, ConfigDict
 
@@ -25,6 +25,12 @@ class UserResponse(BaseModel):
 class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
+
+class TestCheckoutRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    plan_type: Literal["daily", "biweekly", "monthly"]
+    outcome: Literal["approved", "declined"]
+
 
 class AnswerItem(BaseModel):
     question_id: int

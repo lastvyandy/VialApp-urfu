@@ -68,6 +68,7 @@ async def list_tests(
 @router.post("/quick")
 async def create_quick_exam(
     clase_licencia: str = "Clase B",
+    categoria: Optional[str] = None,
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
@@ -75,22 +76,24 @@ async def create_quick_exam(
     if clase_licencia not in ("Clase B", "Clase C"):
         raise HTTPException(status_code=400, detail="Clase de licencia no válida")
     stmt = select(Question).where(Question.clase_licencia.contains(clase_licencia))
+    if categoria is not None:
+        stmt = stmt.where(Question.categoria == categoria)
     result = await db.execute(stmt)
     matching_questions = result.scalars().all()
 
-    if len(matching_questions) < 10:
-        raise HTTPException(status_code=400, detail="No hay suficientes preguntas para generar el simulacro express")
+    if not matching_questions or (categoria is None and len(matching_questions) < 10):
+        raise HTTPException(status_code=400, detail="No hay suficientes preguntas disponibles")
 
-    selected = random.sample(matching_questions, 10)
+    selected = random.sample(matching_questions, min(10, len(matching_questions)))
 
     count = await db.scalar(
         select(func.count()).select_from(Exam).where(Exam.nombre.like(f"Simulacro Express #% - {clase_licencia}"))
     ) or 0
 
     exam = Exam(
-        nombre=f"Simulacro Express #{count + 1} - {clase_licencia}",
+        nombre=(f"Práctica - {categoria} - {clase_licencia}" if categoria else f"Simulacro Express #{count + 1} - {clase_licencia}"),
         clase_licencia=clase_licencia,
-        categoria="Express (10 Preguntas)",
+        categoria=categoria or "Express (10 Preguntas)",
         is_free=True,
     )
     db.add(exam)

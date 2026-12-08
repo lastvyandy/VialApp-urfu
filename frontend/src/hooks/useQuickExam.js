@@ -1,31 +1,35 @@
-
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { apiFetch } from '../api';
 
 export default function useQuickExam(licenseClass) {
   const navigate = useNavigate();
   const [startingExpress, setStartingExpress] = useState(false);
+  const [quickError, setQuickError] = useState('');
+  const pending = useRef(false);
 
-  const handleStartExpress = async () => {
+  async function start(category, mode) {
+    if (pending.current) return;
+    pending.current = true;
     setStartingExpress(true);
-
+    setQuickError('');
     try {
-      const res = await apiFetch(
-        `/tests/quick?clase_licencia=${encodeURIComponent(licenseClass)}`,
-        { method: 'POST' }
-      );
-
-      navigate(`/test/${res.id}?mode=exam`);
+      const params = new URLSearchParams({ clase_licencia: licenseClass });
+      if (category) params.set('categoria', category);
+      const res = await apiFetch(`/tests/quick?${params}`, { method: 'POST' });
+      navigate(`/test/${res.id}?mode=${mode}`);
     } catch (err) {
-      alert(`Error: ${err.message}`);
+      setQuickError(err.message);
     } finally {
+      pending.current = false;
       setStartingExpress(false);
     }
-  };
+  }
 
   return {
     startingExpress,
-    handleStartExpress
+    quickError,
+    handleStartExpress: () => start(null, 'exam'),
+    handleStartTopic: (category) => start(category, 'study'),
   };
 }

@@ -56,6 +56,10 @@ export function LanguageProvider({ children }) {
   const trExamName = (name) => {
     if (!name) return '';
     if (lang === 'es') return name;
+    if (name.startsWith('Práctica - ')) {
+      const category = name.slice('Práctica - '.length).replace(/ - Clase [BC]$/, '');
+      return `Practice - ${trCategory(category)} - ${name.endsWith('Clase C') ? 'Class C' : 'Class B'}`;
+    }
     return String(name)
       .replace(/Ensayo(?: Oficial)?/, 'Mock Exam')
       .replace('Simulacro Express', 'Express Mock Exam')

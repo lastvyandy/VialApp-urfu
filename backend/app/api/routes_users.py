@@ -1,15 +1,17 @@
 import secrets
+from datetime import datetime, timedelta, timezone
 from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, or_
 from sqlalchemy.orm import selectinload
 
+from app.core.config import settings
 from app.core.database import get_db
 from app.core.security import get_password_hash, verify_password, create_access_token, get_current_user, has_active_premium
 from app.core.scoring import passed_exam
 from app.models.models import User, TestResult, Exam
-from app.schemas.schemas import UserCreate, UserResponse, Token
+from app.schemas.schemas import UserCreate, UserResponse, Token, TestCheckoutRequest
 
 router = APIRouter(prefix="/api/v1/users", tags=["Users & Auth"])
 
@@ -66,6 +68,36 @@ async def login(
 @router.get("/me", response_model=UserResponse)
 async def read_users_me(current_user: User = Depends(get_current_user)):
     return UserResponse.model_validate(current_user).model_copy(update={"is_premium": has_active_premium(current_user)})
+
+TEST_PLAN_DAYS = {"daily": 1, "biweekly": 15, "monthly": 30}
+
+
+def extend_test_premium(user: User, plan_type: str, now: datetime):
+    if user.is_premium and user.premium_until is None:
+        return
+    expires = user.premium_until
+    if expires is not None and expires.tzinfo is None:
+        expires = expires.replace(tzinfo=timezone.utc)
+    start = max(now, expires) if user.is_premium and expires is not None else now
+    user.premium_until = start + timedelta(days=TEST_PLAN_DAYS[plan_type])
+    user.is_premium = True
+
+
+@router.post("/me/checkout", response_model=UserResponse)
+async def test_checkout(
+    payload: TestCheckoutRequest,
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+):
+    if settings.ENVIRONMENT != "development":
+        raise HTTPException(status_code=403, detail="Los pagos de prueba no están habilitados")
+    if payload.outcome == "declined":
+        raise HTTPException(status_code=402, detail="Pago de prueba rechazado")
+    extend_test_premium(current_user, payload.plan_type, datetime.now(timezone.utc))
+    await db.commit()
+    await db.refresh(current_user)
+    return current_user
+
 
 @router.get("/me/stats/avanzadas")
 async def get_my_advanced_stats(
