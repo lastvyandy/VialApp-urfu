@@ -12,7 +12,8 @@ export default function QuestionCard({
   question,
   selected,
   showImmediateFeedback,
-  onSelectOption
+  onSelectOption,
+  disabled = false
 }) {
   const { tr, trCategory } = useLanguage();
 
@@ -60,6 +61,8 @@ export default function QuestionCard({
             <button
               key={letter}
               type="button"
+              disabled={disabled || showImmediateFeedback}
+              aria-pressed={isSelected}
               onClick={() => onSelectOption(letter)}
               className={`flex w-full items-start gap-3.5 rounded-2xl border p-4 text-left text-sm transition ${style}`}
             >

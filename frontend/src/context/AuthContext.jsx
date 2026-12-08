@@ -57,6 +57,17 @@ export function AuthProvider({ children }) {
     return () => { active = false; };
   }, [token, refreshUser]);
 
+  useEffect(() => {
+    function expireSession() {
+      localStorage.removeItem('token');
+      setToken(null);
+      setUser(null);
+      setSessionError('');
+    }
+    window.addEventListener('vialapp:session-expired', expireSession);
+    return () => window.removeEventListener('vialapp:session-expired', expireSession);
+  }, []);
+
   const login = async (usernameOrEmail, password) => {
     const formData = new URLSearchParams();
     formData.append('username', usernameOrEmail);
@@ -76,6 +87,7 @@ export function AuthProvider({ children }) {
     const data = await res.json();
     localStorage.setItem('token', data.access_token);
     setSessionError('');
+    setLoading(true);
     setToken(data.access_token);
   };
 

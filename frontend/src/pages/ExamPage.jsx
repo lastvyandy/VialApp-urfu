@@ -9,6 +9,8 @@ import {
   Repeat,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { useAuth } from '../context/AuthContext';
+import { readDraft, writeDraft, clearDraft, secondsRemaining, correctionQuestions } from '../services/examSession.js';
 import { apiFetch } from '../api';
 import { getExam } from '../services/examService';
 import ExamNavigator from '../components/exams/ExamNavigator';
@@ -17,12 +19,13 @@ import ExamResult from '../components/exams/ExamResult';
 
 export default function ExamPage() {
   const { testId } = useParams();
-  return <ExamSession key={testId} testId={testId} />;
+  const [params] = useSearchParams();
+  const { user } = useAuth();
+  const mode = params.get('mode') === 'study' ? 'study' : 'exam';
+  return <ExamSession key={`${user.id}:${testId}:${mode}`} testId={testId} initialMode={mode} draftKey={`vialapp:attempt:${user.id}:${testId}:${mode}`} />;
 }
 
-function ExamSession({ testId }) {
-  const [searchParams] = useSearchParams();
-  const initialMode = searchParams.get('mode') === 'study' ? 'study' : 'exam';
+function ExamSession({ testId, initialMode, draftKey }) {
   const navigate = useNavigate();
   const { tr } = useLanguage();
 
@@ -36,12 +39,15 @@ function ExamSession({ testId }) {
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
+  const [submitError, setSubmitError] = useState('');
+  const [notice, setNotice] = useState('');
 
   const [currentMode, setCurrentMode] = useState(initialMode);
   const [isErrorPractice, setIsErrorPractice] = useState(false);
   const originalQuestionsRef = useRef([]);
 
   const [timeLeft, setTimeLeft] = useState(45 * 60);
+  const [deadline, setDeadline] = useState(null);
   const [showExitConfirm, setShowExitConfirm] = useState(false);
   const submittingRef = useRef(false);
   const autoSubmittedRef = useRef(false);
@@ -54,13 +60,23 @@ function ExamSession({ testId }) {
       setLoading(true);
       setError('');
       try {
-        const data = await getExam(testId);
+        const data = await getExam(testId, initialMode);
         if (!active) return;
         const qs = data.questions || [];
         setExam(data);
         setQuestions(qs);
         originalQuestionsRef.current = qs;
-        setTimeLeft(qs.length <= 15 ? 15 * 60 : 45 * 60);
+        const saved = readDraft(draftKey);
+        const duration = qs.length <= 15 ? 15 * 60 : 45 * 60;
+        const end = Number.isFinite(saved?.deadline) ? saved.deadline : Date.now() + duration * 1000;
+        setDeadline(end);
+        setTimeLeft(secondsRemaining(end));
+        if (saved) {
+          const valid = new Set(qs.map(q => String(q.id)));
+          setAnswers(Object.fromEntries(Object.entries(saved.answers || {}).filter(([id, value]) => valid.has(id) && Array.isArray(value))));
+          setCheckedQuestions(saved.checkedQuestions || {});
+          setCurrentIndex(Math.max(0, Math.min(qs.length - 1, Number.isInteger(saved.currentIndex) ? saved.currentIndex : 0)));
+        }
       } catch (err) {
         if (active) setError(err.message);
       } finally {
@@ -72,12 +88,13 @@ function ExamSession({ testId }) {
     return () => {
       active = false;
     };
-  }, [testId]);
+  }, [testId, initialMode, draftKey]);
 
   const handleSubmitExam = useCallback(async () => {
     if (submittingRef.current || resultData || isErrorPractice) return;
     submittingRef.current = true;
     setSubmitting(true);
+    setSubmitError('');
     try {
       const payload = {
         mode: currentMode,
@@ -90,33 +107,52 @@ function ExamSession({ testId }) {
         method: 'POST',
         body: JSON.stringify(payload),
       });
+      clearDraft(draftKey);
+      setQuestions(qs => correctionQuestions(qs, res.resultados || []));
       setResultData(res);
       setReviewMode(false);
     } catch (err) {
-      alert(err.message);
+      setSubmitError(err.message);
     } finally {
       submittingRef.current = false;
       setSubmitting(false);
     }
-  }, [answers, currentMode, testId, resultData, isErrorPractice]);
+  }, [answers, currentMode, testId, resultData, isErrorPractice, draftKey]);
 
   const examActive =
     currentMode === 'exam' && !resultData && !reviewMode && !loading &&
     !error && !!exam && questions.length > 0 && !isErrorPractice;
-  const timerRunning = examActive && !submitting && timeLeft > 0;
+  useEffect(() => {
+    if (!examActive || !deadline) return;
+    const tick = () => setTimeLeft(secondsRemaining(deadline));
+    tick();
+    const timer = setInterval(tick, 500);
+    document.addEventListener('visibilitychange', tick);
+    return () => {
+      clearInterval(timer);
+      document.removeEventListener('visibilitychange', tick);
+    };
+  }, [examActive, deadline]);
 
   useEffect(() => {
-    if (!timerRunning) return;
-    const timer = setInterval(() => setTimeLeft((prev) => Math.max(0, prev - 1)), 1000);
-    return () => clearInterval(timer);
-  }, [timerRunning]);
+    if (!loading && exam && !resultData && !isErrorPractice && !error) {
+      writeDraft(draftKey, { answers, checkedQuestions, currentIndex, deadline });
+    }
+  }, [draftKey, loading, exam, resultData, isErrorPractice, error, answers, checkedQuestions, currentIndex, deadline]);
+
+  useEffect(() => {
+    if (!exam || resultData || reviewMode || isErrorPractice || !Object.keys(answers).length) return;
+    const warn = event => { event.preventDefault(); event.returnValue = ''; };
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [exam, resultData, reviewMode, isErrorPractice, answers]);
 
   useEffect(() => {
     if (!examActive || timeLeft !== 0 || submittingRef.current || autoSubmittedRef.current) return;
     autoSubmittedRef.current = true;
-    alert(tr(
-      'El tiempo ha finalizado. Tu examen se calificará con las respuestas marcadas.',
-      'Time is up! Your exam will be graded with your selected answers.'
+    setNotice(tr(
+      'El tiempo ha finalizado. Calificando tus respuestas.',
+      'Time is up. Grading your answers.'
     ));
     void handleSubmitExam();
   }, [examActive, timeLeft, handleSubmitExam, tr]);
@@ -168,6 +204,9 @@ function ExamSession({ testId }) {
 
   const handleReset = () => {
     autoSubmittedRef.current = false;
+    clearDraft(draftKey);
+    setSubmitError('');
+    setNotice('');
     setQuestions(originalQuestionsRef.current);
     setAnswers({});
     setCheckedQuestions({});
@@ -178,6 +217,7 @@ function ExamSession({ testId }) {
     setCurrentIndex(0);
     const totalDuration = originalQuestionsRef.current.length <= 15 ? 15 * 60 : 45 * 60;
     setTimeLeft(totalDuration);
+    setDeadline(Date.now() + totalDuration * 1000);
   };
 
   const startErrorPractice = () => {
@@ -185,7 +225,7 @@ function ExamSession({ testId }) {
     const failedIds = new Set(
       resultData.resultados.filter((r) => !r.is_correct).map((r) => r.question_id)
     );
-    const failedQuestions = originalQuestionsRef.current.filter((q) => failedIds.has(q.id));
+    const failedQuestions = questions.filter((q) => failedIds.has(q.id));
 
     if (failedQuestions.length === 0) return;
 
@@ -219,6 +259,8 @@ function ExamSession({ testId }) {
 
   return (
     <div className="mx-auto max-w-4xl pt-6">
+      {notice && <p role="status" className="mb-4 rounded-xl bg-[#EAF1FF] p-3 text-sm text-[#173B63]">{notice}</p>}
+      {submitError && <div role="alert" className="mb-4 rounded-xl bg-red-50 p-4 text-sm text-red-600">{submitError}<button type="button" disabled={submitting} onClick={handleSubmitExam} className="ml-3 font-bold underline">{tr('Reintentar envío', 'Retry submission')}</button></div>}
       {showExitConfirm && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4 backdrop-blur-xs">
           <div className="w-full max-w-md rounded-3xl bg-white p-6 shadow-xl space-y-4">
@@ -228,8 +270,8 @@ function ExamSession({ testId }) {
             </div>
             <p className="text-xs text-[#516B88] leading-relaxed">
               {tr(
-                'Si sales ahora se perderá el progreso de este intento. ¿Deseas salir al menú o continuar respondiendo?',
-                'If you leave now, your current progress will be lost. Do you want to quit or continue answering?'
+                'Si abandonas este intento, se borrarán sus respuestas. ¿Deseas salir o continuar?',
+                'Quitting will discard this attempt. Do you want to quit or continue?'
               )}
             </p>
             <div className="flex gap-2 justify-end pt-2">
@@ -242,7 +284,7 @@ function ExamSession({ testId }) {
               </button>
               <button
                 type="button"
-                onClick={() => navigate('/examenes')}
+                onClick={() => { clearDraft(draftKey); navigate('/examenes'); }}
                 className="rounded-xl bg-red-600 px-4 py-2 text-xs font-black text-white hover:bg-red-700"
               >
                 {tr('Sí, abandonar', 'Yes, quit')}
@@ -326,11 +368,12 @@ function ExamSession({ testId }) {
         selected={selected}
         showImmediateFeedback={showImmediateFeedback}
         onSelectOption={toggleOption}
+        disabled={submitting || reviewMode || (currentMode === 'exam' && timeLeft === 0)}
       />
 
 
         {/* Controles */}
-        <div className="mt-8 flex items-center justify-between border-t border-slate-100 pt-4">
+        <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4">
           <button
             type="button"
             disabled={currentIndex === 0}
@@ -341,7 +384,7 @@ function ExamSession({ testId }) {
             {tr('Anterior', 'Previous')}
           </button>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             {currentMode === 'study' && !reviewMode && !checkedQuestions[currentQ.id] && (
               <button
                 type="button"
@@ -375,16 +418,12 @@ function ExamSession({ testId }) {
             ) : isErrorPractice ? (
               <button
                 type="button"
+                disabled={!questions.every(q => checkedQuestions[q.id])}
                 onClick={() => {
-                  alert(
-                    tr(
-                      '¡Felicitaciones! Has completado el repaso de tus preguntas erradas.',
-                      'Congratulations! You have completed reviewing your missed questions.'
-                    )
-                  );
                   handleReset();
+                  setNotice(tr('Repaso finalizado. Puedes iniciar otro intento.', 'Review complete. You can start another attempt.'));
                 }}
-                className="rounded-xl bg-[#14966F] px-5 py-2.5 text-xs font-black text-white"
+                className="rounded-xl bg-[#14966F] px-5 py-2.5 text-xs font-black text-white disabled:opacity-50"
               >
                 {tr('Finalizar Práctica de Fallos', 'Finish Mistake Practice')}
               </button>

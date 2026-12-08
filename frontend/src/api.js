@@ -20,11 +20,15 @@ export async function apiFetch(endpoint, options = {}) {
   });
 
   if (!response.ok) {
+    if (response.status === 401 && token && localStorage.getItem('token') === token) {
+      window.dispatchEvent(new CustomEvent('vialapp:session-expired'));
+    }
     let errorMsg = `HTTP error: ${response.status}`;
     try {
       const errData = await response.json();
       const detail = errData.detail || errData.message;
       if (typeof detail === 'string' && detail) errorMsg = detail;
+      else if (Array.isArray(detail)) errorMsg = detail.map(item => item.msg).join('; ');
     } catch {
       // ignore json parse error
     }
