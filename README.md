@@ -9,7 +9,7 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 - Illustrated question bank with 864 questions across nine categories.
 - Timed practice exams, express exams and topic-based study with answer explanations.
 - Exam history, mistake review and progress statistics.
-- Spanish and English interface.
+- Spanish and English interface, with light and dark themes.
 - User registration, authentication, and Premium access with a development-only test checkout.
 - Administration panel with user management, filters, question search and exam generation.
 

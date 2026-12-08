@@ -15,7 +15,7 @@ function QuestionImage({ path, alt, unavailable }) {
 
   const src = import.meta.env.BASE_URL + path;
   return (
-    <a href={src} target="_blank" rel="noopener noreferrer" className="block overflow-hidden rounded-xl border border-[#DDE7F2] bg-white">
+    <a href={src} target="_blank" rel="noopener noreferrer" className="vial-image-frame block overflow-hidden rounded-xl border border-[#DDE7F2] bg-white">
       <img
         src={src}
         alt={alt}
