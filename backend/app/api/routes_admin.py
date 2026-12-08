@@ -7,6 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func, case
 
 from app.core.database import get_db
+from app.core.exam_catalog import exam_name
 from app.core.security import get_current_user, has_active_premium
 from app.models.models import User, Question, Exam, ExamQuestion, TestResult
 
@@ -213,15 +214,17 @@ async def generate_bulk_exams(
     created = []
 
     for _ in range(cantidad):
-        exam_count = await db.scalar(
-            select(func.count()).select_from(Exam).where(Exam.clase_licencia == clase_licencia)
-        ) or 0
-        next_number = exam_count + 1
+        names = set((await db.scalars(select(Exam.nombre).where(
+            Exam.clase_licencia == clase_licencia, Exam.categoria == (categoria or "Mixto")
+        ))).all())
+        next_number = 21
+        while exam_name(next_number, clase_licencia, categoria or "Mixto") in names:
+            next_number += 1
 
         selected_qs = random.sample(matching_questions, num_questions)
 
         new_exam = Exam(
-            nombre=f"Ensayo #{next_number} - {clase_licencia}",
+            nombre=exam_name(next_number, clase_licencia, categoria or "Mixto"),
             clase_licencia=clase_licencia,
             categoria=categoria or "Mixto",
             is_free=False,
@@ -245,6 +248,7 @@ async def list_questions_admin(
     categoria: Optional[str] = None,
     search: Optional[str] = None,
     limit: int = 50,
+    offset: int = 0,
     admin: User = Depends(require_admin),
     db: AsyncSession = Depends(get_db),
 ):
@@ -258,7 +262,7 @@ async def list_questions_admin(
         else:
             stmt = stmt.where(Question.texto.contains(query))
 
-    result = await db.execute(stmt.order_by(Question.nro_pregunta).limit(limit))
+    result = await db.execute(stmt.order_by(Question.nro_pregunta).offset(max(0, offset)).limit(max(1, min(limit, 100))))
     qs = result.scalars().all()
     return [
         {

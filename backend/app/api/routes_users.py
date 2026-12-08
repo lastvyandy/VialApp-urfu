@@ -11,7 +11,7 @@ from app.core.config import settings
 from app.core.database import get_db
 from app.core.security import get_password_hash, verify_password, create_access_token, get_current_user, has_active_premium
 from app.core.scoring import passed_exam
-from app.models.models import User, TestResult, Exam
+from app.models.models import User, TestResult, Exam, Question
 from app.schemas.schemas import UserCreate, UserResponse, Token, TestCheckoutRequest
 
 router = APIRouter(prefix="/api/v1/users", tags=["Users & Auth"])
@@ -201,6 +201,7 @@ async def get_my_test_history(
             "correctas": r.correctas,
             "total_preguntas": r.total_preguntas,
             "puntaje": r.puntaje,
+            "aprobado": passed_exam(r.correctas, r.total_preguntas),
             "fecha": r.fecha,
         }
         for r in history
@@ -222,6 +223,13 @@ async def get_my_test_result_detail(
     if not r:
         raise HTTPException(status_code=404, detail="Resultado no encontrado")
 
+    details = [dict(item) for item in (r.detalles or [])]
+    missing = [item["question_id"] for item in details if not item.get("nro_pregunta")]
+    if missing:
+        numbers = dict((await db.execute(select(Question.id, Question.nro_pregunta)
+                                       .where(Question.id.in_(missing)))).all())
+        for item in details:
+            item.setdefault("nro_pregunta", numbers.get(item["question_id"]))
     return {
         "id": r.id,
         "test_id": r.test_id,
@@ -231,5 +239,6 @@ async def get_my_test_result_detail(
         "total_preguntas": r.total_preguntas,
         "puntaje": r.puntaje,
         "fecha": r.fecha,
-        "detalles": r.detalles,
+        "aprobado": passed_exam(r.correctas, r.total_preguntas),
+        "detalles": details,
     }

@@ -1,8 +1,8 @@
 import random
-from typing import Optional, List
+from typing import Optional, List, Literal
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select, func, or_, and_, not_
 from sqlalchemy.orm import selectinload, load_only
 
 from app.core.database import get_db
@@ -15,10 +15,15 @@ router = APIRouter(prefix="/api/v1/tests", tags=["Tests & Exams"])
 
 
 def can_access_exam(exam: Exam, user: User) -> bool:
+    owner = getattr(exam, 'owner_id', None)
+    if owner is not None and owner != user.id:
+        return False
     return bool(exam.is_free or user.is_admin or has_active_premium(user))
 
 
 def require_exam_access(exam: Exam, user: User):
+    if exam.owner_id is not None and exam.owner_id != user.id:
+        raise HTTPException(status_code=404, detail="Examen no encontrado")
     if not can_access_exam(exam, user):
         raise HTTPException(status_code=403, detail="Este examen requiere acceso Premium")
 
@@ -31,6 +36,12 @@ async def list_tests(
 ):
     counts = select(ExamQuestion.exam_id, func.count(ExamQuestion.id).label('total')).group_by(ExamQuestion.exam_id).subquery()
     stmt = select(Exam, func.coalesce(counts.c.total, 0)).outerjoin(counts, counts.c.exam_id == Exam.id)
+    previous = select(TestResult.test_id).where(TestResult.user_id == current_user.id)
+    quick = or_(Exam.categoria == "Express (10 Preguntas)", Exam.nombre.startswith("Práctica - "))
+    stmt = stmt.where(or_(
+        Exam.owner_id == current_user.id,
+        and_(Exam.owner_id.is_(None), or_(not_(quick), Exam.id.in_(previous)))
+    ))
     if clase_licencia:
         stmt = stmt.where(Exam.clase_licencia == clase_licencia)
 
@@ -99,6 +110,7 @@ async def create_quick_exam(
         clase_licencia=clase_licencia,
         categoria=categoria or "Express (10 Preguntas)",
         is_free=True,
+        owner_id=current_user.id,
     )
     db.add(exam)
     await db.flush()
@@ -115,6 +127,7 @@ async def get_test_detail(
     test_id: int,
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
+    mode: Literal["exam", "study"] = "exam",
 ):
     stmt = (
         select(Exam)
@@ -141,8 +154,8 @@ async def get_test_detail(
             "categoria": q.categoria,
             "clase_licencia": q.clase_licencia,
             "is_multiple": len(q.respuestas_correctas) > 1,
-            "correct_answers": q.respuestas_correctas,
-            "explicacion": q.explicacion,
+            **({"correct_answers": q.respuestas_correctas, "explicacion": q.explicacion}
+               if mode == "study" else {}),
         })
 
     return {
@@ -172,7 +185,7 @@ async def submit_test(
         raise HTTPException(status_code=404, detail="Examen no encontrado")
     require_exam_access(exam, current_user)
 
-    answers_map = {item.question_id: sorted(item.respuestas) for item in payload.answers}
+    answers_map = {item.question_id: sorted(set(item.respuestas)) for item in payload.answers}
 
     correctas = 0
     detalles = []
@@ -188,6 +201,7 @@ async def submit_test(
 
         detalles.append({
             "question_id": q.id,
+            "nro_pregunta": q.nro_pregunta,
             "texto_pregunta": q.texto,
             "alternativas": q.alternativas,
             "categoria": q.categoria,

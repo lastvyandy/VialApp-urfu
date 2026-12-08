@@ -44,6 +44,7 @@ class Exam(Base):
     clase_licencia = Column(String(20), nullable=False)  # "Clase B" o "Clase C"
     categoria = Column(String(120), default="Mixto")
     is_free = Column(Boolean, default=True)
+    owner_id = Column(String(32), nullable=True)
     created_at = Column(DateTime(timezone=True), default=utc_now)
 
     exam_questions = relationship("ExamQuestion", back_populates="exam", cascade="all, delete-orphan")
