@@ -17,6 +17,7 @@ export default function StudyPage() {
           <p className="text-xs font-semibold uppercase tracking-widest text-[#2457D6]">{tr('Modo estudio', 'Study mode')}</p>
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-[#173B63]">{tr('Estudia por temas', 'Study by topic')}</h1>
           <p className="mt-2 text-sm text-[#516B88]">{tr('Hasta 10 preguntas ilustradas por práctica, con corrección inmediata.', 'Up to 10 illustrated questions per practice session, with instant feedback.')}</p>
+          <p className="mt-1 text-xs text-[#6C7B90]">{tr('Contenido de estudio en español.', 'Study content is in Spanish.')}</p>
         </div>
         <LicenseClassSelector value={licenseClass} onChange={setLicenseClass} />
       </header>

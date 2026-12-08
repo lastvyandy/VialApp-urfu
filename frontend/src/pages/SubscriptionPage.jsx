@@ -50,6 +50,7 @@ export default function SubscriptionPage() {
         <span className="inline-flex items-center gap-2 rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-700"><Crown size={16} /> Premium</span>
         <h1 className="mt-4 text-3xl font-bold tracking-tight text-[#173B63]">{tr('Prepárate a tu ritmo', 'Prepare at your own pace')}</h1>
         <p className="mt-2 text-sm text-[#516B88]">{tr('Acceso completo a los ensayos de las clases B y C.', 'Full access to Class B and C practice exams.')}</p>
+        {user.is_admin && <p className="mt-3 text-sm font-semibold text-[#2457D6]">{tr('Como administrador ya tienes acceso a todos los exámenes.', 'As an administrator, you already have access to every exam.')}</p>}
         {user.is_premium && <p className="mt-3 text-sm font-semibold text-[#148449]">{tr('Tu acceso Premium está activo.', 'Your Premium access is active.')}</p>}
       </header>
 

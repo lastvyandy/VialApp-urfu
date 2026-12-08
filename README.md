@@ -15,7 +15,7 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 - User registration, authentication, and Premium access with a development-only test checkout.
 - Administration panel with user management, filters, question search and exam generation.
 
-The application is an independent study tool. Its practice-exam scoring is not a certification or a guarantee of the official examination result. Checkout is simulated in development; no real payments or card details are processed.
+The application is an independent study tool. Its practice-exam scoring is not a certification or a guarantee of the official examination result. The timer and study/exam modes are intended for self-assessment, not proctored testing. Checkout is simulated in development; no real payments or card details are processed.
 
 ## Tech Stack
 

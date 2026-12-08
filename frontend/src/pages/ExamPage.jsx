@@ -49,6 +49,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
   const [timeLeft, setTimeLeft] = useState(45 * 60);
   const [deadline, setDeadline] = useState(null);
   const [showExitConfirm, setShowExitConfirm] = useState(false);
+  const [exitTarget, setExitTarget] = useState('/examenes');
   const submittingRef = useRef(false);
   const autoSubmittedRef = useRef(false);
   
@@ -143,8 +144,23 @@ function ExamSession({ testId, initialMode, draftKey }) {
   useEffect(() => {
     if (!exam || resultData || reviewMode || isErrorPractice || !Object.keys(answers).length) return;
     const warn = event => { event.preventDefault(); event.returnValue = ''; };
+    const interceptLink = event => {
+      if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const link = event.target.closest?.('a[href]');
+      if (!link || link.target || link.hasAttribute('download')) return;
+      const target = new URL(link.href, window.location.href);
+      if (target.origin !== window.location.origin || target.href === window.location.href) return;
+      event.preventDefault();
+      event.stopPropagation();
+      setExitTarget(target.pathname + target.search + target.hash);
+      setShowExitConfirm(true);
+    };
     window.addEventListener('beforeunload', warn);
-    return () => window.removeEventListener('beforeunload', warn);
+    document.addEventListener('click', interceptLink, true);
+    return () => {
+      window.removeEventListener('beforeunload', warn);
+      document.removeEventListener('click', interceptLink, true);
+    };
   }, [exam, resultData, reviewMode, isErrorPractice, answers]);
 
   useEffect(() => {
@@ -264,18 +280,18 @@ function ExamSession({ testId, initialMode, draftKey }) {
       {submitError && <div role="alert" className="mb-4 rounded-xl bg-red-50 p-4 text-sm text-red-600">{submitError}<button type="button" disabled={submitting} onClick={handleSubmitExam} className="ml-3 font-bold underline">{tr('Reintentar envío', 'Retry submission')}</button></div>}
       {showExitConfirm && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4 backdrop-blur-xs">
-          <div className="w-full max-w-md rounded-3xl bg-white p-6 shadow-xl space-y-4">
+          <div role="dialog" aria-modal="true" aria-label={tr('Salir del examen', 'Leave exam')} className="w-full max-w-md rounded-3xl bg-white p-6 shadow-xl space-y-4">
             <div className="flex items-center gap-2 text-amber-600 font-black text-base">
               <AlertTriangle className="h-5 w-5" />
               <span>{tr('¿Abandonar el examen?', 'Quit exam session?')}</span>
             </div>
             <p className="text-xs text-[#516B88] leading-relaxed">
               {tr(
-                'Si abandonas este intento, se borrarán sus respuestas. ¿Deseas salir o continuar?',
-                'Quitting will discard this attempt. Do you want to quit or continue?'
+                'Puedes conservar las respuestas de este intento en esta pestaña o descartarlas. El temporizador seguirá avanzando.',
+                'You can keep this attempt in this tab or discard its answers. The timer will keep running.'
               )}
             </p>
-            <div className="flex gap-2 justify-end pt-2">
+            <div className="flex flex-wrap gap-2 justify-end pt-2">
               <button
                 type="button"
                 onClick={() => setShowExitConfirm(false)}
@@ -283,9 +299,10 @@ function ExamSession({ testId, initialMode, draftKey }) {
               >
                 {tr('Continuar examen', 'Continue exam')}
               </button>
+              <button type="button" onClick={() => navigate(exitTarget)} className="vial-primary rounded-xl px-4 py-2 text-xs font-bold">{tr('Guardar y salir', 'Save and leave')}</button>
               <button
                 type="button"
-                onClick={() => { clearDraft(draftKey); navigate('/examenes'); }}
+                onClick={() => { clearDraft(draftKey); navigate(exitTarget); }}
                 className="rounded-xl bg-red-600 px-4 py-2 text-xs font-black text-white hover:bg-red-700"
               >
                 {tr('Sí, abandonar', 'Yes, quit')}
@@ -322,7 +339,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
           type="button"
           onClick={() => {
             if (resultData || reviewMode || isErrorPractice) navigate('/examenes');
-            else setShowExitConfirm(true);
+            else { setExitTarget('/examenes'); setShowExitConfirm(true); }
           }}
           className="inline-flex items-center gap-1.5 text-xs font-black text-[#2457D6] hover:underline"
         >
