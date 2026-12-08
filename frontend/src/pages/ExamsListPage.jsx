@@ -48,16 +48,17 @@ export default function ExamsListPage() {
   const groups = useMemo(() => GROUPS.map(group => {
     const items = exams.filter(exam => examGroup(exam) === group.id);
     return { ...group, total: items.length, completed: items.filter(exam => exam.completado).length };
-  }), [exams]);
+  }).filter(group => group.id !== 'Express (10 Preguntas)' || group.total > 0), [exams]);
+
+  const group = groups.find(item => item.id === selectedCategory) ?? groups[0];
 
   const filtered = useMemo(() => exams.filter(exam =>
-    examGroup(exam) === selectedCategory &&
+    examGroup(exam) === group.id &&
     (filterStatus === 'all' || (filterStatus === 'completed' ? exam.completado : !exam.completado))
-  ), [exams, selectedCategory, filterStatus]);
+  ), [exams, group.id, filterStatus]);
   const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const currentPage = Math.min(page, pageCount);
   const visible = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
-  const group = groups.find(item => item.id === selectedCategory);
   const completed = exams.filter(exam => exam.completado).length;
 
   function chooseCategory(category) {
@@ -73,7 +74,7 @@ export default function ExamsListPage() {
           <h1 className="mt-2 text-3xl font-bold tracking-tight text-[#173B63]">{tr('Exámenes de conducción', 'Driving practice exams')}</h1>
           <p className="mt-2 text-sm text-[#516B88]">{tr('Elige una materia y avanza a tu ritmo.', 'Choose a subject and practice at your own pace.')}</p>
         </div>
-        <LicenseClassSelector value={licenseClass} onChange={value => { setPage(1); setLicenseClass(value); }} />
+        <LicenseClassSelector value={licenseClass} onChange={value => { chooseCategory('Mixto'); setLicenseClass(value); }} />
       </header>
 
       <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#DDE7F2] bg-white p-5">
@@ -96,8 +97,8 @@ export default function ExamsListPage() {
         <>
           <section aria-label={tr('Categorías', 'Categories')} className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {groups.map(item => (
-              <button key={item.id} type="button" aria-pressed={item.id === selectedCategory} onClick={() => chooseCategory(item.id)}
-                className={`rounded-xl border bg-white p-4 text-left transition hover:border-[#2457D6] ${item.id === selectedCategory ? 'border-[#2457D6] ring-2 ring-[#2457D6]' : 'border-[#DDE7F2]'}`}>
+              <button key={item.id} type="button" aria-pressed={item.id === group.id} onClick={() => chooseCategory(item.id)}
+                className={`rounded-xl border bg-white p-4 text-left transition hover:border-[#2457D6] ${item.id === group.id ? 'border-[#2457D6] ring-2 ring-[#2457D6]' : 'border-[#DDE7F2]'}`}>
                 <span className="flex items-start justify-between gap-3 text-sm font-semibold text-[#173B63]"><span>{tr(item.es, item.en)}</span><ChevronRight size={18} className="shrink-0 text-[#2457D6]" /></span>
                 <span className="mt-2 block text-xs text-[#516B88]">{item.completed}/{item.total} {tr('completados', 'completed')}</span>
                 <progress aria-label={tr(item.es, item.en)} className="vial-progress mt-3" max={Math.max(1, item.total)} value={item.completed} />
