@@ -160,8 +160,8 @@ export default function ProfilePage() {
                     'All mock exams, study modes, and explanations unlocked.'
                   )
                 : tr(
-                    'Incluye el Ensayo #1, el Ensayo Express y la práctica por temas.',
-                    'Includes Mock Exam #1, Express Exam and topic practice.'
+                    'Incluye los tres primeros ensayos de cada materia, el Ensayo Express y la práctica por temas.',
+                    'Includes the first three exams in each subject, Express Exam and topic practice.'
                   )}
             </p>
           </div>

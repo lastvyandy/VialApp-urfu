@@ -60,6 +60,8 @@ export function LanguageProvider({ children }) {
       const category = name.slice('Práctica - '.length).replace(/ - Clase [BC]$/, '');
       return `Practice - ${trCategory(category)} - ${name.endsWith('Clase C') ? 'Class C' : 'Class B'}`;
     }
+    const topicExam = /^(Catálogo - )?Ensayo #(\d+) - (.+) - Clase ([BC])$/.exec(name);
+    if (topicExam) return `Mock Exam #${topicExam[2]} - ${trCategory(topicExam[3])} - Class ${topicExam[4]}`;
     return String(name)
       .replace(/Ensayo(?: Oficial)?/, 'Mock Exam')
       .replace('Simulacro Express', 'Express Mock Exam')

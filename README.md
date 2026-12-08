@@ -7,6 +7,7 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 ## Features
 
 - Illustrated question bank with 864 questions across nine categories.
+- 400 pre-generated exams (200 per license), including 20 general exams and 20 per topic for each license. The first three in each group are free.
 - Timed practice exams, express exams and topic-based study with answer explanations.
 - Exam history, mistake review and progress statistics.
 - Spanish and English interface, with light and dark themes.
@@ -38,7 +39,7 @@ frontend/
 docker-compose.yml
 ```
 
-The SQLite database (`backend/vialapp.db`) is created on first startup. Questions are loaded from the SQL catalog, and all runtime queries use SQLite. Users, exam results and generated exams are stored in the same database. Local database files are not committed to Git.
+The SQLite database (`backend/vialapp.db`) is created on first startup. Questions are loaded from the SQL catalog, and all runtime queries use SQLite. Missing catalog exams are generated automatically on startup without replacing existing exams or results. Users, exam results and generated exams are stored in the same database. Local database files are not committed to Git.
 
 ## Quick Start
 

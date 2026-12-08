@@ -1,4 +1,5 @@
 import unittest
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -11,9 +12,10 @@ from app import seed
 from app.core.database import Base
 from app.core.scoring import passed_exam
 from app.core.security import has_active_premium
-from app.api.routes_tests import can_access_exam, create_quick_exam, get_test_detail
+from app.api.routes_tests import can_access_exam, create_quick_exam, get_test_detail, list_tests
 from fastapi import HTTPException
-from app.models.models import Exam, Question, User
+from app.models.models import Exam, ExamQuestion, Question, User, TestResult
+from app.core.exam_catalog import plan_catalog, exam_name
 
 
 class CatalogTests(unittest.IsolatedAsyncioTestCase):
@@ -24,19 +26,54 @@ class CatalogTests(unittest.IsolatedAsyncioTestCase):
             async with engine.begin() as connection:
                 await connection.run_sync(Base.metadata.create_all)
 
+            # Reproduce an installation with the four original exams and a saved result.
+            async with sessions() as db:
+                await seed.load_questions(db)
+                all_questions = (await db.scalars(select(Question).order_by(Question.nro_pregunta))).all()
+                fresh, changes = plan_catalog(all_questions, [])
+                self.assertEqual(len(fresh), 400)
+                self.assertFalse(changes)
+                self.assertEqual(sum(row[3] for row in fresh), 60)
+                self.assertEqual(sum(len(row[4]) for row in fresh), 5000)
+                by_id = {q.id: q for q in all_questions}
+                self.assertTrue(all(len({by_id[i].categoria for i in row[4]}) == 9
+                                    for row in fresh if row[2] == "Mixto"))
+
+                before = {q.nro_pregunta: q.id for q in all_questions}
+                original_exams = []
+                for license_class in ("Clase B", "Clase C"):
+                    eligible = [q for q in all_questions if license_class in q.clase_licencia]
+                    for number in (1, 2):
+                        exam = Exam(nombre=exam_name(number, license_class, "Mixto"),
+                                    clase_licencia=license_class, categoria="Mixto",
+                                    is_free=number == 1)
+                        db.add(exam)
+                        await db.flush()
+                        selected = eligible[(number - 1) * 35:number * 35]
+                        ids = [q.id for q in selected]
+                        db.add_all([ExamQuestion(exam_id=exam.id, question_id=i) for i in ids])
+                        original_exams.append((exam.id, set(ids)))
+                self.assertFalse(any(before[417] in ids for _, ids in original_exams))
+                await db.execute(delete(Question).where(Question.nro_pregunta == 417))
+                user = User(id="catalog-test-user", username="catalog-test", email="catalog@example.com",
+                            password_hash="unused", is_admin=False, is_premium=False)
+                db.add(user)
+                await db.flush()
+                result = TestResult(user_id=user.id, test_id=original_exams[0][0],
+                                    correctas=33, total_preguntas=35, puntaje=94, detalles=[])
+                db.add(result)
+                await db.commit()
+                result_id = result.id
+
             with patch.object(seed, "async_session", sessions):
                 await seed.seed_database()
-                async with sessions() as db:
-                    before = dict((await db.execute(select(Question.nro_pregunta, Question.id))).all())
-                    await db.execute(delete(Question).where(Question.nro_pregunta == 417))
-                    await db.commit()
                 await seed.seed_database()
-                await seed.seed_database()
-                async with sessions() as db:
-                    after = dict((await db.execute(select(Question.nro_pregunta, Question.id))).all())
-                    self.assertIn(417, after)
-                    self.assertEqual({n: i for n, i in before.items() if n != 417},
-                                     {n: i for n, i in after.items() if n != 417})
+
+            async with sessions() as db:
+                after = dict((await db.execute(select(Question.nro_pregunta, Question.id))).all())
+                self.assertIn(417, after)
+                self.assertEqual({n: i for n, i in before.items() if n != 417},
+                                 {n: i for n, i in after.items() if n != 417})
 
             async with sessions() as db:
                 questions = (await db.scalars(
@@ -62,12 +99,40 @@ class CatalogTests(unittest.IsolatedAsyncioTestCase):
                 exams = (await db.scalars(
                     select(Exam).options(selectinload(Exam.exam_questions))
                 )).all()
-                self.assertEqual(len(exams), 4)
-                self.assertEqual(sum(exam.is_free for exam in exams), 2)
-                self.assertTrue(all(len(exam.exam_questions) == 35 for exam in exams))
-                self.assertEqual(await db.scalar(select(func.count()).select_from(User)), 0)
+                self.assertEqual(len(exams), 400)
+                self.assertEqual(sum(exam.is_free for exam in exams), 60)
+                groups = Counter((exam.clase_licencia, exam.categoria) for exam in exams)
+                free = Counter((exam.clase_licencia, exam.categoria) for exam in exams if exam.is_free)
+                self.assertEqual(len(groups), 20)
+                self.assertEqual(set(groups.values()), {20})
+                self.assertEqual(set(free.values()), {3})
+                self.assertEqual(sum(len(exam.exam_questions) for exam in exams), 5000)
+                questions_by_id = {q.id: q for q in questions}
+                signatures = set()
+                for exam in exams:
+                    ids = [link.question_id for link in exam.exam_questions]
+                    size = 35 if exam.categoria == "Mixto" else 10
+                    self.assertEqual(len(ids), size)
+                    self.assertEqual(len(set(ids)), size)
+                    self.assertTrue(all(exam.clase_licencia in questions_by_id[i].clase_licencia for i in ids))
+                    self.assertTrue(all(exam.categoria == "Mixto" or questions_by_id[i].categoria == exam.categoria for i in ids))
+                    signature = (exam.clase_licencia, exam.categoria, frozenset(ids))
+                    self.assertNotIn(signature, signatures)
+                    signatures.add(signature)
+                for exam_id, ids in original_exams:
+                    saved = next(exam for exam in exams if exam.id == exam_id)
+                    self.assertEqual({link.question_id for link in saved.exam_questions}, ids)
+                self.assertEqual(await db.scalar(select(func.count()).select_from(User)), 1)
+                saved_result = await db.get(TestResult, result_id)
+                self.assertEqual(saved_result.test_id, original_exams[0][0])
+                self.assertEqual(saved_result.puntaje, 94)
 
-                student = SimpleNamespace(is_admin=False, is_premium=False, premium_until=None)
+                student = await db.get(User, "catalog-test-user")
+                catalog = await list_tests("Clase B", student, db)
+                self.assertEqual(len(catalog), 200)
+                self.assertEqual(sum(item.can_access for item in catalog), 30)
+                self.assertEqual(sum(item.completado for item in catalog), 1)
+                self.assertTrue(all(item.total_preguntas == (35 if item.categoria == "Mixto" else 10) for item in catalog))
                 category = "Normas y Señalización del Tránsito"
                 for license_class in ("Clase B", "Clase C"):
                     self.assertEqual(len({q.categoria for q in questions if license_class in q.clase_licencia}), 9)

@@ -1,10 +1,6 @@
-import { useEffect, useState, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import {
-  FileText,
-  Sparkles,
-  Filter,
-} from 'lucide-react';
+import { BookOpen, ChevronLeft, ChevronRight, ClipboardList, Sparkles } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { getExams } from '../services/examService';
@@ -13,13 +9,16 @@ import ExamCard from '../components/exams/ExamCard';
 import LicenseClassSelector from '../components/common/LicenseClassSelector';
 import { QUESTION_CATEGORIES } from '../data/questionCategories';
 
-
-const CATEGORY_FILTERS = [
-  { id: 'Todas', es: 'Todas las áreas', en: 'All Areas' },
-  { id: 'Mixto', es: 'Mixto', en: 'Mixed' },
-  { id: 'Express (10 Preguntas)', es: 'Express', en: 'Express' },
+const GROUPS = [
+  { id: 'Mixto', es: 'Simulacros generales', en: 'General exams' },
   ...QUESTION_CATEGORIES,
+  { id: 'Express (10 Preguntas)', es: 'Prácticas rápidas', en: 'Quick practice' },
 ];
+const PAGE_SIZE = 12;
+
+function examGroup(exam) {
+  return exam.nombre.startsWith('Práctica - ') ? 'Express (10 Preguntas)' : exam.categoria;
+}
 
 export default function ExamsListPage() {
   const { licenseClass, setLicenseClass } = useAuth();
@@ -28,162 +27,108 @@ export default function ExamsListPage() {
   const [exams, setExams] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-  const [selectedCategory, setSelectedCategory] = useState('Todas');
+  const [selectedCategory, setSelectedCategory] = useState('Mixto');
   const [filterStatus, setFilterStatus] = useState('all');
+  const [page, setPage] = useState(1);
+  const [retry, setRetry] = useState(0);
   const { startingExpress, quickError, handleStartExpress } = useQuickExam(licenseClass);
 
   useEffect(() => {
     let active = true;
+    setLoading(true);
+    setError('');
+    setExams([]);
+    getExams(licenseClass)
+      .then(data => { if (active) setExams(data); })
+      .catch(err => { if (active) setError(err.message); })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [licenseClass, retry]);
 
-    async function loadExams() {
-      setLoading(true);
-      setError('');
-      try {
-        const data = await getExams(licenseClass);
-        if (active) setExams(data);
-      } catch (err) {
-        if (active) setError(err.message);
-      } finally {
-        if (active) setLoading(false);
-      }
-    }
+  const groups = useMemo(() => GROUPS.map(group => {
+    const items = exams.filter(exam => examGroup(exam) === group.id);
+    return { ...group, total: items.length, completed: items.filter(exam => exam.completado).length };
+  }), [exams]);
 
-    loadExams();
-    return () => {
-      active = false;
-    };
-  }, [licenseClass]);
+  const filtered = useMemo(() => exams.filter(exam =>
+    examGroup(exam) === selectedCategory &&
+    (filterStatus === 'all' || (filterStatus === 'completed' ? exam.completado : !exam.completado))
+  ), [exams, selectedCategory, filterStatus]);
+  const pageCount = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const currentPage = Math.min(page, pageCount);
+  const visible = filtered.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+  const group = groups.find(item => item.id === selectedCategory);
+  const completed = exams.filter(exam => exam.completado).length;
 
-
-  const filteredExams = useMemo(() => {
-    return exams.filter((exam) => {
-      const matchCat =
-        selectedCategory === 'Todas' || exam.categoria === selectedCategory;
-      const matchStatus =
-        filterStatus === 'all' ||
-        (filterStatus === 'completed' ? exam.completado : !exam.completado);
-      return matchCat && matchStatus;
-    });
-  }, [exams, selectedCategory, filterStatus]);
+  function chooseCategory(category) {
+    setSelectedCategory(category);
+    setPage(1);
+  }
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6 pt-6">
-      {/* Banner Principal */}
-      <div className="flex flex-col justify-between gap-4 rounded-3xl border border-[#C9D9FF] bg-gradient-to-r from-[#EAF1FF] via-white to-[#F0F5FF] p-6 shadow-xs sm:flex-row sm:items-center">
+    <div className="mx-auto max-w-6xl space-y-6 py-8">
+      <header className="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <div className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#2457D6] text-white shadow-md">
-              <FileText className="h-5 w-5" />
-            </div>
-            <div>
-              <h1 className="text-2xl font-black text-[#173B63]">
-                {tr('Simulador de Exámenes', 'Mock Exam Simulator')}
-              </h1>
-              <p className="text-xs font-semibold text-[#516B88]">
-                {tr(
-                  'Ensayos de conducción con preguntas ilustradas, temporizador y explicaciones.',
-                  'Driving practice exams with illustrated questions, a timer and explanations.'
-                )}
-              </p>
-            </div>
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#2457D6]">{tr('Tu preparación', 'Your preparation')}</p>
+          <h1 className="mt-2 text-3xl font-bold tracking-tight text-[#173B63]">{tr('Exámenes de conducción', 'Driving practice exams')}</h1>
+          <p className="mt-2 text-sm text-[#516B88]">{tr('Elige una materia y avanza a tu ritmo.', 'Choose a subject and practice at your own pace.')}</p>
+        </div>
+        <LicenseClassSelector value={licenseClass} onChange={value => { setPage(1); setLicenseClass(value); }} />
+      </header>
+
+      <section className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#DDE7F2] bg-white p-5">
+        <div className="flex items-center gap-3">
+          <span className="grid h-11 w-11 place-items-center rounded-xl bg-[#EAF1FF] text-[#2457D6]"><ClipboardList size={23} /></span>
+          <div>
+            <p className="text-sm font-bold text-[#173B63]">{loading ? tr('Cargando catálogo...', 'Loading catalog...') : tr(`${completed} de ${exams.length} ensayos completados`, `${completed} of ${exams.length} exams completed`)}</p>
+            <p className="mt-1 text-xs text-[#6C7B90]">{tr('Simulacros generales y por materia', 'General and topic-based exams')}</p>
           </div>
         </div>
-
-        <div className="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={handleStartExpress}
-            disabled={startingExpress}
-            className="inline-flex items-center gap-2 rounded-2xl bg-[#E67E22] px-4 py-2.5 text-xs font-black text-white shadow-xs hover:bg-[#D35400] transition disabled:opacity-50"
-          >
-            <Sparkles className="h-4 w-4" />
-            <span>
-              {startingExpress
-                ? tr('Generando...', 'Generating...')
-                : tr('⚡ Ensayo Express (10 Preg.)', '⚡ Express Exam (10 Qs)')}
-            </span>
-          </button>
-
-          
-            <LicenseClassSelector
-              value={licenseClass}
-              onChange={setLicenseClass}
-              variant="inline"
-            />
-
+        <div className="flex flex-wrap items-center gap-3">
+          <Link to="/estudio" className="inline-flex items-center gap-2 rounded-xl border border-[#DDE7F2] px-4 py-3 text-sm font-semibold text-[#2457D6]"><BookOpen size={17} />{tr('Estudiar', 'Study')}</Link>
+          <button type="button" onClick={handleStartExpress} disabled={startingExpress} className="vial-primary inline-flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold disabled:opacity-50"><Sparkles size={17} />{startingExpress ? tr('Generando...', 'Generating...') : tr('Ensayo Express', 'Express exam')}</button>
         </div>
-      </div>
-
+      </section>
       {quickError && <p role="alert" className="rounded-xl bg-red-50 p-3 text-sm text-red-600">{quickError}</p>}
-      <Link to="/estudio" className="inline-flex items-center gap-2 text-sm font-semibold text-[#2457D6] hover:underline">{tr('Estudiar por temas', 'Study by topic')} →</Link>
 
-      {/* Barra de Filtros */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#D7E4F6] bg-white p-3.5 shadow-xs">
-        <div className="flex flex-wrap items-center gap-1.5">
-          <Filter className="h-4 w-4 text-[#6C7B90] ml-1 mr-2" />
-          {CATEGORY_FILTERS.map((cat) => (
-            <button
-              key={cat.id}
-              type="button"
-              onClick={() => setSelectedCategory(cat.id)}
-              className={`rounded-full px-3 py-1 text-xs font-bold transition ${
-                selectedCategory === cat.id
-                  ? 'bg-[#2457D6] text-white'
-                  : 'bg-[#F4F7FB] text-[#516B88] hover:bg-[#EAF1FF] hover:text-[#2457D6]'
-              }`}
-            >
-              {tr(cat.es, cat.en)}
-            </button>
-          ))}
-        </div>
-
-        <select
-          value={filterStatus}
-          onChange={(e) => setFilterStatus(e.target.value)}
-          className="rounded-xl border border-[#C7D8FA] px-3 py-1.5 text-xs font-bold text-[#173B63] focus:outline-none"
-        >
-          <option value="all">{tr('Todos los estados', 'All statuses')}</option>
-          <option value="completed">{tr('Ya completados', 'Completed')}</option>
-          <option value="pending">{tr('Sin rendir', 'Not taken yet')}</option>
-        </select>
-      </div>
-
-      {/* Grid de Exámenes */}
-      {loading ? (
-        <div role="status" className="rounded-2xl border border-[#D7E4F6] bg-white p-12 text-center text-sm font-bold text-[#6C7B90]">
-          {tr('Cargando exámenes...', 'Loading exams...')}
-        </div>
-      ) : error ? (
-        <div role="alert" className="rounded-2xl border border-red-200 bg-red-50 p-6 text-sm font-bold text-red-600">
-          <p>{tr('No se pudieron cargar los exámenes.', 'Unable to load exams.')}</p>
-          <p className="mt-1 text-xs">{error}</p>
-        </div>
-      ) : filteredExams.length === 0 ? (
-        <div className="rounded-2xl border border-[#D7E4F6] bg-white p-12 text-center text-sm font-bold text-[#6C7B90]">
-          {tr(
-            'No hay exámenes que coincidan con los filtros seleccionados.',
-            'No exams match the selected filters.'
-          )}
-        </div>
-      ) : (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filteredExams.map((exam) => {
-            const isLocked = !exam.can_access;
-
-            return (
-              <ExamCard
-                key={exam.id}
-                exam={exam}
-                isLocked={isLocked}
-                onStartExam={(mode) =>
-                  navigate(`/test/${exam.id}?mode=${mode}`)
-                }
-                onUnlock={() => navigate('/planes')}
-              />
-            );
-          })}
-        </div>
-      )}
+      {loading ? <p role="status" className="rounded-2xl bg-white p-8 text-center text-sm text-[#516B88]">{tr('Cargando exámenes...', 'Loading exams...')}</p> :
+        error ? <div role="alert" className="rounded-xl bg-red-50 p-5 text-sm text-red-600"><p>{error}</p><button type="button" onClick={() => setRetry(n => n + 1)} className="mt-3 font-bold underline">{tr('Reintentar', 'Retry')}</button></div> :
+        <>
+          <section aria-label={tr('Categorías', 'Categories')} className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {groups.map(item => (
+              <button key={item.id} type="button" aria-pressed={item.id === selectedCategory} onClick={() => chooseCategory(item.id)}
+                className={`rounded-xl border bg-white p-4 text-left transition hover:border-[#2457D6] ${item.id === selectedCategory ? 'border-[#2457D6] ring-2 ring-[#2457D6]' : 'border-[#DDE7F2]'}`}>
+                <span className="flex items-start justify-between gap-3 text-sm font-semibold text-[#173B63]"><span>{tr(item.es, item.en)}</span><ChevronRight size={18} className="shrink-0 text-[#2457D6]" /></span>
+                <span className="mt-2 block text-xs text-[#516B88]">{item.completed}/{item.total} {tr('completados', 'completed')}</span>
+                <progress aria-label={tr(item.es, item.en)} className="vial-progress mt-3" max={Math.max(1, item.total)} value={item.completed} />
+              </button>
+            ))}
+          </section>
+          <section className="space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 className="text-xl font-bold text-[#173B63]">{tr(group.es, group.en)}</h2>
+                <p className="mt-1 text-xs text-[#6C7B90]">{filtered.length} {tr('exámenes', 'exams')}</p>
+              </div>
+              <select aria-label={tr('Estado del examen', 'Exam status')} value={filterStatus} onChange={e => { setFilterStatus(e.target.value); setPage(1); }} className="rounded-xl border border-[#DDE7F2] bg-white px-3 py-2 text-sm text-[#173B63]">
+                <option value="all">{tr('Todos', 'All')}</option>
+                <option value="completed">{tr('Completados', 'Completed')}</option>
+                <option value="pending">{tr('Pendientes', 'Pending')}</option>
+              </select>
+            </div>
+            {visible.length ? (
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {visible.map(exam => <ExamCard key={exam.id} exam={exam} isLocked={!exam.can_access}
+                  onStartExam={mode => navigate(`/test/${exam.id}?mode=${mode}`)} onUnlock={() => navigate('/planes')} />)}
+              </div>
+            ) : <p className="rounded-2xl border border-[#DDE7F2] bg-white p-8 text-center text-sm text-[#516B88]">{tr('No hay exámenes para estos filtros.', 'No exams match these filters.')}</p>}
+            {pageCount > 1 && <nav aria-label={tr('Páginas de exámenes', 'Exam pages')} className="flex items-center justify-center gap-4">
+              <button type="button" disabled={currentPage === 1} onClick={() => setPage(currentPage - 1)} className="vial-icon-button disabled:opacity-40" aria-label={tr('Página anterior', 'Previous page')}><ChevronLeft size={20} /></button>
+              <span className="text-sm font-semibold text-[#516B88]">{currentPage} / {pageCount}</span>
+              <button type="button" disabled={currentPage === pageCount} onClick={() => setPage(currentPage + 1)} className="vial-icon-button disabled:opacity-40" aria-label={tr('Página siguiente', 'Next page')}><ChevronRight size={20} /></button>
+            </nav>}
+          </section>
+        </>}
     </div>
   );
 }
