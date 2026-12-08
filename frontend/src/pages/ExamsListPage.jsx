@@ -1,5 +1,5 @@
 import { useEffect, useState, useMemo } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import {
   FileText,
   Sparkles,
@@ -30,7 +30,7 @@ export default function ExamsListPage() {
   const [error, setError] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('Todas');
   const [filterStatus, setFilterStatus] = useState('all');
-  const { startingExpress, handleStartExpress } = useQuickExam(licenseClass);
+  const { startingExpress, quickError, handleStartExpress } = useQuickExam(licenseClass);
 
   useEffect(() => {
     let active = true;
@@ -113,6 +113,9 @@ export default function ExamsListPage() {
 
         </div>
       </div>
+
+      {quickError && <p role="alert" className="rounded-xl bg-red-50 p-3 text-sm text-red-600">{quickError}</p>}
+      <Link to="/estudio" className="inline-flex items-center gap-2 text-sm font-semibold text-[#2457D6] hover:underline">{tr('Estudiar por temas', 'Study by topic')} →</Link>
 
       {/* Barra de Filtros */}
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#D7E4F6] bg-white p-3.5 shadow-xs">

@@ -160,8 +160,8 @@ export default function ProfilePage() {
                     'All mock exams, study modes, and explanations unlocked.'
                   )
                 : tr(
-                    'Incluye el Ensayo #1 y el Ensayo Express. El acceso Premium lo habilita un administrador.',
-                    'Includes Mock Exam #1 and Express Exam. Premium access is granted by an administrator.'
+                    'Incluye el Ensayo #1, el Ensayo Express y la práctica por temas.',
+                    'Includes Mock Exam #1, Express Exam and topic practice.'
                   )}
             </p>
           </div>

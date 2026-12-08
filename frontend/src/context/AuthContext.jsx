@@ -25,7 +25,7 @@ export function AuthProvider({ children }) {
       if (localStorage.getItem('token') !== currentToken) return null;
       setSessionError('');
       setUser(userData);
-      if (userData.license_class) {
+      if (userData.license_class && !localStorage.getItem('selectedLicenseClass')) {
         setLicenseClassState(userData.license_class);
       }
       return userData;

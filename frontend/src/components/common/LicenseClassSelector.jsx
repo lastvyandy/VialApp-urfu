@@ -35,6 +35,7 @@ export default function LicenseClassSelector({
             <button
               key={option}
               type="button"
+              aria-pressed={value === option}
               onClick={() => onChange(option)}
               className={`rounded-xl border py-2.5 text-xs font-black transition ${
                 value === option
@@ -60,6 +61,7 @@ export default function LicenseClassSelector({
         <button
           key={option}
           type="button"
+          aria-pressed={value === option}
           onClick={() => onChange(option)}
           className={`rounded-xl px-3 py-1.5 text-xs font-black transition ${
             value === option

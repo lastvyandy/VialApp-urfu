@@ -7,6 +7,7 @@ import LandingPage from './pages/LandingPage';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import HomePage from './pages/HomePage';
+import StudyPage from './pages/StudyPage';
 import ExamsListPage from './pages/ExamsListPage';
 import ExamPage from './pages/ExamPage';
 import HistoryPage from './pages/HistoryPage';
@@ -72,6 +73,7 @@ export default function App() {
               <Route path="/login" element={<LoginPage />} />
               <Route path="/register" element={<RegisterPage />} />
               <Route path="/glosario" element={<GlossaryPage />} />
+              <Route path="/estudio" element={<PrivateRoute><StudyPage /></PrivateRoute>} />
               <Route
                 path="/examenes"
                 element={
