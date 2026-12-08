@@ -18,7 +18,7 @@ async def ensure_local_admin(db):
 
     existing = (await db.scalars(select(User).where(or_(
         func.lower(User.username) == "admin",
-        func.lower(User.email) == "admin@vialapp.test",
+        func.lower(User.email).in_(["admin@vialapp.test", "admin.vialapp@example.com"]),
     )))).all()
     if existing:
         if not any(user.username == "admin" and user.is_admin for user in existing):
@@ -28,7 +28,7 @@ async def ensure_local_admin(db):
     db.add(User(
         id=uuid4().hex,
         username="admin",
-        email="admin@vialapp.test",
+        email="admin.vialapp@example.com",
         password_hash=get_password_hash(settings.LOCAL_ADMIN_PASSWORD),
         license_class="Clase B",
         is_admin=True,

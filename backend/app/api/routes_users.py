@@ -3,7 +3,8 @@ from datetime import datetime, timedelta, timezone
 from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, or_
+from sqlalchemy import select, or_, func
+from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import selectinload
 
 from app.core.config import settings
@@ -20,8 +21,12 @@ def generate_user_id() -> str:
 
 @router.post("/", response_model=UserResponse, status_code=status.HTTP_201_CREATED)
 async def register_user(user_in: UserCreate, db: AsyncSession = Depends(get_db)):
+    email = user_in.email.lower()
+    if email in {"admin.vialapp@example.com", "admin@vialapp.test"}:
+        raise HTTPException(status_code=400, detail="El correo está reservado")
     result = await db.execute(
-        select(User).where(or_(User.email == user_in.email, User.username == user_in.username))
+        select(User.id).where(or_(func.lower(User.email) == email,
+                                  func.lower(User.username) == user_in.username.lower())).limit(1)
     )
     if result.scalar_one_or_none():
         raise HTTPException(
@@ -32,7 +37,7 @@ async def register_user(user_in: UserCreate, db: AsyncSession = Depends(get_db))
     new_user = User(
         id=generate_user_id(),
         username=user_in.username,
-        email=user_in.email.lower().strip(),
+        email=email,
         password_hash=get_password_hash(user_in.password),
         license_class=user_in.license_class or "Clase B",
         is_admin=False,
@@ -40,7 +45,11 @@ async def register_user(user_in: UserCreate, db: AsyncSession = Depends(get_db))
         premium_until=None,
     )
     db.add(new_user)
-    await db.commit()
+    try:
+        await db.commit()
+    except IntegrityError:
+        await db.rollback()
+        raise HTTPException(status_code=400, detail="El email o nombre de usuario ya está registrado")
     await db.refresh(new_user)
     return new_user
 
@@ -50,12 +59,14 @@ async def login(
     db: AsyncSession = Depends(get_db),
 ):
     identifier = form_data.username.lower().strip()
-    result = await db.execute(
-        select(User).where(or_(User.email == identifier, User.username == form_data.username.strip()))
-    )
-    user = result.scalar_one_or_none()
+    field = User.email if "@" in identifier else User.username
+    result = await db.execute(select(User).where(func.lower(field) == identifier))
+    matches = result.scalars().all()
+    user = next((u for u in matches if u.username == form_data.username.strip()), None)
+    if user is None and len(matches) == 1:
+        user = matches[0]
 
-    if not user or not verify_password(form_data.password, user.password_hash):
+    if not user or len(form_data.password.encode("utf-8")) > 72 or not verify_password(form_data.password, user.password_hash):
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Credenciales incorrectas",
@@ -104,68 +115,16 @@ async def get_my_advanced_stats(
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
-    try:
-        stmt = (
-            select(TestResult)
-            .where(TestResult.user_id == current_user.id)
-            .order_by(TestResult.fecha.desc())
-        )
-        result = await db.execute(stmt)
-        history = result.scalars().all()
+    stmt = (
+        select(TestResult)
+        .where(TestResult.user_id == current_user.id)
+        .order_by(TestResult.fecha.desc())
+    )
+    result = await db.execute(stmt)
+    history = result.scalars().all()
 
-        total_tests = len(history)
-        if total_tests == 0:
-            return {
-                "summary": {
-                    "total_tests": 0,
-                    "aprobados": 0,
-                    "promedio_puntaje": 0,
-                    "peor_categoria": None,
-                },
-                "categorias": [],
-            }
-
-        aprobados = sum(1 for r in history if passed_exam(r.correctas, r.total_preguntas))
-        promedio_puntaje = round(sum(r.puntaje for r in history) / total_tests)
-
-        cat_totals = {}
-        for r in history:
-            detalles_lista = r.detalles or []
-            for item in detalles_lista:
-                cat = item.get("categoria") or "General"
-                if cat not in cat_totals:
-                    cat_totals[cat] = {"correctas": 0, "total": 0}
-                cat_totals[cat]["total"] += 1
-                if item.get("is_correct"):
-                    cat_totals[cat]["correctas"] += 1
-
-        categorias_list = []
-        for cat, counts in cat_totals.items():
-            porcentaje = (
-                round((counts["correctas"] / counts["total"]) * 100)
-                if counts["total"] > 0
-                else 0
-            )
-            categorias_list.append({
-                "categoria": cat,
-                "correctas": counts["correctas"],
-                "total": counts["total"],
-                "porcentaje": porcentaje,
-            })
-
-        categorias_list.sort(key=lambda x: x["porcentaje"])
-        peor_categoria = categorias_list[0]["categoria"] if categorias_list else None
-
-        return {
-            "summary": {
-                "total_tests": total_tests,
-                "aprobados": aprobados,
-                "promedio_puntaje": promedio_puntaje,
-                "peor_categoria": peor_categoria,
-            },
-            "categorias": categorias_list,
-        }
-    except Exception:
+    total_tests = len(history)
+    if total_tests == 0:
         return {
             "summary": {
                 "total_tests": 0,
@@ -175,6 +134,48 @@ async def get_my_advanced_stats(
             },
             "categorias": [],
         }
+
+    aprobados = sum(1 for r in history if passed_exam(r.correctas, r.total_preguntas))
+    promedio_puntaje = round(sum(r.puntaje for r in history) / total_tests)
+
+    cat_totals = {}
+    for r in history:
+        detalles_lista = r.detalles or []
+        for item in detalles_lista:
+            cat = item.get("categoria") or "General"
+            if cat not in cat_totals:
+                cat_totals[cat] = {"correctas": 0, "total": 0}
+            cat_totals[cat]["total"] += 1
+            if item.get("is_correct"):
+                cat_totals[cat]["correctas"] += 1
+
+    categorias_list = []
+    for cat, counts in cat_totals.items():
+        porcentaje = (
+            round((counts["correctas"] / counts["total"]) * 100)
+            if counts["total"] > 0
+            else 0
+        )
+        categorias_list.append({
+            "categoria": cat,
+            "correctas": counts["correctas"],
+            "total": counts["total"],
+            "porcentaje": porcentaje,
+        })
+
+    categorias_list.sort(key=lambda x: x["porcentaje"])
+    peor_categoria = categorias_list[0]["categoria"] if categorias_list else None
+
+    return {
+        "summary": {
+            "total_tests": total_tests,
+            "aprobados": aprobados,
+            "promedio_puntaje": promedio_puntaje,
+            "peor_categoria": peor_categoria,
+        },
+        "categorias": categorias_list,
+    }
+
 
 @router.get("/me/tests")
 async def get_my_test_history(

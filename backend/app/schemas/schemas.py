@@ -1,12 +1,32 @@
 from typing import Optional, List, Dict, Any, Literal
 from datetime import datetime
-from pydantic import BaseModel, EmailStr, ConfigDict
+from pydantic import BaseModel, EmailStr, ConfigDict, Field, field_validator
 
 class UserCreate(BaseModel):
-    username: str
+    model_config = ConfigDict(extra="forbid")
+    username: str = Field(min_length=3, max_length=100)
     email: EmailStr
-    password: str
-    license_class: Optional[str] = "Clase B"
+    password: str = Field(min_length=6, max_length=72)
+    license_class: Literal["Clase B", "Clase C"] = "Clase B"
+
+    @field_validator("username", "email", mode="before")
+    @classmethod
+    def trim_identifier(cls, value):
+        return value.strip() if isinstance(value, str) else value
+
+    @field_validator("username")
+    @classmethod
+    def valid_username(cls, value):
+        if "@" in value or value.lower() == "admin":
+            raise ValueError("Choose a different username")
+        return value
+
+    @field_validator("password")
+    @classmethod
+    def valid_password(cls, value):
+        if len(value.encode("utf-8")) > 72:
+            raise ValueError("Password must not exceed 72 bytes")
+        return value
 
 class UserResponse(BaseModel):
     model_config = ConfigDict(from_attributes=True)
@@ -38,7 +58,7 @@ class AnswerItem(BaseModel):
 
 class SubmitTestRequest(BaseModel):
     answers: List[AnswerItem]
-    mode: Optional[str] = "exam"
+    mode: Literal["exam", "study"] = "exam"
 
 class QuestionOut(BaseModel):
     id: int
