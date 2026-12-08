@@ -72,7 +72,7 @@ For frontend dependency updates, regenerate the lockfile with `npm install --pac
 
 ```bash
 docker compose exec backend python -m unittest discover -s tests
-docker compose exec frontend node --test tests/*.test.js
+docker compose exec frontend node --test tests/questionImages.test.js tests/catalogImages.test.js tests/examSession.test.js
 docker compose exec frontend npm run build
 ```
 

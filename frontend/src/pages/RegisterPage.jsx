@@ -65,6 +65,9 @@ export default function RegisterPage() {
           value={username}
           onChange={setUsername}
           placeholder="nombre_usuario"
+          minLength={3}
+          maxLength={100}
+          autoComplete="username"
         />
 
         <TextInput
@@ -73,6 +76,7 @@ export default function RegisterPage() {
           value={email}
           onChange={setEmail}
           placeholder="usuario@correo.cl"
+          autoComplete="email"
         />
 
         <div>
@@ -104,6 +108,8 @@ export default function RegisterPage() {
           value={password}
           onChange={setPassword}
           minLength={6}
+          maxLength={72}
+          autoComplete="new-password"
           placeholder={tr(
             'Mínimo 6 caracteres',
             'At least 6 characters'

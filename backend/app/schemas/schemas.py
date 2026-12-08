@@ -1,5 +1,6 @@
 from typing import Optional, List, Dict, Any, Literal
 from datetime import datetime
+from app.core.time import as_utc
 from pydantic import BaseModel, EmailStr, ConfigDict, Field, field_validator
 
 class UserCreate(BaseModel):
@@ -41,6 +42,11 @@ class UserResponse(BaseModel):
     created_at: Optional[datetime] = None
     profile_completed: bool = True
     password_change_required: bool = False
+
+    @field_validator('premium_until', 'created_at')
+    @classmethod
+    def normalize_date(cls, value):
+        return as_utc(value)
 
 class Token(BaseModel):
     access_token: str

@@ -235,6 +235,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
     setResultData(null);
     setReviewMode(false);
     setIsErrorPractice(true);
+    setNotice('');
     setCurrentMode('study');
     setCurrentIndex(0);
   };

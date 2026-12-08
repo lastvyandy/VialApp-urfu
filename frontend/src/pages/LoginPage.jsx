@@ -56,6 +56,7 @@ export default function LoginPage() {
         value={email}
         onChange={setEmail}
         placeholder="usuario@correo.cl"
+        autoComplete="username"
       />
 
       <TextInput
@@ -64,6 +65,7 @@ export default function LoginPage() {
         value={password}
         onChange={setPassword}
         placeholder="••••••••"
+        autoComplete="current-password"
       />
 
         <button

@@ -7,7 +7,9 @@ export default function TextInput({
   value,
   onChange,
   placeholder = '',
-  minLength
+  minLength,
+  maxLength,
+  autoComplete
 }) {
   const id = useId();
 
@@ -25,6 +27,8 @@ export default function TextInput({
         type={type}
         required
         minLength={minLength}
+        maxLength={maxLength}
+        autoComplete={autoComplete}
         value={value}
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}

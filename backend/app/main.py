@@ -10,13 +10,16 @@ from app.api.routes_users import router as users_router
 from app.api.routes_tests import router as tests_router
 from app.api.routes_admin import router as admin_router
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    async with engine.begin() as conn:
+async def initialize_schema(db_engine):
+    async with db_engine.begin() as conn:
         await conn.run_sync(Base.metadata.create_all)
         columns = await conn.run_sync(lambda sync_conn: {c['name'] for c in inspect(sync_conn).get_columns('exams')})
         if 'owner_id' not in columns:
             await conn.execute(text('ALTER TABLE exams ADD COLUMN owner_id VARCHAR(32)'))
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    await initialize_schema(engine)
     await seed_database()
     yield
 
