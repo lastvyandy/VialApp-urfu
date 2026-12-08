@@ -9,11 +9,11 @@ export function AuthProvider({ children }) {
   const [loading, setLoading] = useState(true);
   const [sessionError, setSessionError] = useState('');
   const [licenseClass, setLicenseClassState] = useState(
-    () => localStorage.getItem('selectedLicenseClass') || 'Clase B'
+    () => 'Clase B'
   );
 
   const setLicenseClass = (cls) => {
-    localStorage.setItem('selectedLicenseClass', cls);
+    if (user?.id) localStorage.setItem(`selectedLicenseClass:${user.id}`, cls);
     setLicenseClassState(cls);
   };
 
@@ -25,9 +25,8 @@ export function AuthProvider({ children }) {
       if (localStorage.getItem('token') !== currentToken) return null;
       setSessionError('');
       setUser(userData);
-      if (userData.license_class && !localStorage.getItem('selectedLicenseClass')) {
-        setLicenseClassState(userData.license_class);
-      }
+      const savedClass = localStorage.getItem(`selectedLicenseClass:${userData.id}`);
+      setLicenseClassState(['Clase B', 'Clase C'].includes(savedClass) ? savedClass : (userData.license_class || 'Clase B'));
       return userData;
     } catch (err) {
       if (localStorage.getItem('token') !== currentToken) return null;

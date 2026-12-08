@@ -55,7 +55,7 @@ export default function Navbar({ theme, onToggleTheme }) {
           {user ? (
             <>
               <button type="button" onClick={signOut} title={tr('Cerrar sesión', 'Sign out')} aria-label={tr('Cerrar sesión', 'Sign out')} className="vial-icon-button"><LogOut size={18} /><span className="hidden text-xs font-semibold sm:inline">{tr('Salir', 'Sign out')}</span></button>
-              <button type="button" aria-label={tr('Menú', 'Menu')} aria-expanded={menuOpen} onClick={() => setMenuOpen(v => !v)} className="vial-icon-button xl:hidden">{menuOpen ? <X size={20} /> : <Menu size={20} />}</button>
+              <button type="button" aria-label={tr('Menú', 'Menu')} aria-expanded={menuOpen} onClick={() => setMenuOpen(v => !v)} className="vial-icon-button vial-menu-toggle">{menuOpen ? <X size={20} /> : <Menu size={20} />}</button>
             </>
           ) : (
             <>

@@ -72,7 +72,7 @@ async def create_quick_exam(
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
-    """Crea un simulacro express de 10 preguntas aleatorias."""
+    """Crea una práctica de hasta 10 preguntas, opcionalmente por categoría."""
     if clase_licencia not in ("Clase B", "Clase C"):
         raise HTTPException(status_code=400, detail="Clase de licencia no válida")
     stmt = select(Question).where(Question.clase_licencia.contains(clase_licencia))

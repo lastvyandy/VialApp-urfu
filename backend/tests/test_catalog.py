@@ -11,7 +11,8 @@ from app import seed
 from app.core.database import Base
 from app.core.scoring import passed_exam
 from app.core.security import has_active_premium
-from app.api.routes_tests import can_access_exam
+from app.api.routes_tests import can_access_exam, create_quick_exam, get_test_detail
+from fastapi import HTTPException
 from app.models.models import Exam, Question, User
 
 
@@ -65,6 +66,19 @@ class CatalogTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(sum(exam.is_free for exam in exams), 2)
                 self.assertTrue(all(len(exam.exam_questions) == 35 for exam in exams))
                 self.assertEqual(await db.scalar(select(func.count()).select_from(User)), 0)
+
+                student = SimpleNamespace(is_admin=False, is_premium=False, premium_until=None)
+                category = "Normas y Señalización del Tránsito"
+                for license_class in ("Clase B", "Clase C"):
+                    self.assertEqual(len({q.categoria for q in questions if license_class in q.clase_licencia}), 9)
+                    created = await create_quick_exam(license_class, category, student, db)
+                    detail = await get_test_detail(created["id"], student, db)
+                    self.assertEqual(detail["categoria"], category)
+                    self.assertEqual(len(detail["questions"]), 10)
+                    self.assertTrue(all(q["categoria"] == category and license_class in q["clase_licencia"] for q in detail["questions"]))
+                with self.assertRaises(HTTPException) as error:
+                    await create_quick_exam("Clase B", "Unknown category", student, db)
+                self.assertEqual(error.exception.status_code, 400)
         finally:
             await engine.dispose()
 

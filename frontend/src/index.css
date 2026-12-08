@@ -167,3 +167,5 @@ body, .vial-shell { background: var(--vial-bg); color: var(--vial-text); }
 [data-theme="dark"] .vial-image-frame { background: #fff; }
 [data-theme="dark"] .vial-study-feature [class~="bg-white"] { background: #fff; color: #353da9; }
 [data-theme="dark"] .vial-auth-logo { background: #fff; padding: 6px; border-radius: 10px; }
+
+@media (min-width: 1280px) { .vial-menu-toggle { display: none; } }
