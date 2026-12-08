@@ -719,7 +719,7 @@ const filteredUsers = useMemo(() => {
                 className="mt-1 w-full rounded-xl border border-[#C7D8FA] px-3.5 py-2.5 text-xs font-bold focus:outline-none"
               />
               <span className="text-xs text-[#6C7B90]">
-                {tr('Elige entre 10 y 35 preguntas.', 'Choose between 10 and 35 questions.'')}
+                {tr('Elige entre 10 y 35 preguntas.', 'Choose between 10 and 35 questions.')}
               </span>
             </div>
 
