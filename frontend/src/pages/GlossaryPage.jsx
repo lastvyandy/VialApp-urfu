@@ -45,6 +45,7 @@ export default function GlossaryPage() {
               'Key driving concepts based on the Chilean Driver Handbook (CONASET)'
             )}
           </p>
+          <p className="mt-1 text-xs text-[#6C7B90]">{tr('Contenido de estudio en español.', 'Study content is in Spanish.')}</p>
         </div>
 
         <Link

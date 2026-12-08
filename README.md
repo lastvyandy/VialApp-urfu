@@ -9,8 +9,9 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 - Illustrated question bank with 864 questions across nine categories.
 - 400 pre-generated exams (200 per license), including 20 general exams and 20 per topic for each license. The first three in each group are free.
 - Timed practice exams, express exams and topic-based study with answer explanations.
-- Exam history, mistake review and progress statistics.
-- Spanish and English interface, with light and dark themes.
+- Exam history with saved corrections, mistake review and progress statistics.
+- In-progress answers and the exam deadline are preserved in the current browser tab.
+- Spanish and English interface, with light and dark themes. Driving questions, answers and glossary definitions remain in Spanish.
 - User registration, authentication, and Premium access with a development-only test checkout.
 - Administration panel with user management, filters, question search and exam generation.
 
@@ -52,9 +53,9 @@ docker compose up -d
 - Frontend: http://localhost:5173
 - API documentation: http://localhost:8000/docs
 
-The 821 question images must be present in `frontend/public/img/`. The image index supports shared images and multiple images per question.
+All 821 optimized WebP question images are included in `frontend/public/img/`. The image index supports shared images and multiple images per question.
 
-For a stable login session across backend restarts, set a private `SECRET_KEY` in a local `.env` file. If no key is supplied, the backend generates a temporary key on startup. Never commit the private key.
+The backend generates a private session key in `backend/.session-key` on first startup, so login sessions survive restarts. A private `SECRET_KEY` in `.env` overrides this key. Never commit either file.
 
 ### Local administrator
 
@@ -67,9 +68,11 @@ The default credentials are for local coursework only. Both ports are bound to l
 
 ## Checks
 
+For frontend dependency updates, regenerate the lockfile with `npm install --package-lock-only` in `frontend/` and commit it. The Dockerfile uses `npm ci` whenever a lockfile is present.
+
 ```bash
 docker compose exec backend python -m unittest discover -s tests
-docker compose exec frontend node --test tests/questionImages.test.js tests/catalogImages.test.js
+docker compose exec frontend node --test tests/*.test.js
 docker compose exec frontend npm run build
 ```
 

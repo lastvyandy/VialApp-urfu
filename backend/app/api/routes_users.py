@@ -11,6 +11,7 @@ from app.core.config import settings
 from app.core.database import get_db
 from app.core.security import get_password_hash, verify_password, create_access_token, get_current_user, has_active_premium
 from app.core.scoring import passed_exam
+from app.core.time import as_utc
 from app.models.models import User, TestResult, Exam, Question
 from app.schemas.schemas import UserCreate, UserResponse, Token, TestCheckoutRequest
 
@@ -202,7 +203,7 @@ async def get_my_test_history(
             "total_preguntas": r.total_preguntas,
             "puntaje": r.puntaje,
             "aprobado": passed_exam(r.correctas, r.total_preguntas),
-            "fecha": r.fecha,
+            "fecha": as_utc(r.fecha),
         }
         for r in history
     ]
@@ -238,7 +239,7 @@ async def get_my_test_result_detail(
         "correctas": r.correctas,
         "total_preguntas": r.total_preguntas,
         "puntaje": r.puntaje,
-        "fecha": r.fecha,
+        "fecha": as_utc(r.fecha),
         "aprobado": passed_exam(r.correctas, r.total_preguntas),
         "detalles": details,
     }

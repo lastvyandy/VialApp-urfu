@@ -359,6 +359,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
         </div>
       </div>
 
+      {!reviewMode && !isErrorPractice && <p className="mb-3 text-xs text-[#516B88]">{tr('Tu progreso se conserva en esta pestaña si vuelves al examen.', 'Your progress is saved in this tab if you return to the exam.')}</p>}
       {/* Tarjeta de Pregunta */}
       <div className="rounded-3xl border border-[#D8E1EF] bg-white p-6 sm:p-8 shadow-xs">
         
