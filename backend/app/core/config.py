@@ -6,6 +6,8 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_ignore_empty=True)
     PROJECT_NAME: str = "VialApp API"
     ENVIRONMENT: str = "development"
+    LOCAL_ADMIN_ENABLED: bool = False
+    LOCAL_ADMIN_PASSWORD: str = ""
     DATABASE_URL: str = "sqlite+aiosqlite:///./vialapp.db"
     SECRET_KEY: str = Field(default_factory=lambda: token_urlsafe(48))
     ALGORITHM: str = "HS256"

@@ -46,23 +46,24 @@ The SQLite database (`backend/vialapp.db`) is created on first startup. Question
 ```bash
 git clone https://github.com/lastvyandy/VialApp-urfu.git
 cd VialApp-urfu
-docker compose up -d --build
+docker compose up -d
 ```
 
 - Frontend: http://localhost:5173
 - API documentation: http://localhost:8000/docs
 
-The 821 question images belong in `frontend/public/img/`, with their original filenames. The image index supports shared images and multiple images per question.
+The 821 question images must be present in `frontend/public/img/`. The image index supports shared images and multiple images per question.
 
 For a stable login session across backend restarts, set a private `SECRET_KEY` in a local `.env` file. If no key is supplied, the backend generates a temporary key on startup. Never commit the private key.
 
-Register an account through the application. To grant administrator access to an existing account, run:
+### Local administrator
 
-```bash
-docker compose exec backend python -m app.grant_admin your-email@example.com
-```
+Docker Compose initializes the question bank, exam catalog and a local administrator automatically.
 
-Sign in again to load the new permissions. There are no pre-created user accounts or default passwords.
+- Username: `admin`
+- Password: `123456`
+
+The default credentials are for local coursework only. Both ports are bound to loopback. To choose a different initial password, set `LOCAL_ADMIN_PASSWORD` in a local `.env` before first startup. The initializer never overwrites an existing account or password. Automatic administrator creation is disabled outside development; do not reuse the coursework database in production. Regular student accounts can be registered through the application.
 
 ## Checks
 

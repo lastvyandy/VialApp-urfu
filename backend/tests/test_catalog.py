@@ -65,7 +65,7 @@ class CatalogTests(unittest.IsolatedAsyncioTestCase):
                 await db.commit()
                 result_id = result.id
 
-            with patch.object(seed, "async_session", sessions):
+            with patch.object(seed, "async_session", sessions), patch("app.core.local_admin.settings.LOCAL_ADMIN_ENABLED", False):
                 await seed.seed_database()
                 await seed.seed_database()
 

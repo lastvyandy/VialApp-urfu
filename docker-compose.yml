@@ -5,9 +5,11 @@ services:
       dockerfile: Dockerfile
     container_name: vialapp_backend
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     environment:
       - ENVIRONMENT=development
+      - LOCAL_ADMIN_ENABLED=true
+      - LOCAL_ADMIN_PASSWORD=${LOCAL_ADMIN_PASSWORD:-123456}
       - DATABASE_URL=sqlite+aiosqlite:///./vialapp.db
       - SECRET_KEY=${SECRET_KEY:-}
       - CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173,http://localhost:8080
@@ -17,7 +19,8 @@ services:
       test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
       interval: 10s
       timeout: 5s
-      retries: 5
+      retries: 12
+      start_period: 60s
 
   frontend:
     build:
@@ -25,7 +28,7 @@ services:
       dockerfile: Dockerfile
     container_name: vialapp_frontend
     ports:
-      - "5173:5173"
+      - "127.0.0.1:5173:5173"
     environment:
       - VITE_API_URL=http://localhost:8000/api/v1
     volumes:

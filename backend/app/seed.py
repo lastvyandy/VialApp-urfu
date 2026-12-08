@@ -4,6 +4,7 @@ from sqlalchemy import select, insert
 from sqlalchemy.orm import selectinload
 from app.core.database import async_session
 from app.core.exam_catalog import plan_catalog
+from app.core.local_admin import ensure_local_admin
 from app.models.models import Question, Exam, ExamQuestion
 
 
@@ -52,4 +53,5 @@ async def seed_database():
     async with async_session() as db:
         await load_questions(db)
         await ensure_exam_catalog(db)
+        await ensure_local_admin(db)
         await db.commit()
