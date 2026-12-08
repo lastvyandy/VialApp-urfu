@@ -149,12 +149,12 @@ export default function ProfilePage() {
               {tr('Tipo de Acceso', 'Access Tier')}
             </p>
             <p className="mt-1 text-base font-black text-[#173B63]">
-              {user.is_premium
+              {user.is_admin ? tr('Acceso de administrador', 'Administrator access') : user.is_premium
                 ? tr('Acceso Premium Total', 'Full Premium Access')
                 : tr('Acceso Básico Gratuito', 'Free Basic Access')}
             </p>
             <p className="mt-1 text-[11px] text-[#6C7B90]">
-              {user.is_premium
+              {user.is_admin || user.is_premium
                 ? tr(
                     'Todos los ensayos, simulacros y revisiones pedagógicas habilitadas.',
                     'All mock exams, study modes, and explanations unlocked.'

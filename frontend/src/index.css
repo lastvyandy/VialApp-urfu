@@ -169,3 +169,12 @@ body, .vial-shell { background: var(--vial-bg); color: var(--vial-text); }
 [data-theme="dark"] .vial-auth-logo { background: #fff; padding: 6px; border-radius: 10px; }
 
 @media (min-width: 1280px) { .vial-menu-toggle { display: none; } }
+
+/* Final spacing and contrast adjustments. */
+.vial-shell button:disabled { cursor: not-allowed; }
+.vial-shell button:not(:disabled), .vial-shell a { -webkit-tap-highlight-color: transparent; }
+.vial-shell main { min-width: 0; }
+.vial-shell h1, .vial-shell h2, .vial-shell h3 { overflow-wrap: anywhere; }
+.vial-shell [class~="font-black"] { font-weight: 700; }
+[data-theme="dark"] [class~="hover:bg-slate-200"]:hover { background-color: #344663; }
+@media (max-width: 480px) { .vial-shell .vial-logo img { max-width: 125px; height: auto; } }

@@ -1,4 +1,4 @@
-import { createContext, useContext, useState } from 'react';
+import { createContext, useContext, useState, useEffect } from 'react';
 
 const LanguageContext = createContext(null);
 
@@ -29,6 +29,8 @@ const CATEGORY_EN_MAP = {
 
 export function LanguageProvider({ children }) {
   const [lang, setLangState] = useState(() => localStorage.getItem('vialapp_lang') || 'en');
+
+  useEffect(() => { document.documentElement.lang = lang === 'es' ? 'es-CL' : 'en'; }, [lang]);
 
   const setLang = (newLang) => {
     localStorage.setItem('vialapp_lang', newLang);

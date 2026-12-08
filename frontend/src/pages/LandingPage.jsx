@@ -64,7 +64,7 @@ export default function LandingPage() {
             <div className="flex flex-wrap items-center gap-6 pt-2 text-xs font-bold text-[#516B88]">
               <span className="flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-[#14966F]" />
-                {tr('35 preguntas por examen', '35 questions per exam')}
+                {tr('Simulacros de 35 preguntas', '35-question mock exams')}
               </span>
               <span className="flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-[#14966F]" />
@@ -111,7 +111,7 @@ export default function LandingPage() {
                 {[
                   tr('A) Salir en la marcha adecuada y acelerar suavemente', 'A) Start in the correct gear and accelerate smoothly'),
                   tr('B) Llenar el tanque de combustible', 'B) Fill the fuel tank'),
-                  tr('C) Un mantenimiento deficiente del vehículo', 'C) Poor vehicle maintenance'),
+                  tr('C) Un mantenimiento deficiente del vehículo (lubricación inadecuada, filtros sucios, neumáticos desinflados)', 'C) Poor vehicle maintenance (inadequate lubrication, dirty filters, underinflated tires)'),
                 ].map((answer) => (
                   <div key={answer} className="rounded-xl border border-[#D8E1EF] bg-white px-3 py-2 text-xs text-[#516B88]">{answer}</div>
                 ))}
@@ -147,8 +147,8 @@ export default function LandingPage() {
         <div className="text-center space-y-2">
           <h2 className="text-2xl font-black text-[#173B63] sm:text-3xl">
             {tr(
-              'Todo lo que necesitas para asegurar tu licencia',
-              'Everything you need to secure your driver license'
+              'Herramientas para preparar tu licencia',
+              'Tools to prepare for your driving test'
             )}
           </h2>
           <p className="mx-auto max-w-2xl text-xs sm:text-sm text-[#6C7B90]">
@@ -169,8 +169,8 @@ export default function LandingPage() {
             </h3>
             <p className="text-xs leading-relaxed text-[#6C7B90]">
               {tr(
-                '35 preguntas con temporizador de 45 minutos y envío automático al expirar el tiempo.',
-                '35 questions with a 45-minute timer and automatic submission when time expires.'
+                'Simulacros generales de 35 preguntas y prácticas por materia de 10, con temporizador y envío automático.',
+                '35-question general exams and 10-question topic practice, with a timer and automatic submission.'
               )}
             </p>
           </div>

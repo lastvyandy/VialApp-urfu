@@ -1,4 +1,4 @@
-import { useEffect, useState, useMemo } from 'react';
+import { useEffect, useState, useMemo, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ShieldCheck,
@@ -18,12 +18,18 @@ import {
   AlertTriangle,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { useAuth } from '../context/AuthContext';
 import { apiFetch } from '../api';
 import QuestionImages from '../components/exams/QuestionImages';
 import { QUESTION_CATEGORIES } from '../data/questionCategories';
 
 export default function AdminPage() {
   const { tr, trCategory, trLicense } = useLanguage();
+  const { user, refreshUser } = useAuth();
+  const [notice, setNotice] = useState(null);
+  const [confirmDelete, setConfirmDelete] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const busyRef = useRef(false);
   const [activeTab, setActiveTab] = useState('users');
   const [summary, setSummary] = useState(null);
   const [usersList, setUsersList] = useState([]);
@@ -44,6 +50,12 @@ export default function AdminPage() {
 
   const [questionSearch, setQuestionSearch] = useState('');
   const [questionCategory, setQuestionCategory] = useState('Todas');
+  const [questionPage, setQuestionPage] = useState(0);
+  const [questionLoading, setQuestionLoading] = useState(false);
+  const [questionError, setQuestionError] = useState('');
+  const [hasMoreQuestions, setHasMoreQuestions] = useState(false);
+  const [questionRetry, setQuestionRetry] = useState(0);
+  const questionPageSize = 24;
 
   const loadAll = async () => {
     setLoading(true);
@@ -66,85 +78,67 @@ export default function AdminPage() {
     loadAll();
   }, []);
 
-  const loadQuestions = async () => {
-    try {
-      const qs = await apiFetch(
-        `/admin/questions?categoria=${encodeURIComponent(questionCategory)}&search=${encodeURIComponent(questionSearch)}&limit=60`
-      );
-      setQuestionsList(Array.isArray(qs) ? qs : []);
-    } catch (err) {
-      console.error(err);
-    }
-  };
-
   useEffect(() => {
-    if (activeTab === 'questions') {
-      loadQuestions();
-    }
-  }, [activeTab, questionCategory, questionSearch]);
-
-  
-  const handleUserUpdate = async (userId, payload, message) => {
-    try {
-      await apiFetch(`/admin/users/${userId}`, {
-        method: 'PATCH',
-        body: JSON.stringify(payload),
-      });
-
-      const hasLocalChanges =
-        payload.license_class !== undefined ||
-        payload.is_admin !== undefined ||
-        payload.is_premium === false;
-
-      if (hasLocalChanges) {
-        setUsersList((previous) =>
-          previous.map((u) => {
-            if (u.id !== userId) return u;
-
-            return {
-              ...u,
-              ...(payload.license_class !== undefined
-                ? { license_class: payload.license_class }
-                : {}),
-              ...(payload.is_admin !== undefined
-                ? { is_admin: payload.is_admin }
-                : {}),
-              ...(payload.is_premium === false
-                ? {
-                    is_premium: false,
-                    premium_until: null,
-                    dias_restantes: 0,
-                  }
-                : {}),
-            };
-          })
-        );
+    if (activeTab !== 'questions') return;
+    let active = true;
+    const controller = new AbortController();
+    setQuestionLoading(true);
+    setQuestionError('');
+    setQuestionsList([]);
+    const timer = setTimeout(async () => {
+      try {
+        const params = new URLSearchParams({
+          categoria: questionCategory, search: questionSearch,
+          limit: String(questionPageSize + 1), offset: String(questionPage * questionPageSize)
+        });
+        const items = await apiFetch(`/admin/questions?${params}`, { signal: controller.signal });
+        if (active) {
+          setQuestionsList(items.slice(0, questionPageSize));
+          setHasMoreQuestions(items.length > questionPageSize);
+        }
+      } catch (err) {
+        if (active) setQuestionError(err.message);
+      } finally {
+        if (active) setQuestionLoading(false);
       }
+    }, 250);
+    return () => { active = false; clearTimeout(timer); controller.abort(); };
+  }, [activeTab, questionCategory, questionSearch, questionPage, questionRetry]);
 
+  const handleUserUpdate = async (userId, payload, message) => {
+    if (busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setNotice(null);
+    try {
+      await apiFetch(`/admin/users/${userId}`, { method: 'PATCH', body: JSON.stringify(payload) });
       await loadAll();
-
-      if (message) alert(message);
+      if (userId === user.id) await refreshUser();
+      setNotice({ text: message || tr('Usuario actualizado.', 'User updated.'), error: false });
     } catch (err) {
-      alert(`Error: ${err.message}`);
+      setNotice({ text: err.message, error: true });
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
     }
   };
 
-
-  const handleDeleteUser = async (userId, username) => {
-    if (
-      !window.confirm(
-        tr(
-          `¿Estás seguro de eliminar permanentemente a "${username}"?`,
-          `Are you sure you want to permanently delete "${username}"?`
-        )
-      )
-    )
-      return;
+  const handleDeleteUser = async () => {
+    if (!confirmDelete || busyRef.current) return;
+    busyRef.current = true;
+    setBusy(true);
+    setNotice(null);
     try {
-      await apiFetch(`/admin/users/${userId}`, { method: 'DELETE' });
+      await apiFetch(`/admin/users/${confirmDelete.id}`, { method: 'DELETE' });
+      setConfirmDelete(null);
       await loadAll();
+      setNotice({ text: tr('Usuario eliminado.', 'User deleted.'), error: false });
     } catch (err) {
-      alert(`Error: ${err.message}`);
+      setConfirmDelete(null);
+      setNotice({ text: err.message, error: true });
+    } finally {
+      busyRef.current = false;
+      setBusy(false);
     }
   };
 
@@ -214,6 +208,19 @@ const filteredUsers = useMemo(() => {
 
   return (
     <div className="mx-auto max-w-6xl space-y-6 pt-6">
+      {notice && <div role={notice.error ? 'alert' : 'status'} className={`flex items-center justify-between gap-3 rounded-xl p-4 text-sm ${notice.error ? 'bg-red-50 text-red-600' : 'bg-[#E7F8EF] text-[#148449]'}`}>
+        <span>{notice.text}</span><button type="button" onClick={() => setNotice(null)} aria-label={tr('Cerrar aviso', 'Dismiss notice')} className="font-bold">×</button>
+      </div>}
+      {confirmDelete && <div className="fixed inset-0 z-50 grid place-items-center bg-black/40 p-4">
+        <section role="dialog" aria-modal="true" aria-labelledby="delete-title" className="w-full max-w-md space-y-4 rounded-2xl bg-white p-6 shadow-lg">
+          <h2 id="delete-title" className="text-lg font-bold text-[#173B63]">{tr('Eliminar usuario', 'Delete user')}</h2>
+          <p className="text-sm text-[#516B88]">{tr(`Se eliminará permanentemente a "${confirmDelete.username}" y su historial.`, `"${confirmDelete.username}" and their history will be permanently deleted.`)}</p>
+          <div className="flex justify-end gap-3">
+            <button type="button" autoFocus disabled={busy} onClick={() => setConfirmDelete(null)} className="rounded-xl border border-[#DDE7F2] px-4 py-2 text-sm">{tr('Cancelar', 'Cancel')}</button>
+            <button type="button" disabled={busy} onClick={handleDeleteUser} className="rounded-xl bg-red-600 px-4 py-2 text-sm font-bold text-white disabled:opacity-50">{tr('Eliminar', 'Delete')}</button>
+          </div>
+        </section>
+      </div>}
       {/* Cabecera */}
       <div className="flex flex-col justify-between gap-4 rounded-3xl border border-[#C9D9FF] bg-gradient-to-r from-[#EAF1FF] via-white to-[#F0F5FF] p-6 shadow-sm sm:flex-row sm:items-center">
         <div>
@@ -223,12 +230,12 @@ const filteredUsers = useMemo(() => {
             </div>
             <div>
               <h1 className="text-2xl font-black text-[#173B63]">
-                {tr('Panel de Control Ejecutivo', 'Executive Admin Dashboard')}
+                {tr('Administración', 'Administration')}
               </h1>
               <p className="text-xs font-semibold text-[#516B88]">
                 {tr(
-                  'Gestión avanzada de simuladores, banco de preguntas y cuentas de estudiantes.',
-                  'Advanced management of mock exams, question bank, and student accounts.'
+                  'Gestiona exámenes, preguntas y cuentas de usuarios.',
+                  'Manage exams, questions and user accounts.'
                 )}
               </p>
             </div>
@@ -271,7 +278,7 @@ const filteredUsers = useMemo(() => {
             </div>
             <div className="mt-2 flex items-baseline gap-2">
               <span className="text-3xl font-black text-[#173B63]">{summary.total_users}</span>
-              <span className="rounded-md bg-[#E7F8EF] px-1.5 py-0.5 text-[11px] font-black text-[#148449]">
+              <span className="rounded-md bg-[#E7F8EF] px-1.5 py-0.5 text-xs font-black text-[#148449]">
                 {summary.premium_users} Premium
               </span>
             </div>
@@ -284,8 +291,8 @@ const filteredUsers = useMemo(() => {
             </div>
             <div className="mt-2 flex items-baseline gap-2">
               <span className="text-3xl font-black text-[#173B63]">{summary.total_exams}</span>
-              <span className="text-[11px] font-bold text-[#647084]">
-                {tr('35 preg/ensayo', '35 Qs/exam')}
+              <span className="text-xs font-bold text-[#647084]">
+                {tr('10–35 preguntas', '10–35 questions')}
               </span>
             </div>
           </div>
@@ -297,7 +304,7 @@ const filteredUsers = useMemo(() => {
             </div>
             <div className="mt-2 flex items-baseline gap-2">
               <span className="text-3xl font-black text-[#173B63]">{summary.total_questions}</span>
-              <span className="text-[11px] font-bold text-[#647084]">{tr('Ilustradas', 'Illustrated')}</span>
+              <span className="text-xs font-bold text-[#647084]">{tr('Ilustradas', 'Illustrated')}</span>
             </div>
           </div>
 
@@ -308,7 +315,7 @@ const filteredUsers = useMemo(() => {
             </div>
             <div className="mt-2 flex items-baseline gap-2">
               <span className="text-3xl font-black text-[#173B63]">{summary.tasa_aprobacion}%</span>
-              <span className="text-[11px] font-bold text-[#647084]">
+              <span className="text-xs font-bold text-[#647084]">
                 {summary.total_results} {tr('rendidos', 'attempts')}
               </span>
             </div>
@@ -317,7 +324,7 @@ const filteredUsers = useMemo(() => {
       )}
 
       {/* Pestañas */}
-      <div className="flex gap-2 border-b border-[#D7E4F6] pb-1">
+      <div className="flex flex-wrap gap-2 border-b border-[#D7E4F6] pb-1">
         <button
           type="button"
           onClick={() => setActiveTab('users')}
@@ -476,17 +483,19 @@ const filteredUsers = useMemo(() => {
 
                   {filteredUsers.map((u) => {
                     const isPremium = u.is_premium;
+                    const protectedAdmin = u.id === user.id || (u.is_admin && u.username.toLowerCase() === 'admin');
                     const dateInput = u.premium_until ? u.premium_until.split('T')[0] : '';
 
                     return (
                       <tr key={u.id} className="hover:bg-slate-50 transition-colors">
                         <td className="p-3.5">
                           <p className="font-bold text-[#173B63]">{u.username}</p>
-                          <p className="text-[11px] text-[#6C7B90]">{u.email}</p>
+                          <p className="text-xs text-[#6C7B90]">{u.email}</p>
                         </td>
 
                         <td className="p-3.5">
                           <select
+                            disabled={busy}
                             value={u.license_class || 'Clase B'}
                             onChange={(e) =>
                               handleUserUpdate(u.id, { license_class: e.target.value })
@@ -518,6 +527,7 @@ const filteredUsers = useMemo(() => {
                             <Calendar className="h-3.5 w-3.5 text-[#6C7B90]" />
                             <input
                               type="date"
+                              disabled={busy}
                               value={dateInput}
                               onChange={(e) => {
                                 handleUserUpdate(u.id, {
@@ -525,7 +535,7 @@ const filteredUsers = useMemo(() => {
                                   is_premium: Boolean(e.target.value),
                                 });
                               }}
-                              className="rounded-lg border border-[#C7D8FA] px-2 py-1 text-[11px] font-bold text-[#173B63]"
+                              className="rounded-lg border border-[#C7D8FA] px-2 py-1 text-xs font-bold text-[#173B63]"
                             />
                           </div>
                         </td>
@@ -533,10 +543,11 @@ const filteredUsers = useMemo(() => {
                         <td className="p-3.5">
                           <button
                             type="button"
+                            disabled={busy || protectedAdmin}
                             onClick={() =>
                               handleUserUpdate(u.id, { is_admin: !u.is_admin })
                             }
-                            className={`rounded-lg px-2.5 py-1 text-[11px] font-black transition ${
+                            className={`rounded-lg px-2.5 py-1 text-xs font-black transition ${
                               u.is_admin
                                 ? 'bg-purple-100 text-purple-700'
                                 : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
@@ -552,6 +563,7 @@ const filteredUsers = useMemo(() => {
                           <div className="flex items-center justify-center gap-1.5">
                             <button
                               type="button"
+                              disabled={busy}
                               onClick={() =>
                                 handleUserUpdate(
                                   u.id,
@@ -562,13 +574,14 @@ const filteredUsers = useMemo(() => {
                                   )
                                 )
                               }
-                              className="rounded-lg border border-green-200 bg-green-50 px-2 py-1 text-[11px] font-black text-green-700 hover:bg-green-100"
+                              className="rounded-lg border border-green-200 bg-green-50 px-2 py-1 text-xs font-black text-green-700 hover:bg-green-100"
                             >
                               +30d
                             </button>
 
                             <button
                               type="button"
+                              disabled={busy}
                               onClick={() =>
                                 handleUserUpdate(
                                   u.id,
@@ -579,7 +592,7 @@ const filteredUsers = useMemo(() => {
                                   )
                                 )
                               }
-                              className="rounded-lg border border-blue-200 bg-blue-50 px-2 py-1 text-[11px] font-black text-blue-700 hover:bg-blue-100"
+                              className="rounded-lg border border-blue-200 bg-blue-50 px-2 py-1 text-xs font-black text-blue-700 hover:bg-blue-100"
                             >
                               {tr('+1 año', '+1 yr')}
                             </button>
@@ -587,6 +600,7 @@ const filteredUsers = useMemo(() => {
                             {isPremium && (
                               <button
                                 type="button"
+                                disabled={busy}
                                 onClick={() =>
                                   handleUserUpdate(
                                     u.id,
@@ -597,7 +611,7 @@ const filteredUsers = useMemo(() => {
                                     )
                                   )
                                 }
-                                className="rounded-lg border border-amber-200 bg-amber-50 px-2 py-1 text-[11px] font-black text-amber-700 hover:bg-amber-100"
+                                className="rounded-lg border border-amber-200 bg-amber-50 px-2 py-1 text-xs font-black text-amber-700 hover:bg-amber-100"
                               >
                                 {tr('Revocar', 'Revoke')}
                               </button>
@@ -606,7 +620,8 @@ const filteredUsers = useMemo(() => {
 
                             <button
                               type="button"
-                              onClick={() => handleDeleteUser(u.id, u.username)}
+                              disabled={busy || protectedAdmin}
+                              onClick={() => setConfirmDelete(u)}
                               className="rounded-lg border border-red-200 p-1 text-red-600 hover:bg-red-50"
                               title={tr('Eliminar usuario', 'Delete user')}
                             >
@@ -703,8 +718,8 @@ const filteredUsers = useMemo(() => {
                 onChange={(e) => setNumQuestions(Number(e.target.value))}
                 className="mt-1 w-full rounded-xl border border-[#C7D8FA] px-3.5 py-2.5 text-xs font-bold focus:outline-none"
               />
-              <span className="text-[10px] text-[#6C7B90]">
-                {tr('35 preguntas es el estándar chileno.', '35 questions is the Chilean standard.')}
+              <span className="text-xs text-[#6C7B90]">
+                {tr('Elige entre 10 y 35 preguntas.', 'Choose between 10 and 35 questions.'')}
               </span>
             </div>
 
@@ -733,7 +748,7 @@ const filteredUsers = useMemo(() => {
               >
                 <Sparkles className="h-4 w-4" />
                 {generating
-                  ? tr('Generando en SQLite...', 'Generating in SQLite...')
+                  ? tr('Generando exámenes...', 'Generating exams...')
                   : tr(
                       `Generar ${cantidad} examen(es) de ${numQuestions} preguntas ahora`,
                       `Generate ${cantidad} exam(s) of ${numQuestions} questions now`
@@ -754,14 +769,14 @@ const filteredUsers = useMemo(() => {
                 type="text"
                 placeholder={tr('Buscar por número o texto de la pregunta...', 'Search question number or text...')}
                 value={questionSearch}
-                onChange={(e) => setQuestionSearch(e.target.value)}
+                onChange={(e) => { setQuestionPage(0); setQuestionSearch(e.target.value); }}
                 className="w-full rounded-xl border border-[#C7D8FA] py-2 pl-9 pr-3 text-xs font-medium focus:outline-none"
               />
             </div>
 
             <select
               value={questionCategory}
-              onChange={(e) => setQuestionCategory(e.target.value)}
+              onChange={(e) => { setQuestionPage(0); setQuestionCategory(e.target.value); }}
               className="rounded-xl border border-[#C7D8FA] px-3 py-2 text-xs font-bold text-[#173B63] focus:outline-none"
             >
               <option value="Todas">{tr('Todas las categorías', 'All categories')}</option>
@@ -771,6 +786,9 @@ const filteredUsers = useMemo(() => {
             </select>
           </div>
 
+          {questionLoading && <p role="status" className="rounded-xl bg-white p-4 text-sm">{tr("Cargando preguntas...", "Loading questions...")}</p>}
+          {questionError && <p role="alert" className="rounded-xl bg-red-50 p-4 text-sm text-red-600">{questionError} <button type="button" onClick={() => setQuestionRetry(n => n + 1)} className="font-bold underline">{tr("Reintentar", "Retry")}</button></p>}
+          {!questionLoading && !questionError && !questionsList.length && <p className="rounded-xl bg-white p-4 text-sm">{tr("No se encontraron preguntas.", "No questions found.")}</p>}
           <div className="grid gap-3 sm:grid-cols-2">
             {questionsList.map((q) => (
               <div
@@ -779,10 +797,10 @@ const filteredUsers = useMemo(() => {
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-md bg-[#EAF1FF] px-2 py-0.5 text-[10px] font-black text-[#2457D6]">
+                    <span className="rounded-md bg-[#EAF1FF] px-2 py-0.5 text-xs font-black text-[#2457D6]">
                       #{q.nro} • {trLicense(q.clase_licencia)}
                     </span>
-                    <span className="text-[10px] font-bold text-[#6C7B90]">
+                    <span className="text-xs font-bold text-[#6C7B90]">
                       {trCategory(q.categoria)}
                     </span>
                   </div>
@@ -798,7 +816,7 @@ const filteredUsers = useMemo(() => {
                       return (
                         <div
                           key={letra}
-                          className={`rounded-lg px-2.5 py-1 text-[11px] ${
+                          className={`rounded-lg px-2.5 py-1 text-xs ${
                             isCorrect
                               ? 'bg-[#E7F8EF] font-bold text-[#148449]'
                               : 'text-[#647084]'
@@ -812,13 +830,18 @@ const filteredUsers = useMemo(() => {
                 </div>
 
                 {q.explicacion && (
-                  <p className="mt-3 border-t border-slate-100 pt-2 text-[10px] italic text-[#516B88]">
+                  <p className="mt-3 border-t border-slate-100 pt-2 text-xs italic text-[#516B88]">
                     💡 {q.explicacion}
                   </p>
                 )}
               </div>
             ))}
           </div>
+          <nav aria-label={tr('Páginas de preguntas', 'Question pages')} className="flex items-center justify-center gap-3">
+            <button type="button" disabled={questionLoading || questionPage === 0} onClick={() => setQuestionPage(p => p - 1)} className="rounded-xl border border-[#DDE7F2] bg-white px-4 py-2 text-sm disabled:opacity-40">{tr('Anterior', 'Previous')}</button>
+            <span className="text-sm">{tr('Página', 'Page')} {questionPage + 1}</span>
+            <button type="button" disabled={questionLoading || !!questionError || !hasMoreQuestions} onClick={() => setQuestionPage(p => p + 1)} className="rounded-xl border border-[#DDE7F2] bg-white px-4 py-2 text-sm disabled:opacity-40">{tr('Siguiente', 'Next')}</button>
+          </nav>
         </section>
       )}
     </div>
