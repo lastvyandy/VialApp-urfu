@@ -1,12 +1,33 @@
-from typing import Optional, List, Dict, Any
+from typing import Optional, List, Dict, Any, Literal
 from datetime import datetime
-from pydantic import BaseModel, EmailStr, ConfigDict
+from app.core.time import as_utc
+from pydantic import BaseModel, EmailStr, ConfigDict, Field, field_validator
 
 class UserCreate(BaseModel):
-    username: str
+    model_config = ConfigDict(extra="forbid")
+    username: str = Field(min_length=3, max_length=100)
     email: EmailStr
-    password: str
-    license_class: Optional[str] = "Clase B"
+    password: str = Field(min_length=6, max_length=72)
+    license_class: Literal["Clase B", "Clase C"] = "Clase B"
+
+    @field_validator("username", "email", mode="before")
+    @classmethod
+    def trim_identifier(cls, value):
+        return value.strip() if isinstance(value, str) else value
+
+    @field_validator("username")
+    @classmethod
+    def valid_username(cls, value):
+        if "@" in value or value.lower() == "admin":
+            raise ValueError("Choose a different username")
+        return value
+
+    @field_validator("password")
+    @classmethod
+    def valid_password(cls, value):
+        if len(value.encode("utf-8")) > 72:
+            raise ValueError("Password must not exceed 72 bytes")
+        return value
 
 class UserResponse(BaseModel):
     model_config = ConfigDict(from_attributes=True)
@@ -22,14 +43,20 @@ class UserResponse(BaseModel):
     profile_completed: bool = True
     password_change_required: bool = False
 
+    @field_validator('premium_until', 'created_at')
+    @classmethod
+    def normalize_date(cls, value):
+        return as_utc(value)
+
 class Token(BaseModel):
     access_token: str
     token_type: str = "bearer"
 
-class SimulatedPaymentRequest(BaseModel):
-    plan_type: str  # "daily" | "biweekly" | "monthly"
-    card_holder: str
-    card_number: str
+class TestCheckoutRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    plan_type: Literal["daily", "biweekly", "monthly"]
+    outcome: Literal["approved", "declined"]
+
 
 class AnswerItem(BaseModel):
     question_id: int
@@ -37,7 +64,7 @@ class AnswerItem(BaseModel):
 
 class SubmitTestRequest(BaseModel):
     answers: List[AnswerItem]
-    mode: Optional[str] = "exam"
+    mode: Literal["exam", "study"] = "exam"
 
 class QuestionOut(BaseModel):
     id: int
@@ -56,6 +83,9 @@ class ExamListItem(BaseModel):
     clase_licencia: str
     categoria: str
     total_preguntas: int
+    is_free: bool
+    can_access: bool
+    last_passed: Optional[bool] = None
     completado: bool = False
     ultimo_puntaje: Optional[int] = None
     last_result_id: Optional[int] = None

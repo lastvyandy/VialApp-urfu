@@ -21,7 +21,7 @@ export default function ExamCard({
   const { tr, trCategory, trLicense, trExamName } = useLanguage();
 
   const hasScore = exam.completado && exam.ultimo_puntaje !== null;
-  const passed = hasScore && exam.ultimo_puntaje >= 85;
+  const passed = hasScore && exam.last_passed === true;
 
   return (
     <div className="flex flex-col justify-between rounded-2xl border border-[#DDE7F2] bg-white p-5 shadow-xs transition-all hover:border-[#2457D6]/40 hover:shadow-md">
@@ -53,7 +53,7 @@ export default function ExamCard({
             </span>
           ) : (
             <span className="rounded-full bg-[#E7F8EF] px-2 py-0.5 text-[10px] font-bold text-[#148449]">
-              {tr('Gratis', 'Free')}
+              {exam.is_free ? tr('Gratis', 'Free') : 'Premium'}
             </span>
           )}
         </div>

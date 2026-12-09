@@ -7,9 +7,11 @@ import LandingPage from './pages/LandingPage';
 import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import HomePage from './pages/HomePage';
+import StudyPage from './pages/StudyPage';
 import ExamsListPage from './pages/ExamsListPage';
 import ExamPage from './pages/ExamPage';
 import HistoryPage from './pages/HistoryPage';
+import HistoryDetailPage from './pages/HistoryDetailPage';
 import GlossaryPage from './pages/GlossaryPage';
 import ProfilePage from './pages/ProfilePage';
 import SubscriptionPage from './pages/SubscriptionPage';
@@ -32,7 +34,7 @@ function SessionError({ message }) {
   );
 }
 
-function PrivateRoute({ children }) {
+function PrivateRoute({ children, adminOnly = false }) {
   const { user, loading, sessionError } = useAuth();
   const { tr } = useLanguage();
   if (loading) {
@@ -43,6 +45,7 @@ function PrivateRoute({ children }) {
     );
   }
   if (sessionError) return <SessionError message={sessionError} />;
+  if (user && adminOnly && !user.is_admin) return <Navigate to="/" replace />;
   return user ? children : <Navigate to="/login" replace />;
 }
 
@@ -71,6 +74,8 @@ export default function App() {
               <Route path="/login" element={<LoginPage />} />
               <Route path="/register" element={<RegisterPage />} />
               <Route path="/glosario" element={<GlossaryPage />} />
+              <Route path="/estudio" element={<PrivateRoute><StudyPage /></PrivateRoute>} />
+              <Route path="/historial/:resultId" element={<PrivateRoute><HistoryDetailPage /></PrivateRoute>} />
               <Route
                 path="/examenes"
                 element={
@@ -114,7 +119,7 @@ export default function App() {
               <Route
                 path="/admin"
                 element={
-                  <PrivateRoute>
+                  <PrivateRoute adminOnly>
                     <AdminPage />
                   </PrivateRoute>
                 }

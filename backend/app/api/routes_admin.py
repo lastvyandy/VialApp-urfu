@@ -1,13 +1,14 @@
 import random
-from typing import Optional
+from typing import Optional, Literal
 from datetime import datetime, timedelta, timezone
-from pydantic import BaseModel
+from pydantic import BaseModel, Field, ConfigDict
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
+from sqlalchemy import select, func, case
 
 from app.core.database import get_db
-from app.core.security import get_current_user, get_password_hash
+from app.core.exam_catalog import exam_name
+from app.core.security import get_current_user, has_active_premium
 from app.models.models import User, Question, Exam, ExamQuestion, TestResult
 
 router = APIRouter(prefix="/api/v1/admin", tags=["Admin"])
@@ -29,12 +30,12 @@ async def require_admin(current_user: User = Depends(get_current_user)) -> User:
     return current_user
 
 class UserAdminUpdate(BaseModel):
-    license_class: Optional[str] = None
+    model_config = ConfigDict(extra="forbid")
+    license_class: Optional[Literal["Clase B", "Clase C"]] = None
     is_premium: Optional[bool] = None
     is_admin: Optional[bool] = None
     premium_until: Optional[str] = None
-    add_days: Optional[int] = None
-    reset_password: Optional[bool] = None
+    add_days: Optional[int] = Field(default=None, ge=1, le=3650)
 
 @router.get("/summary")
 async def get_admin_summary(
@@ -42,13 +43,17 @@ async def get_admin_summary(
     db: AsyncSession = Depends(get_db),
 ):
     total_users = await db.scalar(select(func.count()).select_from(User)) or 0
-    premium_users = await db.scalar(select(func.count()).select_from(User).where(User.is_premium == True)) or 0
+    premium_users = await db.scalar(select(func.count()).select_from(User).where(
+        User.is_premium.is_(True),
+        (User.premium_until.is_(None)) | (User.premium_until > datetime.now(timezone.utc))
+    )) or 0
     total_questions = await db.scalar(select(func.count()).select_from(Question)) or 0
     total_exams = await db.scalar(select(func.count()).select_from(Exam)) or 0
     total_results = await db.scalar(select(func.count()).select_from(TestResult)) or 0
 
     passed_results = await db.scalar(
-        select(func.count()).select_from(TestResult).where((TestResult.total_preguntas - TestResult.correctas) <= 2)
+        select(func.count()).select_from(TestResult).where(TestResult.total_preguntas > 0,
+            (TestResult.total_preguntas - TestResult.correctas) <= case((TestResult.total_preguntas <= 15, 1), else_=2))
     ) or 0
     tasa_aprobacion = round((passed_results / total_results) * 100) if total_results > 0 else 0
 
@@ -120,6 +125,8 @@ async def update_user_admin(
     if not user:
         raise HTTPException(status_code=404, detail="Usuario no encontrado")
 
+    if payload.is_admin is False and user.is_admin and (user.id == admin.id or user.username.lower() == "admin"):
+        raise HTTPException(status_code=400, detail="No puedes quitar este rol de administrador")
     if payload.license_class is not None:
         user.license_class = payload.license_class
     if payload.is_admin is not None:
@@ -129,15 +136,17 @@ async def update_user_admin(
     current_exp = to_utc(user.premium_until)
 
     if payload.add_days is not None:
-        base = current_exp if (current_exp and current_exp > now) else now
-        user.premium_until = base + timedelta(days=payload.add_days)
-        user.is_premium = True
+        if not (user.is_premium and current_exp is None):
+            base = current_exp if (user.is_premium and current_exp and current_exp > now) else now
+            user.premium_until = base + timedelta(days=payload.add_days)
+            user.is_premium = True
 
     if payload.is_premium is not None:
+        was_active = has_active_premium(user)
         user.is_premium = payload.is_premium
         if not payload.is_premium:
             user.premium_until = None
-        elif not current_exp or current_exp <= now:
+        elif payload.add_days is None and not was_active:
             user.premium_until = now + timedelta(days=30)
 
     if payload.premium_until is not None:
@@ -146,15 +155,11 @@ async def update_user_admin(
             user.is_premium = False
         else:
             try:
-                clean_date = payload.premium_until.replace("Z", "")
-                parsed = datetime.fromisoformat(clean_date).replace(tzinfo=timezone.utc)
+                parsed = to_utc(datetime.fromisoformat(payload.premium_until.replace("Z", "+00:00")))
                 user.premium_until = parsed
                 user.is_premium = parsed > now
             except ValueError:
-                pass
-
-    if payload.reset_password:
-        user.password_hash = get_password_hash("12345678")
+                raise HTTPException(status_code=422, detail="Fecha Premium no válida")
 
     await db.commit()
     await db.refresh(user)
@@ -175,6 +180,8 @@ async def delete_user_admin(
     if not user:
         raise HTTPException(status_code=404, detail="Usuario no encontrado")
 
+    if user.is_admin and user.username.lower() == "admin":
+        raise HTTPException(status_code=400, detail="No puedes eliminar el administrador local")
     await db.delete(user)
     await db.commit()
     return {"message": "Usuario eliminado correctamente"}
@@ -188,6 +195,8 @@ async def generate_bulk_exams(
     admin: User = Depends(require_admin),
     db: AsyncSession = Depends(get_db),
 ):
+    if clase_licencia not in ("Clase B", "Clase C") or not 10 <= num_questions <= 35:
+        raise HTTPException(status_code=400, detail="Selecciona una licencia válida y entre 10 y 35 preguntas")
     stmt = select(Question).where(Question.clase_licencia.contains(clase_licencia))
     if categoria and categoria != "Mixto":
         stmt = stmt.where(Question.categoria == categoria)
@@ -205,18 +214,20 @@ async def generate_bulk_exams(
     created = []
 
     for _ in range(cantidad):
-        exam_count = await db.scalar(
-            select(func.count()).select_from(Exam).where(Exam.clase_licencia == clase_licencia)
-        ) or 0
-        next_number = exam_count + 1
+        names = set((await db.scalars(select(Exam.nombre).where(
+            Exam.clase_licencia == clase_licencia, Exam.categoria == (categoria or "Mixto")
+        ))).all())
+        next_number = 21
+        while exam_name(next_number, clase_licencia, categoria or "Mixto") in names:
+            next_number += 1
 
         selected_qs = random.sample(matching_questions, num_questions)
 
         new_exam = Exam(
-            nombre=f"Ensayo Oficial #{next_number} - {clase_licencia}",
+            nombre=exam_name(next_number, clase_licencia, categoria or "Mixto"),
             clase_licencia=clase_licencia,
             categoria=categoria or "Mixto",
-            is_free=True,
+            is_free=False,
         )
         db.add(new_exam)
         await db.flush()
@@ -237,25 +248,34 @@ async def list_questions_admin(
     categoria: Optional[str] = None,
     search: Optional[str] = None,
     limit: int = 50,
+    offset: int = 0,
     admin: User = Depends(require_admin),
     db: AsyncSession = Depends(get_db),
 ):
-    stmt = select(Question)
+    # Number the full catalog before applying filters or pagination.
+    catalog = select(
+        Question.id.label("question_id"),
+        func.row_number().over(order_by=Question.nro_pregunta).label("catalog_number"),
+    ).subquery()
+    stmt = select(Question, catalog.c.catalog_number).join(catalog, catalog.c.question_id == Question.id)
     if categoria and categoria != "Todas":
         stmt = stmt.where(Question.categoria == categoria)
     if search and search.strip():
         query = search.strip()
-        if query.isascii() and query.isdecimal() and len(query) <= 9:
-            stmt = stmt.where(Question.nro_pregunta == int(query))
+        reference = query[4:].strip() if query.lower().startswith("ref:") else ""
+        if reference.isascii() and reference.isdecimal() and len(reference) <= 9:
+            stmt = stmt.where(Question.nro_pregunta == int(reference))
+        elif query.isascii() and query.isdecimal() and len(query) <= 9:
+            stmt = stmt.where(catalog.c.catalog_number == int(query))
         else:
             stmt = stmt.where(Question.texto.contains(query))
 
-    result = await db.execute(stmt.order_by(Question.nro_pregunta).limit(limit))
-    qs = result.scalars().all()
+    result = await db.execute(stmt.order_by(Question.nro_pregunta).offset(max(0, offset)).limit(max(1, min(limit, 100))))
     return [
         {
             "id": q.id,
             "nro": q.nro_pregunta,
+            "catalog_number": catalog_number,
             "texto": q.texto,
             "categoria": q.categoria,
             "clase_licencia": q.clase_licencia,
@@ -263,5 +283,5 @@ async def list_questions_admin(
             "respuestas_correctas": q.respuestas_correctas,
             "explicacion": q.explicacion,
         }
-        for q in qs
+        for q, catalog_number in result.all()
     ]

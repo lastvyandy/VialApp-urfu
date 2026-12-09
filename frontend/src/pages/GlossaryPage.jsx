@@ -36,7 +36,7 @@ export default function GlossaryPage() {
           <div className="flex items-center gap-2">
             <Book className="h-6 w-6 text-[#2457D6]" />
             <h1 className="text-2xl font-black text-[#173B63]">
-              {tr('Glosario Vial Oficial', 'Official Driving Glossary')}
+              {tr('Glosario vial', 'Driving glossary')}
             </h1>
           </div>
           <p className="mt-0.5 text-xs text-[#6C7B90]">
@@ -45,6 +45,7 @@ export default function GlossaryPage() {
               'Key driving concepts based on the Chilean Driver Handbook (CONASET)'
             )}
           </p>
+          <p className="mt-1 text-xs text-[#6C7B90]">{tr('Contenido de estudio en español.', 'Study content is in Spanish.')}</p>
         </div>
 
         <Link

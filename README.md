@@ -1,99 +1,83 @@
-# VialApp — CONASET Driving Test Simulator
+# VialApp — Driving Test Preparation
 
-A full-stack web simulator for the Chilean theoretical driving exam (Classes B and C), designed according to official CONASET regulations (35 questions, 45-minute countdown, maximum 2 mistakes to pass).
+A full-stack web application for preparing for the Chilean theoretical driving test (Classes B and C).
 
-Developed as an academic project for **IT Innovations in Business — Ural Federal University (UrFU / ИРИТ-РТФ)**.
+Developed for **IT Innovations in Business — Ural Federal University (UrFU)**. The visual identity is based on the original [VialApp frontend](https://github.com/DevAustral/VialApp_frontend).
 
----
+## Features
 
-## Key Features
+- Illustrated question bank with 864 questions across nine categories.
+- 400 pre-generated exams (200 per license), including 20 general exams and 20 per topic for each license. The first three in each group are free.
+- Timed practice exams, express exams and topic-based study with answer explanations.
+- Exam history with saved corrections, mistake review and progress statistics.
+- In-progress answers and the exam deadline are preserved in the current browser tab.
+- Spanish and English interface, with light and dark themes. Driving questions, answers and glossary definitions remain in Spanish.
+- User registration, authentication, and Premium access with a development-only test checkout.
+- Administration panel with user management, filters, question search and exam generation.
 
-- **Official Exam Simulation:** Standard 35-question tests with a real 45-minute countdown and automatic submission upon expiration.
-- **Guided Study Mode:** Instant feedback on each question with legal explanations based on the Chilean Driver Handbook.
-- **Smart Mistake Reinforcement:** One-click mode to review and re-test only the questions missed during previous attempts.
-- **Bilingual Interface (i18n):** Real-time language switch between Spanish (ES) and English (EN) across all application views.
-- **Official Driving Glossary:** Searchable catalog of technical road safety and regulatory concepts categorized by topic.
-- **Subscription & Sandbox Checkout:** Simulated payment workflow with instant activation for 1-day, 15-day, and 30-day access plans.
-- **Executive Admin Dashboard:** Student management, bulk exam generator with randomized question sampling, and question bank explorer.
-
----
+The application is an independent study tool. Its practice-exam scoring is not a certification or a guarantee of the official examination result. The timer and study/exam modes are intended for self-assessment, not proctored testing. Checkout is simulated in development; no real payments or card details are processed.
 
 ## Tech Stack
 
-- **Backend:** FastAPI, Python 3.11, SQLAlchemy (Async), SQLite (`aiosqlite`), Pydantic v2, JWT & Passlib (Bcrypt).
-- **Frontend:** React 19, Vite, Tailwind CSS.
-- **DevOps:** Docker, Docker Compose.
-
----
+- **Backend:** FastAPI, Python 3.11, SQLAlchemy, SQLite (aiosqlite), Pydantic, JWT and bcrypt.
+- **Frontend:** React 19, React Router, Vite, Tailwind CSS.
+- **DevOps:** Docker Compose.
 
 ## Project Structure
 
 ```text
-VialApp-urfu/
-├── backend/
-│   ├── app/
-│   │   ├── main.py          # FastAPI application & route declarations
-│   │   ├── models.py        # SQLAlchemy database entities
-│   │   ├── schemas.py       # Pydantic validation schemas
-│   │   └── database.py      # Async SQLite session setup
-│   ├── requirements.txt     # Python dependencies
-│   └── Dockerfile
-├── frontend/
-│   ├── src/
-│   │   ├── components/      # Reusable layout and navigation components
-│   │   ├── context/         # AuthContext and LanguageContext (ES/EN)
-│   │   └── pages/           # Views (Home, Exams, Admin, Glossary, Checkout)
-│   ├── package.json
-│   └── Dockerfile
-└── docker-compose.yml
+backend/
+  app/                 API, models, schemas and database initialization
+  data/questions.sql   Initial illustrated question catalog
+  tests/               Database and exam access tests
+frontend/
+  public/img/          Question image assets
+  src/components/      Shared UI and exam components
+  src/pages/           Application pages
+  src/context/         Authentication and language state
+  src/services/        HTTP services
+  tests/               Image indexing and catalog tests
+docker-compose.yml
 ```
 
----
+The SQLite database (`backend/vialapp.db`) is created on first startup. Questions are loaded from the SQL catalog, and all runtime queries use SQLite. Missing catalog exams are generated automatically on startup without replacing existing exams or results. Users, exam results and generated exams are stored in the same database. Local database files are not committed to Git.
 
+## Quick Start
 
-## React Component Refactoring
-
-The frontend has been divided into smaller reusable components to reduce duplicated code and simplify maintenance.
-
-- **Common components:** Shared form inputs and license class selectors.
-- **Exam components:** Reusable exam cards, question cards, navigation and result views.
-- **Custom hooks:** Shared logic for creating quick exams.
-
-Existing authentication, exam functionality and bilingual support remain unchanged.
-
-
-The admin dashboard supports searching, filtering and sorting users by name or registration date. User changes are saved through the backend, while user counts and empty results are updated dynamically.
-
-## Quick Start (Docker)
-
-### 1. Clone the repository
 ```bash
-git clone [https://github.com/your-username/VialApp-urfu.git](https://github.com/your-username/VialApp-urfu.git)
+git clone https://github.com/lastvyandy/VialApp-urfu.git
 cd VialApp-urfu
+docker compose up -d
 ```
 
-### 2. Run the application
+- Frontend: http://localhost:5173
+- API documentation: http://localhost:8000/docs
+
+All 821 optimized WebP question images are included in `frontend/public/img/`. The image index supports shared images and multiple images per question. The administration panel displays consecutive catalog numbers while retaining original source references internally for image matching. Search by catalog number or question text; use `ref:1392` to look up an original source reference.
+
+The backend generates a private session key in `backend/.session-key` on first startup, so login sessions survive restarts. A private `SECRET_KEY` in `.env` overrides this key. Never commit either file.
+
+### Local administrator
+
+Docker Compose initializes the question bank, exam catalog and a local administrator automatically.
+
+- Username: `admin`
+- Password: `123456`
+
+The default credentials are for local coursework only. Both ports are bound to loopback. To choose a different initial password, set `LOCAL_ADMIN_PASSWORD` in a local `.env` before first startup. The initializer never overwrites an existing account or password. Automatic administrator creation is disabled outside development; do not reuse the coursework database in production. Regular student accounts can be registered through the application.
+
+## Checks
+
+For frontend dependency updates, regenerate the lockfile with `npm install --package-lock-only` in `frontend/` and commit it. The Dockerfile uses `npm ci` whenever a lockfile is present.
+
 ```bash
-docker compose up --build
+docker compose exec backend python -m unittest discover -s tests
+docker compose exec frontend node --test tests/questionImages.test.js tests/catalogImages.test.js tests/examSession.test.js
+docker compose exec frontend npm run build
 ```
 
-### 3. Access the services
-- **Frontend App:** `http://localhost:5173`
-- **Interactive API Documentation:** `http://localhost:8000/docs`
-
----
-
-## Test Accounts
-
-The database comes pre-seeded with test accounts for evaluation (or use the **Quick Login** shortcuts on the Sign In page):
-
-| Role | Email | Password |
-| :--- | :--- | :--- |
-| **Administrator** | `admin@vialapp.cl` | `admin123` |
-| **Student** | `demo@vialapp.cl` | `student123` |
-
----
+The React frontend uses reusable components, shared hooks, state-derived filters, nested routes and asynchronous HTTP services.
 
 ## Author
 
-- **Jorge Manríquez** — Ural Federal University (UrFU), 2026.
+- **Jorge Manríquez** — Ural Federal University, 2026.

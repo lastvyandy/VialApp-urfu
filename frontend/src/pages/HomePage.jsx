@@ -1,313 +1,132 @@
 import { useEffect, useState } from 'react';
-import { useNavigate, Link } from 'react-router-dom';
-import {
-  FileText,
-  Play,
-  Trophy,
-  BarChart3,
-  AlertTriangle,
-  Award,
-  BookOpen,
-  ArrowRight,
-  Sparkles,
-} from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight, BookOpen, ChevronRight, ClipboardList, History, Route, Timer, Trophy, Target, Zap } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { apiFetch } from '../api';
-import { getExams } from '../services/examService';
-import LicenseClassSelector from '../components/common/LicenseClassSelector';
 import useQuickExam from '../hooks/useQuickExam';
+import LicenseClassSelector from '../components/common/LicenseClassSelector';
 
+const panel = 'rounded-2xl border border-[#DDE7F2] bg-white p-6 shadow-xs';
 
 export default function HomePage() {
   const { user, licenseClass, setLicenseClass } = useAuth();
-  const { tr, trCategory, trLicense, trExamName } = useLanguage();
-  const navigate = useNavigate();
+  const { lang, tr, trCategory } = useLanguage();
   const [stats, setStats] = useState(null);
-  const [recentExams, setRecentExams] = useState([]);
-  const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
-  const { startingExpress, handleStartExpress } = useQuickExam(licenseClass);
+  const { startingExpress, quickError, handleStartExpress } = useQuickExam(licenseClass);
 
   useEffect(() => {
     let active = true;
-
-    async function loadHomeData() {
-      setLoading(true);
-      setError('');
-      try {
-        const [statsData, examsData] = await Promise.all([
-          apiFetch('/users/me/stats/avanzadas'),
-          getExams(licenseClass),
-        ]);
-        if (active) {
-          setStats(statsData);
-          setRecentExams(examsData.slice(0, 2));
-        }
-      } catch (err) {
-        if (active) setError(err.message);
-      } finally {
-        if (active) setLoading(false);
-      }
-    }
-
-    loadHomeData();
-    return () => {
-      active = false;
-    };
-  }, [licenseClass]);
-
-  
+    apiFetch('/users/me/stats/avanzadas')
+      .then(data => { if (active) setStats(data); })
+      .catch(err => { if (active) setError(err.message); });
+    return () => { active = false; };
+  }, []);
 
   const summary = stats?.summary;
-  const categorias = stats?.categorias || [];
+  const hasResults = (summary?.total_tests ?? 0) > 0;
+  const weekday = new Intl.DateTimeFormat(lang === 'es' ? 'es-CL' : 'en-US', { weekday: 'long' }).format(new Date());
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6 pt-6">
-      {/* Banner Principal de Bienvenida */}
-      <section className="relative overflow-hidden rounded-3xl border border-[#C9D9FF] bg-gradient-to-r from-[#EAF1FF] via-white to-[#F0F5FF] p-6 sm:p-8 shadow-xs">
-        <div className="relative z-10 grid gap-6 md:grid-cols-[1.5fr_1fr] md:items-center">
-          <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2457D6]/10 px-3 py-1 text-xs font-black text-[#2457D6]">
-              <Sparkles className="h-3.5 w-3.5" />
-              {tr(
-                'Preparación Oficial Licencias de Conducir',
-                'Official Driver License Preparation'
-              )}
-            </span>
+    <div className="mx-auto max-w-[1000px] space-y-6 py-8 sm:py-10">
+      <header className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-widest text-[#516B88]">{weekday} · {tr('Tu aprendizaje', 'Your learning')}</p>
+          <h1 className="mt-2 text-3xl font-bold tracking-tight text-[#173B63] sm:text-4xl">{tr('Hola', 'Hello')}, {user.username}</h1>
+          <p className="mt-2 text-sm text-[#516B88]">{tr('Un paso más hacia tu licencia.', 'One step closer to your license.')}</p>
+        </div>
+        <LicenseClassSelector value={licenseClass} onChange={setLicenseClass} />
+      </header>
 
-            <h1 className="mt-3 text-3xl font-black text-[#173B63] sm:text-4xl leading-tight">
-              {tr(`¡Hola, ${user?.username}! 👋`, `Welcome back, ${user?.username}! 👋`)}
-            </h1>
-
-            <p className="mt-2 text-sm leading-relaxed text-[#516B88]">
-              {tr(
-                'Practica con las preguntas oficiales de la prueba teórica CONASET. Elige tu clase de licencia y realiza simulaciones cronometradas con corrección detallada.',
-                'Practice with official CONASET driving theory questions. Select your target license class and take timed mock exams with detailed explanations.'
-              )}
-            </p>
-
-            <div className="mt-6 flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                onClick={handleStartExpress}
-                disabled={startingExpress}
-                className="inline-flex items-center gap-2 rounded-2xl bg-[#E67E22] px-5 py-3 text-xs font-black text-white shadow-md hover:bg-[#D35400] transition disabled:opacity-50"
-              >
-                <Sparkles className="h-4 w-4" />
-                <span>
-                  {startingExpress
-                    ? tr('Generando demo...', 'Generating demo...')
-                    : tr('⚡ Demo Express (10 Preguntas)', '⚡ Express Demo (10 Questions)')}
-                </span>
-              </button>
-
-              <Link
-                to="/examenes"
-                className="inline-flex items-center gap-2 rounded-2xl bg-[#2457D6] px-5 py-3 text-xs font-black text-white shadow-md hover:bg-blue-700 transition"
-              >
-                <Play className="h-4 w-4" />
-                <span>{tr('Explorar Exámenes (35 Preg.)', 'Explore Exams (35 Qs)')}</span>
-              </Link>
-
-              <Link
-                to="/glosario"
-                className="inline-flex items-center gap-2 rounded-2xl border border-[#C7D8FA] bg-white px-5 py-3 text-xs font-black text-[#2457D6] hover:bg-[#F4F7FF] transition"
-              >
-                <BookOpen className="h-4 w-4" />
-                <span>{tr('Glosario Oficial', 'Official Glossary')}</span>
-              </Link>
+      <section aria-label={tr('Tu progreso', 'Your progress')} className="grid gap-4 sm:grid-cols-2">
+        <article className={panel}>
+          <div className="flex items-start gap-4">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-amber-50 text-amber-700"><Trophy size={23} /></span>
+            <div className="min-w-0">
+              <p className="text-sm font-semibold text-[#516B88]">{tr('Ensayos completados', 'Completed exams')}</p>
+              <p className="mt-1 text-3xl font-bold tabular-nums text-[#173B63]">{summary?.total_tests ?? '—'}</p>
+              <p className="mt-2 text-xs text-[#6C7B90]">{summary ? tr(`${summary.aprobados} aprobados · ambas licencias`, `${summary.aprobados} passed · both licenses`) : tr('Tu actividad de estudio', 'Your study activity')}</p>
             </div>
           </div>
-
-          {/* Selector de Licencia */}
-          <LicenseClassSelector
-            value={licenseClass}
-            onChange={setLicenseClass}
-            variant="card"
-          />
-        </div>
+        </article>
+        <article className={panel}>
+          <div className="flex items-start gap-4">
+            <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#EAF1FF] text-[#2457D6]"><Target size={23} /></span>
+            <div className="min-w-0 flex-1">
+              <p className="text-sm font-semibold text-[#516B88]">{tr('Puntaje promedio', 'Average score')}</p>
+              <p className="mt-1 text-3xl font-bold tabular-nums text-[#173B63]">{hasResults ? `${summary.promedio_puntaje}%` : '—'}</p>
+              <progress aria-label={tr('Puntaje promedio', 'Average score')} className="vial-progress mt-3" max={100} value={summary?.promedio_puntaje ?? 0} />
+              <p className="mt-2 text-xs text-[#6C7B90]">{hasResults ? tr('Basado en tus resultados guardados', 'Based on your saved results') : tr('Completa un ensayo para ver tu avance', 'Complete an exam to see your progress')}</p>
+            </div>
+          </div>
+        </article>
       </section>
 
-      {/* Métricas del Estudiante */}
-      {loading ? (
-        <div role="status" className="rounded-2xl border border-[#D7E4F6] bg-white p-8 text-center text-sm font-bold text-[#6C7B90]">
-          {tr('Cargando datos...', 'Loading data...')}
+      {error ? <p role="alert" className="text-sm text-red-600">{tr('No se pudo consultar tu progreso.', 'Unable to load your progress.')} {error}</p> :
+        !summary ? <p role="status" className="text-sm text-[#6C7B90]">{tr('Consultando tu progreso...', 'Loading your progress...')}</p> :
+        <p className="flex items-start gap-2 text-sm text-[#516B88]"><span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-amber-500" />{summary.peor_categoria ? tr(`Tema para reforzar: ${trCategory(summary.peor_categoria)}`, `Topic to review: ${trCategory(summary.peor_categoria)}`) : tr('Comienza tu preparación con un ensayo o una práctica por tema.', 'Start your preparation with an exam or topic practice.')}</p>}
+
+      <section className={panel + ' sm:p-7'}>
+        <div className="flex items-center gap-3 text-sm text-[#516B88]">
+          <span className="grid h-11 w-11 place-items-center rounded-xl bg-[#E7F8EF] text-[#148449]"><Timer size={23} /></span>
+          {tr('Simulador de examen', 'Exam simulator')}
         </div>
-      ) : error ? (
-        <div role="alert" className="rounded-2xl bg-red-50 p-6 text-sm font-bold text-red-600">
-          <p>{tr('No se pudieron cargar tus datos.', 'Unable to load your data.')}</p>
-          <p className="mt-1 text-xs">{error}</p>
-        </div>
-      ) : summary && summary.total_tests > 0 ? (
-        <section className="space-y-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2 text-base font-black text-[#173B63]">
-              <BarChart3 className="h-5 w-5 text-[#2457D6]" />
-              <h2>{tr('Tu Rendimiento de Estudio', 'Your Study Performance')}</h2>
-            </div>
-            <Link
-              to="/historial"
-              className="inline-flex items-center gap-1 text-xs font-black text-[#2457D6] hover:underline"
-            >
-              <span>{tr('Ver historial completo', 'View full history')}</span>
-              <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
-          </div>
-
-          <div className="grid gap-3 sm:grid-cols-3">
-            <div className="rounded-2xl border border-[#DDE7F2] bg-white p-4 shadow-xs">
-              <p className="text-xs font-bold text-[#647084]">
-                {tr('Ensayos Completados', 'Completed Exams')}
-              </p>
-              <p className="mt-2 text-3xl font-black text-[#173B63]">{summary.total_tests}</p>
-              <p className="mt-1 text-[11px] text-[#6C7B90]">
-                {tr('Simulaciones oficiales rendidas', 'Official mock exams taken')}
-              </p>
-            </div>
-
-            <div className="rounded-2xl border border-[#DDE7F2] bg-white p-4 shadow-xs">
-              <div className="flex items-center justify-between text-xs font-bold text-[#148449]">
-                <span>{tr('Aprobados', 'Passed Exams')}</span>
-                <Trophy className="h-4 w-4" />
-              </div>
-              <p className="mt-2 text-3xl font-black text-[#148449]">{summary.aprobados}</p>
-              <p className="mt-1 text-[11px] text-[#6C7B90]">
-                {Math.round((summary.aprobados / summary.total_tests) * 100)}%{' '}
-                {tr('de efectividad', 'pass rate')}
-              </p>
-            </div>
-
-            <div className="rounded-2xl border border-[#DDE7F2] bg-white p-4 shadow-xs">
-              <div className="flex items-center justify-between text-xs font-bold text-[#2457D6]">
-                <span>{tr('Promedio General', 'Average Score')}</span>
-                <Award className="h-4 w-4" />
-              </div>
-              <p className="mt-2 text-3xl font-black text-[#2457D6]">{summary.promedio_puntaje}%</p>
-              <p className="mt-1 text-[11px] text-[#6C7B90]">
-                {tr('Puntaje promedio obtenido', 'Overall accuracy percentage')}
-              </p>
-            </div>
-          </div>
-
-          {summary.peor_categoria && (
-            <div className="flex items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50/80 p-4 text-xs text-amber-900">
-              <AlertTriangle className="h-5 w-5 shrink-0 text-amber-600" />
-              <div>
-                <p className="font-black text-sm text-amber-950">
-                  {tr('Materia prioritaria para reforzar', 'Priority Topic to Reinforce')}
-                </p>
-                <p className="mt-0.5">
-                  {tr(
-                    'Tus respuestas indican menor porcentaje de aciertos en ',
-                    'Your answers show lower accuracy in '
-                  )}
-                  <strong>{trCategory(summary.peor_categoria)}</strong>.{' '}
-                  {tr(
-                    'Te sugerimos realizar un ensayo en Modo Estudio enfocado en este tema.',
-                    'We recommend taking a Study Mode session focused on this subject.'
-                  )}
-                </p>
-              </div>
-            </div>
-          )}
-
-          {categorias.length > 0 && (
-            <div className="rounded-2xl border border-[#DDE7F2] bg-white p-5 shadow-xs space-y-3">
-              <p className="text-xs font-black uppercase tracking-wider text-[#6C7B90]">
-                {tr('Dominio por Categoría de Preguntas', 'Mastery by Question Category')}
-              </p>
-              <div className="grid gap-3 sm:grid-cols-2">
-                {categorias.map((cat) => (
-                  <div key={cat.categoria} className="space-y-1 rounded-xl bg-[#F4F7FB] p-3">
-                    <div className="flex justify-between text-xs font-bold">
-                      <span className="text-[#173B63] truncate pr-2">
-                        {trCategory(cat.categoria)}
-                      </span>
-                      <span className="text-[#647084] shrink-0">
-                        {cat.correctas}/{cat.total} ({cat.porcentaje}%)
-                      </span>
-                    </div>
-                    <div className="h-2 w-full overflow-hidden rounded-full bg-[#E7EDF7]">
-                      <div
-                        className={`h-full rounded-full transition-all ${
-                          cat.porcentaje >= 85
-                            ? 'bg-[#14966F]'
-                            : cat.porcentaje >= 50
-                              ? 'bg-amber-500'
-                              : 'bg-[#D92D20]'
-                        }`}
-                        style={{ width: `${cat.porcentaje}%` }}
-                      />
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-        </section>
-      ) : (
-        <section className="rounded-2xl border border-[#D7E4F6] bg-white p-6 shadow-xs text-center space-y-3">
-          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EAF1FF] text-[#2457D6]">
-            <FileText className="h-6 w-6" />
-          </div>
-          <h2 className="text-base font-black text-[#173B63]">
-            {tr('Aún no has realizado simulacros', 'You have not taken any mock exams yet')}
-          </h2>
-          <p className="mx-auto max-w-md text-xs text-[#6C7B90]">
-            {tr(
-              'Comienza con tu primer ensayo oficial de 35 preguntas. El sistema registrará tus resultados y te indicará automáticamente en qué materias debes mejorar.',
-              'Start with your first 35-question official mock exam. The system will track your scores and automatically highlight which subjects you should reinforce.'
-            )}
-          </p>
-          <Link
-            to="/examenes"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#2457D6] px-5 py-2.5 text-xs font-black text-white hover:bg-blue-700 transition"
-          >
-            <span>{tr('Ver Exámenes Disponibles', 'View Available Exams')}</span>
-            <ArrowRight className="h-4 w-4" />
+        <h2 className="mt-5 text-2xl font-bold tracking-tight text-[#173B63]">{hasResults ? tr('Continúa tu preparación', 'Continue your preparation') : tr('Prepara tu examen', 'Prepare for your exam')}</h2>
+        <p className="mt-2 text-sm leading-relaxed text-[#516B88]">{tr('Practica a tu ritmo con preguntas ilustradas y revisa tus resultados.', 'Practice at your own pace with illustrated questions and review your results.')}</p>
+        <Link to="/examenes" className="vial-primary mt-6 flex min-h-12 items-center justify-between gap-3 rounded-xl px-4 py-3 text-sm font-semibold">
+          {hasResults ? tr('Continuar práctica', 'Continue practice') : tr('Comenzar práctica', 'Start practice')} <ChevronRight size={20} />
+        </Link>
+        <div className="mt-5 grid gap-3 border-t border-slate-200 pt-4 sm:grid-cols-2">
+          <Link to="/estudio" className="flex items-center gap-3 rounded-xl p-2 hover:bg-[#F4F7FB]">
+            <ClipboardList size={22} className="shrink-0 text-[#2457D6]" />
+            <span className="flex-1"><strong className="block text-sm text-[#173B63]">{tr('Exámenes por tema', 'Topic practice')}</strong><small className="text-xs text-[#6C7B90]">{tr('Elige una materia específica', 'Choose a specific subject')}</small></span><ChevronRight size={18} />
           </Link>
-        </section>
-      )}
+          <button type="button" onClick={handleStartExpress} disabled={startingExpress} className="flex items-center gap-3 rounded-xl p-2 text-left hover:bg-[#F4F7FB] disabled:opacity-50">
+            <Zap size={22} className="shrink-0 text-amber-700" />
+            <span className="flex-1"><strong className="block text-sm text-[#173B63]">{startingExpress ? tr('Generando...', 'Generating...') : tr('Ensayo Express', 'Express exam')}</strong><small className="text-xs text-[#6C7B90]">{tr('10 preguntas aleatorias', '10 random questions')}</small></span><ChevronRight size={18} />
+          </button>
+        </div>
+        {quickError && <p role="alert" className="mt-3 text-sm text-red-600">{quickError}</p>}
+      </section>
 
-      {/* Ensayos Destacados */}
-      {!loading && !error && recentExams.length > 0 && (
-        <section className="space-y-3">
-          <div className="flex items-center justify-between">
-            <h2 className="text-base font-black text-[#173B63]">
-              {tr('Ensayos Destacados', 'Featured Mock Exams')} ({trLicense(licenseClass)})
-            </h2>
-            <Link to="/examenes" className="text-xs font-black text-[#2457D6] hover:underline">
-              {tr('Ver todos los ensayos →', 'View all exams →')}
-            </Link>
+      <div className="grid gap-6 lg:grid-cols-[1.45fr_1fr]">
+        <section className="vial-study-feature relative isolate overflow-hidden rounded-3xl p-7 text-white sm:p-9">
+          <div className="relative z-10 max-w-[280px]">
+            <span className="inline-flex items-center gap-2 text-sm text-blue-100"><BookOpen size={18} />{tr('Modo estudio', 'Study mode')}</span>
+            <h2 className="mt-5 text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{tr('Estudia por temas', 'Study by topic')}</h2>
+            <p className="mt-3 text-sm leading-relaxed text-blue-100">{tr('Explora las nueve materias, comprueba cada respuesta y aprende de tus errores.', 'Explore nine subjects, check each answer and learn from your mistakes.')}</p>
+            <Link to="/estudio" className="mt-6 inline-flex items-center gap-6 rounded-xl bg-white px-4 py-3 text-sm font-bold text-[#2457D6]">{tr('Abrir estudio', 'Open study')}<ArrowUpRight size={18} /></Link>
           </div>
-
-          <div className="grid gap-4 sm:grid-cols-2">
-            {recentExams.map((exam) => (
-              <div
-                key={exam.id}
-                className="flex items-center justify-between rounded-2xl border border-[#DDE7F2] bg-white p-4 shadow-xs"
-              >
-                <div>
-                  <span className="rounded-md bg-[#EAF1FF] px-2 py-0.5 text-[10px] font-black text-[#2457D6]">
-                    {trLicense(exam.clase_licencia)}
-                  </span>
-                  <h3 className="mt-1 text-sm font-black text-[#173B63]">
-                    {trExamName(exam.nombre)}
-                  </h3>
-                  <p className="text-xs text-[#6C7B90]">
-                    {exam.total_preguntas} {tr('preguntas', 'questions')} • 45 min
-                  </p>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => navigate(`/test/${exam.id}?mode=exam`)}
-                  className="flex items-center gap-1.5 rounded-xl bg-[#2457D6] px-4 py-2 text-xs font-black text-white hover:bg-blue-700 transition"
-                >
-                  <Play className="h-3.5 w-3.5" />
-                  <span>{tr('Rendir', 'Start')}</span>
-                </button>
+          <svg aria-hidden="true" className="pointer-events-none absolute -bottom-8 -right-5 w-2/5 opacity-70" viewBox="0 0 240 220" fill="none">
+            <path d="M40 225V175Q40 145 75 145H175Q210 145 210 105T175 65H130Q100 65 100 35H195" stroke="#818cf8" strokeWidth="42" strokeLinecap="round" />
+            <path d="M40 225V175Q40 145 75 145H175Q210 145 210 105T175 65H130Q100 65 100 35H195" stroke="#fff" strokeWidth="2" strokeDasharray="6 9" />
+            <circle cx="195" cy="35" r="15" fill="#fde68a" /><path d="m188 35 5 5 9-10" stroke="#173B63" strokeWidth="2.5" strokeLinecap="round" />
+          </svg>
+        </section>
+        <section>
+          <h2 className="mb-3 text-lg font-bold text-[#173B63]">{tr('Explora más', 'Explore more')}</h2>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+            {[
+              { to: '/historial', Icon: History, title: tr('Historial de exámenes', 'Exam history'), copy: tr('Revisa tus resultados.', 'Review your results.') },
+              { to: '/glosario', Icon: Route, title: tr('Glosario vial', 'Driving glossary'), copy: tr('Consulta conceptos del tránsito.', 'Look up traffic concepts.') },
+            ].map(({ to, Icon, title, copy }) => (
+              <Link key={to} to={to} className="rounded-2xl border border-[#DDE7F2] bg-white p-5 shadow-xs hover:border-[#2457D6]">
+                <div className="flex items-center justify-between gap-2"><span className="grid h-10 w-10 place-items-center rounded-xl bg-[#EAF1FF] text-[#2457D6]"><Icon size={21} /></span><ArrowUpRight size={18} className="text-[#516B88]" /></div>
+                <h3 className="mt-4 text-sm font-bold text-[#173B63]">{title}</h3><p className="mt-2 text-xs leading-relaxed text-[#516B88]">{copy}</p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      </div>
+      {hasResults && stats.categorias?.length > 0 && (
+        <section className={panel}>
+          <h2 className="text-lg font-bold text-[#173B63]">{tr('Progreso por materia', 'Progress by subject')}</h2>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            {stats.categorias.map(cat => (
+              <div key={cat.categoria}>
+                <div className="mb-2 flex items-center justify-between gap-3 text-xs font-semibold text-[#516B88]"><span>{trCategory(cat.categoria)}</span><span>{cat.porcentaje}%</span></div>
+                <progress aria-label={trCategory(cat.categoria)} className="vial-progress" max={100} value={cat.porcentaje} />
               </div>
             ))}
           </div>

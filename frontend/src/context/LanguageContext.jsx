@@ -1,4 +1,4 @@
-import { createContext, useContext, useState } from 'react';
+import { createContext, useContext, useState, useEffect } from 'react';
 
 const LanguageContext = createContext(null);
 
@@ -12,6 +12,9 @@ const CATEGORY_EN_MAP = {
   'Siniestros de Tránsito, Factores de Riesgo y Primeros Auxilios': 'Accidents, Risk Factors & First Aid',
   'Conducción Eficiente y Medio Ambiente': 'Eco-Driving & Environment',
   'Otros Temas del Tránsito': 'Other Traffic Topics',
+  'Seguridad Vial y Elementos de Protección Personal': 'Road safety',
+  'Técnicas de Conducción y Control del Vehículo': 'Driving techniques',
+  'Usuarios Vulnerables en la Vía': 'Vulnerable road users',
   'Seguridad vial': 'Road Safety',
   'Conducción segura': 'Safe Driving',
   'Mecánica del vehículo': 'Vehicle Mechanics',
@@ -26,6 +29,8 @@ const CATEGORY_EN_MAP = {
 
 export function LanguageProvider({ children }) {
   const [lang, setLangState] = useState(() => localStorage.getItem('vialapp_lang') || 'en');
+
+  useEffect(() => { document.documentElement.lang = lang === 'es' ? 'es-CL' : 'en'; }, [lang]);
 
   const setLang = (newLang) => {
     localStorage.setItem('vialapp_lang', newLang);
@@ -53,8 +58,14 @@ export function LanguageProvider({ children }) {
   const trExamName = (name) => {
     if (!name) return '';
     if (lang === 'es') return name;
+    if (name.startsWith('Práctica - ')) {
+      const category = name.slice('Práctica - '.length).replace(/ - Clase [BC]$/, '');
+      return `Practice - ${trCategory(category)} - ${name.endsWith('Clase C') ? 'Class C' : 'Class B'}`;
+    }
+    const topicExam = /^(Catálogo - )?Ensayo #(\d+) - (.+) - Clase ([BC])$/.exec(name);
+    if (topicExam) return `Mock Exam #${topicExam[2]} - ${trCategory(topicExam[3])} - Class ${topicExam[4]}`;
     return String(name)
-      .replace('Ensayo Oficial', 'Official Mock Exam')
+      .replace(/Ensayo(?: Oficial)?/, 'Mock Exam')
       .replace('Simulacro Express', 'Express Mock Exam')
       .replace('Clase', 'Class');
   };

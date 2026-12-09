@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import TextInput from '../components/common/TextInput';
+import BrandLogo from '../components/BrandLogo';
 
 export default function RegisterPage() {
   const { register } = useAuth();
@@ -38,7 +39,8 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="mx-auto mt-10 max-w-md rounded-2xl border border-[#D7E4F6] bg-white p-6 shadow-sm">
+    <div className="mx-auto mt-10 max-w-md rounded-2xl border border-[#D7E4F6] bg-white p-6 shadow-sm sm:p-8">
+      <BrandLogo stacked />
       <h1 className="text-2xl font-black text-[#173B63]">
         {tr('Crear Cuenta', 'Create Account')}
       </h1>
@@ -62,7 +64,10 @@ export default function RegisterPage() {
           label={tr('Nombre de usuario', 'Username')}
           value={username}
           onChange={setUsername}
-          placeholder="jorge_urfu"
+          placeholder="nombre_usuario"
+          minLength={3}
+          maxLength={100}
+          autoComplete="username"
         />
 
         <TextInput
@@ -70,7 +75,8 @@ export default function RegisterPage() {
           type="email"
           value={email}
           onChange={setEmail}
-          placeholder="student@urfu.ru"
+          placeholder="usuario@correo.cl"
+          autoComplete="email"
         />
 
         <div>
@@ -102,6 +108,8 @@ export default function RegisterPage() {
           value={password}
           onChange={setPassword}
           minLength={6}
+          maxLength={72}
+          autoComplete="new-password"
           placeholder={tr(
             'Mínimo 6 caracteres',
             'At least 6 characters'

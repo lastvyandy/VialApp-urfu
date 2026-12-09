@@ -149,19 +149,19 @@ export default function ProfilePage() {
               {tr('Tipo de Acceso', 'Access Tier')}
             </p>
             <p className="mt-1 text-base font-black text-[#173B63]">
-              {user.is_premium
+              {user.is_admin ? tr('Acceso de administrador', 'Administrator access') : user.is_premium
                 ? tr('Acceso Premium Total', 'Full Premium Access')
                 : tr('Acceso Básico Gratuito', 'Free Basic Access')}
             </p>
             <p className="mt-1 text-[11px] text-[#6C7B90]">
-              {user.is_premium
+              {user.is_admin || user.is_premium
                 ? tr(
                     'Todos los ensayos, simulacros y revisiones pedagógicas habilitadas.',
-                    'All official mock exams, study modes, and explanations unlocked.'
+                    'All mock exams, study modes, and explanations unlocked.'
                   )
                 : tr(
-                    'Incluye el Ensayo #1 y Demo Express. Actualiza a Premium para desbloquear todo.',
-                    'Includes Mock Exam #1 and Express Demo. Upgrade to Premium to unlock all exams.'
+                    'Incluye los tres primeros ensayos de cada materia, el Ensayo Express y la práctica por temas.',
+                    'Includes the first three exams in each subject, Express Exam and topic practice.'
                   )}
             </p>
           </div>

@@ -79,8 +79,7 @@ export default function HistoryPage() {
       ) : (
         <div className="space-y-3">
           {history.map((item) => {
-            const maxErr = item.total_preguntas <= 15 ? 1 : 2;
-            const passed = item.total_preguntas - item.correctas <= maxErr;
+            const passed = item.aprobado;
             const dateStr = new Date(item.fecha).toLocaleString(
               lang === 'en' ? 'en-US' : 'es-CL'
             );
@@ -119,7 +118,7 @@ export default function HistoryPage() {
                   </p>
                 </div>
 
-                <div className="flex items-center gap-4">
+                <div className="flex flex-wrap items-center gap-3">
                   <div className="text-right">
                     <p className="text-lg font-black text-[#173B63]">{item.puntaje}%</p>
                     <p className="text-xs font-bold text-[#6C7B90]">
@@ -128,6 +127,7 @@ export default function HistoryPage() {
                     </p>
                   </div>
 
+                  <Link to={`/historial/${item.id}`} className="rounded-xl bg-[#2457D6] px-3.5 py-2 text-xs font-bold text-white">{tr('Ver resultado', 'View result')}</Link>
                   <Link
                     to={`/test/${item.test_id}?mode=exam`}
                     className="rounded-xl border border-[#C7D8FA] px-3.5 py-2 text-xs font-black text-[#2457D6] hover:bg-[#F4F7FF]"

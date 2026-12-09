@@ -1,16 +1,32 @@
 import random
-from typing import Optional, List
+from typing import Optional, List, Literal
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
-from sqlalchemy import select, func
-from sqlalchemy.orm import selectinload
+from sqlalchemy import select, func, or_, and_, not_
+from sqlalchemy.orm import selectinload, load_only
 
 from app.core.database import get_db
-from app.core.security import get_current_user
+from app.core.security import get_current_user, has_active_premium
+from app.core.scoring import passed_exam
 from app.models.models import User, Exam, ExamQuestion, Question, TestResult
 from app.schemas.schemas import ExamListItem, SubmitTestRequest
 
 router = APIRouter(prefix="/api/v1/tests", tags=["Tests & Exams"])
+
+
+def can_access_exam(exam: Exam, user: User) -> bool:
+    owner = getattr(exam, 'owner_id', None)
+    if owner is not None and owner != user.id:
+        return False
+    return bool(exam.is_free or user.is_admin or has_active_premium(user))
+
+
+def require_exam_access(exam: Exam, user: User):
+    if exam.owner_id is not None and exam.owner_id != user.id:
+        raise HTTPException(status_code=404, detail="Examen no encontrado")
+    if not can_access_exam(exam, user):
+        raise HTTPException(status_code=403, detail="Este examen requiere acceso Premium")
+
 
 @router.get("/", response_model=List[ExamListItem])
 async def list_tests(
@@ -18,14 +34,24 @@ async def list_tests(
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
-    stmt = select(Exam).options(selectinload(Exam.exam_questions))
+    counts = select(ExamQuestion.exam_id, func.count(ExamQuestion.id).label('total')).group_by(ExamQuestion.exam_id).subquery()
+    stmt = select(Exam, func.coalesce(counts.c.total, 0)).outerjoin(counts, counts.c.exam_id == Exam.id)
+    previous = select(TestResult.test_id).where(TestResult.user_id == current_user.id)
+    quick = or_(Exam.categoria == "Express (10 Preguntas)", Exam.nombre.startswith("Práctica - "))
+    stmt = stmt.where(or_(
+        Exam.owner_id == current_user.id,
+        and_(Exam.owner_id.is_(None), or_(not_(quick), Exam.id.in_(previous)))
+    ))
     if clase_licencia:
         stmt = stmt.where(Exam.clase_licencia == clase_licencia)
 
     result = await db.execute(stmt.order_by(Exam.id))
-    exams = result.scalars().all()
+    exams = result.all()
 
-    res_stmt = select(TestResult).where(TestResult.user_id == current_user.id).order_by(TestResult.fecha.desc())
+    res_stmt = select(TestResult).options(load_only(
+        TestResult.id, TestResult.test_id, TestResult.correctas,
+        TestResult.total_preguntas, TestResult.puntaje, TestResult.fecha,
+    )).where(TestResult.user_id == current_user.id).order_by(TestResult.fecha.desc(), TestResult.id.desc())
     res_query = await db.execute(res_stmt)
     user_results = res_query.scalars().all()
 
@@ -35,7 +61,7 @@ async def list_tests(
             latest_by_exam[r.test_id] = r
 
     items = []
-    for ex in exams:
+    for ex, total in exams:
         prev = latest_by_exam.get(ex.id)
         items.append(
             ExamListItem(
@@ -43,7 +69,10 @@ async def list_tests(
                 nombre=ex.nombre,
                 clase_licencia=ex.clase_licencia,
                 categoria=ex.categoria,
-                total_preguntas=len(ex.exam_questions),
+                total_preguntas=total,
+                is_free=ex.is_free,
+                can_access=can_access_exam(ex, current_user),
+                last_passed=passed_exam(prev.correctas, prev.total_preguntas) if prev else None,
                 completado=prev is not None,
                 ultimo_puntaje=prev.puntaje if prev else None,
                 last_result_id=prev.id if prev else None,
@@ -54,28 +83,34 @@ async def list_tests(
 @router.post("/quick")
 async def create_quick_exam(
     clase_licencia: str = "Clase B",
+    categoria: Optional[str] = None,
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
-    """Crea un simulacro express de 10 preguntas aleatorias para demostraciones y práctica ágil."""
+    """Crea una práctica de hasta 10 preguntas, opcionalmente por categoría."""
+    if clase_licencia not in ("Clase B", "Clase C"):
+        raise HTTPException(status_code=400, detail="Clase de licencia no válida")
     stmt = select(Question).where(Question.clase_licencia.contains(clase_licencia))
+    if categoria is not None:
+        stmt = stmt.where(Question.categoria == categoria)
     result = await db.execute(stmt)
     matching_questions = result.scalars().all()
 
-    if len(matching_questions) < 10:
-        raise HTTPException(status_code=400, detail="No hay suficientes preguntas para generar el simulacro express")
+    if not matching_questions or (categoria is None and len(matching_questions) < 10):
+        raise HTTPException(status_code=400, detail="No hay suficientes preguntas disponibles")
 
-    selected = random.sample(matching_questions, 10)
+    selected = random.sample(matching_questions, min(10, len(matching_questions)))
 
     count = await db.scalar(
-        select(func.count()).select_from(Exam).where(Exam.nombre.like(f"%Simulacro Express - {clase_licencia}%"))
+        select(func.count()).select_from(Exam).where(Exam.nombre.like(f"Simulacro Express #% - {clase_licencia}"))
     ) or 0
 
     exam = Exam(
-        nombre=f"Simulacro Express #{count + 1} - {clase_licencia}",
+        nombre=(f"Práctica - {categoria} - {clase_licencia}" if categoria else f"Simulacro Express #{count + 1} - {clase_licencia}"),
         clase_licencia=clase_licencia,
-        categoria="Express (10 Preguntas)",
+        categoria=categoria or "Express (10 Preguntas)",
         is_free=True,
+        owner_id=current_user.id,
     )
     db.add(exam)
     await db.flush()
@@ -92,6 +127,7 @@ async def get_test_detail(
     test_id: int,
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
+    mode: Literal["exam", "study"] = "exam",
 ):
     stmt = (
         select(Exam)
@@ -103,6 +139,7 @@ async def get_test_detail(
 
     if not exam:
         raise HTTPException(status_code=404, detail="Examen no encontrado")
+    require_exam_access(exam, current_user)
 
     questions_out = []
     for eq in exam.exam_questions:
@@ -117,8 +154,8 @@ async def get_test_detail(
             "categoria": q.categoria,
             "clase_licencia": q.clase_licencia,
             "is_multiple": len(q.respuestas_correctas) > 1,
-            "correct_answers": q.respuestas_correctas,
-            "explicacion": q.explicacion,
+            **({"correct_answers": q.respuestas_correctas, "explicacion": q.explicacion}
+               if mode == "study" else {}),
         })
 
     return {
@@ -146,8 +183,9 @@ async def submit_test(
 
     if not exam:
         raise HTTPException(status_code=404, detail="Examen no encontrado")
+    require_exam_access(exam, current_user)
 
-    answers_map = {item.question_id: sorted(item.respuestas) for item in payload.answers}
+    answers_map = {item.question_id: sorted(set(item.respuestas)) for item in payload.answers}
 
     correctas = 0
     detalles = []
@@ -163,6 +201,7 @@ async def submit_test(
 
         detalles.append({
             "question_id": q.id,
+            "nro_pregunta": q.nro_pregunta,
             "texto_pregunta": q.texto,
             "alternativas": q.alternativas,
             "categoria": q.categoria,
@@ -174,9 +213,7 @@ async def submit_test(
 
     puntaje = int((correctas / total_preguntas) * 100) if total_preguntas > 0 else 0
 
-    # Criterio CONASET: Máx 2 errores en 35 preguntas; máx 1 error en test express de 10 preguntas
-    max_errors = 1 if total_preguntas <= 15 else 2
-    aprobado = (total_preguntas - correctas) <= max_errors
+    aprobado = passed_exam(correctas, total_preguntas)
 
     test_result = TestResult(
         user_id=current_user.id,

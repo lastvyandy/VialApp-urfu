@@ -32,8 +32,8 @@ export default function ExamResult({
         <p className="mt-2 text-sm font-bold">
           {passed
             ? tr(
-                'Has demostrado dominio para aprobar el examen teórico de CONASET.',
-                'You have demonstrated sufficient mastery to pass the CONASET theory exam.'
+                'Cumpliste el criterio de aprobación de este simulacro.',
+                'You met the passing criteria for this practice exam.'
               )
             : tr(
                 'Superaste el límite de errores permitidos para aprobar.',
