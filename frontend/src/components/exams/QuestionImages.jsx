@@ -15,14 +15,14 @@ function QuestionImage({ path, alt, unavailable }) {
 
   const src = import.meta.env.BASE_URL + path;
   return (
-    <a href={src} target="_blank" rel="noopener noreferrer" className="vial-image-frame block overflow-hidden rounded-xl border border-[#DDE7F2] bg-white">
+    <a href={src} target="_blank" rel="noopener noreferrer" className="vial-image-frame block w-fit min-w-0 max-w-full overflow-hidden rounded-xl">
       <img
         src={src}
         alt={alt}
         loading="lazy"
         decoding="async"
         onError={() => setFailed(true)}
-        className="mx-auto block max-h-80 w-full object-contain"
+        className="block h-auto w-auto max-h-80 max-w-full object-contain"
       />
     </a>
   );
@@ -34,12 +34,12 @@ export default function QuestionImages({ number }) {
   if (!images.length) return null;
 
   return (
-    <div className={`mt-4 grid gap-3 ${images.length > 1 ? 'sm:grid-cols-2' : ''}`}>
+    <div className={`mt-4 grid min-w-0 justify-items-center gap-3 ${images.length > 1 ? 'sm:grid-cols-2' : ''}`}>
       {images.map((path, i) => (
         <QuestionImage
           key={path}
           path={path}
-          alt={tr(`Ilustración ${i + 1} de la pregunta ${number}`, `Illustration ${i + 1} for question ${number}`)}
+          alt={tr(`Ilustración de la pregunta (${i + 1}/${images.length})`, `Question illustration (${i + 1}/${images.length})`)}
           unavailable={tr('Imagen no disponible.', 'Image unavailable.')}
         />
       ))}

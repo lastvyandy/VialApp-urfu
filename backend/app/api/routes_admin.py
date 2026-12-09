@@ -252,22 +252,30 @@ async def list_questions_admin(
     admin: User = Depends(require_admin),
     db: AsyncSession = Depends(get_db),
 ):
-    stmt = select(Question)
+    # Number the full catalog before applying filters or pagination.
+    catalog = select(
+        Question.id.label("question_id"),
+        func.row_number().over(order_by=Question.nro_pregunta).label("catalog_number"),
+    ).subquery()
+    stmt = select(Question, catalog.c.catalog_number).join(catalog, catalog.c.question_id == Question.id)
     if categoria and categoria != "Todas":
         stmt = stmt.where(Question.categoria == categoria)
     if search and search.strip():
         query = search.strip()
-        if query.isascii() and query.isdecimal() and len(query) <= 9:
-            stmt = stmt.where(Question.nro_pregunta == int(query))
+        reference = query[4:].strip() if query.lower().startswith("ref:") else ""
+        if reference.isascii() and reference.isdecimal() and len(reference) <= 9:
+            stmt = stmt.where(Question.nro_pregunta == int(reference))
+        elif query.isascii() and query.isdecimal() and len(query) <= 9:
+            stmt = stmt.where(catalog.c.catalog_number == int(query))
         else:
             stmt = stmt.where(Question.texto.contains(query))
 
     result = await db.execute(stmt.order_by(Question.nro_pregunta).offset(max(0, offset)).limit(max(1, min(limit, 100))))
-    qs = result.scalars().all()
     return [
         {
             "id": q.id,
             "nro": q.nro_pregunta,
+            "catalog_number": catalog_number,
             "texto": q.texto,
             "categoria": q.categoria,
             "clase_licencia": q.clase_licencia,
@@ -275,5 +283,5 @@ async def list_questions_admin(
             "respuestas_correctas": q.respuestas_correctas,
             "explicacion": q.explicacion,
         }
-        for q in qs
+        for q, catalog_number in result.all()
     ]

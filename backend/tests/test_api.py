@@ -27,7 +27,7 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
 
         async with self.sessions() as db:
             await ensure_local_admin(db)
-            questions = [Question(nro_pregunta=i, texto=f"Question {i}",
+            questions = [Question(nro_pregunta=i * 5, texto=f"Question {i}",
                                   alternativas={"A": "One", "B": "Two"},
                                   respuestas_correctas=["A"], explicacion="Explanation",
                                   clase_licencia="Clase B, Clase C",
@@ -96,6 +96,12 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         second = (await self.client.get("/api/v1/admin/questions?limit=3&offset=3", headers=admin)).json()
         self.assertEqual(len(first), 3)
         self.assertFalse({q["id"] for q in first} & {q["id"] for q in second})
+        self.assertEqual([q["catalog_number"] for q in first + second], list(range(1, 7)))
+        self.assertEqual([q["nro"] for q in first + second], [5, 10, 15, 20, 25, 30])
+        for search in ("3", "ref%3A15", "Question%203"):
+            found = await self.client.get(f"/api/v1/admin/questions?search={search}", headers=admin)
+            self.assertEqual(found.status_code, 200, found.text)
+            self.assertEqual([(q["catalog_number"], q["nro"]) for q in found.json()], [(3, 15)])
 
     async def test_exam_checkout_history_and_private_practice(self):
         student = await self.register("first", "first@example.com")

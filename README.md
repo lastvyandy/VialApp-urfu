@@ -53,7 +53,7 @@ docker compose up -d
 - Frontend: http://localhost:5173
 - API documentation: http://localhost:8000/docs
 
-All 821 optimized WebP question images are included in `frontend/public/img/`. The image index supports shared images and multiple images per question.
+All 821 optimized WebP question images are included in `frontend/public/img/`. The image index supports shared images and multiple images per question. The administration panel displays consecutive catalog numbers while retaining original source references internally for image matching. Search by catalog number or question text; use `ref:1392` to look up an original source reference.
 
 The backend generates a private session key in `backend/.session-key` on first startup, so login sessions survive restarts. A private `SECRET_KEY` in `.env` overrides this key. Never commit either file.
 

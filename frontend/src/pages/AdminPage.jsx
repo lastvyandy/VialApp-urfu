@@ -767,7 +767,7 @@ const filteredUsers = useMemo(() => {
               <Search className="absolute left-3.5 top-2.5 h-4 w-4 text-[#6C7B90]" />
               <input
                 type="text"
-                placeholder={tr('Buscar por número o texto de la pregunta...', 'Search question number or text...')}
+                placeholder={tr('Buscar por número de catálogo o texto...', 'Search catalog number or question text...')}
                 value={questionSearch}
                 onChange={(e) => { setQuestionPage(0); setQuestionSearch(e.target.value); }}
                 className="w-full rounded-xl border border-[#C7D8FA] py-2 pl-9 pr-3 text-xs font-medium focus:outline-none"
@@ -798,7 +798,7 @@ const filteredUsers = useMemo(() => {
                 <div>
                   <div className="flex items-center justify-between gap-2">
                     <span className="rounded-md bg-[#EAF1FF] px-2 py-0.5 text-xs font-black text-[#2457D6]">
-                      #{q.nro} • {trLicense(q.clase_licencia)}
+                      {tr('Pregunta', 'Question')} {q.catalog_number} • {trLicense(q.clase_licencia)}
                     </span>
                     <span className="text-xs font-bold text-[#6C7B90]">
                       {trCategory(q.categoria)}
