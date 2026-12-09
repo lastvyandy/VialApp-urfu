@@ -183,3 +183,32 @@ body, .vial-shell { background: var(--vial-bg); color: var(--vial-text); }
 /* Keep each illustration at its own proportions, without a full-width white frame. */
 .vial-image-frame { background: transparent; }
 .vial-image-frame img { display: block; width: auto; height: auto; max-width: 100%; max-height: 20rem; }
+
+/* Local checkout */
+.vial-payment-option {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px;
+  border: 1px solid var(--vial-border); border-radius: 14px;
+  text-align: left; background: var(--vial-surface); color: var(--vial-text);
+  transition: border-color .15s, background-color .15s;
+}
+.vial-payment-option:hover, .vial-payment-option.is-selected {
+  border-color: var(--vial-primary); background: var(--vial-soft);
+}
+.vial-payment-radio { flex: none; width: 18px; height: 18px; border: 1px solid var(--vial-muted); border-radius: 50%; }
+.is-selected .vial-payment-radio { border: 5px solid var(--vial-primary); background: var(--vial-surface); }
+.vial-wallet-mark { display: grid; grid-auto-flow: column; place-content: center; gap: 3px; flex: none; width: 64px; height: 44px; border-radius: 10px; background: #fff; color: #252a34; font-size: 16px; font-weight: 600; }
+.vial-wallet-mark span { color: #4285f4; }
+.vial-checkout-button { display: flex; align-items: center; justify-content: center; gap: 9px; width: 100%; padding: 14px 12px; border-radius: 12px; font-size: 14px; font-weight: 700; }
+.vial-wallet-button { background: #161b25; color: #fff; }
+.vial-wallet-button:hover { background: #303747; }
+[data-theme="dark"] .vial-wallet-button { background: #e8efff; color: #172033; }
+[data-theme="dark"] .vial-wallet-button:hover { background: #c9dfff; }
+.vial-checkout-button:disabled { opacity: .55; }
+.vial-checkout-dialog {
+  width: min(440px, calc(100% - 24px)); max-height: calc(100dvh - 24px);
+  margin: auto; overflow-y: auto; border: 1px solid var(--vial-border); border-radius: 22px;
+  background: var(--vial-surface); color: var(--vial-text); box-shadow: 0 24px 70px #0005;
+}
+.vial-checkout-dialog::backdrop { background: #0f172ab8; backdrop-filter: blur(4px); }
+.vial-test-card { border-radius: 18px; padding: 20px; background: linear-gradient(135deg, #142542, #4146bc 70%, #5357cf); color: #fff; box-shadow: 0 8px 24px #18254c22; }
+@media (max-width: 360px) { .vial-payment-option { padding: 10px; gap: 8px; } .vial-test-card { padding: 15px; } }
