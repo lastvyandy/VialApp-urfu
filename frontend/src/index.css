@@ -38,8 +38,12 @@ body, .vial-shell { background: var(--vial-bg); color: var(--vial-text); }
 .vial-progress::-moz-progress-bar { background: var(--vial-primary); }
 :focus-visible { outline: 2px solid #6678db; outline-offset: 3px; }
 
-[data-theme="dark"] .vial-logo { background: #fff; }
-[data-theme="dark"] .vial-logo img { border-radius: 4px; }
+.vial-brand { display: inline-flex; align-items: center; justify-content: center; }
+.vial-brand-stacked { display: flex; width: fit-content; }
+.vial-brand-dark { display: none; }
+[data-theme="dark"] .vial-brand-light { display: none; }
+[data-theme="dark"] .vial-brand-dark { display: block; }
+.vial-logo { background: transparent; }
 [data-theme="dark"] input:not([type="radio"]):not([type="checkbox"]),
 [data-theme="dark"] textarea,
 [data-theme="dark"] select {
@@ -164,7 +168,6 @@ body, .vial-shell { background: var(--vial-bg); color: var(--vial-text); }
 
 [data-theme="dark"] [class~="divide-slate-100"] > :not(:last-child) { border-color: var(--vial-border); }
 [data-theme="dark"] .vial-study-feature [class~="bg-white"] { background: #fff; color: #353da9; }
-[data-theme="dark"] .vial-auth-logo { background: #fff; padding: 6px; border-radius: 10px; }
 
 @media (min-width: 1280px) { .vial-menu-toggle { display: none; } }
 

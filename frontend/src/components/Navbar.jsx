@@ -3,7 +3,7 @@ import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { Home, BookOpen, ClipboardList, History, Crown, UserRound, ShieldCheck, LogOut, Globe, Moon, Sun, Menu, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
-import logo from '../assets/logoHorizontal.svg';
+import BrandLogo from './BrandLogo';
 
 export default function Navbar({ theme, onToggleTheme }) {
   const { user, logout } = useAuth();
@@ -33,7 +33,7 @@ export default function Navbar({ theme, onToggleTheme }) {
     <header className="sticky top-0 z-40 border-b border-[#DDE7F2] bg-white">
       <div className="mx-auto flex min-h-[72px] max-w-7xl flex-wrap items-center justify-between gap-3 px-4 sm:px-6">
         <Link to="/" aria-label="VialApp" onClick={() => setMenuOpen(false)} className="vial-logo shrink-0 rounded-lg p-1">
-          <img src={logo} alt="VialApp" className="h-10 w-auto" />
+          <BrandLogo />
         </Link>
         {user && (
           <nav aria-label={tr('Navegación principal', 'Main navigation')} className={`${menuOpen ? 'flex' : 'hidden'} order-last w-full flex-col gap-1 pb-3 xl:order-none xl:flex xl:w-auto xl:flex-row xl:items-center xl:pb-0`}>
