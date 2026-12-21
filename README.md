@@ -12,10 +12,10 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 - Exam history with saved corrections and a personal progress dashboard, including category accuracy, score trends, activity and personalized mistake practice.
 - In-progress answers and the exam deadline are preserved in the current browser tab. If a question has changed, a new attempt is required instead of grading stale answers.
 - Spanish and English interface and question catalog, with light and dark themes. Glossary definitions and text embedded in original illustrations remain in Spanish.
-- User registration, authentication, and Premium access with a development-only test checkout.
+- User registration, authentication, and Premium access with an optional simulated checkout.
 - Administration panel with user management, question creation and editing, required illustrations, filters and exam generation.
 
-The application is an independent study tool. Its practice-exam scoring is not a certification or a guarantee of the official examination result. The timer and study/exam modes are intended for self-assessment, not proctored testing. Checkout is simulated in development; no real payments or card details are processed.
+The application is an independent study tool. Its practice-exam scoring is not a certification or a guarantee of the official examination result. The timer and study/exam modes are intended for self-assessment, not proctored testing. Checkout is simulated in development or explicitly enabled for an academic demo; no real payments or card details are processed.
 
 ## Tech Stack
 
@@ -77,9 +77,53 @@ Existing SQLite databases are upgraded on startup without deleting results or re
 
 Translations were generated offline using the CC BY 4.0 [OPUS-MT Spanish/Catalan/Occitan to English model](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-cat_oci_spa-en) ([CTranslate2 conversion](https://huggingface.co/CristianRojaas/opus-mt-tc-big-es-en-ct2-int8)) and checked for catalog coverage, answer-letter consistency and selected driving terminology. No translation service is required at runtime. Spanish is the reference version; English is a machine-assisted translation for academic review, not a certified translation. Original image labels and glossary definitions have not been translated.
 
+## Production deployment
+
+Use the separate production Compose file on a single Docker host. It compiles React,
+serves the application through Nginx (including direct links to React routes), proxies
+the API under the same origin, and stores SQLite in a persistent named volume. The
+backend is not published directly. The local coursework Compose file remains unchanged.
+
+1. Generate a private secret (e.g. `python -c "import secrets; print(secrets.token_urlsafe(48))"`).
+   Put the value after `SECRET_KEY=` in the root `.env` file. Do not reuse the development
+   database or default administrator credentials.
+2. Build and start the production services:
+
+   ```bash
+   docker compose -f docker-compose.prod.yml up -d --build
+   docker compose -f docker-compose.prod.yml ps
+   ```
+
+   The application listens on `http://127.0.0.1:8080` by default; `/health` checks the API.
+   For public access, configure an HTTPS reverse proxy on the host pointing to this address.
+   Set `APP_PORT` if the port is already taken. Any different hosting platform needs its own
+   configuration; do not expose the development service to the Internet.
+3. Register an account through the application, then grant the administrator role on the host:
+
+   ```bash
+   docker compose -f docker-compose.prod.yml exec backend python -m app.grant_admin your-email@example.com
+   ```
+
+   Sign out and back in. The production installation never creates the default local administrator.
+4. Payments are disabled by default. For an academic demonstration only, set
+   `DEMO_CHECKOUT_ENABLED=true` in `.env` and recreate the backend service.
+   This enables simulated Premium activation for all registered users; no real money is handled.
+   Otherwise, grant Premium through the admin panel.
+5. Back up the database before updates. Stop writes by stopping the backend first:
+
+   ```bash
+   docker compose -f docker-compose.prod.yml stop backend
+   docker compose -f docker-compose.prod.yml cp backend:/data/vialapp.db ./vialapp-backup.db
+   docker compose -f docker-compose.prod.yml up -d
+   ```
+
+   Keep the secret and backup private. Never use `down -v` unless you intend to delete
+   production data. This SQLite deployment is designed for a single application instance,
+   not multiple replicas.
+
 ## Checks
 
-For frontend dependency updates, regenerate the lockfile with `npm install --package-lock-only` in `frontend/` and commit it. The Dockerfile uses `npm ci` whenever a lockfile is present.
+For frontend dependency updates, regenerate the lockfile with `npm install --package-lock-only` in `frontend/` and commit it. The Dockerfile uses `npm ci` with the committed lockfile.
 
 ```bash
 docker compose exec backend python -m unittest discover -s tests

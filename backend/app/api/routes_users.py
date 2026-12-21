@@ -82,7 +82,8 @@ async def login(
 
 @router.get("/me", response_model=UserResponse)
 async def read_users_me(current_user: User = Depends(get_current_user)):
-    return UserResponse.model_validate(current_user).model_copy(update={"is_premium": has_active_premium(current_user)})
+    return UserResponse.model_validate(current_user).model_copy(update={"is_premium": has_active_premium(current_user),
+                                                                      "demo_checkout_enabled": settings.demo_checkout_available})
 
 TEST_PLAN_DAYS = {"daily": 1, "biweekly": 15, "monthly": 30}
 
@@ -104,7 +105,7 @@ async def test_checkout(
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
-    if settings.ENVIRONMENT != "development":
+    if not settings.demo_checkout_available:
         raise HTTPException(status_code=403, detail="Los pagos de prueba no están habilitados")
     if payload.outcome == "declined":
         raise HTTPException(status_code=402, detail="Pago de prueba rechazado")

@@ -53,3 +53,7 @@ class CheckoutTests(unittest.IsolatedAsyncioTestCase):
                 await test_checkout(TestCheckoutRequest(plan_type="daily", outcome="approved"), user, db)
             self.assertEqual(error.exception.status_code, 403)
             db.commit.assert_awaited_once()
+
+        with patch("app.api.routes_users.settings.ENVIRONMENT", "production"), patch("app.api.routes_users.settings.DEMO_CHECKOUT_ENABLED", True):
+            await test_checkout(TestCheckoutRequest(plan_type="daily", outcome="approved"), user, db)
+            self.assertEqual(db.commit.await_count, 2)

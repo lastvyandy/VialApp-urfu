@@ -55,6 +55,22 @@ export default function SubscriptionPage() {
     }
   }
 
+  if (!user.demo_checkout_enabled) {
+    return (
+      <div className="mx-auto max-w-xl space-y-4 py-10">
+        <h1 className="text-3xl font-bold text-[#173B63]">Premium</h1>
+        <p className="text-sm text-[#516B88]">
+          {user.is_admin || user.is_premium
+            ? tr('Ya tienes acceso completo a los exámenes.', 'You already have full access to all exams.')
+            : tr('Los pagos simulados están deshabilitados en esta instalación. Contacta al administrador para obtener acceso Premium.', 'Simulated payments are disabled on this installation. Contact the administrator for Premium access.')}
+        </p>
+        <Link to="/examenes" className="vial-primary inline-flex rounded-xl px-5 py-3 text-sm font-bold">
+          {tr('Ir a exámenes', 'Go to exams')}
+        </Link>
+      </div>
+    );
+  }
+
   return (
     <div className="mx-auto max-w-[1000px] space-y-7 py-8 sm:py-10">
       <header>

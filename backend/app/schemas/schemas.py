@@ -40,6 +40,7 @@ class UserResponse(BaseModel):
     is_premium: bool
     premium_until: Optional[datetime] = None
     created_at: Optional[datetime] = None
+    demo_checkout_enabled: bool = False
     profile_completed: bool = True
     password_change_required: bool = False
 

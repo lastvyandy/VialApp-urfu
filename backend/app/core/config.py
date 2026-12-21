@@ -1,7 +1,7 @@
 from secrets import token_urlsafe
 from pathlib import Path
 import os
-from pydantic import Field
+from pydantic import model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 def local_secret():
@@ -26,13 +26,34 @@ class Settings(BaseSettings):
     LOCAL_ADMIN_ENABLED: bool = False
     LOCAL_ADMIN_PASSWORD: str = ""
     DATABASE_URL: str = "sqlite+aiosqlite:///./vialapp.db"
-    SECRET_KEY: str = Field(default_factory=local_secret)
+    SECRET_KEY: str = ""
+    DEMO_CHECKOUT_ENABLED: bool = False
     ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 1440
     CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173,http://localhost:8080"
 
+    @model_validator(mode="after")
+    def validate_environment(self):
+        if self.ENVIRONMENT == "development":
+            if not self.SECRET_KEY:
+                self.SECRET_KEY = local_secret()
+        elif self.ENVIRONMENT == "production":
+            if len(self.SECRET_KEY) < 32 or self.SECRET_KEY in {"change-me", "replace-me"}:
+                raise ValueError("Production requires a private SECRET_KEY of at least 32 characters")
+            if self.LOCAL_ADMIN_ENABLED:
+                raise ValueError("Automatic local admin is not allowed in production")
+        else:
+            raise ValueError("ENVIRONMENT must be development or production")
+        return self
+
+    @property
+    def demo_checkout_available(self):
+        return self.ENVIRONMENT == "development" or self.DEMO_CHECKOUT_ENABLED
+
     @property
     def cors_origins_list(self) -> list[str]:
+        if self.ENVIRONMENT == "production" and self.CORS_ORIGINS == type(self).model_fields["CORS_ORIGINS"].default:
+            return []
         return [origin.strip() for origin in self.CORS_ORIGINS.split(",") if origin.strip()]
 
 settings = Settings()
