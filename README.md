@@ -9,11 +9,11 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 - Illustrated question bank with 864 questions across nine categories.
 - 400 pre-generated exams (200 per license), including 20 general exams and 20 per topic for each license. The first three in each group are free.
 - Timed practice exams, express exams and topic-based study with answer explanations.
-- Exam history with saved corrections, mistake review and progress statistics.
-- In-progress answers and the exam deadline are preserved in the current browser tab.
+- Exam history with saved corrections and a personal progress dashboard, including category accuracy, score trends, activity and personalized mistake practice.
+- In-progress answers and the exam deadline are preserved in the current browser tab. If a question has changed, a new attempt is required instead of grading stale answers.
 - Spanish and English interface, with light and dark themes. Driving questions, answers and glossary definitions remain in Spanish.
 - User registration, authentication, and Premium access with a development-only test checkout.
-- Administration panel with user management, filters, question search and exam generation.
+- Administration panel with user management, question creation and editing, optional image uploads, filters and exam generation.
 
 The application is an independent study tool. Its practice-exam scoring is not a certification or a guarantee of the official examination result. The timer and study/exam modes are intended for self-assessment, not proctored testing. Checkout is simulated in development; no real payments or card details are processed.
 
@@ -65,6 +65,14 @@ Docker Compose initializes the question bank, exam catalog and a local administr
 - Password: `123456`
 
 The default credentials are for local coursework only. Both ports are bound to loopback. To choose a different initial password, set `LOCAL_ADMIN_PASSWORD` in a local `.env` before first startup. The initializer never overwrites an existing account or password. Automatic administrator creation is disabled outside development; do not reuse the coursework database in production. Regular student accounts can be registered through the application.
+
+### Manage questions and track progress
+
+- In **Admin → Question Bank**, use **Add question** or **Edit question**. Select the license classes, category, alternatives and correct answers; an explanation is optional. Upload one PNG, JPEG or WebP illustration (up to 2 MB) or keep/remove the existing illustration. New uploads are stored in SQLite. Existing exam assignments are protected: changes that would make a question incompatible with an existing exam are rejected.
+- New questions are available in new express exams, topic practices and admin-generated exams. Existing exam question sets are not regenerated automatically.
+- In **Progress**, students can filter their saved exam and practice results by license and time period; view strengths, weak areas, pass rate, accuracy, score history, activity and frequently missed questions; and start a practice session based on their latest incorrect answers. Questions left unanswered count as incorrect. Previous periods are compared only when both have data.
+
+Existing SQLite databases are upgraded on startup without deleting results or replacing the original question bank. Saved results retain the question text, answers, correction and image reference from the original submission.
 
 ## Checks
 

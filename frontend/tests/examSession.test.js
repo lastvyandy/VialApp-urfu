@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { secondsRemaining, correctionQuestions, readDraft, writeDraft, clearDraft } from '../src/services/examSession.js';
+import { secondsRemaining, correctionQuestions, readDraft, writeDraft, clearDraft, questionRevisions, sameRevisions } from '../src/services/examSession.js';
 
 test('the timer uses the actual deadline and never becomes negative', () => {
   assert.equal(secondsRemaining(10000, 1000), 9);
@@ -33,4 +33,14 @@ test('correction adds answers without mutating the original exam', () => {
   assert.equal(corrected[0].explicacion, 'Explanation');
   assert.equal(original[0].correct_answers, undefined);
   assert.deepEqual(corrected[1], original[1]);
+});
+
+
+test('a saved attempt is invalidated if any question revision changes', () => {
+  const questions = [{ id: 1, revision: 'current' }, { id: 2, revision: 'second' }];
+  const saved = questionRevisions(questions);
+  assert.equal(sameRevisions(saved, questions), true);
+  assert.equal(sameRevisions(saved, [{ id: 1, revision: 'changed' }, questions[1]]), false);
+  assert.equal(sameRevisions(saved, [questions[0]]), false);
+  assert.equal(sameRevisions(null, questions), false);
 });
