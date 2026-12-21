@@ -11,6 +11,7 @@ import StudyPage from './pages/StudyPage';
 import ExamsListPage from './pages/ExamsListPage';
 import ExamPage from './pages/ExamPage';
 import HistoryPage from './pages/HistoryPage';
+import ProgressPage from './pages/ProgressPage';
 import HistoryDetailPage from './pages/HistoryDetailPage';
 import GlossaryPage from './pages/GlossaryPage';
 import ProfilePage from './pages/ProfilePage';
@@ -75,6 +76,7 @@ export default function App() {
               <Route path="/register" element={<RegisterPage />} />
               <Route path="/glosario" element={<GlossaryPage />} />
               <Route path="/estudio" element={<PrivateRoute><StudyPage /></PrivateRoute>} />
+              <Route path="/progreso" element={<PrivateRoute><ProgressPage /></PrivateRoute>} />
               <Route path="/historial/:resultId" element={<PrivateRoute><HistoryDetailPage /></PrivateRoute>} />
               <Route
                 path="/examenes"

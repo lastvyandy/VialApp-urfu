@@ -9,6 +9,7 @@ from app.core.database import get_db
 from app.core.security import get_current_user, has_active_premium
 from app.core.scoring import passed_exam
 from app.core.question_bank import image_ref, question_revision
+from app.core.progress import latest_mistakes
 from app.models.models import User, Exam, ExamQuestion, Question, TestResult, QuestionImage
 from app.schemas.schemas import ExamListItem, SubmitTestRequest
 
@@ -122,6 +123,32 @@ async def create_quick_exam(
     await db.commit()
     await db.refresh(exam)
     return {"id": exam.id, "nombre": exam.nombre}
+
+@router.post("/mistakes")
+async def create_mistake_practice(
+    clase_licencia: Literal["Clase B", "Clase C"] = "Clase B",
+    current_user: User = Depends(get_current_user),
+    db: AsyncSession = Depends(get_db),
+):
+    history = (await db.scalars(select(TestResult).join(Exam).where(
+        TestResult.user_id == current_user.id, Exam.clase_licencia == clase_licencia
+    ).order_by(TestResult.fecha.desc(), TestResult.id.desc()))).all()
+    ids = latest_mistakes(history)
+    questions = (await db.scalars(select(Question).where(
+        Question.id.in_(ids), Question.clase_licencia.contains(clase_licencia)
+    ))).all()
+    if not questions:
+        raise HTTPException(status_code=400, detail="No pending mistakes for this license class")
+    selected = random.sample(questions, min(10, len(questions)))
+    exam = Exam(nombre=f"Práctica - Errores - {clase_licencia}",
+                clase_licencia=clase_licencia, categoria="Errores",
+                is_free=True, owner_id=current_user.id)
+    db.add(exam)
+    await db.flush()
+    db.add_all([ExamQuestion(exam_id=exam.id, question_id=q.id) for q in selected])
+    await db.commit()
+    return {"id": exam.id, "nombre": exam.nombre}
+
 
 @router.get("/images/{image_id}")
 async def get_question_image(image_id: str, db: AsyncSession = Depends(get_db)):

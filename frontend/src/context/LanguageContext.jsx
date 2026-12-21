@@ -4,6 +4,7 @@ const LanguageContext = createContext(null);
 
 const CATEGORY_EN_MAP = {
   'Todas': 'All Categories',
+  'Errores': 'Mistakes',
   'Mixto': 'Mixed (Full Exam)',
   'Express (10 Preguntas)': 'Express (10 Questions)',
   'Normas y Señalización del Tránsito': 'Traffic Rules & Signs',

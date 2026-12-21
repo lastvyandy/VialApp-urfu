@@ -8,7 +8,7 @@ export default function useQuickExam(licenseClass) {
   const [quickError, setQuickError] = useState('');
   const pending = useRef(false);
 
-  async function start(category, mode) {
+  async function start(category, mode, mistakes = false) {
     if (pending.current) return;
     pending.current = true;
     setStartingExpress(true);
@@ -16,7 +16,7 @@ export default function useQuickExam(licenseClass) {
     try {
       const params = new URLSearchParams({ clase_licencia: licenseClass });
       if (category) params.set('categoria', category);
-      const res = await apiFetch(`/tests/quick?${params}`, { method: 'POST' });
+      const res = await apiFetch(`/tests/${mistakes ? "mistakes" : "quick"}?${params}`, { method: 'POST' });
       navigate(`/test/${res.id}?mode=${mode}`);
     } catch (err) {
       setQuickError(err.message);
@@ -31,5 +31,6 @@ export default function useQuickExam(licenseClass) {
     quickError,
     handleStartExpress: () => start(null, 'exam'),
     handleStartTopic: (category) => start(category, 'study'),
+    handleStartMistakes: () => start(null, 'study', true),
   };
 }

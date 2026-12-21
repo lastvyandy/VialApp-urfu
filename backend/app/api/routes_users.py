@@ -1,4 +1,5 @@
 import secrets
+from typing import Literal
 from datetime import datetime, timedelta, timezone
 from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
@@ -11,6 +12,7 @@ from app.core.config import settings
 from app.core.database import get_db
 from app.core.security import get_password_hash, verify_password, create_access_token, get_current_user, has_active_premium
 from app.core.scoring import passed_exam
+from app.core.progress import calculate_progress, latest_mistakes
 from app.core.time import as_utc
 from app.models.models import User, TestResult, Exam, Question
 from app.schemas.schemas import UserCreate, UserResponse, Token, TestCheckoutRequest
@@ -113,69 +115,36 @@ async def test_checkout(
 
 @router.get("/me/stats/avanzadas")
 async def get_my_advanced_stats(
+    days: int = 0,
+    license_class: Literal["all", "Clase B", "Clase C"] = "all",
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
 ):
-    stmt = (
-        select(TestResult)
-        .where(TestResult.user_id == current_user.id)
-        .order_by(TestResult.fecha.desc())
-    )
-    result = await db.execute(stmt)
-    history = result.scalars().all()
-
-    total_tests = len(history)
-    if total_tests == 0:
-        return {
-            "summary": {
-                "total_tests": 0,
-                "aprobados": 0,
-                "promedio_puntaje": 0,
-                "peor_categoria": None,
-            },
-            "categorias": [],
-        }
-
-    aprobados = sum(1 for r in history if passed_exam(r.correctas, r.total_preguntas))
-    promedio_puntaje = round(sum(r.puntaje for r in history) / total_tests)
-
-    cat_totals = {}
-    for r in history:
-        detalles_lista = r.detalles or []
-        for item in detalles_lista:
-            cat = item.get("categoria") or "General"
-            if cat not in cat_totals:
-                cat_totals[cat] = {"correctas": 0, "total": 0}
-            cat_totals[cat]["total"] += 1
-            if item.get("is_correct"):
-                cat_totals[cat]["correctas"] += 1
-
-    categorias_list = []
-    for cat, counts in cat_totals.items():
-        porcentaje = (
-            round((counts["correctas"] / counts["total"]) * 100)
-            if counts["total"] > 0
-            else 0
-        )
-        categorias_list.append({
-            "categoria": cat,
-            "correctas": counts["correctas"],
-            "total": counts["total"],
-            "porcentaje": porcentaje,
-        })
-
-    categorias_list.sort(key=lambda x: x["porcentaje"])
-    peor_categoria = categorias_list[0]["categoria"] if categorias_list else None
-
-    return {
-        "summary": {
-            "total_tests": total_tests,
-            "aprobados": aprobados,
-            "promedio_puntaje": promedio_puntaje,
-            "peor_categoria": peor_categoria,
-        },
-        "categorias": categorias_list,
-    }
+    if days not in (0, 7, 30):
+        raise HTTPException(status_code=422, detail="Use 0, 7 or 30 days")
+    stmt = select(TestResult).join(Exam).where(TestResult.user_id == current_user.id)
+    catalog = select(Question.categoria).distinct()
+    if license_class != "all":
+        stmt = stmt.where(Exam.clase_licencia == license_class)
+        catalog = catalog.where(Question.clase_licencia.contains(license_class))
+    history = (await db.scalars(stmt.order_by(TestResult.fecha.desc(), TestResult.id.desc()))).all()
+    categories = (await db.scalars(catalog)).all()
+    stats = calculate_progress(history, days, datetime.now(timezone.utc), categories)
+    mistakes = latest_mistakes(history)
+    eligible = select(Question.id).where(Question.id.in_(mistakes))
+    if license_class != "all":
+        eligible = eligible.where(Question.clase_licencia.contains(license_class))
+    stats["mistakes_to_review"] = len((await db.scalars(eligible)).all()) if mistakes else 0
+    frequent_ids = [item["question_id"] for item in stats["errores_frecuentes"]]
+    # Display the current question reference, never another user's answer details.
+    question_rows = (await db.execute(select(Question.id, Question.nro_pregunta, Question.texto)
+                                     .where(Question.id.in_(frequent_ids)))).all() if frequent_ids else []
+    questions = {qid: (number, text) for qid, number, text in question_rows}
+    stats["errores_frecuentes"] = [
+        {**item, "nro": questions[item["question_id"]][0], "texto": questions[item["question_id"]][1]}
+        for item in stats["errores_frecuentes"] if item["question_id"] in questions
+    ]
+    return stats
 
 
 @router.get("/me/tests")

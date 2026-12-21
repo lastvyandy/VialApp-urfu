@@ -121,7 +121,10 @@ export default function HomePage() {
       </div>
       {hasResults && stats.categorias?.length > 0 && (
         <section className={panel}>
-          <h2 className="text-lg font-bold text-[#173B63]">{tr('Progreso por materia', 'Progress by subject')}</h2>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-lg font-bold text-[#173B63]">{tr('Progreso por materia', 'Progress by subject')}</h2>
+            <Link to="/progreso" className="inline-flex items-center gap-1 text-sm font-bold text-[#2457D6]">{tr('Ver estadísticas', 'View statistics')}<ArrowUpRight size={16}/></Link>
+          </div>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
             {stats.categorias.map(cat => (
               <div key={cat.categoria}>
