@@ -13,6 +13,7 @@ from app.core.database import get_db
 from app.core.security import get_password_hash, verify_password, create_access_token, get_current_user, has_active_premium
 from app.core.scoring import passed_exam
 from app.core.progress import calculate_progress, latest_mistakes
+from app.core.question_translations import snapshot_translation
 from app.core.time import as_utc
 from app.models.models import User, TestResult, Exam, Question
 from app.schemas.schemas import UserCreate, UserResponse, Token, TestCheckoutRequest
@@ -137,11 +138,11 @@ async def get_my_advanced_stats(
     stats["mistakes_to_review"] = len((await db.scalars(eligible)).all()) if mistakes else 0
     frequent_ids = [item["question_id"] for item in stats["errores_frecuentes"]]
     # Display the current question reference, never another user's answer details.
-    question_rows = (await db.execute(select(Question.id, Question.nro_pregunta, Question.texto)
+    question_rows = (await db.execute(select(Question.id, Question.nro_pregunta, Question.texto, Question.texto_en)
                                      .where(Question.id.in_(frequent_ids)))).all() if frequent_ids else []
-    questions = {qid: (number, text) for qid, number, text in question_rows}
+    questions = {qid: (number, text, text_en) for qid, number, text, text_en in question_rows}
     stats["errores_frecuentes"] = [
-        {**item, "nro": questions[item["question_id"]][0], "texto": questions[item["question_id"]][1]}
+        {**item, "nro": questions[item["question_id"]][0], "texto": questions[item["question_id"]][1], "texto_en": questions[item["question_id"]][2]}
         for item in stats["errores_frecuentes"] if item["question_id"] in questions
     ]
     return stats
@@ -194,12 +195,14 @@ async def get_my_test_result_detail(
         raise HTTPException(status_code=404, detail="Resultado no encontrado")
 
     details = [dict(item) for item in (r.detalles or [])]
-    missing = [item["question_id"] for item in details if not item.get("nro_pregunta")]
-    if missing:
-        numbers = dict((await db.execute(select(Question.id, Question.nro_pregunta)
-                                       .where(Question.id.in_(missing)))).all())
-        for item in details:
-            item.setdefault("nro_pregunta", numbers.get(item["question_id"]))
+    legacy_ids = {item["question_id"] for item in details
+                  if not item.get("nro_pregunta") or not item.get("texto_pregunta_en")}
+    current = {q.id: q for q in (await db.scalars(select(Question).where(Question.id.in_(legacy_ids)))).all()} if legacy_ids else {}
+    for item in details:
+        question = current.get(item["question_id"])
+        if not item.get("nro_pregunta") and question:
+            item["nro_pregunta"] = question.nro_pregunta
+        snapshot_translation(item, question)
     return {
         "id": r.id,
         "test_id": r.test_id,

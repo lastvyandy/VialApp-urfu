@@ -51,6 +51,9 @@ class QuestionWrite(BaseModel):
     alternativas: dict[str, str]
     respuestas_correctas: list[str]
     explicacion: str | None = Field(default=None, max_length=8000)
+    texto_en: str = Field(min_length=1, max_length=4000)
+    alternativas_en: dict[str, str]
+    explicacion_en: str | None = Field(default=None, max_length=8000)
     clases: list[Literal["Clase B", "Clase C"]] = Field(min_length=1, max_length=2)
     categoria: str
     image_action: Literal["keep", "remove", "replace"] = "keep"
@@ -75,6 +78,14 @@ class QuestionWrite(BaseModel):
         answers = set(self.respuestas_correctas)
         if not answers or not answers <= set(keys):
             raise ValueError("Select at least one valid correct answer")
+        if set(self.alternativas_en) != set(keys):
+            raise ValueError("Provide all corresponding English answer options")
+        if any(not text.strip() or len(text) > 2000 for text in self.alternativas_en.values()):
+            raise ValueError("Every English alternative must have text (max 2000 characters)")
+        if len({text.strip().casefold() for text in self.alternativas_en.values()}) != len(keys):
+            raise ValueError("English alternatives must be different")
+        if bool(self.explicacion) != bool(self.explicacion_en):
+            raise ValueError("Provide the explanation in both languages, or leave both blank")
         if self.image_action == "replace":
             if not self.image_data:
                 raise ValueError("Choose an image")
@@ -91,6 +102,9 @@ class QuestionWrite(BaseModel):
             "explicacion": self.explicacion or None,
             "clase_licencia": ", ".join(sorted(set(self.clases))),
             "categoria": self.categoria,
+            "texto_en": self.texto_en,
+            "alternativas_en": dict(sorted(self.alternativas_en.items())),
+            "explicacion_en": self.explicacion_en or None,
         }
 
 
@@ -114,6 +128,7 @@ def apply_image(db, question, payload):
 def question_revision(question):
     # Opaque signature: unlike a plain hash, it cannot reveal the answer by guessing.
     content = json.dumps([question.texto, question.alternativas, question.respuestas_correctas,
-                          question.explicacion, question.categoria, question.clase_licencia,
+                          question.explicacion, question.texto_en, question.alternativas_en, question.explicacion_en,
+                          question.categoria, question.clase_licencia,
                           image_ref(question)], ensure_ascii=False, sort_keys=True)
     return hmac.new(settings.SECRET_KEY.encode(), content.encode(), hashlib.sha256).hexdigest()

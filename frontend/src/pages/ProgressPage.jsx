@@ -155,7 +155,7 @@ export default function ProgressPage() {
           </section>
           {stats.errores_frecuentes.length > 0 && <section className={panel}>
             <h2 className="font-bold text-[#173B63]">{tr('Preguntas con más errores', 'Most missed questions')}</h2>
-            <div className="mt-3 divide-y divide-slate-100">{stats.errores_frecuentes.map(q => <div key={q.question_id} className="flex items-start gap-3 py-3"><span className="shrink-0 rounded-lg bg-red-50 px-2 py-1 text-xs font-bold text-red-600">{q.errores}×</span><div className="min-w-0"><p className="text-xs text-[#516B88]">Ref. {q.nro}</p><p className="text-sm text-[#173B63]">{q.texto}</p></div></div>)}</div>
+            <div className="mt-3 divide-y divide-slate-100">{stats.errores_frecuentes.map(q => <div key={q.question_id} className="flex items-start gap-3 py-3"><span className="shrink-0 rounded-lg bg-red-50 px-2 py-1 text-xs font-bold text-red-600">{q.errores}×</span><div className="min-w-0"><p className="text-xs text-[#516B88]">Ref. {q.nro}</p><p className="text-sm text-[#173B63]">{lang === 'en' ? q.texto_en || q.texto : q.texto}</p></div></div>)}</div>
           </section>}
         </>}
     </div>

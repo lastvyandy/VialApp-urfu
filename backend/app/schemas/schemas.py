@@ -71,12 +71,15 @@ class QuestionOut(BaseModel):
     id: int
     nro_pregunta: int
     texto: str
+    texto_en: Optional[str] = None
     alternativas: Dict[str, str]
+    alternativas_en: Optional[Dict[str, str]] = None
     categoria: str
     clase_licencia: str
     is_multiple: bool
     correct_answers: Optional[List[str]] = None
     explicacion: Optional[str] = None
+    explicacion_en: Optional[str] = None
 
 class ExamListItem(BaseModel):
     id: int

@@ -7,6 +7,7 @@ import {
 
 import { useLanguage } from '../../context/LanguageContext';
 import QuestionImages from './QuestionImages';
+import { questionContent } from '../../services/questionLanguage';
 
 export default function QuestionCard({
   question,
@@ -15,7 +16,8 @@ export default function QuestionCard({
   onSelectOption,
   disabled = false
 }) {
-  const { tr, trCategory } = useLanguage();
+  const { lang, tr, trCategory } = useLanguage();
+  const content = questionContent(question, lang);
 
   return (
     <>
@@ -32,14 +34,15 @@ export default function QuestionCard({
       </div>
 
       <h2 className="text-lg sm:text-xl font-black leading-snug text-[#172033]">
-        {question.texto}
+        {content.text}
       </h2>
 
+      {content.fallback && <p className="mt-2 text-xs text-[#516B88]">Spanish original shown where an English translation is not available.</p>}
       <QuestionImages number={question.nro_pregunta} imageRef={question.image_ref} />
 
       {/* Alternativas */}
       <div className="mt-6 space-y-3">
-        {Object.entries(question.alternativas).map(([letter, text]) => {
+        {Object.entries(content.alternatives).map(([letter, text]) => {
           const isSelected = selected.includes(letter);
           const isCorrectOption =
             (question.correct_answers || []).includes(letter);
@@ -87,7 +90,7 @@ export default function QuestionCard({
       </div>
 
       {/* Explicación de la respuesta */}
-      {showImmediateFeedback && question.explicacion && (
+      {showImmediateFeedback && content.explanation && (
         <div className="mt-6 flex gap-3 rounded-2xl border border-blue-200 bg-[#F4F7FF] p-4 text-xs text-[#173B63]">
           <Lightbulb className="h-5 w-5 shrink-0 text-[#2457D6]" />
 
@@ -97,7 +100,7 @@ export default function QuestionCard({
             </p>
 
             <p className="mt-0.5 leading-relaxed">
-              {question.explicacion}
+              {content.explanation}
             </p>
           </div>
         </div>

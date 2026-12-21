@@ -24,10 +24,11 @@ import { useAuth } from '../context/AuthContext';
 import { apiFetch } from '../api';
 import QuestionImages from '../components/exams/QuestionImages';
 import QuestionEditor from '../components/admin/QuestionEditor';
+import { questionContent } from '../services/questionLanguage';
 import { QUESTION_CATEGORIES } from '../data/questionCategories';
 
 export default function AdminPage() {
-  const { tr, trCategory, trLicense } = useLanguage();
+  const { lang, tr, trCategory, trLicense } = useLanguage();
   const { user, refreshUser } = useAuth();
   const [notice, setNotice] = useState(null);
   const [confirmDelete, setConfirmDelete] = useState(null);
@@ -808,7 +809,9 @@ const filteredUsers = useMemo(() => {
           {questionError && <p role="alert" className="rounded-xl bg-red-50 p-4 text-sm text-red-600">{questionError} <button type="button" onClick={() => setQuestionRetry(n => n + 1)} className="font-bold underline">{tr("Reintentar", "Retry")}</button></p>}
           {!questionLoading && !questionError && !questionsList.length && <p className="rounded-xl bg-white p-4 text-sm">{tr("No se encontraron preguntas.", "No questions found.")}</p>}
           <div className="grid gap-3 sm:grid-cols-2">
-            {questionsList.map((q) => (
+            {questionsList.map((q) => {
+              const content = questionContent(q, lang);
+              return (
               <div
                 key={q.id}
                 className="flex flex-col justify-between rounded-2xl border border-[#DDE7F2] bg-white p-4 shadow-xs"
@@ -823,13 +826,14 @@ const filteredUsers = useMemo(() => {
                     </span>
                   </div>
                   <h3 className="mt-2 text-xs font-black text-[#173B63] leading-relaxed">
-                    {q.texto}
+                    {content.text}
                   </h3>
 
+                  {content.fallback && <p className="mt-2 text-xs text-[#516B88]">Spanish original shown where an English translation is not available.</p>}
                   <QuestionImages number={q.nro} imageRef={q.image_ref} />
 
                   <div className="mt-3 space-y-1">
-                    {Object.entries(q.alternativas || {}).map(([letra, alt]) => {
+                    {Object.entries(content.alternatives).map(([letra, alt]) => {
                       const isCorrect = (q.respuestas_correctas || []).includes(letra);
                       return (
                         <div
@@ -847,16 +851,17 @@ const filteredUsers = useMemo(() => {
                   </div>
                 </div>
 
-                {q.explicacion && (
+                {content.explanation && (
                   <p className="mt-3 border-t border-slate-100 pt-2 text-xs italic text-[#516B88]">
-                    💡 {q.explicacion}
+                    💡 {content.explanation}
                   </p>
                 )}
                 <button type="button" onClick={() => setEditor({ question: q })} className="mt-3 inline-flex items-center justify-center gap-2 rounded-xl border border-[#C7D8FA] px-3 py-2 text-xs font-bold text-[#2457D6]">
                   <Pencil size={15}/>{tr('Editar pregunta', 'Edit question')}
                 </button>
               </div>
-            ))}
+              );
+            })}
           </div>
           <nav aria-label={tr('Páginas de preguntas', 'Question pages')} className="flex items-center justify-center gap-3">
             <button type="button" disabled={questionLoading || questionPage === 0} onClick={() => setQuestionPage(p => p - 1)} className="rounded-xl border border-[#DDE7F2] bg-white px-4 py-2 text-sm disabled:opacity-40">{tr('Anterior', 'Previous')}</button>

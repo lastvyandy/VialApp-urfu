@@ -16,6 +16,10 @@ async def initialize_schema(db_engine):
         columns = await conn.run_sync(lambda sync_conn: {c['name'] for c in inspect(sync_conn).get_columns('exams')})
         if 'owner_id' not in columns:
             await conn.execute(text('ALTER TABLE exams ADD COLUMN owner_id VARCHAR(32)'))
+        question_columns = await conn.run_sync(lambda sync_conn: {c['name'] for c in inspect(sync_conn).get_columns('questions')})
+        for name, column_type in (('texto_en', 'TEXT'), ('alternativas_en', 'JSON'), ('explicacion_en', 'TEXT')):
+            if name not in question_columns:
+                await conn.execute(text(f'ALTER TABLE questions ADD COLUMN {name} {column_type}'))
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):

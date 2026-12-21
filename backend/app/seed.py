@@ -5,6 +5,7 @@ from sqlalchemy.orm import selectinload
 from app.core.database import async_session
 from app.core.exam_catalog import plan_catalog
 from app.core.local_admin import ensure_local_admin
+from app.core.question_translations import catalog_translations, matches_source
 from app.models.models import Question, Exam, ExamQuestion
 
 
@@ -22,6 +23,16 @@ async def load_questions(db):
         if number not in existing:
             await connection.exec_driver_sql(line)
             existing.add(number)
+    await db.flush()
+
+    translations = catalog_translations()
+    questions = (await db.scalars(select(Question).where(Question.texto_en.is_(None)))).all()
+    for question in questions:
+        row = translations.get(question.nro_pregunta)
+        if matches_source(row, question.texto, question.alternativas, question.explicacion):
+            question.texto_en = row["texto_en"]
+            question.alternativas_en = row["alternativas_en"]
+            question.explicacion_en = row["explicacion_en"]
     await db.flush()
 
 

@@ -7,6 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func, case
 from sqlalchemy.exc import IntegrityError
 from app.core.question_bank import QuestionWrite, image_ref, apply_image
+from app.core.question_translations import translated_fields
 
 from app.core.database import get_db
 from app.core.exam_catalog import exam_name
@@ -270,7 +271,7 @@ async def list_questions_admin(
         elif query.isascii() and query.isdecimal() and len(query) <= 9:
             stmt = stmt.where(catalog.c.catalog_number == int(query))
         else:
-            stmt = stmt.where(Question.texto.contains(query))
+            stmt = stmt.where(Question.texto.contains(query) | Question.texto_en.contains(query))
 
     result = await db.execute(stmt.order_by(Question.nro_pregunta).offset(max(0, offset)).limit(max(1, min(limit, 100))))
     return [
@@ -279,6 +280,7 @@ async def list_questions_admin(
             "nro": q.nro_pregunta,
             "catalog_number": catalog_number,
             "texto": q.texto,
+            **translated_fields(q),
             "categoria": q.categoria,
             "clase_licencia": q.clase_licencia,
             "alternativas": q.alternativas,

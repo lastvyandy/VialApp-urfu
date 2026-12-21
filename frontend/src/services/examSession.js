@@ -23,7 +23,7 @@ export function correctionQuestions(questions, results) {
   const byId = new Map(results.map(result => [result.question_id, result]));
   return questions.map(question => {
     const result = byId.get(question.id);
-    return result ? { ...question, correct_answers: result.correct_answers, explicacion: result.explicacion } : question;
+    return result ? { ...question, correct_answers: result.correct_answers, explicacion: result.explicacion, explicacion_en: result.explicacion_en } : question;
   });
 }
 

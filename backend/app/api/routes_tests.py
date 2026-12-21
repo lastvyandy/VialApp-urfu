@@ -190,11 +190,13 @@ async def get_test_detail(
             "image_ref": image_ref(q),
             "revision": question_revision(q),
             "texto": q.texto,
+            "texto_en": q.texto_en,
+            "alternativas_en": q.alternativas_en,
             "alternativas": q.alternativas,
             "categoria": q.categoria,
             "clase_licencia": q.clase_licencia,
             "is_multiple": len(q.respuestas_correctas) > 1,
-            **({"correct_answers": q.respuestas_correctas, "explicacion": q.explicacion}
+            **({"correct_answers": q.respuestas_correctas, "explicacion": q.explicacion, "explicacion_en": q.explicacion_en}
                if mode == "study" else {}),
         })
 
@@ -246,6 +248,9 @@ async def submit_test(
             "nro_pregunta": q.nro_pregunta,
             "image_ref": image_ref(q),
             "texto_pregunta": q.texto,
+            "texto_pregunta_en": q.texto_en,
+            "alternativas_en": q.alternativas_en,
+            "explicacion_en": q.explicacion_en,
             "alternativas": q.alternativas,
             "categoria": q.categoria,
             "selected_answers": user_ans,
