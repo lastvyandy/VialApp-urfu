@@ -27,7 +27,7 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
 
         async with self.sessions() as db:
             await ensure_local_admin(db)
-            questions = [Question(nro_pregunta=i * 5, texto=f"Question {i}",
+            questions = [Question(nro_pregunta=i * 5, is_active=True, texto=f"Question {i}",
                                   alternativas={"A": "One", "B": "Two"},
                                   respuestas_correctas=["A"], explicacion="Explanation",
                                   texto_en=f"English question {i}", alternativas_en={"A": "One", "B": "Two"},
@@ -150,6 +150,44 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(quick_id in {item["id"] for item in listing.json()}, expected)
 
 
+    async def test_archived_questions_are_not_playable_but_history_survives(self):
+        admin = await self.login("admin")
+        student = await self.register("archive-test", "archive-test@example.com")
+        path = f"/api/v1/tests/{self.free_id}"
+        answers = [{"question_id": q, "respuestas": ["B"]} for q in self.question_ids]
+        submitted = await self.client.post(path + "/submit", headers=student, json={"answers": answers})
+        self.assertEqual(submitted.status_code, 200, submitted.text)
+        result_id = submitted.json()["test_result_id"]
+        async with self.sessions() as db:
+            archived = await db.get(Question, self.question_ids[0])
+            archived.is_active = False
+            await db.commit()
+        listing = (await self.client.get("/api/v1/tests/", headers=student)).json()
+        self.assertNotIn(self.free_id, {item["id"] for item in listing})
+        self.assertEqual((await self.client.get(path, headers=student)).status_code, 409)
+        self.assertEqual((await self.client.post(path + "/submit", headers=student, json={"answers": answers})).status_code, 409)
+        bank = (await self.client.get("/api/v1/admin/questions", headers=admin)).json()
+        self.assertEqual(len(bank), 9)
+        self.assertEqual([q["catalog_number"] for q in bank], list(range(1, 10)))
+        summary = (await self.client.get("/api/v1/admin/summary", headers=admin)).json()
+        self.assertEqual(summary["total_questions"], 9)
+        self.assertEqual(summary["total_exams"], 0)
+        self.assertEqual(summary["total_results"], 1)
+        practice = await self.client.post("/api/v1/tests/quick?categoria=Normas%20y%20Se%C3%B1alizaci%C3%B3n%20del%20Tr%C3%A1nsito", headers=student)
+        self.assertEqual(practice.status_code, 200, practice.text)
+        detail = (await self.client.get(f"/api/v1/tests/{practice.json()['id']}", headers=student)).json()
+        self.assertEqual(len(detail["questions"]), 9)
+        self.assertNotIn(self.question_ids[0], {q["id"] for q in detail["questions"]})
+        mistakes = await self.client.post("/api/v1/tests/mistakes", headers=student)
+        self.assertEqual(mistakes.status_code, 200, mistakes.text)
+        mistake_detail = (await self.client.get(f"/api/v1/tests/{mistakes.json()['id']}", headers=student)).json()
+        self.assertNotIn(self.question_ids[0], {q["id"] for q in mistake_detail["questions"]})
+        stats = (await self.client.get("/api/v1/users/me/stats/avanzadas", headers=student)).json()
+        self.assertEqual(stats["mistakes_to_review"], 9)
+        history = (await self.client.get(f"/api/v1/users/me/tests/{result_id}", headers=student)).json()
+        self.assertEqual(history["total_preguntas"], 10)
+        self.assertEqual(len(history["detalles"]), 10)
+
     async def test_admin_question_creation_edit_and_images(self):
         admin = await self.login("admin")
         student = await self.register("editor-test", "editor-test@example.com")
@@ -169,12 +207,13 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         ):
             response = await self.client.post(bank, headers=admin, json={**payload, **bad})
             self.assertEqual(response.status_code, 422, response.text)
+        self.assertEqual((await self.client.post(bank, headers=admin, json={**payload, "image_action": "keep", "image_data": None})).status_code, 422)
         created = await self.client.post(bank, headers=admin, json=payload)
         self.assertEqual(created.status_code, 201, created.text)
         record = created.json()
-        self.assertEqual(record["nro"], 51)
+        self.assertEqual(record["nro"], 1736)
         question_id = record["id"]
-        found = (await self.client.get(bank + "?search=ref:51", headers=admin)).json()[0]
+        found = (await self.client.get(bank + "?search=ref:1736", headers=admin)).json()[0]
         image_id = found["image_ref"].split(":")[1]
         image = await self.client.get(f"/api/v1/tests/images/{image_id}")
         self.assertEqual(image.status_code, 200)
@@ -182,20 +221,22 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         self.assertTrue(image.content.startswith(b"\x89PNG"))
         update = {**payload, "texto": "Pregunta corregida", "texto_en": "Corrected question", "image_action": "remove", "image_data": None}
         self.assertEqual((await self.client.put(f"{bank}/{question_id}", headers=student, json=update)).status_code, 403)
+        self.assertEqual((await self.client.put(f"{bank}/{question_id}", headers=admin, json=update)).status_code, 422)
+        update["image_action"] = "keep"
         self.assertEqual((await self.client.put(f"{bank}/{question_id}", headers=admin, json=update)).status_code, 200)
-        found = (await self.client.get(bank + "?search=ref:51", headers=admin)).json()[0]
+        found = (await self.client.get(bank + "?search=ref:1736", headers=admin)).json()[0]
         self.assertEqual(found["texto"], "Pregunta corregida")
         self.assertEqual(found["texto_en"], "Corrected question")
         english_search = (await self.client.get(bank + "?search=Corrected%20question", headers=admin)).json()
         self.assertEqual([q["id"] for q in english_search], [question_id])
-        self.assertEqual(found["image_ref"], "none")
+        self.assertEqual(found["image_ref"], f"upload:{image_id}")
         # The old image is immutable and remains available to saved results.
         self.assertEqual((await self.client.get(f"/api/v1/tests/images/{image_id}")).content, image.content)
         self.assertEqual((await self.client.put(f"{bank}/99999", headers=admin, json=update)).status_code, 404)
         async with self.sessions() as db:
             q = await db.get(Question, question_id)
             self.assertEqual(q.respuestas_correctas, ["B"])
-            self.assertEqual(q.nro_pregunta, 51)
+            self.assertEqual(q.nro_pregunta, 1736)
 
     async def test_edit_keeps_history_and_rejects_stale_attempt(self):
         admin = await self.login("admin")

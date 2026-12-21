@@ -7,6 +7,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func, case
 from sqlalchemy.exc import IntegrityError
 from app.core.question_bank import QuestionWrite, image_ref, apply_image
+from app.core.active_catalog import available_exam, ORIGINAL_MAX_REFERENCE
 from app.core.question_translations import translated_fields
 
 from app.core.database import get_db
@@ -50,8 +51,8 @@ async def get_admin_summary(
         User.is_premium.is_(True),
         (User.premium_until.is_(None)) | (User.premium_until > datetime.now(timezone.utc))
     )) or 0
-    total_questions = await db.scalar(select(func.count()).select_from(Question)) or 0
-    total_exams = await db.scalar(select(func.count()).select_from(Exam)) or 0
+    total_questions = await db.scalar(select(func.count()).select_from(Question).where(Question.is_active.is_(True))) or 0
+    total_exams = await db.scalar(select(func.count()).select_from(Exam).where(available_exam())) or 0
     total_results = await db.scalar(select(func.count()).select_from(TestResult)) or 0
 
     passed_results = await db.scalar(
@@ -61,7 +62,7 @@ async def get_admin_summary(
     tasa_aprobacion = round((passed_results / total_results) * 100) if total_results > 0 else 0
 
     cat_query = await db.execute(
-        select(Question.categoria, func.count(Question.id)).group_by(Question.categoria)
+        select(Question.categoria, func.count(Question.id)).where(Question.is_active.is_(True)).group_by(Question.categoria)
     )
     categorias_dist = [{"categoria": cat, "total": cnt} for cat, cnt in cat_query.all()]
 
@@ -200,7 +201,7 @@ async def generate_bulk_exams(
 ):
     if clase_licencia not in ("Clase B", "Clase C") or not 10 <= num_questions <= 35:
         raise HTTPException(status_code=400, detail="Selecciona una licencia válida y entre 10 y 35 preguntas")
-    stmt = select(Question).where(Question.clase_licencia.contains(clase_licencia))
+    stmt = select(Question).where(Question.is_active.is_(True), Question.clase_licencia.contains(clase_licencia))
     if categoria and categoria != "Mixto":
         stmt = stmt.where(Question.categoria == categoria)
 
@@ -259,7 +260,7 @@ async def list_questions_admin(
     catalog = select(
         Question.id.label("question_id"),
         func.row_number().over(order_by=Question.nro_pregunta).label("catalog_number"),
-    ).subquery()
+    ).where(Question.is_active.is_(True)).subquery()
     stmt = select(Question, catalog.c.catalog_number).join(catalog, catalog.c.question_id == Question.id)
     if categoria and categoria != "Todas":
         stmt = stmt.where(Question.categoria == categoria)
@@ -298,8 +299,10 @@ async def create_question(
     admin: User = Depends(require_admin),
     db: AsyncSession = Depends(get_db),
 ):
-    number = (await db.scalar(select(func.max(Question.nro_pregunta)))) or 0
-    question = Question(nro_pregunta=number + 1, **payload.fields())
+    if payload.image_action != "replace":
+        raise HTTPException(status_code=422, detail="An illustration is required for each new question.")
+    number = max(ORIGINAL_MAX_REFERENCE, (await db.scalar(select(func.max(Question.nro_pregunta)))) or 0)
+    question = Question(nro_pregunta=number + 1, is_active=True, **payload.fields())
     db.add(question)
     apply_image(db, question, payload)
     try:
@@ -320,6 +323,8 @@ async def update_question(
     question = await db.get(Question, question_id)
     if question is None:
         raise HTTPException(status_code=404, detail="Pregunta no encontrada")
+    if payload.image_action == "remove" or (payload.image_action == "keep" and not question.is_active):
+        raise HTTPException(status_code=422, detail="An active question must have an illustration. Upload a replacement image.")
     fields = payload.fields()
     if set(payload.clases) != set(question.clase_licencia.split(", ")) or payload.categoria != question.categoria:
         exams = (await db.scalars(select(Exam).join(ExamQuestion)
@@ -331,5 +336,6 @@ async def update_question(
     for key, value in fields.items():
         setattr(question, key, value)
     apply_image(db, question, payload)
+    question.is_active = True
     await db.commit()
     return {"id": question.id, "nro": question.nro_pregunta}

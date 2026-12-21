@@ -34,6 +34,7 @@ class Question(Base):
     clase_licencia = Column(String(50), nullable=False)  # Ej: "Clase C, Clase B"
     categoria = Column(String(120), nullable=False)
     imagen_url = Column(String(255), nullable=True)
+    is_active = Column(Boolean, nullable=False, default=False, server_default="0")
     texto_en = Column(Text, nullable=True)
     alternativas_en = Column(JSON, nullable=True)
     explicacion_en = Column(Text, nullable=True)

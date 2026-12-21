@@ -6,14 +6,14 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 
 ## Features
 
-- Illustrated question bank with 864 questions across nine categories.
+- Illustrated question bank with 1,295 active questions across nine categories.
 - 400 pre-generated exams (200 per license), including 20 general exams and 20 per topic for each license. The first three in each group are free.
 - Timed practice exams, express exams and topic-based study with answer explanations.
 - Exam history with saved corrections and a personal progress dashboard, including category accuracy, score trends, activity and personalized mistake practice.
 - In-progress answers and the exam deadline are preserved in the current browser tab. If a question has changed, a new attempt is required instead of grading stale answers.
 - Spanish and English interface and question catalog, with light and dark themes. Glossary definitions and text embedded in original illustrations remain in Spanish.
 - User registration, authentication, and Premium access with a development-only test checkout.
-- Administration panel with user management, question creation and editing, optional image uploads, filters and exam generation.
+- Administration panel with user management, question creation and editing, required illustrations, filters and exam generation.
 
 The application is an independent study tool. Its practice-exam scoring is not a certification or a guarantee of the official examination result. The timer and study/exam modes are intended for self-assessment, not proctored testing. Checkout is simulated in development; no real payments or card details are processed.
 
@@ -28,7 +28,7 @@ The application is an independent study tool. Its practice-exam scoring is not a
 ```text
 backend/
   app/                 API, models, schemas and database initialization
-  data/questions.sql   Original Spanish question catalog
+  data/questions*.sql  Original and expanded illustrated question catalog
   data/translations/   English question catalog (offline)
   tests/               Database and exam access tests
 frontend/
@@ -54,7 +54,7 @@ docker compose up -d
 - Frontend: http://localhost:5173
 - API documentation: http://localhost:8000/docs
 
-All 821 optimized WebP question images are included in `frontend/public/img/`. The image index supports shared images and multiple images per question. The administration panel displays consecutive catalog numbers while retaining original source references internally for image matching. Search by catalog number or question text; use `ref:1392` to look up an original source reference.
+All 1,232 optimized WebP question images are included in `frontend/public/img/`. The image index supports shared images and multiple images per question (1,299 source references, 1,315 associations). Four references (872, 1022, 1024, 1031) are withheld because their illustrations do not match the question. Other associations are checked by filename, not individually certified. The administration panel displays consecutive catalog numbers while retaining original source references internally for image matching. Search by catalog number or question text; use `ref:1392` to look up an original source reference.
 
 The backend generates a private session key in `backend/.session-key` on first startup, so login sessions survive restarts. A private `SECRET_KEY` in `.env` overrides this key. Never commit either file.
 
@@ -69,11 +69,11 @@ The default credentials are for local coursework only. Both ports are bound to l
 
 ### Manage questions and track progress
 
-- In **Admin → Question Bank**, use **Add question** or **Edit question**. Enter the question and answer alternatives in Spanish and English, select the license classes, category and shared correct answers. Explanations are optional, but must be entered in both languages when provided. Upload one PNG, JPEG or WebP illustration (up to 2 MB) or keep/remove the existing illustration. New uploads are stored in SQLite. Existing exam assignments are protected: changes that would make a question incompatible with an existing exam are rejected.
-- New questions are available in new express exams, topic practices and admin-generated exams. Existing exam question sets are not regenerated automatically.
+- In **Admin → Question Bank**, use **Add question** or **Edit question**. Enter the question and answer alternatives in Spanish and English, select the license classes, category and shared correct answers. Explanations are optional, but must be entered in both languages when provided. Upload one PNG, JPEG or WebP illustration (up to 2 MB) when creating a question, or keep/replace the existing illustration when editing. New uploads are stored in SQLite. Existing exam assignments are protected: changes that would make a question incompatible with an existing exam are rejected.
+- New questions are available in new express exams, topic practices and admin-generated exams. Valid existing exam question sets are retained. Exams containing archived questions are unavailable for new attempts; missing standard catalog slots are generated again without deleting old results.
 - In **Progress**, students can filter their saved exam and practice results by license and time period; view strengths, weak areas, pass rate, accuracy, score history, activity and frequently missed questions; and start a practice session based on their latest incorrect answers. Questions left unanswered count as incorrect. Previous periods are compared only when both have data.
 
-Existing SQLite databases are upgraded on startup without deleting results or replacing the original question bank. English translations cover all 1,735 questions in the original bank, including the 864 illustrated questions used for fresh installations. Older installations retain their full existing bank; startup fills missing or partially populated English questions, alternatives and explanations without inserting the extra historical questions into a fresh database. English fields are filled only when the original Spanish text matches, and existing admin translations are not overwritten on restart. Saved results retain the wording, answers, correction and image reference from the original submission in both languages; older results use a translation only when their original wording matches. A custom legacy question without a matching translation is explicitly shown in Spanish until an admin completes its English version.
+Existing SQLite databases are upgraded on startup without deleting results or replacing the original question bank. English translations cover all 1,735 questions in the original bank, including the 1,295 illustrated questions used for fresh installations. Older installations retain historical records; startup adds missing illustrated questions, archives questions without a supported image (unless an uploaded image exists), and fills missing or partially populated English fields. Archived records are excluded from the active administration and exam catalogs, but saved results remain accessible. English fields are filled only when the original Spanish text matches, and existing admin translations are not overwritten on restart. Saved results retain the wording, answers, correction and image reference from the original submission in both languages; older results use a translation only when their original wording matches. A custom legacy question without a matching translation is explicitly shown in Spanish until an admin completes its English version.
 
 Translations were generated offline using the CC BY 4.0 [OPUS-MT Spanish/Catalan/Occitan to English model](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-cat_oci_spa-en) ([CTranslate2 conversion](https://huggingface.co/CristianRojaas/opus-mt-tc-big-es-en-ct2-int8)) and checked for catalog coverage, answer-letter consistency and selected driving terminology. No translation service is required at runtime. Spanish is the reference version; English is a machine-assisted translation for academic review, not a certified translation. Original image labels and glossary definitions have not been translated.
 

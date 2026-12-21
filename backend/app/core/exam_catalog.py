@@ -66,8 +66,12 @@ def plan_catalog(questions, exams):
                 free = number <= FREE_EXAMS
                 # An older admin-created exam may already use this name with another size.
                 # Keep that record and use a separate name for the standard catalog slot.
-                if name in occupied and name not in valid:
-                    name = f"Catálogo - {name}"
+                original_name = name
+                replacement = 1
+                while name in occupied and name not in valid:
+                    prefix = "Catálogo" if replacement == 1 else f"Catálogo {replacement}"
+                    name = f"{prefix} - {original_name}"
+                    replacement += 1
                 if name in valid:
                     if valid[name].is_free != free:
                         access_updates.append((valid[name], free))

@@ -16,6 +16,7 @@ from app.api.routes_tests import can_access_exam, create_quick_exam, get_test_de
 from fastapi import HTTPException
 from app.models.models import Exam, ExamQuestion, Question, User, TestResult
 from app.core.exam_catalog import plan_catalog, exam_name
+from app.core.active_catalog import catalog_rows
 
 
 class CatalogTests(unittest.IsolatedAsyncioTestCase):
@@ -79,16 +80,18 @@ class CatalogTests(unittest.IsolatedAsyncioTestCase):
                 questions = (await db.scalars(
                     select(Question).order_by(Question.nro_pregunta)
                 )).all()
-                self.assertEqual(len(questions), 864)
-                self.assertEqual(len({q.nro_pregunta for q in questions}), 864)
+                self.assertEqual(len(questions), 1295)
+                self.assertTrue(all(q.is_active for q in questions))
+                self.assertEqual({q.nro_pregunta for q in questions}, set(catalog_rows()))
+                self.assertEqual(len({q.nro_pregunta for q in questions}), 1295)
                 self.assertEqual(len({q.categoria for q in questions}), 9)
-                self.assertEqual(sum("Clase B" in q.clase_licencia for q in questions), 701)
-                self.assertEqual(sum("Clase C" in q.clase_licencia for q in questions), 707)
+                self.assertEqual(sum("Clase B" in q.clase_licencia for q in questions), 1061)
+                self.assertEqual(sum("Clase C" in q.clase_licencia for q in questions), 1062)
 
                 checksum = 2166136261
                 for char in ",".join(str(q.nro_pregunta) for q in questions):
                     checksum = ((checksum ^ ord(char)) * 16777619) & 0xffffffff
-                self.assertEqual(checksum, 2704329343)
+                self.assertEqual(checksum, 732446317)
 
                 for q in questions:
                     self.assertTrue(q.texto)

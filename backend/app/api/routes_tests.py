@@ -9,6 +9,7 @@ from app.core.database import get_db
 from app.core.security import get_current_user, has_active_premium
 from app.core.scoring import passed_exam
 from app.core.question_bank import image_ref, question_revision
+from app.core.active_catalog import available_exam
 from app.core.progress import latest_mistakes
 from app.models.models import User, Exam, ExamQuestion, Question, TestResult, QuestionImage
 from app.schemas.schemas import ExamListItem, SubmitTestRequest
@@ -40,7 +41,7 @@ async def list_tests(
     stmt = select(Exam, func.coalesce(counts.c.total, 0)).outerjoin(counts, counts.c.exam_id == Exam.id)
     previous = select(TestResult.test_id).where(TestResult.user_id == current_user.id)
     quick = or_(Exam.categoria == "Express (10 Preguntas)", Exam.nombre.startswith("Práctica - "))
-    stmt = stmt.where(or_(
+    stmt = stmt.where(available_exam(), or_(
         Exam.owner_id == current_user.id,
         and_(Exam.owner_id.is_(None), or_(not_(quick), Exam.id.in_(previous)))
     ))
@@ -92,7 +93,7 @@ async def create_quick_exam(
     """Crea una práctica de hasta 10 preguntas, opcionalmente por categoría."""
     if clase_licencia not in ("Clase B", "Clase C"):
         raise HTTPException(status_code=400, detail="Clase de licencia no válida")
-    stmt = select(Question).where(Question.clase_licencia.contains(clase_licencia))
+    stmt = select(Question).where(Question.is_active.is_(True), Question.clase_licencia.contains(clase_licencia))
     if categoria is not None:
         stmt = stmt.where(Question.categoria == categoria)
     result = await db.execute(stmt)
@@ -135,7 +136,7 @@ async def create_mistake_practice(
     ).order_by(TestResult.fecha.desc(), TestResult.id.desc()))).all()
     ids = latest_mistakes(history)
     questions = (await db.scalars(select(Question).where(
-        Question.id.in_(ids), Question.clase_licencia.contains(clase_licencia)
+        Question.is_active.is_(True), Question.id.in_(ids), Question.clase_licencia.contains(clase_licencia)
     ))).all()
     if not questions:
         raise HTTPException(status_code=400, detail="No pending mistakes for this license class")
@@ -178,6 +179,8 @@ async def get_test_detail(
     if not exam:
         raise HTTPException(status_code=404, detail="Examen no encontrado")
     require_exam_access(exam, current_user)
+    if not exam.exam_questions or any(not link.question or not link.question.is_active for link in exam.exam_questions):
+        raise HTTPException(status_code=409, detail="This exam is archived because some questions are no longer available. Choose another exam.")
 
     questions_out = []
     for eq in exam.exam_questions:
@@ -226,6 +229,8 @@ async def submit_test(
     if not exam:
         raise HTTPException(status_code=404, detail="Examen no encontrado")
     require_exam_access(exam, current_user)
+    if not exam.exam_questions or any(not link.question or not link.question.is_active for link in exam.exam_questions):
+        raise HTTPException(status_code=409, detail="This exam is archived because some questions are no longer available. Choose another exam.")
 
     answers_map = {item.question_id: sorted(set(item.respuestas)) for item in payload.answers}
 

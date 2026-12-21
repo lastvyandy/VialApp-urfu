@@ -124,7 +124,7 @@ async def get_my_advanced_stats(
     if days not in (0, 7, 30):
         raise HTTPException(status_code=422, detail="Use 0, 7 or 30 days")
     stmt = select(TestResult).join(Exam).where(TestResult.user_id == current_user.id)
-    catalog = select(Question.categoria).distinct()
+    catalog = select(Question.categoria).where(Question.is_active.is_(True)).distinct()
     if license_class != "all":
         stmt = stmt.where(Exam.clase_licencia == license_class)
         catalog = catalog.where(Question.clase_licencia.contains(license_class))
@@ -132,14 +132,14 @@ async def get_my_advanced_stats(
     categories = (await db.scalars(catalog)).all()
     stats = calculate_progress(history, days, datetime.now(timezone.utc), categories)
     mistakes = latest_mistakes(history)
-    eligible = select(Question.id).where(Question.id.in_(mistakes))
+    eligible = select(Question.id).where(Question.is_active.is_(True), Question.id.in_(mistakes))
     if license_class != "all":
         eligible = eligible.where(Question.clase_licencia.contains(license_class))
     stats["mistakes_to_review"] = len((await db.scalars(eligible)).all()) if mistakes else 0
     frequent_ids = [item["question_id"] for item in stats["errores_frecuentes"]]
     # Display the current question reference, never another user's answer details.
     question_rows = (await db.execute(select(Question.id, Question.nro_pregunta, Question.texto, Question.texto_en)
-                                     .where(Question.id.in_(frequent_ids)))).all() if frequent_ids else []
+                                     .where(Question.is_active.is_(True), Question.id.in_(frequent_ids)))).all() if frequent_ids else []
     questions = {qid: (number, text, text_en) for qid, number, text, text_en in question_rows}
     stats["errores_frecuentes"] = [
         {**item, "nro": questions[item["question_id"]][0], "texto": questions[item["question_id"]][1], "texto_en": questions[item["question_id"]][2]}

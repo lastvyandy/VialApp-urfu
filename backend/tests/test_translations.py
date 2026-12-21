@@ -33,9 +33,10 @@ class TranslationTests(unittest.IsolatedAsyncioTestCase):
                 await load_questions(db)
                 await db.commit()
                 questions = (await db.scalars(select(Question).order_by(Question.nro_pregunta))).all()
-                self.assertEqual(len(questions), 864)
-                translations = catalog_translations()
-                self.assertEqual(set(translations), {q.nro_pregunta for q in questions})
+                self.assertEqual(len(questions), 1295)
+                translations = {**catalog_translations(), **legacy_catalog_translations()}
+                self.assertTrue({q.nro_pregunta for q in questions} <= set(translations))
+                self.assertTrue(all(q.is_active for q in questions))
                 for q in questions:
                     self.assertTrue(matches_source(translations[q.nro_pregunta], q.texto, q.alternativas, q.explicacion))
                     self.assertTrue(q.texto_en.strip())
@@ -135,7 +136,8 @@ class TranslationTests(unittest.IsolatedAsyncioTestCase):
                 self.assertEqual(item["explicacion_en"], legacy.explicacion_en)
                 await load_questions(db)
                 self.assertEqual(legacy.alternativas_en["A"], "Increase speed (reviewed)")
-                self.assertEqual(len((await db.scalars(select(Question))).all()), 865)
+                self.assertFalse(legacy.is_active)
+                self.assertEqual(len((await db.scalars(select(Question))).all()), 1296)
         finally:
             await engine.dispose()
 

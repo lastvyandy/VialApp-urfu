@@ -79,6 +79,10 @@ export default function QuestionEditor({ question, onClose, onSaved }) {
         'Complete the question and alternatives in both languages, choose a license class and correct answers. Include explanations in both languages or neither.'));
       return;
     }
+    if (!question && (imageAction !== 'replace' || !image)) {
+      setError(tr('Adjunta una ilustración para publicar la pregunta.', 'Attach an illustration to publish the question.'));
+      return;
+    }
     const payload = {
       texto: text, texto_en: textEn, categoria: category, clases: classes, explicacion: explanation, explicacion_en: explanationEn || null,
       alternativas: Object.fromEntries(options.map((o, i) => [letters[i], o.text])),
@@ -166,14 +170,14 @@ export default function QuestionEditor({ question, onClose, onSaved }) {
             </label>
           </div>
           <section className="space-y-2 rounded-xl border border-[#DDE7F2] p-3">
-            <h3 className="flex items-center gap-2 text-sm font-bold"><ImagePlus size={18}/>{tr('Ilustración (opcional)', 'Illustration (optional)')}</h3>
+            <h3 className="flex items-center gap-2 text-sm font-bold"><ImagePlus size={18}/>{tr('Ilustración (obligatoria)', 'Illustration (required)')}</h3>
             {imageAction === 'replace' && image ? <img src={image} alt={tr('Vista previa', 'Preview')} className="mx-auto max-h-52 max-w-full rounded-xl object-contain"/> :
               imageAction === 'keep' && question ? <QuestionImages number={question.nro} imageRef={question.image_ref}/> : null}
             <input type="file" accept="image/png,image/jpeg,image/webp" aria-label={tr('Adjuntar imagen', 'Attach image')} onChange={chooseImage} className="block w-full text-xs"/>
             <p className="text-xs text-[#516B88]">JPG, PNG, WebP · 2 MB</p>
             {reading && <p role="status" className="text-xs">{tr('Leyendo imagen…', 'Reading image…')}</p>}
             <div className="flex flex-wrap gap-2">
-              {(question || image) && <button type="button" className={secondary} onClick={() => resetImage('remove')}>{tr('Sin imagen', 'No image')}</button>}
+              {!question && image && <button type="button" className={secondary} onClick={() => resetImage('keep')}>{tr('Cancelar selección', 'Clear selection')}</button>}
               {question && imageAction !== 'keep' && <button type="button" className={secondary} onClick={() => resetImage('keep')}>{tr('Conservar original', 'Keep original')}</button>}
             </div>
           </section>
