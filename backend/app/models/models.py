@@ -1,5 +1,5 @@
 from datetime import datetime, timezone
-from sqlalchemy import Column, Integer, String, Boolean, DateTime, ForeignKey, JSON, Text
+from sqlalchemy import Column, Integer, String, Boolean, DateTime, ForeignKey, JSON, Text, LargeBinary
 from sqlalchemy.orm import relationship
 from app.core.database import Base
 
@@ -34,6 +34,14 @@ class Question(Base):
     clase_licencia = Column(String(50), nullable=False)  # Ej: "Clase C, Clase B"
     categoria = Column(String(120), nullable=False)
     imagen_url = Column(String(255), nullable=True)
+
+
+class QuestionImage(Base):
+    __tablename__ = "question_images"
+
+    id = Column(String(32), primary_key=True)
+    mime = Column(String(32), nullable=False)
+    data = Column(LargeBinary, nullable=False)
 
 
 class Exam(Base):

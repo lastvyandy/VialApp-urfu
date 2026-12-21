@@ -35,7 +35,7 @@ export default function QuestionCard({
         {question.texto}
       </h2>
 
-      <QuestionImages number={question.nro_pregunta} />
+      <QuestionImages number={question.nro_pregunta} imageRef={question.image_ref} />
 
       {/* Alternativas */}
       <div className="mt-6 space-y-3">

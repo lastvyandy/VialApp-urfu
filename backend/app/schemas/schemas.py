@@ -65,6 +65,7 @@ class AnswerItem(BaseModel):
 class SubmitTestRequest(BaseModel):
     answers: List[AnswerItem]
     mode: Literal["exam", "study"] = "exam"
+    revisions: Optional[Dict[int, str]] = None
 
 class QuestionOut(BaseModel):
     id: int

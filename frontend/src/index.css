@@ -212,3 +212,10 @@ body, .vial-shell { background: var(--vial-bg); color: var(--vial-text); }
 .vial-checkout-dialog::backdrop { background: #0f172ab8; backdrop-filter: blur(4px); }
 .vial-test-card { border-radius: 18px; padding: 20px; background: linear-gradient(135deg, #142542, #4146bc 70%, #5357cf); color: #fff; box-shadow: 0 8px 24px #18254c22; }
 @media (max-width: 360px) { .vial-payment-option { padding: 10px; gap: 8px; } .vial-test-card { padding: 15px; } }
+
+.vial-question-dialog {
+  width: min(660px, calc(100% - 24px)); max-height: calc(100dvh - 24px);
+  margin: auto; overflow-y: auto; border: 1px solid var(--vial-border); border-radius: 22px;
+  background: var(--vial-surface); color: var(--vial-text); box-shadow: 0 24px 70px #0005;
+}
+.vial-question-dialog::backdrop { background: #0f172ab8; backdrop-filter: blur(4px); }

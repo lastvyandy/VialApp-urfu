@@ -5,6 +5,8 @@ from pydantic import BaseModel, Field, ConfigDict
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func, case
+from sqlalchemy.exc import IntegrityError
+from app.core.question_bank import QuestionWrite, image_ref, apply_image
 
 from app.core.database import get_db
 from app.core.exam_catalog import exam_name
@@ -282,6 +284,50 @@ async def list_questions_admin(
             "alternativas": q.alternativas,
             "respuestas_correctas": q.respuestas_correctas,
             "explicacion": q.explicacion,
+            "image_ref": image_ref(q),
         }
         for q, catalog_number in result.all()
     ]
+
+
+@router.post("/questions", status_code=201)
+async def create_question(
+    payload: QuestionWrite,
+    admin: User = Depends(require_admin),
+    db: AsyncSession = Depends(get_db),
+):
+    number = (await db.scalar(select(func.max(Question.nro_pregunta)))) or 0
+    question = Question(nro_pregunta=number + 1, **payload.fields())
+    db.add(question)
+    apply_image(db, question, payload)
+    try:
+        await db.commit()
+    except IntegrityError:
+        await db.rollback()
+        raise HTTPException(status_code=409, detail="Another question was created. Please retry.")
+    return {"id": question.id, "nro": question.nro_pregunta}
+
+
+@router.put("/questions/{question_id}")
+async def update_question(
+    question_id: int,
+    payload: QuestionWrite,
+    admin: User = Depends(require_admin),
+    db: AsyncSession = Depends(get_db),
+):
+    question = await db.get(Question, question_id)
+    if question is None:
+        raise HTTPException(status_code=404, detail="Pregunta no encontrada")
+    fields = payload.fields()
+    if set(payload.clases) != set(question.clase_licencia.split(", ")) or payload.categoria != question.categoria:
+        exams = (await db.scalars(select(Exam).join(ExamQuestion)
+                                  .where(ExamQuestion.question_id == question.id))).all()
+        if any(exam.clase_licencia not in payload.clases or (
+            exam.categoria not in ("Mixto", "Express (10 Preguntas)", "Errores", payload.categoria)
+        ) for exam in exams):
+            raise HTTPException(status_code=409, detail="This change conflicts with existing exams. Keep their category and license classes or create a new question.")
+    for key, value in fields.items():
+        setattr(question, key, value)
+    apply_image(db, question, payload)
+    await db.commit()
+    return {"id": question.id, "nro": question.nro_pregunta}

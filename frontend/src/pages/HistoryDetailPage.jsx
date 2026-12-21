@@ -38,7 +38,7 @@ export default function HistoryDetailPage() {
                 {item.is_correct ? tr('Correcta', 'Correct') : tr('Incorrecta', 'Incorrect')}
               </div>
               <h2 className="mt-3 font-semibold text-[#173B63]">{item.texto_pregunta}</h2>
-              <QuestionImages number={item.nro_pregunta} />
+              <QuestionImages number={item.nro_pregunta} imageRef={item.image_ref} />
               <div className="mt-4 space-y-2">
                 {Object.entries(item.alternativas || {}).map(([letter, value]) => {
                   const correct = item.correct_answers?.includes(letter);

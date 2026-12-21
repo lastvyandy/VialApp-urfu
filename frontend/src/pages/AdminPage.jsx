@@ -16,11 +16,14 @@ import {
   BookOpen,
   RefreshCw,
   AlertTriangle,
+  Plus,
+  Pencil,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 import { apiFetch } from '../api';
 import QuestionImages from '../components/exams/QuestionImages';
+import QuestionEditor from '../components/admin/QuestionEditor';
 import { QUESTION_CATEGORIES } from '../data/questionCategories';
 
 export default function AdminPage() {
@@ -48,6 +51,7 @@ export default function AdminPage() {
   const [genMessage, setGenMessage] = useState('');
   const [genError, setGenError] = useState('');
 
+  const [editor, setEditor] = useState(null);
   const [questionSearch, setQuestionSearch] = useState('');
   const [questionCategory, setQuestionCategory] = useState('Todas');
   const [questionPage, setQuestionPage] = useState(0);
@@ -208,6 +212,15 @@ const filteredUsers = useMemo(() => {
 
   return (
     <div className="mx-auto max-w-6xl space-y-6 pt-6">
+      {editor && <QuestionEditor question={editor.question} onClose={() => setEditor(null)} onSaved={saved => {
+        setEditor(null);
+        setQuestionRetry(n => n + 1);
+        if (!editor.question) {
+          setQuestionSearch(`ref:${saved.nro}`); setQuestionCategory('Todas'); setQuestionPage(0);
+        }
+        loadAll();
+        setNotice({ text: tr('Pregunta guardada.', 'Question saved.'), error: false });
+      }}/>}
       {notice && <div role={notice.error ? 'alert' : 'status'} className={`flex items-center justify-between gap-3 rounded-xl p-4 text-sm ${notice.error ? 'bg-red-50 text-red-600' : 'bg-[#E7F8EF] text-[#148449]'}`}>
         <span>{notice.text}</span><button type="button" onClick={() => setNotice(null)} aria-label={tr('Cerrar aviso', 'Dismiss notice')} className="font-bold">×</button>
       </div>}
@@ -363,7 +376,7 @@ const filteredUsers = useMemo(() => {
           }`}
         >
           <BookOpen className="h-4 w-4" />
-          <span>{tr('Banco de Preguntas', 'Question Bank Explorer')}</span>
+          <span>{tr('Banco de Preguntas', 'Question Bank')}</span>
         </button>
       </div>
 
@@ -762,6 +775,11 @@ const filteredUsers = useMemo(() => {
       {/* PESTAÑA 3: BANCO DE PREGUNTAS */}
       {activeTab === 'questions' && (
         <section className="space-y-4">
+          <div className="flex justify-end">
+            <button type="button" onClick={() => setEditor({ question: null })} className="vial-primary inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold">
+              <Plus size={18}/>{tr('Agregar pregunta', 'Add question')}
+            </button>
+          </div>
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#D7E4F6] bg-white p-3.5 shadow-xs">
             <div className="relative flex-1 min-w-[220px]">
               <Search className="absolute left-3.5 top-2.5 h-4 w-4 text-[#6C7B90]" />
@@ -808,7 +826,7 @@ const filteredUsers = useMemo(() => {
                     {q.texto}
                   </h3>
 
-                  <QuestionImages number={q.nro} />
+                  <QuestionImages number={q.nro} imageRef={q.image_ref} />
 
                   <div className="mt-3 space-y-1">
                     {Object.entries(q.alternativas || {}).map(([letra, alt]) => {
@@ -834,6 +852,9 @@ const filteredUsers = useMemo(() => {
                     💡 {q.explicacion}
                   </p>
                 )}
+                <button type="button" onClick={() => setEditor({ question: q })} className="mt-3 inline-flex items-center justify-center gap-2 rounded-xl border border-[#C7D8FA] px-3 py-2 text-xs font-bold text-[#2457D6]">
+                  <Pencil size={15}/>{tr('Editar pregunta', 'Edit question')}
+                </button>
               </div>
             ))}
           </div>

@@ -1,6 +1,6 @@
 import random
 from typing import Optional, List, Literal
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Response
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, func, or_, and_, not_
 from sqlalchemy.orm import selectinload, load_only
@@ -8,7 +8,8 @@ from sqlalchemy.orm import selectinload, load_only
 from app.core.database import get_db
 from app.core.security import get_current_user, has_active_premium
 from app.core.scoring import passed_exam
-from app.models.models import User, Exam, ExamQuestion, Question, TestResult
+from app.core.question_bank import image_ref, question_revision
+from app.models.models import User, Exam, ExamQuestion, Question, TestResult, QuestionImage
 from app.schemas.schemas import ExamListItem, SubmitTestRequest
 
 router = APIRouter(prefix="/api/v1/tests", tags=["Tests & Exams"])
@@ -122,6 +123,16 @@ async def create_quick_exam(
     await db.refresh(exam)
     return {"id": exam.id, "nombre": exam.nombre}
 
+@router.get("/images/{image_id}")
+async def get_question_image(image_id: str, db: AsyncSession = Depends(get_db)):
+    image = await db.get(QuestionImage, image_id)
+    if not image:
+        raise HTTPException(status_code=404, detail="Image not found")
+    return Response(content=image.data, media_type=image.mime,
+                    headers={"Cache-Control": "public, max-age=31536000, immutable",
+                             "X-Content-Type-Options": "nosniff"})
+
+
 @router.get("/{test_id}")
 async def get_test_detail(
     test_id: int,
@@ -149,6 +160,8 @@ async def get_test_detail(
         questions_out.append({
             "id": q.id,
             "nro_pregunta": q.nro_pregunta,
+            "image_ref": image_ref(q),
+            "revision": question_revision(q),
             "texto": q.texto,
             "alternativas": q.alternativas,
             "categoria": q.categoria,
@@ -191,6 +204,8 @@ async def submit_test(
     detalles = []
     questions = [eq.question for eq in exam.exam_questions if eq.question]
     total_preguntas = len(questions)
+    if payload.revisions is not None and payload.revisions != {q.id: question_revision(q) for q in questions}:
+        raise HTTPException(status_code=409, detail="Questions have changed. Restart this attempt to use the current version.")
 
     for q in questions:
         user_ans = answers_map.get(q.id, [])
@@ -202,6 +217,7 @@ async def submit_test(
         detalles.append({
             "question_id": q.id,
             "nro_pregunta": q.nro_pregunta,
+            "image_ref": image_ref(q),
             "texto_pregunta": q.texto,
             "alternativas": q.alternativas,
             "categoria": q.categoria,

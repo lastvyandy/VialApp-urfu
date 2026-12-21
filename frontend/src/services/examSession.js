@@ -26,3 +26,14 @@ export function correctionQuestions(questions, results) {
     return result ? { ...question, correct_answers: result.correct_answers, explicacion: result.explicacion } : question;
   });
 }
+
+
+export function questionRevisions(questions) {
+  return Object.fromEntries(questions.map(question => [question.id, question.revision]));
+}
+
+export function sameRevisions(saved, questions) {
+  const current = questionRevisions(questions);
+  return !!saved && Object.keys(saved).length === Object.keys(current).length &&
+    Object.entries(current).every(([id, version]) => saved[id] === version);
+}

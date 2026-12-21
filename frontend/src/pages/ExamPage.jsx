@@ -10,7 +10,7 @@ import {
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
-import { readDraft, writeDraft, clearDraft, secondsRemaining, correctionQuestions } from '../services/examSession.js';
+import { readDraft, writeDraft, clearDraft, secondsRemaining, correctionQuestions, questionRevisions, sameRevisions } from '../services/examSession.js';
 import { apiFetch } from '../api';
 import { getExam } from '../services/examService';
 import ExamNavigator from '../components/exams/ExamNavigator';
@@ -40,6 +40,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [submitError, setSubmitError] = useState('');
+  const [revisionConflict, setRevisionConflict] = useState(false);
   const [notice, setNotice] = useState('');
 
   const [currentMode, setCurrentMode] = useState(initialMode);
@@ -67,7 +68,12 @@ function ExamSession({ testId, initialMode, draftKey }) {
         setExam(data);
         setQuestions(qs);
         originalQuestionsRef.current = qs;
-        const saved = readDraft(draftKey);
+        const previousDraft = readDraft(draftKey);
+        const saved = previousDraft && sameRevisions(previousDraft.revisions, qs) ? previousDraft : null;
+        if (previousDraft && !saved) {
+          clearDraft(draftKey);
+          setNotice(tr('Las preguntas se actualizaron. Se inició un nuevo intento.', 'Questions were updated. A new attempt was started.'));
+        }
         const duration = qs.length <= 15 ? 15 * 60 : 45 * 60;
         const end = Number.isFinite(saved?.deadline) ? saved.deadline : Date.now() + duration * 1000;
         setDeadline(end);
@@ -99,6 +105,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
     try {
       const payload = {
         mode: currentMode,
+        revisions: questionRevisions(originalQuestionsRef.current),
         answers: Object.entries(answers).map(([qId, resp]) => ({
           question_id: Number(qId),
           respuestas: resp,
@@ -113,6 +120,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
       setResultData(res);
       setReviewMode(false);
     } catch (err) {
+      setRevisionConflict(err.status === 409);
       setSubmitError(err.message);
     } finally {
       submittingRef.current = false;
@@ -137,7 +145,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
 
   useEffect(() => {
     if (!loading && exam && !resultData && !isErrorPractice && !error) {
-      writeDraft(draftKey, { answers, checkedQuestions, currentIndex, deadline });
+      writeDraft(draftKey, { answers, checkedQuestions, currentIndex, deadline, revisions: questionRevisions(originalQuestionsRef.current) });
     }
   }, [draftKey, loading, exam, resultData, isErrorPractice, error, answers, checkedQuestions, currentIndex, deadline]);
 
@@ -222,6 +230,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
     autoSubmittedRef.current = false;
     clearDraft(draftKey);
     setSubmitError('');
+    setRevisionConflict(false);
     setNotice('');
     setQuestions(originalQuestionsRef.current);
     setAnswers({});
@@ -277,7 +286,7 @@ function ExamSession({ testId, initialMode, draftKey }) {
   return (
     <div className="mx-auto max-w-4xl pt-6">
       {notice && <p role="status" className="mb-4 rounded-xl bg-[#EAF1FF] p-3 text-sm text-[#173B63]">{notice}</p>}
-      {submitError && <div role="alert" className="mb-4 rounded-xl bg-red-50 p-4 text-sm text-red-600">{submitError}<button type="button" disabled={submitting} onClick={handleSubmitExam} className="ml-3 font-bold underline">{tr('Reintentar envío', 'Retry submission')}</button></div>}
+      {submitError && <div role="alert" className="mb-4 rounded-xl bg-red-50 p-4 text-sm text-red-600">{submitError}<button type="button" disabled={submitting} onClick={revisionConflict ? () => { clearDraft(draftKey); window.location.reload(); } : handleSubmitExam} className="ml-3 font-bold underline">{revisionConflict ? tr('Reiniciar intento', 'Restart attempt') : tr('Reintentar envío', 'Retry submission')}</button></div>}
       {showExitConfirm && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4 backdrop-blur-xs">
           <div role="dialog" aria-modal="true" aria-label={tr('Salir del examen', 'Leave exam')} className="w-full max-w-md rounded-3xl bg-white p-6 shadow-xl space-y-4">

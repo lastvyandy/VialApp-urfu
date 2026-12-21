@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import imageIndex from 'virtual:question-images';
+import { API_BASE_URL } from '../../api';
 import { useLanguage } from '../../context/LanguageContext';
 
-function QuestionImage({ path, alt, unavailable }) {
+function QuestionImage({ src, alt, unavailable }) {
   const [failed, setFailed] = useState(false);
 
   if (failed) {
@@ -13,7 +14,6 @@ function QuestionImage({ path, alt, unavailable }) {
     );
   }
 
-  const src = import.meta.env.BASE_URL + path;
   return (
     <a href={src} target="_blank" rel="noopener noreferrer" className="vial-image-frame block w-fit min-w-0 max-w-full overflow-hidden rounded-xl">
       <img
@@ -28,9 +28,12 @@ function QuestionImage({ path, alt, unavailable }) {
   );
 }
 
-export default function QuestionImages({ number }) {
+export default function QuestionImages({ number, imageRef }) {
   const { tr } = useLanguage();
-  const images = imageIndex[number] || [];
+  const uploaded = /^upload:([a-f0-9]{32})$/.exec(imageRef || '');
+  const images = imageRef === 'none' ? [] : uploaded
+    ? [`${API_BASE_URL}/tests/images/${uploaded[1]}`]
+    : (imageIndex[number] || []).map(path => import.meta.env.BASE_URL + path);
   if (!images.length) return null;
 
   return (
@@ -38,7 +41,7 @@ export default function QuestionImages({ number }) {
       {images.map((path, i) => (
         <QuestionImage
           key={path}
-          path={path}
+          src={path}
           alt={tr(`Ilustración de la pregunta (${i + 1}/${images.length})`, `Question illustration (${i + 1}/${images.length})`)}
           unavailable={tr('Imagen no disponible.', 'Image unavailable.')}
         />
