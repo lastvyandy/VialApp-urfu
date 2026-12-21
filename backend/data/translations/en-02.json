@@ -1,0 +1,1056 @@
+[
+  {
+    "nro_pregunta": 196,
+    "source_hash": "4027732eac16826490a48688ec35c352626ba386f286ac96f2f176ff3c131ea5",
+    "texto_en": "In variable message signs on the roadway, the figure of a red 'X' (spare) indicates that the lane is closed to traffic.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The red equis on the lane forbids traffic in that lane."
+  },
+  {
+    "nro_pregunta": 200,
+    "source_hash": "71051517e99f65aa6cafe6c116cd19450253292ad333dd4d19259895f35f3c16",
+    "texto_en": "Why can a vehicle be parked on the LEFT side of a one-way street?",
+    "alternativas_en": {
+      "A": "Because there is an official 'E' signage that expressly authorizes it",
+      "B": "Because it doesn't bother anyone",
+      "C": "Because there's another car parked next door."
+    },
+    "explicacion_en": "Parking on the left is only allowed when there is regulatory signaling that allows it."
+  },
+  {
+    "nro_pregunta": 203,
+    "source_hash": "a441cf75e62b33d9304baee1254d8d11eafb378043ff68e64c04bae6355a5836",
+    "texto_en": "When facing a red light at a traffic light, what is the driver’s obligation?",
+    "alternativas_en": {
+      "A": "Slow down and move forward if no other vehicles are coming",
+      "B": "Stop over the crosswalk",
+      "C": "Stop completely before the vehicle stop line"
+    },
+    "explicacion_en": "The red light orders mandatory stop. It must stop before the stop line without invading the crosswalk."
+  },
+  {
+    "nro_pregunta": 204,
+    "source_hash": "76e58118650ca6c8df73a5b06010e9cdebe41075736360004053493d0154a2e2",
+    "texto_en": "If you’re leaving a highway where you’re driving at 100 km/h, how far in advance should you start signaling?",
+    "alternativas_en": {
+      "A": "At a distance of between 300 to 400 meters",
+      "B": "Between 30 and 100 meters",
+      "C": "At a minimum distance of 30 meters"
+    },
+    "explicacion_en": "On high-speed highways, the exit maneuver must be signaled 300 to 400 meters in advance before entering the deceleration lane."
+  },
+  {
+    "nro_pregunta": 205,
+    "source_hash": "3959149ad34e21750b840f6d7bb61ff1dce481a4d7e1dc8561ae06acf325c203",
+    "texto_en": "On a one-lane country road in one direction, what is the maximum speed limit allowed for light vehicles if there are no signs to the contrary?",
+    "alternativas_en": {
+      "A": "120 km/h",
+      "B": "100 km/h",
+      "C": "80 km/h"
+    },
+    "explicacion_en": "In rural areas, on roads with one lane per direction the limit for light vehicles is 100 km/h. It rises to 120 km/h on roads with two or more lanes per direction."
+  },
+  {
+    "nro_pregunta": 206,
+    "source_hash": "ae049e572636a0c7b2dead298ea9dcffe24f8e5de82710830cdf8f9006144b4a",
+    "texto_en": "How many meters from a fire hydrant and the entrance of a bomb house should be parked as MINIMUM?",
+    "alternativas_en": {
+      "A": "Less than 5 m and 10 m, respectively",
+      "B": "More than 1 m and 3 m, respectively",
+      "C": "More than 5 meters and more than 10 meters, respectively"
+    },
+    "explicacion_en": "Parking less than 5 meters from a fire tap and less than 10 meters from the entrance of a fire station or emergency centers."
+  },
+  {
+    "nro_pregunta": 208,
+    "source_hash": "52af2aef80bf9eb6c60f6254e82cde4d5a0cf76f0110bc99cbb457577744a013",
+    "texto_en": "Under what condition can a reserved parking lot be temporarily occupied by any vehicle?",
+    "alternativas_en": {
+      "A": "As long as the vehicle is the same size as the authorized",
+      "B": "As long as the driver remains in it and removes it immediately when the reservation holder arrives",
+      "C": "When I can't find another space on the block",
+      "D": "Under no circumstances; it is always forbidden"
+    },
+    "explicacion_en": "A reserved seat may be used momentarily only if the driver remains behind the wheel and is prepared to immediately give it to the owner."
+  },
+  {
+    "nro_pregunta": 209,
+    "source_hash": "98c16ed5b1f634e1a63e711cd422391acc263f2524fafba99d1f4ef8e7f5fe26",
+    "texto_en": "Indicate what the following three traffic signs mean from left to right:",
+    "alternativas_en": {
+      "A": "Transit in the opposite direction, Forbidden to stop, Highlight",
+      "B": "Do not enter, No parking and stop, Strong slope",
+      "C": "Do not enter, No parking, Highlight (speed reducer)"
+    },
+    "explicacion_en": "Do not enter (prohibition of passage), Prohibited to park (regulatory) and Highlight (warning of danger)."
+  },
+  {
+    "nro_pregunta": 211,
+    "source_hash": "502edb4dcd9146997651bb9e04f0d69fc21f83e22a72a8554ef37f30a977c52a",
+    "texto_en": "What do you notice when a yellow diamond-shaped sign shows a traffic light printed in the center?",
+    "alternativas_en": {
+      "A": "Pedestrian activated traffic light",
+      "B": "Synchronized traffic lights on the track",
+      "C": "Proximity to a traffic light-regulated intersection"
+    },
+    "explicacion_en": "Preventive signal that warns in advance of the proximity of a traffic light regulated crossing to reduce speed in time."
+  },
+  {
+    "nro_pregunta": 212,
+    "source_hash": "957ff93b946930d34dcceb661735d05f85fc3e7f37ed3bbe32d38a33e70cb769",
+    "texto_en": "With regard to the classification of traffic offences, it is correct to state that:",
+    "alternativas_en": {
+      "A": "It is only very serious to exceed the speed limit by 20 km/h",
+      "B": "Failure to respect the instruction of a STOP signal constitutes a very serious infringement.",
+      "C": "Not wearing a seat belt is a minor violation."
+    },
+    "explicacion_en": "Failure to stop at a stop sign or red light is a very serious violation punishable by a fine and license suspension."
+  },
+  {
+    "nro_pregunta": 214,
+    "source_hash": "d3ddb48c87e9b74b120bfd8f6be396e8fd1897a9c55598f6f499ed97446a9b3e",
+    "texto_en": "On one lane-by-one country road, which of the following vehicles can NOT exceed 90 km/h?",
+    "alternativas_en": {
+      "A": "Private cars",
+      "B": "Light trucks and SUVs",
+      "C": "Buses, trucks and school transport vehicles"
+    },
+    "explicacion_en": "Buses, trucks over 3,860 kg and school transport vehicles have a maximum limit of 90 km/h on rural roads of one lane per direction."
+  },
+  {
+    "nro_pregunta": 215,
+    "source_hash": "f039d52400dcb094a274e39f10e1811d88277007de2fda49a53eb408f8eff75d",
+    "texto_en": "What are the first signs of poisoning from carbon monoxide inhalation?",
+    "alternativas_en": {
+      "A": "Severe headache and nausea/vomiting",
+      "B": "Extreme sweating",
+      "C": "Increased appetite"
+    },
+    "explicacion_en": "Headache, nausea, vomiting, and dizziness are the first warnings of carbon monoxide poisoning."
+  },
+  {
+    "nro_pregunta": 216,
+    "source_hash": "1b917b75689a0972faaa5a6ddf472adedb4c5d723ce0a1f5a1beb55f62dc4190",
+    "texto_en": "When parking at night on public roads in an unlit area, you should do so with:",
+    "alternativas_en": {
+      "A": "Low lights on",
+      "B": "Parking lights on",
+      "C": "Emergency lights only"
+    },
+    "explicacion_en": "If you park at night on unlit roads, you should keep the parking lights on so that the car is visible."
+  },
+  {
+    "nro_pregunta": 217,
+    "source_hash": "c1089db9bc6897a79667b0207ce3484142d36e0332a9864a75ff5e866a49e472",
+    "texto_en": "What colors are the light signals present at railway crossings?",
+    "alternativas_en": {
+      "A": "White and yellow",
+      "B": "Yellow and red",
+      "C": "White and Red"
+    },
+    "explicacion_en": "Lights at railroad crossings are white (passage without visible train) and red flashing (mandatory train approach)."
+  },
+  {
+    "nro_pregunta": 218,
+    "source_hash": "c24897e2c9ce397a73579eaf3822d4c58ce4649dde3926b491fa4e2a67e6b873",
+    "texto_en": "When is a vehicle technically considered to be ‘STATION’?",
+    "alternativas_en": {
+      "A": "When stopped only at a red light",
+      "B": "When detained for longer than necessary to raise/lower passengers or cargo, or if the driver leaves the position",
+      "C": "When you stop for 5 seconds to take a passenger"
+    },
+    "explicacion_en": "Prolonged stoppage that exceeds the quick take-off or drop-off of passengers/cargo, or the abandonment of the pilot’s post, sets up a parking lot."
+  },
+  {
+    "nro_pregunta": 220,
+    "source_hash": "2d6d04a7bf79bfa54f28618d161c2ba00d1364b0259bd95b5bfb0783dff2af35",
+    "texto_en": "What kind of signage does a brown sign with the figure of a person skiing correspond to?",
+    "alternativas_en": {
+      "A": "At an informative sign of tourist or recreational attraction",
+      "B": "A warning sign of danger",
+      "C": "To a regulatory sign of prohibition"
+    },
+    "explicacion_en": "The informative signs of coffee background identify destinations, facilities or tourist and recreational attractions."
+  },
+  {
+    "nro_pregunta": 221,
+    "source_hash": "fa2ded1e83f42d69a8de8b9c3e857cb20c5b206d8a54c7e8c2590c01b45ac7b6",
+    "texto_en": "Indicate what the following three road signs mean in order:",
+    "alternativas_en": {
+      "A": "Obligatory address, Narrow bridge, School area",
+      "B": "right turn, Narrow road, Children playing",
+      "C": "Obligatory address, Narrow road, Pedestrian area"
+    },
+    "explicacion_en": "Mandatory address (blue/white arrow), Narrow Bridge (narrow warning) and School Zone (school warning)."
+  },
+  {
+    "nro_pregunta": 222,
+    "source_hash": "63002a95104184084ebdf5f4f69325cb2dc0e45715ffb1c8a1c0fa4d766582ac",
+    "texto_en": "Indicate what the following three road signs mean in order:",
+    "alternativas_en": {
+      "A": "Rail crossing at barrier-free level, No overtaking, Maximum width",
+      "B": "Rail crossing level with barriers, Forbidden circular, Maximum width",
+      "C": "Barrier-free rail crossing, Double-track end, Maximum weight"
+    },
+    "explicacion_en": "Rail crossings without barriers, overpass/overtaking prohibition and maximum vehicle width restriction."
+  },
+  {
+    "nro_pregunta": 223,
+    "source_hash": "2fb9e8eb9a8ad06e1a90479b845d1bc0cb8f77b1783672cd808d797a6300ae97",
+    "texto_en": "Indicate what the following three road signs mean in order:",
+    "alternativas_en": {
+      "A": "Slippery pavement, Proximity of crossing, Prohibited parking and stopping",
+      "B": "Gravel screening, Proximity of church, Parking prohibited",
+      "C": "Slippery pavement, Proximity of crossing, Parking prohibited only"
+    },
+    "explicacion_en": "Slippery road (skidding car), junction ahead (black cross), and no stopping or parking (red X inside a blue and red circle)."
+  },
+  {
+    "nro_pregunta": 224,
+    "source_hash": "a8bfe6c432f5050ece474f71611cd27fe1251495e9f190b3f7d95e635b1c1d46",
+    "texto_en": "Indicate what the following three road signs mean in order:",
+    "alternativas_en": {
+      "A": "No left turn, YIELD sign ahead, dip in the road",
+      "B": "Don't enter, Give way, Bridge proximity",
+      "C": "No left turn, yield, speed bump"
+    },
+    "explicacion_en": "Left turn ban, Cede Next Step warning, and Baden warning (road depression)."
+  },
+  {
+    "nro_pregunta": 225,
+    "source_hash": "48b433c3ea338835f25ade958707521d404f482c42091abe24ced5d0ca9a3e06",
+    "texto_en": "What danger does a yellow sign showing the silhouette of a skidding vehicle warn of?",
+    "alternativas_en": {
+      "A": "Successive Curves on the Road",
+      "B": "Slippery flooring",
+      "C": "Loose gravel projection"
+    },
+    "explicacion_en": "Road or slippery pavement hazard warning sign."
+  },
+  {
+    "nro_pregunta": 232,
+    "source_hash": "1dde9df3783e793f3601c91153b85a9cc3f97aa10a741f1a0c331271fd88cec5",
+    "texto_en": "What does a preventive sign that shows the slanted profile of a car on a road step warn about?",
+    "alternativas_en": {
+      "A": "Existence of a significant difference in level between the roadway and the shoulder or between adjacent lanes",
+      "B": "Unprotected riverbank",
+      "C": "Proximity of parking area"
+    },
+    "explicacion_en": "Side slope warning sign on the road or shoulder."
+  },
+  {
+    "nro_pregunta": 233,
+    "source_hash": "0ecf8643a7242f124ddc5ff818e94a9935e769c504ae5782ff763a6ee5fa52a9",
+    "texto_en": "Just before entering a bridge you find a regulatory sign with the text '10 t'. It means that:",
+    "alternativas_en": {
+      "A": "Trucks must go at 10 km/h",
+      "B": "Vehicles whose total weight (with cargo) exceeds 10 tonnes are prohibited from driving.",
+      "C": "It is forbidden to pass cars over 10 meters long."
+    },
+    "explicacion_en": "Authorized maximum total weight restriction signal of 10 tons."
+  },
+  {
+    "nro_pregunta": 234,
+    "source_hash": "c4d7ecec0eda8e7e13ba1f600a5753c4f3e0e34d91295e58616b35f4a23467f3",
+    "texto_en": "What does the blue sign indicate with the figure of a step over level and two separate roads?",
+    "alternativas_en": {
+      "A": "End of Highway",
+      "B": "Start of Highway or Highway",
+      "C": "Narrow bridge proximity"
+    },
+    "explicacion_en": "Informational sign of Highway Start."
+  },
+  {
+    "nro_pregunta": 235,
+    "source_hash": "d4fb8abbfe77aac8e8d60e639d2a7b645bac3fe57754bff1ac4b9bda5281380e",
+    "texto_en": "What do consecutive highway signs indicate that show diagonal bars and distances of 200 m and 100 m?",
+    "alternativas_en": {
+      "A": "The proximity of the start of a deceleration lane to exit the highway",
+      "B": "A crossing of high danger",
+      "C": "A step in elevation in 100 meters"
+    },
+    "explicacion_en": "Approaching beacons that announce the proximity of the exit deceleration lane."
+  },
+  {
+    "nro_pregunta": 236,
+    "source_hash": "948275f271535eb186d9ca78fa2bc8fc0934fae7b51461f1e0eb55d561f6f249",
+    "texto_en": "What does the highway sign with the figure of a bridge crossed by a red diagonal indicate?",
+    "alternativas_en": {
+      "A": "End of Highway",
+      "B": "Automatic toll obligation",
+      "C": "Step over cut level"
+    },
+    "explicacion_en": "Information sign for Highway Term."
+  },
+  {
+    "nro_pregunta": 238,
+    "source_hash": "f6c086f855166f3a63736eb8f44891fe7b268edb35971ab979ac991881d44ed6",
+    "texto_en": "What background colour are the information signs installed on motorways as a rule?",
+    "alternativas_en": {
+      "A": "Blue or green",
+      "B": "White with red skirt",
+      "C": "Bright yellow"
+    },
+    "explicacion_en": "On highways, information signs use blue or green background (and coffee for tourist attractions)."
+  },
+  {
+    "nro_pregunta": 239,
+    "source_hash": "cd55d4dfed660f35d4a4089bc7e7231a3b163627907392b91983c3a0cd585e2b",
+    "texto_en": "Wider-than-normal dash marks on the right side of a highway roadway indicate:",
+    "alternativas_en": {
+      "A": "The existence and start of a deceleration lane to exit",
+      "B": "An enabled parking area",
+      "C": "A public transport location"
+    },
+    "explicacion_en": "Thick segmented lines demarcate the deceleration lane for highway exits."
+  },
+  {
+    "nro_pregunta": 242,
+    "source_hash": "39d1455d538ae9e83f7ce49e17588bc545318f86dcc607a84ae9f6f9242fcd20",
+    "texto_en": "What is the name of the yellow panels with black arrows that are installed to guide in tight curves?",
+    "alternativas_en": {
+      "A": "Permanent directional eyeliner",
+      "B": "Corner Milestones",
+      "C": "Turntables"
+    },
+    "explicacion_en": "Permanent directional eyeliners that mark the curvature of the road."
+  },
+  {
+    "nro_pregunta": 245,
+    "source_hash": "2617c27a2e966ff7aef2a7787b76cacca88e152a5cb3f5bb6abb896005ac3924",
+    "texto_en": "What restriction does the circular signal that carries a measure in meters between two vertical arrows (e.g. '4.20 m') impose?",
+    "alternativas_en": {
+      "A": "Prohibits the passage of vehicles whose total height exceeds the indicated measure.",
+      "B": "Maximum width allowed",
+      "C": "Maximum length of vehicle"
+    },
+    "explicacion_en": "Maximum permitted height regulation signal."
+  },
+  {
+    "nro_pregunta": 247,
+    "source_hash": "33dbae27a4c5d131f0e38c63eedc963f4117ad05e1233c3ddc18e20cdbe9115e",
+    "texto_en": "Which restriction sets the regulatory signal showing a figure accompanied by a 't' (e.g. '10 t')?",
+    "alternativas_en": {
+      "A": "Maximum weight allowed to travel on the road",
+      "B": "Maximum length allowed",
+      "C": "Mandatory minimum speed"
+    },
+    "explicacion_en": "Permitted Maximum Weight (gross weight of the car + load)."
+  },
+  {
+    "nro_pregunta": 250,
+    "source_hash": "2ba1349a1aa0916cca799a81930a283ac6bd1e360665422d70f5ebd445aa3662",
+    "texto_en": "'Notify priorities of use of the routes, prohibitions, restrictions and obligations. Their non-compliance is a legal violation.' To which group of signals corresponds?",
+    "alternativas_en": {
+      "A": "Regulatory signals",
+      "B": "Informative signals",
+      "C": "Danger Warning Signs"
+    },
+    "explicacion_en": "Official legal definition of regulatory signals."
+  },
+  {
+    "nro_pregunta": 251,
+    "source_hash": "ce318b4bc4669f2e80e4cff58d1ad676e00c49006fc7baba5a6242758e79c1f4",
+    "texto_en": "Within the regulatory signals, the 'Priority Signals' are those that:",
+    "alternativas_en": {
+      "A": "They regulate the preference or right of way in crossings or conflict sectors.",
+      "B": "Banning the passage of trucks",
+      "C": "Set the maximum speed"
+    },
+    "explicacion_en": "They regulate which user passes first (e.g. STOP, Give in, Stop Kids)."
+  },
+  {
+    "nro_pregunta": 254,
+    "source_hash": "b2336e13a9f93c9c5db218e0131e3488542720d43b3244aee9c76d7d462331ec",
+    "texto_en": "What group of traffic signs does a brown background sign with a white symbol belong to?",
+    "alternativas_en": {
+      "A": "To the Informational Signs of tourist or recreational attraction",
+      "B": "To Danger Warning Signs",
+      "C": "To the Regulatory Signs"
+    },
+    "explicacion_en": "A brown background is used worldwide to identify tourist and recreational signs."
+  },
+  {
+    "nro_pregunta": 256,
+    "source_hash": "51f9b44a73648379b43cb2c8df81556f26144473ea02bf978fc8c430122bc98b",
+    "texto_en": "What does the highway sign showing a curved, handle-shaped arrow turning backwards indicate?",
+    "alternativas_en": {
+      "A": "Return of highway to unevenness",
+      "B": "Direct Output",
+      "C": "Entry to highway"
+    },
+    "explicacion_en": "Informational return signal enabled to uneven on the highway."
+  },
+  {
+    "nro_pregunta": 258,
+    "source_hash": "f3af8849c1011c685dd97e6167a27cde917592c4f49625d382b9e3478c7ba36d",
+    "texto_en": "The brown traffic signs inform about places of tourist or recreational attraction.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The color coffee is exclusive for tourism and recreation."
+  },
+  {
+    "nro_pregunta": 261,
+    "source_hash": "b8e29a605f36b0e61ba617d4701a5ca18a14fe0846ef02c7dcbafeaed027b191",
+    "texto_en": "Which of the following signals impose a transit OBLIGATION? (Select several)",
+    "alternativas_en": {
+      "A": "Transit in one direction only",
+      "B": "Exclusive pedestrian traffic",
+      "C": "Keep your right"
+    },
+    "explicacion_en": "These are all regulatory signals that require mandatory traffic mandates."
+  },
+  {
+    "nro_pregunta": 262,
+    "source_hash": "092155e693a4c63db239b5fc6fce8f25d393751395a63b4c651514cb1c72e783",
+    "texto_en": "What signs warn of the proximity or location of a railroad crossing? (Select several)",
+    "alternativas_en": {
+      "A": "Rail crossing at barrier-free level",
+      "B": "St. Andrew's Cross",
+      "C": "Rail crossing level with barriers"
+    },
+    "explicacion_en": "These are all specific warning signs of railroad crossings."
+  },
+  {
+    "nro_pregunta": 264,
+    "source_hash": "4e9e9247fc33e7bcabfc664d09e9c02d7ab650be3c966e126d7f63c9d65fac68",
+    "texto_en": "What does the regulatory or informational sign with the legend 'PEEJE' indicate?",
+    "alternativas_en": {
+      "A": "Proximity of a mandatory toll collection place",
+      "B": "Truck weighing station",
+      "C": "Gas station"
+    },
+    "explicacion_en": "It announces the proximity of a toll collection place."
+  },
+  {
+    "nro_pregunta": 265,
+    "source_hash": "8d19d5a32918bf2ab337be233c248ff54ffae1039ae7786638dee8e0a865b3a9",
+    "texto_en": "What does the blue or white circular sign showing the drawing of a spotlight with tilted beams of light indicate?",
+    "alternativas_en": {
+      "A": "Obligation to drive with low lights on",
+      "B": "Obligation to turn on high beams",
+      "C": "Near toll"
+    },
+    "explicacion_en": "Regulatory signal that requires lighting low lights (except factory DRL)."
+  },
+  {
+    "nro_pregunta": 266,
+    "source_hash": "210e457d1fff95a60fc9778eb975e4d729039cd534c9c4e0d7871c4fb96f91bb",
+    "texto_en": "What is the warning sign that shows stones falling from a hillside onto a vehicle?",
+    "alternativas_en": {
+      "A": "Danger by landslide or roadside roll-over zone",
+      "B": "Danger of hail",
+      "C": "Caudacious river"
+    },
+    "explicacion_en": "Warning sign for stone/earth falls on the road."
+  },
+  {
+    "nro_pregunta": 269,
+    "source_hash": "63bdac9b3976816e6121408d3d577615d174375ec26161148fb48ba7b674e031",
+    "texto_en": "Waiting on a side street to enter a main road, a car on the left signals turn towards your street. You should:",
+    "alternativas_en": {
+      "A": "Wait patiently until the vehicle actually started to turn",
+      "B": "Start accelerating before it arrives",
+      "C": "Moving forward confidently"
+    },
+    "explicacion_en": "Do not rely blindly on a flashing turn signal; wait until the vehicle actually starts to turn."
+  },
+  {
+    "nro_pregunta": 270,
+    "source_hash": "68d5f80d778410bb15087fe58a78d559850f964efffd1ebb91f5bc5fe1a1c182",
+    "texto_en": "At which of the following locations would parking your vehicle cause a serious hazard or obstruction? (Select several)",
+    "alternativas_en": {
+      "A": "On sidewalks, pedestrian crossings or exclusive pedestrian paths",
+      "B": "In a demarcated parking space",
+      "C": "More than 20 meters from a junction"
+    },
+    "explicacion_en": "Parking in sidewalks or zebra steps blocks the pedestrian and generates a serious risk of abuse."
+  },
+  {
+    "nro_pregunta": 271,
+    "source_hash": "f725457951ac72d3ce815285fc5ba5f2d72d51af7c3f0cf53d5a9b3f9cfe5abf",
+    "texto_en": "In the case of an urban road without signs regulating parking, it is RIGHT that:",
+    "alternativas_en": {
+      "A": "You should park on the right side, leaving at least 10 meters away from the corner",
+      "B": "You can park in double row for 2 minutes",
+      "C": "You can park on the bandejon"
+    },
+    "explicacion_en": "Park on the right, parallel to the gutter and more than 10 m from the corner."
+  },
+  {
+    "nro_pregunta": 276,
+    "source_hash": "37e233438af3b74ff7b08a948d2e19555a36633678e4e54ac794eeba5dbc901c",
+    "texto_en": "What background colors and symbols characterize Hazard Warning signs?",
+    "alternativas_en": {
+      "A": "Yellow background and black color symbol",
+      "B": "White background and red border",
+      "C": "Blue background"
+    },
+    "explicacion_en": "Preventive signs: diamond with yellow background and black symbols."
+  },
+  {
+    "nro_pregunta": 277,
+    "source_hash": "2096b0654adb91c82d73523451baf1368f253e629921dc78003c0c24fd0f35f1",
+    "texto_en": "Indicate the meaning in order of the three regulatory and preventive signs shown:",
+    "alternativas_en": {
+      "A": "Yield, Turn right, Forbidden to turn 'U'",
+      "B": "Yield Passage, Highway Exit, Do Not Enter",
+      "C": "End of restriction, Allowed to rotate, Do not U-turn"
+    },
+    "explicacion_en": "Sign LET THE STEP, RIGHT CURVE warning and U-turn ban."
+  },
+  {
+    "nro_pregunta": 279,
+    "source_hash": "c3fd438c612e06c4724f97164adecfe68e6c051678932dac589675d815eabc13",
+    "texto_en": "What functional group do square diagonally placed signals with yellow background belong to?",
+    "alternativas_en": {
+      "A": "Warning Signs of Danger (Preventive)",
+      "B": "Signs of Restriction",
+      "C": "Informative signals"
+    },
+    "explicacion_en": "They are preventive signs designed to warn of unforeseen or permanent risks."
+  },
+  {
+    "nro_pregunta": 282,
+    "source_hash": "8f5ba3a97304cc45d52a05839c836616d359ed7c6ef20a44a415177e96fe88e5",
+    "texto_en": "If you have a mechanical failure on the highway and you can’t get on the side of the road, you should:",
+    "alternativas_en": {
+      "A": "Switch on the hazard warning lights and remain inside with your seat belt fastened.",
+      "B": "Go down to the road to ask for help",
+      "C": "Install triangles in the middle of the active rail"
+    },
+    "explicacion_en": "Signal with flashing lights and stay protected in the belted cabin."
+  },
+  {
+    "nro_pregunta": 283,
+    "source_hash": "5f710c204a51097476a0fc671d0fcbc27f57eb1c37391c37e050eef98b98c701",
+    "texto_en": "Faced with a strong skidding of the rear wheels, the general control maneuver consists of:",
+    "alternativas_en": {
+      "A": "Do not brake or depress the clutch; gently steer in the same direction that the rear of the vehicle is sliding.",
+      "B": "Stopping dry",
+      "C": "Accelerate thoroughly"
+    },
+    "explicacion_en": "Steering wheel in the direction of tail slip without braking that blocks the wheels."
+  },
+  {
+    "nro_pregunta": 287,
+    "source_hash": "1b28841e32a120b999842ea90c7120a2cb284cfb4bf656aecb0905082f1f86f8",
+    "texto_en": "Is it allowed to park motorcycles on the sidewalk or sidewalk?",
+    "alternativas_en": {
+      "A": "No, it is prohibited (sidewalks are pedestrian-only)",
+      "B": "Yes, if the sidewalk is wide",
+      "C": "Yes, on holidays"
+    },
+    "explicacion_en": "Motorcycles and cars are forbidden to park on the pedestrian sidewalk."
+  },
+  {
+    "nro_pregunta": 289,
+    "source_hash": "02946536343f96a0215c635a66e03807a7dfd04119a1ce72a8c993057ab9317f",
+    "texto_en": "Legal definition of PARKING on public roads:",
+    "alternativas_en": {
+      "A": "Paralyzing a vehicle with or without a driver for longer than is necessary to take/leave passengers or cargo",
+      "B": "Stopping 5 seconds at a traffic light",
+      "C": "Stopping at a Ceda el Paso"
+    },
+    "explicacion_en": "Any prolonged stop beyond the time needed for passengers or cargo to be quickly loaded or unloaded is considered parking."
+  },
+  {
+    "nro_pregunta": 292,
+    "source_hash": "660dbcd3211a2fdcd0db7a748ec78748aba923241edf85f6344ce18a0e0b9330",
+    "texto_en": "The effect produced after smoking cocaine base paste is rapid and intense, appearing in seconds and lasting a few minutes.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. It causes immediate and serious alteration of the driving ability."
+  },
+  {
+    "nro_pregunta": 301,
+    "source_hash": "07fda5cc158ad91c2dd49c062edac0fcaf4f1afb25f7d55d9414585795e381a4",
+    "texto_en": "Stacking luggage or cargo in height against the passenger’s backrest on a motorcycle causes:",
+    "alternativas_en": {
+      "A": "Raises the center of gravity of the assembly, seriously impairing stability",
+      "B": "Lower the center of gravity",
+      "C": "Does not affect stability"
+    },
+    "explicacion_en": "Raises the center of gravity by making the motorcycle unstable and unmanageable in curves."
+  },
+  {
+    "nro_pregunta": 302,
+    "source_hash": "0c14857e1cc5207bac29d2ce48518c607c00682e60217915e89206d10bde929a",
+    "texto_en": "If the motorcycle does not have fixed handles, where should the passenger be fastened?",
+    "alternativas_en": {
+      "A": "Passing both hands around the driver’s waist",
+      "B": "Support the arms on the shoulders of the pilot",
+      "C": "Taking it from the helmet"
+    },
+    "explicacion_en": "It should be fastened firmly to the waist of the pilot to accompany the movements of the body."
+  },
+  {
+    "nro_pregunta": 306,
+    "source_hash": "2bd63f09ea83c30bf262c8341d05625568dae41c7f15b18cdce14f7dbcab8a18",
+    "texto_en": "In a straight section of road, the phenomenon of the 'linear perspective' generates the optical illusion that:",
+    "alternativas_en": {
+      "A": "The point where the lines of the road converge is farther away than it really is.",
+      "B": "The road is getting shorter",
+      "C": "Driving uphill"
+    },
+    "explicacion_en": "Convergent parallel lines distort the distance calculation."
+  },
+  {
+    "nro_pregunta": 308,
+    "source_hash": "6b42e6afe2631a2ac2ad51876391c5a5d84e4e6628d6aad03a89bc377dde97ea",
+    "texto_en": "A vehicle that exits and enters traffic from a garage or private property:",
+    "alternativas_en": {
+      "A": "Always lacks the right of way in front of pedestrians and vehicles",
+      "B": "Preference is given to a motorcycle.",
+      "C": "Preference is given to pedestrians"
+    },
+    "explicacion_en": "When leaving a private area, the preference is lost to all traffic on public roads."
+  },
+  {
+    "nro_pregunta": 309,
+    "source_hash": "16c3ac522852beb14b91ada611955517903d07894929c5060799fe7a41934cb9",
+    "texto_en": "If you are driving behind an articulated truck that opens to the left to turn right on narrow street, you should:",
+    "alternativas_en": {
+      "A": "Stay behind him until he completes his turn maneuver.",
+      "B": "Get over it fast on the right",
+      "C": "Playing the horn"
+    },
+    "explicacion_en": "Long trucks open to turn; trying to get in on the right will lead to imprisonment."
+  },
+  {
+    "nro_pregunta": 310,
+    "source_hash": "efba52adfc7a3963eb4ff223eec2982f11a7d162fe71d06c40bbb14c4ea020c3",
+    "texto_en": "In non-urban areas, when the road has 2 or more lanes per direction, the maximum speed for cars is:",
+    "alternativas_en": {
+      "A": "120 km/h",
+      "B": "100 km/h",
+      "C": "90 km/h"
+    },
+    "explicacion_en": "Maximum rural speed limit on roads with 2 or more lanes in each direction = 120 km/h."
+  },
+  {
+    "nro_pregunta": 311,
+    "source_hash": "2c1afb23fcb6e3803ee6cd531ebad22efc16650d8fbe56c7d249ac3f61d4c1ec",
+    "texto_en": "If white lights come on in the rear of the car ahead, they warn that:",
+    "alternativas_en": {
+      "A": "The vehicle has set the reverse gear and will reverse.",
+      "B": "You're going to turn right.",
+      "C": "He's going to slow down."
+    },
+    "explicacion_en": "Rear white lights indicate reverse gear."
+  },
+  {
+    "nro_pregunta": 312,
+    "source_hash": "b0e26e6285cf6d1fbb3e5bc64eaf94aed36e7f877a4752d35ea33a6dc06a2508",
+    "texto_en": "What main aspects should be assessed when choosing a child restraint system (CRS)?",
+    "alternativas_en": {
+      "A": "Child's weight, height and age; vehicle compatibility and anchorages; easy installation and accredited standards",
+      "B": "Car Tapestry Color",
+      "C": "Exclusively the commercial price"
+    },
+    "explicacion_en": "Body compatibility, car anchors and certified installation."
+  },
+  {
+    "nro_pregunta": 317,
+    "source_hash": "cd201d5b72d55243d0ff4deed49d12c27d76ea9bfa2c93a47bd885f61aaf040f",
+    "texto_en": "If you find a line of schoolchildren crossing the driveway at a zebra pass enabled, you should:",
+    "alternativas_en": {
+      "A": "Give them the step always, because they have absolute preference",
+      "B": "Move slowly if it’s out of school.",
+      "C": "Playing the horn"
+    },
+    "explicacion_en": "Yield by coming to a complete stop until the last schoolchild has finished crossing."
+  },
+  {
+    "nro_pregunta": 318,
+    "source_hash": "5f18313c62a1c84a970c2aca8a5519dc1335eb2aad8f0c3905ab0e461d05346b",
+    "texto_en": "The rule requires driving on the right half of the roadway, except when:",
+    "alternativas_en": {
+      "A": "In urban traffic the roadway has 3 or more lanes demarcated in the same direction",
+      "B": "Hay tacos",
+      "C": "Be Night Time"
+    },
+    "explicacion_en": "With 3 or more urban lanes per direction, the use of lanes is authorized according to destination."
+  },
+  {
+    "nro_pregunta": 319,
+    "source_hash": "5ce5fec8cf177a400e1a9e2a416240fc386905c18064f7ed716a0c166c24b6c1",
+    "texto_en": "It is allowed not to travel on the right half of the road in the following situations: (Select several)",
+    "alternativas_en": {
+      "A": "Passing or overtaking another vehicle in the same direction",
+      "B": "When the right lane is obstructed by work or breakdown",
+      "C": "On signposted one-way urban roads"
+    },
+    "explicacion_en": "Legal exceptions to the obligation to stay on the right."
+  },
+  {
+    "nro_pregunta": 320,
+    "source_hash": "ed2883b23c53b16c0010673d3b3b82a09d786b84eedcd6c5d2fe802aa39800d2",
+    "texto_en": "On dual-transit roads, when crossing two vehicles moving in the opposite direction:",
+    "alternativas_en": {
+      "A": "No one should pass over the axis of the road (demarcated or imaginary)",
+      "B": "They must sound the horn.",
+      "C": "They must turn on the emergency lights."
+    },
+    "explicacion_en": "It is prohibited to mount or cross the central splitter axis to avoid a frontal collision."
+  },
+  {
+    "nro_pregunta": 323,
+    "source_hash": "91a4d755a5fe1a4decc7bef032ed608aa0f112820825b08c9fdaf612a8c8a94c",
+    "texto_en": "What lights should a vehicle carry when driving on public roads at night?",
+    "alternativas_en": {
+      "A": "Low lights on",
+      "B": "High Lights",
+      "C": "Parking lights only"
+    },
+    "explicacion_en": "In urban areas it is mandatory to use low lights."
+  },
+  {
+    "nro_pregunta": 326,
+    "source_hash": "5b9b81c3b3b4fcefacdcf3f2d0faebe6799f1144ad55d03d15a6bae58dbbe042",
+    "texto_en": "A 'regulated crossing' is one in which it exists:",
+    "alternativas_en": {
+      "A": "Traffic light operating normally or Carabineros directing traffic",
+      "B": "Stop signal only",
+      "C": "Sign the Step"
+    },
+    "explicacion_en": "Regulated crossing: Traffic light operating in full cycle or Carabinero."
+  },
+  {
+    "nro_pregunta": 329,
+    "source_hash": "613b232e88bec95e7a4dc4e89d63685714dd5fe859d7b7652a53ac20becd12ca",
+    "texto_en": "With regard to the rules on level railway crossings, it is TRUE that:",
+    "alternativas_en": {
+      "A": "If you have already entered the junction and see a train coming in the distance, you must continue advancing until you clear the track.",
+      "B": "Parking is allowed at 5 meters",
+      "C": "It can be overtaken on the rails"
+    },
+    "explicacion_en": "If you have already started the crossing, clear by accelerating without stopping on the rails."
+  },
+  {
+    "nro_pregunta": 330,
+    "source_hash": "48c9d0f10de65a5863e897c91dde6d9ab15dc508fb7ab3e5ccfc38946c30aeb5",
+    "texto_en": "What is the main danger of overtaking a stopped bus at a stop?",
+    "alternativas_en": {
+      "A": "That a passenger who descends from the bus appears surprisingly in front of it to cross",
+      "B": "The bus accelerates.",
+      "C": "Getting a wheel punctured"
+    },
+    "explicacion_en": "Pedestrians getting off the bus break covered by the body of the large vehicle."
+  },
+  {
+    "nro_pregunta": 331,
+    "source_hash": "f833b348483d4285469cb80f55ba79bfb71334d5d60297b1a4fee3f8bcf9700f",
+    "texto_en": "When driving in a row of cars, you should: (Select several)",
+    "alternativas_en": {
+      "A": "Look a good distance forward through the windows to foresee braking",
+      "B": "Keep enough distance so that another vehicle ahead can enter",
+      "C": "Be aware of vehicles that go both in front and behind"
+    },
+    "explicacion_en": "All are guidelines to avoid chain crashes in caravans or rows of vehicles."
+  },
+  {
+    "nro_pregunta": 332,
+    "source_hash": "de32f2d477adc9ca537c64b949a2c187e5a0ba2b27cc8f09b5780c19c69c4b2a",
+    "texto_en": "The main causes of danger when overtaking on the road are:",
+    "alternativas_en": {
+      "A": "Overtaking in prohibited areas with continuous line",
+      "B": "recklessly entering or changing lanes without checking mirrors or visibility",
+      "C": "Move forward as you approach a curve, as long as it accelerates enough."
+    },
+    "explicacion_en": "Continuous line and non-observance of the traffic against are the main causes of frontal shock."
+  },
+  {
+    "nro_pregunta": 334,
+    "source_hash": "a760757f4c27ecd783c00ca0f55fe6296dce73a5798dccd201965cb169ee23a0",
+    "texto_en": "On a dual carriageway with 2 lanes per direction at 90 km/h without cars ahead, you must drive by:",
+    "alternativas_en": {
+      "A": "The right lane",
+      "B": "The left lane",
+      "C": "Indistinctly by any lane"
+    },
+    "explicacion_en": "Golden rule: drive on the right leaving the left clear for overpasses."
+  },
+  {
+    "nro_pregunta": 336,
+    "source_hash": "7666c6714517d1e1d7e376c215e83c5487b7a8836babf23010583b0c6714eee4",
+    "texto_en": "On what one exceptional occasion could he be stopped just over a zebra crossing halfway down the block?",
+    "alternativas_en": {
+      "A": "When strictly necessary to avoid an accident",
+      "B": "At night",
+      "C": "When there are no pedestrians"
+    },
+    "explicacion_en": "Only last-minute emergency maneuvers justify blocking the pedestrian path."
+  },
+  {
+    "nro_pregunta": 337,
+    "source_hash": "1a542a5faec4bfc6defb69d7cc1d8a306d9dbdce756ed9d593e44cd8cf90f2b9",
+    "texto_en": "On which of the following occasions should you ALWAYS stop your vehicle?",
+    "alternativas_en": {
+      "A": "When being involved in an accident, face red light or at the command of a Carabinero",
+      "B": "Seeing the yellow light always",
+      "C": "Seeing the Step Always"
+    },
+    "explicacion_en": "You must come to a complete stop (0 km/h) in a crash, at a red light, or when ordered by a police officer."
+  },
+  {
+    "nro_pregunta": 342,
+    "source_hash": "a3947450addb7627d5f3dfe69f7aa0c2e28baadc198602cc094fad642d995bd0",
+    "texto_en": "If on approaching a crossing a car unexpectedly enters in front of you on the road, you must:",
+    "alternativas_en": {
+      "A": "Slow down and watch out for braking if necessary",
+      "B": "Accelerating to pass it",
+      "C": "Sticking to the bumper"
+    },
+    "explicacion_en": "Defensive driving: slow down and react preemptively so as not to collide."
+  },
+  {
+    "nro_pregunta": 343,
+    "source_hash": "414f76197c03b0f0c44d754ad087d23a313eb41f8700369ee5f181655a26bac9",
+    "texto_en": "The distance of 3 seconds from the car in front is a sufficient safety distance when:",
+    "alternativas_en": {
+      "A": "The weather and road conditions are good",
+      "B": "Raining intensely",
+      "C": "There's fog"
+    },
+    "explicacion_en": "The 3 second rule applies for dry weather and good conditions; in rain it should be extended to 4-5 seconds."
+  },
+  {
+    "nro_pregunta": 344,
+    "source_hash": "5382a86dae36e58184cb1340192460d2750ab942ad3ccff531d5f2e65754ef18",
+    "texto_en": "What is the main factor that triggers most rear-end collisions?",
+    "alternativas_en": {
+      "A": "Driving too close to the vehicle ahead (not keeping a safe distance)",
+      "B": "Stopping at the Crosses",
+      "C": "The change of traffic lights"
+    },
+    "explicacion_en": "Insufficient following distance is the number 1 cause of rear-end collisions."
+  },
+  {
+    "nro_pregunta": 350,
+    "source_hash": "71ff25dfd35f005f3e11cadc00f2edc4cbb765fe411a09b5048553521096b039",
+    "texto_en": "Why is the stopping distance greater after a torrential rain?",
+    "alternativas_en": {
+      "A": "Because tires have less grip on the wet road.",
+      "B": "Because the brakes freeze.",
+      "C": "By the rain on the windshield"
+    },
+    "explicacion_en": "The water film reduces the coefficient of friction of the tires with the asphalt."
+  },
+  {
+    "nro_pregunta": 353,
+    "source_hash": "9e7e852685ab9bcce4ed207f9c15faa839c86fe82761fcffeeb562389f31d67b",
+    "texto_en": "Is it correct for a vehicle to stop over a bulging area on the roadway to wait for a U-turn?",
+    "alternativas_en": {
+      "A": "No, because vehicles are prohibited from stopping or driving in open areas",
+      "B": "Yes, the hot spots are to wait",
+      "C": "Yes, if you don't have road studs"
+    },
+    "explicacion_en": "Hatched road markings identify neutral areas where driving or stopping is prohibited."
+  },
+  {
+    "nro_pregunta": 354,
+    "source_hash": "693ad81ace920856fd790fbda4885603aa0e745e18ff085216d3c62610108ed1",
+    "texto_en": "If a car is located in a lane with a white arrow demarcated exclusively to turn left, can it continue straight?",
+    "alternativas_en": {
+      "A": "No, because the demarcation forces you to turn from that lane",
+      "B": "Yes, yeah, if there's no red light",
+      "C": "Yes, yeah, it's just a suggestion."
+    },
+    "explicacion_en": "The channeling arrows force to perform the maneuver indicated in that lane."
+  },
+  {
+    "nro_pregunta": 360,
+    "source_hash": "b0eae4c5269166afe2944769fc7f8e045af9679e2687ed65469f75b7b3f6998e",
+    "texto_en": "How can you roughly estimate the distance in meters a vehicle travels in one second (reaction distance)?",
+    "alternativas_en": {
+      "A": "Multiply by 3 the first figure of the speed",
+      "B": "Multiply the first number by 5",
+      "C": "Multiply the first number by 8."
+    },
+    "explicacion_en": "Rule of thumb: the 1st digit of the speed × 3 = meters traveled in 1 second of reaction time."
+  },
+  {
+    "nro_pregunta": 361,
+    "source_hash": "f87b6f8b1208b386a5fc6b52df761c894391468c6c9dc5ac7e2c9f79fe2cbbed",
+    "texto_en": "Where on the road are the cross-line demarcations primarily used?",
+    "alternativas_en": {
+      "A": "At junctions with traffic lights or signage STOP/CEDA EL PASO (stop line)",
+      "B": "Pedestrian or cyclist crossings",
+      "C": "In lines that longitudinally separate rails in the same direction."
+    },
+    "explicacion_en": "Transverse markings demarcate pre-crossing stop lines and crosswalks/cycleways."
+  },
+  {
+    "nro_pregunta": 362,
+    "source_hash": "ede460d129aa2fd8896aa8981a1d2dd876ff9071bea703f43f61a202b1c47208",
+    "texto_en": "How do you visually distinguish a deceleration lane on a freeway?",
+    "alternativas_en": {
+      "A": "By presenting segmented lines wider than normal",
+      "B": "by continuous red lines",
+      "C": "By Narrower Lines"
+    },
+    "explicacion_en": "Thick segmented separation lines signal the exit deceleration lane."
+  },
+  {
+    "nro_pregunta": 363,
+    "source_hash": "6d5a550ce1c3d44f0196ef7602a339a66d98ab198603a37723cc1691507a9de6",
+    "texto_en": "When driving on roads or highways, in relation to the use of the shoulder it is TRUE that:",
+    "alternativas_en": {
+      "A": "It is forbidden to use the shoulder to move or overtake",
+      "B": "You can walk on the sidewalk to rest",
+      "C": "Used for slow cars"
+    },
+    "explicacion_en": "The road shoulder is not a traffic lane; it is used only for emergency stops."
+  },
+  {
+    "nro_pregunta": 364,
+    "source_hash": "200021f976aac290944acb799d61909c67256c3e67f716278122908535c9643e",
+    "texto_en": "On multi-lane highways or highways, you must drive in the RIGHT lane when:",
+    "alternativas_en": {
+      "A": "Transit at a speed lower than the maximum allowed",
+      "B": "Go to maximum speed",
+      "C": "Want to overtake"
+    },
+    "explicacion_en": "The right lane is the usual route, especially at lower speeds."
+  },
+  {
+    "nro_pregunta": 368,
+    "source_hash": "a4f84164e58e0c2963d216dd927c7dba453f1e85172e9f8ed7bf9d1f40391417",
+    "texto_en": "If your vehicle suffers a corduroy in the middle of a railroad crossing, you must:",
+    "alternativas_en": {
+      "A": "Evacuate all occupants immediately off the tracks",
+      "B": "Try to move or push the car only if there is enough time before a train approaches.",
+      "C": "Stay inside the vehicle and wait for the train to pass before evacuating."
+    },
+    "explicacion_en": "Evacuate people immediately; only remove the car from the tracks if no train is coming."
+  },
+  {
+    "nro_pregunta": 369,
+    "source_hash": "f23ed297c58fdb511e9b2ae3adfeceddb792f25e1363cb9b08820d006855e9c7",
+    "texto_en": "It is allowed to exceed the RIGHT only in the following cases:",
+    "alternativas_en": {
+      "A": "When the hit vehicle will turn left or on urban roads of 3 or more lanes per direction",
+      "B": "On any road",
+      "C": "By the shoulder"
+    },
+    "explicacion_en": "Legal exceptions for overtaking on the right."
+  },
+  {
+    "nro_pregunta": 372,
+    "source_hash": "688df88291c3a82945dc8ca2878b1b724b17f5a4d285ed16e99bf7d8740b63aa",
+    "texto_en": "How is ‘reasonable and prudent speed’ legally defined?",
+    "alternativas_en": {
+      "A": "The one that allows you to maintain control of the vehicle and stop it in the event of any visible unforeseen event.",
+      "B": "Always brake dry",
+      "C": "Go to the maximum speed set"
+    },
+    "explicacion_en": "It allows you to maintain full control of the vehicle and stop within the visible free space."
+  },
+  {
+    "nro_pregunta": 373,
+    "source_hash": "37ecba3489b1f1c4fb37b520c8962e7161e2916b3f371a55cb349c0870f6b7fc",
+    "texto_en": "As the speed of the vehicle increases, it decreases directly:",
+    "alternativas_en": {
+      "A": "The driver's visual field (tunnel vision)",
+      "B": "The braking distance",
+      "C": "The weight of the car"
+    },
+    "explicacion_en": "The greater the speed, the narrowing of the peripheral viewing angle."
+  },
+  {
+    "nro_pregunta": 379,
+    "source_hash": "0b89a48cb8376300ca53e204e9d809106eb730a382d2c419c1792a5ae59592f3",
+    "texto_en": "When driving on a single lane road, you should keep:",
+    "alternativas_en": {
+      "A": "As close as possible to the right edge of the roadway",
+      "B": "Attached to central axis",
+      "C": "On the left side"
+    },
+    "explicacion_en": "Keep to the right to give traffic against safety margin."
+  },
+  {
+    "nro_pregunta": 380,
+    "source_hash": "fef90a3928f20e9f48986ca370f0531a961331e81f8f1947469b6630369545df",
+    "texto_en": "What practical rule is used on the road to measure the appropriate safety distance with the front vehicle?",
+    "alternativas_en": {
+      "A": "The 3 Second Rule",
+      "B": "The 1 second rule",
+      "C": "The 5-car rule"
+    },
+    "explicacion_en": "Count 3 seconds with a fixed reference point to maintain sufficient distance."
+  },
+  {
+    "nro_pregunta": 383,
+    "source_hash": "fe0e2c7d57a0605e555e48b9badb4fed006602be61af80e75a758decf72af88e",
+    "texto_en": "Legal definition of a 'ROAD':",
+    "alternativas_en": {
+      "A": "Street, road or other place intended for public transit of persons and vehicles",
+      "B": "Exclusive bus lane",
+      "C": "The road shoulder"
+    },
+    "explicacion_en": "Legal definition of road according to the Law of Transit No. 18,290."
+  },
+  {
+    "nro_pregunta": 384,
+    "source_hash": "40a0bbc14b7643f9558d1ce54e16038941afea5528127d0dba82c5ebd7ceb32f",
+    "texto_en": "What is meant by an exclusive use lane?",
+    "alternativas_en": {
+      "A": "Roadway space intended solely for use by certain vehicles determined by the authority",
+      "B": "Crossing of roads",
+      "C": "Central Bandejon"
+    },
+    "explicacion_en": "lane reserved by the authority for public or emergency transport."
+  },
+  {
+    "nro_pregunta": 385,
+    "source_hash": "80efa3a783b41b9f075b3873975a4ef61e687468e530482ff19827ccd3a1d7a0",
+    "texto_en": "If on a 3-lane road you see red road studs on your left and white road studs on your right, you drive by:",
+    "alternativas_en": {
+      "A": "The left lane",
+      "B": "The central lane",
+      "C": "The right lane"
+    },
+    "explicacion_en": "Red on the left marks the non-crossable barrier/continuous axis; white on the right marks the dashed lane."
+  },
+  {
+    "nro_pregunta": 386,
+    "source_hash": "5d93e90b77a90bab174425f47d3fc599597afa44046487387daece43c79a0ee1",
+    "texto_en": "Definition of AUTOVIA:",
+    "alternativas_en": {
+      "A": "Road similar to the motorway but adapted to urban areas",
+      "B": "Footstep",
+      "C": "Street of Earth"
+    },
+    "explicacion_en": "High capacity road or urban road with separate roads and limited access."
+  },
+  {
+    "nro_pregunta": 387,
+    "source_hash": "13280b4ebab30d0ef256987c3acd3f474cb8054ebf6af4382ad7c0a9c9e10cc8",
+    "texto_en": "What prohibition does the painted yellow grid or grid establish within an intersection?",
+    "alternativas_en": {
+      "A": "Prohibited from being stopped inside the crossing ('Do not block crossing')",
+      "B": "Parking area",
+      "C": "Zebra Pass"
+    },
+    "explicacion_en": "It is forbidden to be detained within the yellow area of the crossing."
+  },
+  {
+    "nro_pregunta": 392,
+    "source_hash": "b9b6413612dec9fd3a15814106106c0d49f3727a0ed9effe7a6e34d560eaf819",
+    "texto_en": "If you are behind a foreign-patented vehicle, what preventive measure should you take?",
+    "alternativas_en": {
+      "A": "Increase the safety distance, foreseeing unforeseen maneuvers due to ignorance of the route",
+      "B": "Fast forward to the first corner",
+      "C": "Sticking to the bumper"
+    },
+    "explicacion_en": "Increase the distance; the driver may hesitate or brake to look for directions."
+  }
+]

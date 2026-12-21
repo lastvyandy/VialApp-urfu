@@ -1,0 +1,1048 @@
+[
+  {
+    "nro_pregunta": 394,
+    "source_hash": "605a60aa9e90bd02bd5f96ede4bcc1e0c096407b87b8e74320bcc859237546a0",
+    "texto_en": "How do you visually distinguish a deceleration lane from exiting the freeway?",
+    "alternativas_en": {
+      "A": "For presenting segmented lines wider than normal",
+      "B": "by Red Lines",
+      "C": "For being narrower"
+    },
+    "explicacion_en": "Wide segmented lines identify output and deceleration."
+  },
+  {
+    "nro_pregunta": 398,
+    "source_hash": "39ac9d27b62483715a0e69907fbf8ae6c60e53bd2671d4ac00a39e76d8066760",
+    "texto_en": "At night on a rural road with high lights on, in which case do you NOT have the obligation to lower them to low?",
+    "alternativas_en": {
+      "A": "When encountering pedestrians walking in the opposite direction on the roadside",
+      "B": "When a vehicle comes from the front",
+      "C": "When following a vehicle from behind"
+    },
+    "explicacion_en": "The legal obligation to switch to low beams is with the crossing or range of other vehicles, not with pedestrians (although speed must be moderated)."
+  },
+  {
+    "nro_pregunta": 400,
+    "source_hash": "ce0677127897379f29999e98861c286f746e7dbe6e2bc5ec4c34182a4d49397f",
+    "texto_en": "On a SINGLE SENSE of transit road where there is a central shelter or island, which side of the road should you drive on?",
+    "alternativas_en": {
+      "A": "Whichever side best suits the destination",
+      "B": "Only on the right",
+      "C": "Only on the left"
+    },
+    "explicacion_en": "On one-way roads, the island can be passed or overtaken on the left or right as per route convenience."
+  },
+  {
+    "nro_pregunta": 401,
+    "source_hash": "77f0bbffc29c658c3afaaf5a4365577113877d6209e876eeb17949ccc6f6ea88",
+    "texto_en": "If a driver passes the exit he was supposed to take on a freeway, what should he do?",
+    "alternativas_en": {
+      "A": "Continue on until you find the next authorized exit from the highway.",
+      "B": "Move to the shoulder and drive backwards to the exit",
+      "C": "Make a U-turn to get back to where the exit was"
+    },
+    "explicacion_en": "On motorways it is strictly forbidden to go back or turn U. If you pass the exit, you must continue to the next one."
+  },
+  {
+    "nro_pregunta": 402,
+    "source_hash": "99b9e34997921c007d721eb77d60b4d7f1d3fd598e64250a79418764af350537",
+    "texto_en": "Why is it important to use the full length of the acceleration lane when entering a motorway?",
+    "alternativas_en": {
+      "A": "To achieve to develop a speed similar to that of the highway flow",
+      "B": "To be able to use the shoulder if required",
+      "C": "To have room to stop if needed"
+    },
+    "explicacion_en": "Taking advantage of the acceleration lane allows you to equalize the speed of the freeway flow before it is safely incorporated."
+  },
+  {
+    "nro_pregunta": 403,
+    "source_hash": "66697ab5332ed75c1cd5e003a6141a4811c28f8911f1391e66de03091b8eb983",
+    "texto_en": "In which of the following situations should the vehicle stop completely?",
+    "alternativas_en": {
+      "A": "When approaching a YIELD sign",
+      "B": "Before a regulatory signal STOP",
+      "C": "At a traffic light with green turn signal on the left"
+    },
+    "explicacion_en": "The STOP signal always requires the vehicle to stop completely (at 0 km/h) before entering the intersection."
+  },
+  {
+    "nro_pregunta": 404,
+    "source_hash": "2bb360ae3b05bbef493f4c60d629751b51bca4298bcef94656f82aec73730184",
+    "texto_en": "When entering a freeway through the special acceleration lane, you must do so:",
+    "alternativas_en": {
+      "A": "Evaluating with rearview mirrors and adapting speed until a safe gap is found for entry",
+      "B": "Accelerating without looking at the mirrors",
+      "C": "Stopping the vehicle at the start of the lane"
+    },
+    "explicacion_en": "Check for mirrors and blind spot while you grade the speed to get into the flow without forcing others to brake."
+  },
+  {
+    "nro_pregunta": 405,
+    "source_hash": "5471bc027d5739258ffa955e4a81b19e62c83721ff64a50b3cd333d09c5dbc2f",
+    "texto_en": "When entering a roundabout or mini-roundabout, must you yield to vehicles already circulating on it?",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Vehicles already traveling within the roundabout always have the right of way."
+  },
+  {
+    "nro_pregunta": 406,
+    "source_hash": "9e9072baa79268b2a44705b5445862c0d38f84b6e87a957f106276f02c22b1b4",
+    "texto_en": "If congestion stops you unexpectedly inside the Do Not Block Crossing grid, what should you do?",
+    "alternativas_en": {
+      "A": "Trying to back off",
+      "B": "Proceed slowly with caution as soon as the forward flow permits to clear the junction.",
+      "C": "Staying in place without moving"
+    },
+    "explicacion_en": "If you are trapped inside the grid, clear the intersection as soon as the forward traffic advances; never back down at a junction."
+  },
+  {
+    "nro_pregunta": 407,
+    "source_hash": "e329c4a42aa2908334d9768befc5d53db5f975669a92d9f96782636bc7beffe4",
+    "texto_en": "At an uncontrolled intersection, if two vehicles arrive at the same time, who must yield?",
+    "alternativas_en": {
+      "A": "The driver of the vehicle attempting to turn left",
+      "B": "The vehicle coming from the right",
+      "C": "The heaviest vehicle"
+    },
+    "explicacion_en": "Turning left at an intersection loses preference over vehicles going straight or turning right."
+  },
+  {
+    "nro_pregunta": 408,
+    "source_hash": "0e8132ec55eaaf41f70bc0c61666634b95884967293654b2a4a60d7782c196fb",
+    "texto_en": "What is the maximum speed allowed in rural areas for buses, trucks and school transport?",
+    "alternativas_en": {
+      "A": "Buses, trucks and school transport: maximum 90 km/h; intercity buses: maximum 100 km/h",
+      "B": "All heavy vehicles: maximum 110 km/h",
+      "C": "All vehicles: maximum 120 km/h"
+    },
+    "explicacion_en": "Rural boundaries in Chile: buses/trucks/school transport at 90 km/h max; intercity buses at 100 km/h max."
+  },
+  {
+    "nro_pregunta": 409,
+    "source_hash": "52b19b731cbeeba7ff34d819ebc5e562dabf0b61bcd1936a7e4a82cc8e747dc9",
+    "texto_en": "What is the meaning of the yellow gridded lines painted on the roadway of a junction?",
+    "alternativas_en": {
+      "A": "No turns are allowed",
+      "B": "Prohibited from being stopped inside the intersection ('Do not block crossing')",
+      "C": "Reserved area for parking"
+    },
+    "explicacion_en": "Yellow grid demarcation: It is forbidden to enter if there is no space to fully exit the crossing."
+  },
+  {
+    "nro_pregunta": 410,
+    "source_hash": "bf1b2b7aa25e1310bc37812edef65219ee7aad666ebe223dc24f16a40a431024",
+    "texto_en": "On a mixed road axis (solid line on one side and segmented to the other), the lane facing the line CONTINUES:",
+    "alternativas_en": {
+      "A": "Cannot cross the axis of the road to advance",
+      "B": "Preference is given to advance",
+      "C": "You can turn in a U"
+    },
+    "explicacion_en": "The side facing the solid line is prohibited from crossing the axle to overtake."
+  },
+  {
+    "nro_pregunta": 411,
+    "source_hash": "69e95d5b5a156ef49f6f5cc00b5ca1ee18c790e4fb6171f06d9400996f361468",
+    "texto_en": "These are TRUE statements regarding the roadway and its demarcations: (Select several)",
+    "alternativas_en": {
+      "A": "The road axis determines the opposite directions and can be continuous or segmented",
+      "B": "If the axis is not demarcated, the roadway is imaginary divided into two equal parts.",
+      "C": "The shoulder is a lateral security strip through which you should not normally circulate."
+    },
+    "explicacion_en": "All are official provisions on roads, axles and shoulders."
+  },
+  {
+    "nro_pregunta": 412,
+    "source_hash": "188b1a21e108a413b92bfcb95c96a113b34641a606fac04e235576cabbb2081e",
+    "texto_en": "At an uncontrolled intersection, who must yield: a vehicle traveling straight ahead or one intending to turn left?",
+    "alternativas_en": {
+      "A": "The vehicle that intends to turn left",
+      "B": "The vehicle that goes straight",
+      "C": "The vehicle that comes faster"
+    },
+    "explicacion_en": "The turning vehicle loses preference over the traffic ahead."
+  },
+  {
+    "nro_pregunta": 413,
+    "source_hash": "dc4c970cdf32be1465423f2c3e958082b7181202726eca92e7189734bc796814",
+    "texto_en": "Why does the stopping distance increase after heavy rain?",
+    "alternativas_en": {
+      "A": "Because tires lose grip with wet pavement (risk of aquaplaning)",
+      "B": "Because the windshield gets dirty",
+      "C": "Because the brakes get cold."
+    },
+    "explicacion_en": "The water layer decreases the coefficient of friction of the tires."
+  },
+  {
+    "nro_pregunta": 414,
+    "source_hash": "9fed88d408bcede40592468fc6fc67c8706ca50a87d1b5230bb57a0e3de58f04",
+    "texto_en": "With regard to the use of roundabouts and mini-roundabouts, the standard requires that:",
+    "alternativas_en": {
+      "A": "Every driver entering the roundabout must yield to the vehicles already on the road.",
+      "B": "The person who enters has preference.",
+      "C": "You yield only at mini-roundabouts."
+    },
+    "explicacion_en": "In both roundabouts and mini-roundabouts the preference is the internal flow that already circulates inside."
+  },
+  {
+    "nro_pregunta": 415,
+    "source_hash": "7bf50e1da03613681fb7702eb4c41e291cd83566694ff7ac10acdcfea47300d9",
+    "texto_en": "When entering a main track via an acceleration lane, who should yield?",
+    "alternativas_en": {
+      "A": "The vehicle entering from the acceleration lane to the main road",
+      "B": "Vehicles already on the main road",
+      "C": "The heaviest vehicle"
+    },
+    "explicacion_en": "The car entering the acceleration lane must give preference to vehicles already on the freeway."
+  },
+  {
+    "nro_pregunta": 416,
+    "source_hash": "d573b8f19c72ca96a06a6c48bd5d7ff021b0a4835f7a3b3ff8f2af7b51e22c80",
+    "texto_en": "How is the 'road axis' legally defined?",
+    "alternativas_en": {
+      "A": "The longitudinal line (demarcated or imaginary) that divides the road into opposite direction areas.",
+      "B": "The solera of the sidewalk",
+      "C": "The transverse stop line"
+    },
+    "explicacion_en": "Legal definition of the Traffic Law No. 18,290."
+  },
+  {
+    "nro_pregunta": 417,
+    "source_hash": "a8a970d32f78e502846d3cac2a2812a86ee956e28c1dea9db2cdd79c4772e4e2",
+    "texto_en": "How is an ‘intersection’ legally defined?",
+    "alternativas_en": {
+      "A": "The common area of roads that intersect or converge",
+      "B": "The village",
+      "C": "A closed curve"
+    },
+    "explicacion_en": "Official definition of intersection."
+  },
+  {
+    "nro_pregunta": 419,
+    "source_hash": "d502b649512f8f51328e3c5db4d6489a3c0c8ab7290d1af688bbab779170c7a0",
+    "texto_en": "How is ‘pedestrian crossing’ legally defined?",
+    "alternativas_en": {
+      "A": "Safety path demarcated on the roadway or imaginary prolongation of sidewalks at crossings",
+      "B": "The road shoulder",
+      "C": "The bike path"
+    },
+    "explicacion_en": "Official definition of pedestrian crossing according to road regulations."
+  },
+  {
+    "nro_pregunta": 422,
+    "source_hash": "5144e19d59dd2c48a5c5e9710ab92ea5fbd1fdbea217abfdd0e5f232f1d3913e",
+    "texto_en": "What lights in a vehicle should NOT be used under any circumstances while on the move?",
+    "alternativas_en": {
+      "A": "Parking lights alone",
+      "B": "The low lights",
+      "C": "The brake lights"
+    },
+    "explicacion_en": "Parking lights are exclusively for immobilised vehicles."
+  },
+  {
+    "nro_pregunta": 426,
+    "source_hash": "39b53e08f91b829eea81e3b977c0879e2ff9139bc515fa4b83ca26840021f70d",
+    "texto_en": "What harms to human health caused by the inhalation of sulfur dioxide (SO2)?",
+    "alternativas_en": {
+      "A": "Irritation in the mucous membranes of the eyes and throat, and respiratory problems/allergies",
+      "B": "Fever and stomach pain",
+      "C": "Digestive disorders"
+    },
+    "explicacion_en": "Sulfur dioxide irritates the airways and mucous membranes."
+  },
+  {
+    "nro_pregunta": 429,
+    "source_hash": "0280a5693cfe8dbc3a6e04cda880cba34c651a73bf23ff9401d7239c1cff1d48",
+    "texto_en": "In which month is the Mandatory Personal Accident Insurance (SOAP) paid annually for private cars and motorcycles?",
+    "alternativas_en": {
+      "A": "March",
+      "B": "December",
+      "C": "January"
+    },
+    "explicacion_en": "The SOAP expires and is paid in March along with the Individual vehicle registration permit."
+  },
+  {
+    "nro_pregunta": 435,
+    "source_hash": "a7d59d2f2780ee2161b3dfa994d5e48ed8ba862a0df8bbc4b64c813f3d2ec6f5",
+    "texto_en": "What is meant by ‘intersection’?",
+    "alternativas_en": {
+      "A": "The common area of roads that intersect or converge",
+      "B": "A pedestrian crossing",
+      "C": "An acceleration lane"
+    },
+    "explicacion_en": "Legal definition of intersection."
+  },
+  {
+    "nro_pregunta": 437,
+    "source_hash": "fe52b78f811360059a3882149a6e4827be0f3f5036263f54d05b43493481d686",
+    "texto_en": "How is ‘pedestrian pass’ legally defined?",
+    "alternativas_en": {
+      "A": "Safety path demarcated on the roadway or imaginary strip that prolongs the sidewalks at crossings",
+      "B": "A bike path",
+      "C": "The road shoulder"
+    },
+    "explicacion_en": "Official definition of pedestrian crossing."
+  },
+  {
+    "nro_pregunta": 445,
+    "source_hash": "e3e520d33d8f71e94e93620a86bc782e9d5884ce1303bcb831d04f44242f8a8d",
+    "texto_en": "To report speed violations there is a tolerance range of 5 km/h above the maximum limit.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The law grants a margin of 5 km/h before starting the less serious (up to 10 km/h) or serious (11-20 km/h) foul range."
+  },
+  {
+    "nro_pregunta": 446,
+    "source_hash": "c01e16e02d81f4a07b368bbb9b979d0bbab302c4ec2c8dcb31ea4ea3ec716679",
+    "texto_en": "If a person is responsible for two or more offences in the same event, the law provides that the lesser degree fine will apply.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. The penalty of HIGHER degree always applies between the violations committed."
+  },
+  {
+    "nro_pregunta": 447,
+    "source_hash": "5ede66dd2e80947f13a960ae27de6b024da27ed2353a36cbccc87e0db192462c",
+    "texto_en": "Which of the following fall under Non-Professional Licenses in Chile?",
+    "alternativas_en": {
+      "A": "Class B and Class C",
+      "B": "Class A1",
+      "C": "Class A2"
+    },
+    "explicacion_en": "Class B (private cars) and C (motorcycles) are non-professional licenses."
+  },
+  {
+    "nro_pregunta": 450,
+    "source_hash": "843e15c9c8eeeb6a87126d018681eab3d5c58cde72716e2c7653b211da9238e8",
+    "texto_en": "With regard to traffic sanctions in Chile, which of the following is FALSE?",
+    "alternativas_en": {
+      "A": "Talking on a cell phone without hands-free is a LESS GRAVE offense.",
+      "B": "Failure to respect a stop sign is a gross violation.",
+      "C": "Not giving way to a pedestrian is a GRAVE offense."
+    },
+    "explicacion_en": "To claim that using the cell phone without hands-free is less serious is FALSE; it is legally classified as a GRAVE foul."
+  },
+  {
+    "nro_pregunta": 451,
+    "source_hash": "c6ab89f00faf37c093b60ef3644d82d64ab8089452d69ef95accd7483dd4afbb",
+    "texto_en": "With respect to the vapors fired by gasoline in the vehicle, it is TRUE that:",
+    "alternativas_en": {
+      "A": "They are potentially carcinogenic and harmful, and should be avoided by inhalation.",
+      "B": "They are harmless",
+      "C": "They are not volatile"
+    },
+    "explicacion_en": "Gasoline vapors contain toxic and flammable volatile solvents."
+  },
+  {
+    "nro_pregunta": 453,
+    "source_hash": "590ba47bf9157ce07d2c852501e6a7ad779f71f335d3267b308a10762b8dd6ea",
+    "texto_en": "What does a white diamond with the words 'PISTA VEH SOS' (emergency vehicle lane) painted on the roadway indicate?",
+    "alternativas_en": {
+      "A": "Which is a priority lane for emergency vehicles that should be cleared when approaching",
+      "B": "lane for slow cars",
+      "C": "Near hospital"
+    },
+    "explicacion_en": "Priority demarcation for the speedy advance of ambulances, firefighters and police."
+  },
+  {
+    "nro_pregunta": 455,
+    "source_hash": "9113bb2e47386da76a75541da3728d1ed71448449bd5d71111dfbad8159984d7",
+    "texto_en": "Transit instructions are expressed in four official forms. Which of the following does NOT correspond to one of them?",
+    "alternativas_en": {
+      "A": "Signs or gestures of an ordinary person or pedestrian",
+      "B": "Signs of a Chilean Carabinero",
+      "C": "Traffic lights",
+      "D": "Vertical signage and road demarcations"
+    },
+    "explicacion_en": "The 4 official forms are: Carabineros, traffic lights, signage/demarcation and legal rules."
+  },
+  {
+    "nro_pregunta": 460,
+    "source_hash": "00d76d57b07573adf3203dfdc784db6380c49c0a1b2503a6c2067aab2af83323",
+    "texto_en": "With regard to high-speed rural roads and highways, it is correct to state that:",
+    "alternativas_en": {
+      "A": "There are not as many accidents in numbers as in the city, but those that occur are more serious and deadly.",
+      "B": "No dead",
+      "C": "There are more minor accidents"
+    },
+    "explicacion_en": "The high rural speeds concentrate the highest lethality per accident."
+  },
+  {
+    "nro_pregunta": 461,
+    "source_hash": "3024a29e0a11493e47c76003e6775e9edc3e55ca4774cc146e3c1890d5e9737b",
+    "texto_en": "In Chile, road accidents represent the second leading cause of death in the young population (15 to 29 years).",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Second leading cause of death in young people in Chile after suicides."
+  },
+  {
+    "nro_pregunta": 462,
+    "source_hash": "bb0de8975e50c07bbb573bc24b9fbbdeceee1468926d0ab0c8d03f91dcd7e1aa",
+    "texto_en": "What mechanical failure is commonly caused by the overheating of a vehicle wheel?",
+    "alternativas_en": {
+      "A": "Continuous rubbing or gripping of brake pads/balatas due to tightness",
+      "B": "Low brake fluid",
+      "C": "Pedal thoroughly"
+    },
+    "explicacion_en": "Continuous friction between balata/tablet and drum/disk critically raises the temperature."
+  },
+  {
+    "nro_pregunta": 466,
+    "source_hash": "1f791979db5e9fb96dc76beb0154ec0d791e8047171fbd5171f04edace49d6f2",
+    "texto_en": "Going down a very long slope, what action should you take to control the speed of the vehicle?",
+    "alternativas_en": {
+      "A": "Engage in a low gear to use the engine brake",
+      "B": "Place neutral",
+      "C": "Tread the Clutch"
+    },
+    "explicacion_en": "Select a low gear to use engine braking and avoid overworking the brakes."
+  },
+  {
+    "nro_pregunta": 467,
+    "source_hash": "91f00d1cd22c0c61c3fe25eed31d757c90e14a143794d499e944ddf2c44747d8",
+    "texto_en": "In which of the following moments is it NOT necessary to look at the rearview mirrors?",
+    "alternativas_en": {
+      "A": "Just when starting or starting the engine with the vehicle immobilized",
+      "B": "Before changing lanes",
+      "C": "Before braking"
+    },
+    "explicacion_en": "It is not essential when starting the engine while stationary, but it is before starting to drive."
+  },
+  {
+    "nro_pregunta": 468,
+    "source_hash": "20bc9385f6509a1adb22f8c3b3ede1b63957da84904b3e5797f9ee3bc80c8ac8",
+    "texto_en": "Physically, if you double the vehicle's running speed, the energy of movement (kinetics):",
+    "alternativas_en": {
+      "A": "Increases 4 times (quadrupling)",
+      "B": "It doubles",
+      "C": "Increases 3 times"
+    },
+    "explicacion_en": "Kinetic energy = 1/2 m·v². Doubling speed quadruples the energy."
+  },
+  {
+    "nro_pregunta": 469,
+    "source_hash": "e104c218cc7cc83cab17ef9885ef53ebb8ffd670ce1cd0201bf05491d64d24fb",
+    "texto_en": "In what unique situation is it authorized to use the vehicle horn?",
+    "alternativas_en": {
+      "A": "Exclusively to prevent the occurrence of a traffic accident",
+      "B": "To greet friends",
+      "C": "To hurry to the front"
+    },
+    "explicacion_en": "Exclusive use as an imminent emergency warning."
+  },
+  {
+    "nro_pregunta": 470,
+    "source_hash": "94989a8d7c2c3a2156656ea953e4303af4572a61307612c34fa0dbe6851ab221",
+    "texto_en": "If there is a fire in your vehicle inside a tunnel, which of the following is FALSE or incorrect?",
+    "alternativas_en": {
+      "A": "Leaving the vehicle locked before fleeing",
+      "B": "Use the fire extinguisher if the fire is starting",
+      "C": "Turn off the engine and ask for help on an SOS phone"
+    },
+    "explicacion_en": "Locking with a key hinders rescue efforts; leave the vehicle immediately without locking it."
+  },
+  {
+    "nro_pregunta": 471,
+    "source_hash": "10fcd1900a03488183277c0801eb9430bc0d84c64176d38724cc08d49fe550c6",
+    "texto_en": "What action is strictly forbidden to perform at a gas station (gas pump)?",
+    "alternativas_en": {
+      "A": "Smoking or lighting a fire",
+      "B": "Eat",
+      "C": "Cleaning the windshield"
+    },
+    "explicacion_en": "Absolute prohibition of smoking or lighting fire by flammable vapors."
+  },
+  {
+    "nro_pregunta": 474,
+    "source_hash": "1102eaa67467d2218dd2e7bf39ca03337b55a6bd733947dd6d59e2dc37a560bf",
+    "texto_en": "What does the phenomenon of ‘selective perception’ in the brain deprive or hinder us from?",
+    "alternativas_en": {
+      "A": "It prevents us from perceiving important transit circumstances or stimuli by filtering attention.",
+      "B": "It prevents us from stepping on the pedals.",
+      "C": "It prevents us from using the radio."
+    },
+    "explicacion_en": "Filtering out unexpected stimuli causes us to overlook real road hazards."
+  },
+  {
+    "nro_pregunta": 477,
+    "source_hash": "48fbe8e761f6b08a4ad237040ffcfe31a84b68ece7e69e78e14cc745506180de",
+    "texto_en": "In what case is it allowed to use the sound device (horn) in rural areas?",
+    "alternativas_en": {
+      "A": "Only to prevent a traffic accident in case of imminent danger",
+      "B": "Entering a tunnel",
+      "C": "Passing by animals"
+    },
+    "explicacion_en": "Exclusive preventive use of accidents. Prohibited in tunnels or to scare animals."
+  },
+  {
+    "nro_pregunta": 478,
+    "source_hash": "c76ada2734794b33b976a51af14fd291a46f0d1bc785e82fabda5ce0b49f08d0",
+    "texto_en": "What part of a tunnel is allowed to sound the horn?",
+    "alternativas_en": {
+      "A": "Nowhere (it is strictly forbidden to use the horn in tunnels)",
+      "B": "At the entrance",
+      "C": "On the way out"
+    },
+    "explicacion_en": "It is forbidden to sound a horn inside tunnels or in their accesses by echo amplification."
+  },
+  {
+    "nro_pregunta": 479,
+    "source_hash": "af40ae2aacda11b134ac56fd780845470aa17ee0d22a96f9c028a2b31e1cdfcb",
+    "texto_en": "What is legally understood by ‘Preferred Right of Passage’?",
+    "alternativas_en": {
+      "A": "The prerogative of a pedestrian or driver to continue their journey without being interrupted",
+      "B": "Turn without looking",
+      "C": "Fast pass in yellow"
+    },
+    "explicacion_en": "Legal prerogative of priority passage on the road."
+  },
+  {
+    "nro_pregunta": 481,
+    "source_hash": "c9bfc81e1bce679fd377a4e15cbd00b0e05ab560b9b5fe7f8dd9fce34fb14e33",
+    "texto_en": "Is it allowed to enter a highway if the vehicle cannot develop the minimum flow speeds?",
+    "alternativas_en": {
+      "A": "No, it is prohibited because it represents a serious obstacle and danger.",
+      "B": "Yes, yeah, no problem.",
+      "C": "Yes, if you are driving in the right lane and with the emergency lights on."
+    },
+    "explicacion_en": "It is forbidden to enter with slow vehicles that do not reach highway rhythms."
+  },
+  {
+    "nro_pregunta": 482,
+    "source_hash": "48f52ba1bf5366375fdc67ec05622b957d683a68b7f88546d74b94de5f4bd719",
+    "texto_en": "The legal and technical function of the horn is:",
+    "alternativas_en": {
+      "A": "Preventing a traffic accident",
+      "B": "Salute",
+      "C": "Hurry"
+    },
+    "explicacion_en": "Preventive acoustic warning of imminent danger."
+  },
+  {
+    "nro_pregunta": 483,
+    "source_hash": "34ee42ee715024911601f35ff4fa12223e4f191ecbe638e0fa46d47b3df9f10f",
+    "texto_en": "What is the maximum speed allowed for a motorcycle on urban avenues?",
+    "alternativas_en": {
+      "A": "50 km/h",
+      "B": "60 km/h",
+      "C": "40 km/h"
+    },
+    "explicacion_en": "General urban speed limit in Chile = 50 km/h."
+  },
+  {
+    "nro_pregunta": 487,
+    "source_hash": "ce00c3f6ed486fad42351573e1b8f50c6507fcb8feecbe9864b1fec7649e0ee8",
+    "texto_en": "What are the consequences of unburnt hydrocarbons emitted from exhausts?",
+    "alternativas_en": {
+      "A": "Harmful and carcinogenic effects on human health",
+      "B": "Mild sleep",
+      "C": "Stomach pain"
+    },
+    "explicacion_en": "Toxic pollutants with carcinogenic and irritant effects."
+  },
+  {
+    "nro_pregunta": 490,
+    "source_hash": "9581b3eb9c6ee306d314c927ed90f8ef34f3c1772ddec61beaaa2216b816050e",
+    "texto_en": "Which of the following correspond to ‘wrong savings measures’?",
+    "alternativas_en": {
+      "A": "Down slopes in neutral or with engine off",
+      "B": "Slow down with gentle anticipation",
+      "C": "Keeping the roadworthiness inspection up to date"
+    },
+    "explicacion_en": "Rolling in neutral or engine off compromises brakes and steering without saving fuel."
+  },
+  {
+    "nro_pregunta": 499,
+    "source_hash": "22222d5181693180f4954c4951a64dce69a4ce0ea5c6342ce4fcbfd4d4dbf2d4",
+    "texto_en": "What is the function of fuses in the electrical circuit?",
+    "alternativas_en": {
+      "A": "Protect installation and electrical wires from overloads or short circuits",
+      "B": "Generate more battery",
+      "C": "Turn off lights"
+    },
+    "explicacion_en": "Protection that melts when receiving current peaks preventing fires."
+  },
+  {
+    "nro_pregunta": 500,
+    "source_hash": "a53bf79256c128f75f8dd993b29151575f635a65eac3de7191a6ec013abffb6e",
+    "texto_en": "On motorcycles with carburetor, where is the fuel stopcock located?",
+    "alternativas_en": {
+      "A": "Between the fuel tank and the carburetor/engine",
+      "B": "Next to the exhaust pipe",
+      "C": "On the handlebars"
+    },
+    "explicacion_en": "Valve placed in the gasoline passage line to the carburetor."
+  },
+  {
+    "nro_pregunta": 501,
+    "source_hash": "4450c1b57330c7f9673814df260dfb1cdbc928e3555725fc7b32e54b5503e62f",
+    "texto_en": "What color should the rear turn lights be by regulation?",
+    "alternativas_en": {
+      "A": "Red or yellow (amber)",
+      "B": "White",
+      "C": "Blue"
+    },
+    "explicacion_en": "Lighting regulation: red or yellow rear turn signals."
+  },
+  {
+    "nro_pregunta": 502,
+    "source_hash": "9cb3d82d77a3e8983b03b4dd5bd7c8de9487fcd5455938192798dc1540a702e9",
+    "texto_en": "What is the main function of the silencer in the exhaust pipe?",
+    "alternativas_en": {
+      "A": "Reduce and dampen the noise level emitted by engine gases",
+      "B": "Increase noise",
+      "C": "Clean the oil"
+    },
+    "explicacion_en": "Reduces noise pollution of the exhaust flow."
+  },
+  {
+    "nro_pregunta": 505,
+    "source_hash": "4b7f8d2465e5c5e7ea672e3beecd942b49ba244b9df0a368fd0c4174e6bf70ef",
+    "texto_en": "By doubling the vehicle’s running speed, the required braking distance increases:",
+    "alternativas_en": {
+      "A": "Four times",
+      "B": "Twice",
+      "C": "Three times"
+    },
+    "explicacion_en": "Braking varies by the square of the speed; doubling the speed quadruples braking."
+  },
+  {
+    "nro_pregunta": 506,
+    "source_hash": "15c7bf60d15d5b0cac35ae89c318ba133c875b1fdb0f6a0bfaf30f2b425ae72d",
+    "texto_en": "As you approach a steep descent, what do you need to do to control the speed?",
+    "alternativas_en": {
+      "A": "Select a low gear (engine brake) and use the brakes gently",
+      "B": "Place neutral",
+      "C": "Turn off the car"
+    },
+    "explicacion_en": "Low gear coupling for engine retention combined with smooth braking."
+  },
+  {
+    "nro_pregunta": 508,
+    "source_hash": "82d05c86cd933f56af5a33666f722e2813444d6a72732409d3bf5bfb09407c5a",
+    "texto_en": "If rearview mirrors are well regulated, are blind spots completely eliminated?",
+    "alternativas_en": {
+      "A": "No, there will always be blind spots that require turning your head.",
+      "B": "Yes, they are 100% removed",
+      "C": "Yes; by correctly adjusting the mirrors, the entire area around the vehicle is visible."
+    },
+    "explicacion_en": "False belief that there are no blind spots; there are always uncovered areas."
+  },
+  {
+    "nro_pregunta": 509,
+    "source_hash": "20624a2e2b5e0d13c83bfa05964b2f01336fd59da4c1bed0c58ea0fe7f9a9413",
+    "texto_en": "In the convex side mirrors, the vehicles behind are perceived:",
+    "alternativas_en": {
+      "A": "Farther away than they are in reality",
+      "B": "Closer",
+      "C": "Same"
+    },
+    "explicacion_en": "Convex mirrors enlarge field but shrink objects by making them look further away."
+  },
+  {
+    "nro_pregunta": 510,
+    "source_hash": "0bc5e885f2c32a444011594733adc10e9ff884ba22cf9efca7212e656a439dfd",
+    "texto_en": "The rear-view mirrors of a vehicle must always be maintained:",
+    "alternativas_en": {
+      "A": "Properly adjusted to the position of the pilot before starting the gait",
+      "B": "Pointing to the ground",
+      "C": "Dirty."
+    },
+    "explicacion_en": "Precautionary adjustment in driving position before rolling."
+  },
+  {
+    "nro_pregunta": 511,
+    "source_hash": "23934536fd21bdc27341684e55736caff3f57992d56b4c1ef7b130f52edd5d89",
+    "texto_en": "When should the seat and rearview mirrors be adjusted?",
+    "alternativas_en": {
+      "A": "Before putting the vehicle into motion",
+      "B": "On the move",
+      "C": "On a curve"
+    },
+    "explicacion_en": "Seat and mirrors must be accommodated with the car stopped before leaving."
+  },
+  {
+    "nro_pregunta": 512,
+    "source_hash": "0607e60ed80e650cc377731a16b955f1dcfaadfa3ea25623e9090731a76807b7",
+    "texto_en": "What is the technical function of the radiator?",
+    "alternativas_en": {
+      "A": "Cooling the coolant coming from the engine",
+      "B": "Cool the oil",
+      "C": "Charge the battery"
+    },
+    "explicacion_en": "Heat exchanger that cools the refrigerant with the wind."
+  },
+  {
+    "nro_pregunta": 514,
+    "source_hash": "7f21abf13220140598043f567b2b1457635195ef626eade1fcba86160cb26d59",
+    "texto_en": "When replacing a blown fuse on the rifle, what main consideration should be taken into account?",
+    "alternativas_en": {
+      "A": "That the new fuse has exactly the same amperage and recommended voltage",
+      "B": "Put one of higher amperage",
+      "C": "Any wire serves"
+    },
+    "explicacion_en": "Always replace with fuses of the same amperage indicated by the manufacturer."
+  },
+  {
+    "nro_pregunta": 515,
+    "source_hash": "12af823c5f24a57c9ad6ac7878393a3af1cab7588deeac7040d3cb5d0920dc07",
+    "texto_en": "What is the function of the carburetor in engines that use it?",
+    "alternativas_en": {
+      "A": "Dosing and performing the exact mixture between air and fuel for combustion",
+      "B": "Produce the spark",
+      "C": "Filter Oil"
+    },
+    "explicacion_en": "Mixes air and gasoline in stoichiometric proportions."
+  },
+  {
+    "nro_pregunta": 522,
+    "source_hash": "c239b138ef9543ba01743487b90ce0cd8f45ba74efaa4c96374ef0cd71963102",
+    "texto_en": "A too high idle rate (minimum running) in the engine causes:",
+    "alternativas_en": {
+      "A": "Increased unnecessary fuel consumption",
+      "B": "Oil Savings",
+      "C": "Increased power"
+    },
+    "explicacion_en": "RPMs high in idling waste fuel."
+  },
+  {
+    "nro_pregunta": 523,
+    "source_hash": "08827223db4046e15a65b66dcda638df045d87a62f9d2a0d3e831e72aae2cbb4",
+    "texto_en": "The ABS system is particularly useful in emergency braking on surfaces of:",
+    "alternativas_en": {
+      "A": "Low adhesion (rain, snow, mud)",
+      "B": "Dry floor only",
+      "C": "On dry pavement only, because ABS does not act on slippery surfaces."
+    },
+    "explicacion_en": "Prevents wheel lock on slippery surfaces."
+  },
+  {
+    "nro_pregunta": 524,
+    "source_hash": "ac443f5c9e735ae54c9e8871de6ec87049616cefed7df9019e690c3d1a3009ac",
+    "texto_en": "The primary function of the tread pattern and grooves of the tire is:",
+    "alternativas_en": {
+      "A": "Evacuate water from the roadway to maintain wet grip",
+      "B": "Increase the air",
+      "C": "Avoid punctures"
+    },
+    "explicacion_en": "Channels designed to drain water."
+  },
+  {
+    "nro_pregunta": 527,
+    "source_hash": "a6519b0966330068ed49b9c2a4ee40d286b583ada2dbcb426e0a63b562bbfd92",
+    "texto_en": "The magnitude of the centrifugal force on a curve depends on:",
+    "alternativas_en": {
+      "A": "Directly from the speed and how closed the curve is",
+      "B": "Only the climate",
+      "C": "Type of gearbox"
+    },
+    "explicacion_en": "Higher speed and lower curve radius exponentially increase lateral force."
+  },
+  {
+    "nro_pregunta": 528,
+    "source_hash": "282a22e70725810b2ec00ecce14be5c34d072b1813d6c5423e543c5454bf17d4",
+    "texto_en": "Improper maintenance of the vehicle (brakes or tires worn out) will directly cause:",
+    "alternativas_en": {
+      "A": "An increase in braking distance",
+      "B": "Increased reaction time",
+      "C": "Lower consumption"
+    },
+    "explicacion_en": "It affects the mechanical components by extending the braking distance."
+  },
+  {
+    "nro_pregunta": 530,
+    "source_hash": "7caa8a15230a28e03b8cd3ed509161559c6d7bbf3cc4f92123000af9bed8eac7",
+    "texto_en": "Proper preventive maintenance of the vehicle helps reduce fuel consumption.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Clean filters, well-calibrated tires and optimal oil reduce consumption."
+  },
+  {
+    "nro_pregunta": 533,
+    "source_hash": "81883e84a36f2865cd614e6c84d7af92113279ebae579a009f678a1f2aad257f",
+    "texto_en": "On a motorcycle, the drive wheel is located:",
+    "alternativas_en": {
+      "A": "Always on the rear wheel",
+      "B": "On the front wheel",
+      "C": "On both wheels"
+    },
+    "explicacion_en": "On standard motorcycles the driving force is transmitted to the rear wheel."
+  },
+  {
+    "nro_pregunta": 536,
+    "source_hash": "b92ea95901168f5d5d5a27979f76c09fb39f11f25affbf949d7507e871e7ce4f",
+    "texto_en": "What preventive measure helps prevent a fire in the vehicle?",
+    "alternativas_en": {
+      "A": "Immediately check the vehicle for any strange smell of gasoline",
+      "B": "Drive with the pond half empty",
+      "C": "Pouring water"
+    },
+    "explicacion_en": "Gasoline smell indicates leakage; stop the car and check the fuel system."
+  },
+  {
+    "nro_pregunta": 540,
+    "source_hash": "e94eb42eb259dd654778b81e04557565fe02570d84e3614939a2c9e068244fe1",
+    "texto_en": "What driving habit is mainly due to excessive fuel consumption?",
+    "alternativas_en": {
+      "A": "Continuous braking and acceleration due to not keeping a safe distance",
+      "B": "Driving in high gears",
+      "C": "Using low lights"
+    },
+    "explicacion_en": "Sticking to the car in front forces you to brake and accelerate constantly increasing consumption."
+  },
+  {
+    "nro_pregunta": 543,
+    "source_hash": "d03dfe8da2e728801bf5fe7cbdcaaeca575af6c95fe465e175cec4b97ebfec2f",
+    "texto_en": "At night in a rural area driving with high lights, you should switch to low lights when:",
+    "alternativas_en": {
+      "A": "He approaches another vehicle head-on or approaches one ahead of him from behind.",
+      "B": "Crossing a pedestrian",
+      "C": "Enter a straight line"
+    },
+    "explicacion_en": "Switch to low-beam headlights so as not to dazzle the vehicle coming from the front or the one preceding by the mirrors."
+  },
+  {
+    "nro_pregunta": 546,
+    "source_hash": "6f2e3110d727b57f0ad684555ad81993b1410d610f08c9dfab4b344f97dff9e1",
+    "texto_en": "If you stop for more than 1 minute in a traffic jam or wait, it is recommended to:",
+    "alternativas_en": {
+      "A": "Turn off the engine",
+      "B": "Accelerate",
+      "C": "Leave the clutch on"
+    },
+    "explicacion_en": "Stop for more than 1 minute: Turn off the engine to save fuel and reduce pollution."
+  },
+  {
+    "nro_pregunta": 547,
+    "source_hash": "a0d05451eaf8235898d49401915d890ab4ea0b94d8699c51d97589b6018de0f0",
+    "texto_en": "To correct path deviations caused by a strong side wind, you should:",
+    "alternativas_en": {
+      "A": "Hold the steering wheel firmly and turn it gently against the wind direction",
+      "B": "Release the steering wheel",
+      "C": "Stopping dry"
+    },
+    "explicacion_en": "Hold firmly with two hands and counter-fly to the side blowing the wind."
+  },
+  {
+    "nro_pregunta": 550,
+    "source_hash": "8c38ba3fa1a9c662b8dad2a102c3da4140a5c90000460f96426b971717b75448",
+    "texto_en": "When should the lights of the vehicle be switched on?",
+    "alternativas_en": {
+      "A": "From half an hour after sunset to half an hour before sunrise and when visibility demands it",
+      "B": "Only at midnight",
+      "C": "Only with fog"
+    },
+    "explicacion_en": "Regulatory hours and conditions of reduced visibility."
+  },
+  {
+    "nro_pregunta": 554,
+    "source_hash": "f2056ebe17c8ca92c0bd38d703b827f22d15712a58acb8895decc8906c8e410d",
+    "texto_en": "A vehicle that receives proper preventive maintenance causes:",
+    "alternativas_en": {
+      "A": "Consume less fuel and emit less pollutants",
+      "B": "Consume more fuel",
+      "C": "Breaks quickly"
+    },
+    "explicacion_en": "Optimal maintenance reduces consumption and harmful emissions."
+  },
+  {
+    "nro_pregunta": 556,
+    "source_hash": "5989e58e13210a197f76d437ae11618c52393e721f636fa95129ac1d2f00b725",
+    "texto_en": "The maximum authorised mass (maximum weight) fixed by the manufacturer for the motorcycle must never be exceeded.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Exceeding weight alters brakes, suspension and structure."
+  },
+  {
+    "nro_pregunta": 558,
+    "source_hash": "eff235aa6d8fd5b81fab076a424f758bb81a5ebc3c7048a17230091ddad7bfbf",
+    "texto_en": "A motorcycle passenger who cannot get to rest his feet on the side footpegs:",
+    "alternativas_en": {
+      "A": "It must not be transported under any circumstances.",
+      "B": "You can go slowly",
+      "C": "Never mind."
+    },
+    "explicacion_en": "It is forbidden to carry passengers who do not reach the footrests due to risk of falling."
+  },
+  {
+    "nro_pregunta": 560,
+    "source_hash": "f078f866f9dcaa94b72dc4419ce3b0dce37b25d0e2aee793c24dae051d3330a8",
+    "texto_en": "To carry a passenger on a motorcycle, it must necessarily have a passenger seat and handles or fastening straps.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Regulatory requirement of equipment to carry passengers."
+  },
+  {
+    "nro_pregunta": 561,
+    "source_hash": "486cd26d15a18bed192285e3f149e19db0742d8de2ac4e0fbeb5813debd7898c",
+    "texto_en": "When riding a motorcycle, most of the body weight should be supported by:",
+    "alternativas_en": {
+      "A": "Buttocks and crotch",
+      "B": "Firm knees against the pond",
+      "C": "In the arms and hands, supporting the weight of the torso on the handlebars."
+    },
+    "explicacion_en": "The weight supports on buttocks and thighs/knees, leaving arms and handlebars free."
+  },
+  {
+    "nro_pregunta": 562,
+    "source_hash": "4f14db0aef13c85d22d5e3679690560161f32964f6e2c6af5029de9c898245a6",
+    "texto_en": "The body posture on the motorcycle should be kept relaxed and as natural as possible.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Looseness prevents stiffness and fatigue in handling."
+  },
+  {
+    "nro_pregunta": 563,
+    "source_hash": "b03d103f9c2a4d6b7313b7fc90a34a5d35bdb2643af1f7b8a477355ca1f03ca6",
+    "texto_en": "When shopping for a motorcycle, an essential physical check before you decide is:",
+    "alternativas_en": {
+      "A": "Sit on it to check that both feet are resting firmly on the floor",
+      "B": "See only the color",
+      "C": "Look at the exhaust pipe"
+    },
+    "explicacion_en": "Supporting both feet flat on the ground is vital for detention security."
+  },
+  {
+    "nro_pregunta": 565,
+    "source_hash": "3a34afd0903ba5b9e9dda3a3600e1c16e14b68046227d42554537dd736183c99",
+    "texto_en": "The acceleration capacity of a motorcycle is generally higher than that of most cars.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The weight-to-power ratio gives the bike quick acceleration."
+  },
+  {
+    "nro_pregunta": 568,
+    "source_hash": "b66d3fb33327eaf79f3461230d0a9f13b0cca3de9219f75045091ecebe38f8b7",
+    "texto_en": "Human failures (pilot errors) are to blame for the vast majority of motorcycle falls.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. More than 90% of motorcycle accidents are due to failures and human errors."
+  },
+  {
+    "nro_pregunta": 570,
+    "source_hash": "65e9e0e6b123e1c25b383232d57e3e976233646d1933f6044d05e269e5256812",
+    "texto_en": "Immediately after leaving a highway, the driver is likely to notice that his speed is:",
+    "alternativas_en": {
+      "A": "Less than the actual speed at which it circulates",
+      "B": "Greater than the real",
+      "C": "Exactly the same"
+    },
+    "explicacion_en": "Sensory adaptation phenomenon: the actual speed is higher than it seems to the naked eye."
+  },
+  {
+    "nro_pregunta": 571,
+    "source_hash": "aaf5ce1fccab7617c4ea9a52fc8dc83d0ef469e87b28bf069a358ab632a698ff",
+    "texto_en": "In wintertime with low temperatures, which areas of the track are especially prone to ice formation?",
+    "alternativas_en": {
+      "A": "Shady, humid places, bridges and sectors with permanent shade of trees",
+      "B": "Busy avenues",
+      "C": "Sunny flat sectors"
+    },
+    "explicacion_en": "Shade and bridges retain cold and moisture by forming ice sheets."
+  },
+  {
+    "nro_pregunta": 574,
+    "source_hash": "78d7eaa057a470dcf2f72619b139e8282c664389c7e8ccbb8de9438ca798e9e9",
+    "texto_en": "What are the direct benefits of ABS on a motorcycle?",
+    "alternativas_en": {
+      "A": "Increased stability and comfort when braking",
+      "B": "Allows for better deceleration without the wheels locking",
+      "C": "It guarantees a shorter braking distance on any surface and prevents any fall."
+    },
+    "explicacion_en": "ABS prevents lockout by preventing skid falls on brutal braking."
+  },
+  {
+    "nro_pregunta": 575,
+    "source_hash": "bd478fa3e9a5491a333fa6e1acf1d6674197b0ba3fe9e2c03ca9627a3205c63d",
+    "texto_en": "What external or equipment factor directly influences the increase in fuel consumption?",
+    "alternativas_en": {
+      "A": "The aerodynamics of the vehicle (e.g. carrying luggage racks or loads on the roof)",
+      "B": "The color of the painting",
+      "C": "The size of the exhaust pipe"
+    },
+    "explicacion_en": "Increased aerodynamic drag demands more force on the engine and raises fuel consumption."
+  },
+  {
+    "nro_pregunta": 580,
+    "source_hash": "3f339f9a2c0880d5052e93a9d537b68af3b434488852a38679652651920b7f92",
+    "texto_en": "If your companion on the bike has no previous experience, you should instruct him or her on how to hold and lean before leaving.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Instructing the novice avoids opposing movements in turns or falls in starts."
+  },
+  {
+    "nro_pregunta": 581,
+    "source_hash": "58f06399cc983f281a650b5938f0b7819276785cff835978bf2b9cf5cbd9a978",
+    "texto_en": "What steps should be taken when riding a motorcycle in strong side wind?",
+    "alternativas_en": {
+      "A": "Maintain a moderate circulation speed",
+      "B": "Hold the handlebars firmly but without excessive rigidity",
+      "C": "Accelerate sharply to get through gusts of wind quickly."
+    },
+    "explicacion_en": "Moderate speed and hold the handlebars firmly against gusts."
+  },
+  {
+    "nro_pregunta": 583,
+    "source_hash": "27fa04d7ec695e63d4ffaabf4361219fb988e334cb574005eb94a480448ccbc5",
+    "texto_en": "When increasing the speed from 40 km/h to 80 km/h in a car or motorcycle, what happens to the reaction distance?",
+    "alternativas_en": {
+      "A": "The reaction distance is doubled",
+      "B": "The reaction distance quadruples.",
+      "C": "Stays the same"
+    },
+    "explicacion_en": "The reaction distance increases linearly: doubling the speed doubles the reaction length."
+  },
+  {
+    "nro_pregunta": 584,
+    "source_hash": "e67c6daaaab390a4b6c52d04b78b625d3422fde3b2fd129e880cb16ee79e822f",
+    "texto_en": "The sum of which distances is equal to the total stopping distance?",
+    "alternativas_en": {
+      "A": "Reaction distance plus braking distance",
+      "B": "Only braking distance",
+      "C": "The visibility distance"
+    },
+    "explicacion_en": "Total stopping distance = reaction distance + braking distance."
+  },
+  {
+    "nro_pregunta": 589,
+    "source_hash": "dd728248bcdd7156fea57f9728a2ae5d3ab38a7f952f80758c13a55a986ad16d",
+    "texto_en": "At what speed should you enter a freeway from the acceleration lane?",
+    "alternativas_en": {
+      "A": "At an adequate speed and equal to that of the flow of the highway to be incorporated safely",
+      "B": "Very slowly at 10 km/h",
+      "C": "Accelerating thoroughly without looking"
+    },
+    "explicacion_en": "Speed up the lane to match the flow rate of the freeway."
+  },
+  {
+    "nro_pregunta": 592,
+    "source_hash": "dd3d19f4ad2d1e58becb536e309d5e7f92e96ab79df7c52a0fb67afa95a385ef",
+    "texto_en": "With respect to the minimum speed limit, the rule requires:",
+    "alternativas_en": {
+      "A": "Do not drive at such a low speed that it impedes or hinders the normal flow of other vehicles",
+      "B": "Always drive at 50 km/h",
+      "C": "Driving at 20 km/h"
+    },
+    "explicacion_en": "It is forbidden to hinder traffic by marching at an abnormally reduced speed."
+  }
+]

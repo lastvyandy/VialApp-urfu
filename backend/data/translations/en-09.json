@@ -1,0 +1,1055 @@
+[
+  {
+    "nro_pregunta": 1548,
+    "source_hash": "b481fe0e0715eff5c61c64ce55af8ad4a5f532f47ccc769892a80ba65b22e1ce",
+    "texto_en": "The service brake (foot brake) in a car acts on:",
+    "alternativas_en": {
+      "A": "All wheels of the vehicle",
+      "B": "Only the front wheels",
+      "C": "Only the rear wheels"
+    },
+    "explicacion_en": "The main hydraulic brake acts on all 4 wheels."
+  },
+  {
+    "nro_pregunta": 1550,
+    "source_hash": "1811cae5ab12d446bf39d57bfbd725d3bb3df4cd05c07c9ac8114b716d05bc86",
+    "texto_en": "When transporting cargo on the grille of a car, the main obligation of the driver is:",
+    "alternativas_en": {
+      "A": "Make sure it is tightly fastened so that it does not move",
+      "B": "Cover it with plastic.",
+      "C": "Paint it red"
+    },
+    "explicacion_en": "It should be tightly tied to prevent falls or unbalance."
+  },
+  {
+    "nro_pregunta": 1551,
+    "source_hash": "7cd51ccf8f385615d1f883f6a78ff579780f7e23597930c5294bb6fd07d55290",
+    "texto_en": "If the engine temperature rises above normal levels, it is due to:",
+    "alternativas_en": {
+      "A": "Refrigeration system / water pump failure",
+      "B": "Dirty air filter",
+      "C": "Excess water"
+    },
+    "explicacion_en": "Pump failure, coolant leak, or radiator blockage."
+  },
+  {
+    "nro_pregunta": 1552,
+    "source_hash": "db01fabc469b127434be2c47872b515385024ebd2e93cca80c6e0593475fc37d",
+    "texto_en": "What should a driver do when parking a vehicle on a slope?",
+    "alternativas_en": {
+      "A": "Stop the motor, leave gear engaged and operate the handbrake",
+      "B": "Just brake standing",
+      "C": "Turn off engine only"
+    },
+    "explicacion_en": "Immobilization through handbrake, hitch and wheels directed to the gutter."
+  },
+  {
+    "nro_pregunta": 1553,
+    "source_hash": "725b5c8ada711871b757b820f72f5a6349f92277b23b18904b1bdba5897e75bb",
+    "texto_en": "Under what conditions should the spare wheel of a vehicle be kept?",
+    "alternativas_en": {
+      "A": "In good operating condition and with the right air pressure",
+      "B": "Collected smooth",
+      "C": "Deflated"
+    },
+    "explicacion_en": "It should be ready for use in emergencies with optimal pressure."
+  },
+  {
+    "nro_pregunta": 1554,
+    "source_hash": "bb906e8c47f7f967dbda8c5c2f91e99e19b2a03fbbfbcc9db4fdf579d6f325c1",
+    "texto_en": "Regulatory lights must be switched on from:",
+    "alternativas_en": {
+      "A": "Half an hour after sunset until half an hour before your departure",
+      "B": "Half an hour before sunset",
+      "C": "Only at midnight"
+    },
+    "explicacion_en": "Mandatory lighting schedule of regulatory lights."
+  },
+  {
+    "nro_pregunta": 1555,
+    "source_hash": "984fd782dfdb7db9a875de3792f4efa1223e70daebb290cac15b70e8e43d821a",
+    "texto_en": "To ensure proper operation of the seat belt is required: (Select several)",
+    "alternativas_en": {
+      "A": "It is approved",
+      "B": "Be in perfect condition and replace it after an accident",
+      "C": "Let the anchors be firm"
+    },
+    "explicacion_en": "All are requirements to maintain the effectiveness of the seat belt."
+  },
+  {
+    "nro_pregunta": 1557,
+    "source_hash": "2c57267be2c0deb931e0e7049f25fa1810d0333ee412de3ff668f73fa3e31546",
+    "texto_en": "Is it possible to install 3 child safety seats in the back of a car if space and anchorages allow it?",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. If the width and anchors allow it, it is legal and indicated."
+  },
+  {
+    "nro_pregunta": 1558,
+    "source_hash": "29f89b25f3b76832812f4e691aeb3eba5cf98b0a9e1a5ed881d7abc47f035062",
+    "texto_en": "If your vehicle’s engine overheats, a direct cause may be:",
+    "alternativas_en": {
+      "A": "Lack of coolant",
+      "B": "Low battery charge",
+      "C": "Too little brake fluid"
+    },
+    "explicacion_en": "Insufficient coolant level prevents engine block cooling."
+  },
+  {
+    "nro_pregunta": 1561,
+    "source_hash": "1e9e47a4d93dd825828763d197c29b699e709c8b3dde5d3ca543d0548b193182",
+    "texto_en": "The use of the seat belt is mandatory in the rear seats for vehicles manufactured from the year:",
+    "alternativas_en": {
+      "A": "2002",
+      "B": "1998",
+      "C": "2007"
+    },
+    "explicacion_en": "Mandatory legal requirement for models manufactured since 2002."
+  },
+  {
+    "nro_pregunta": 1563,
+    "source_hash": "6c0de68c1b1e97a0accec11757d81ec8f2968362e7fed39b989de095b1aa7c93",
+    "texto_en": "The usual arguments for not wearing a seat belt (e.g. 'I'm close', 'I'm caught') are:",
+    "alternativas_en": {
+      "A": "Totally false",
+      "B": "True in some cases",
+      "C": "Partially true"
+    },
+    "explicacion_en": "They are myths without technical support denied by road safety."
+  },
+  {
+    "nro_pregunta": 1564,
+    "source_hash": "fd90112fc6df9e6acc95636ae82c76f23940e9c91de0605c4a004e27371c3cdf",
+    "texto_en": "At road speed, opening the windows instead of using the air conditioner is:",
+    "alternativas_en": {
+      "A": "A wrong saving measure because it spends more fuel per air resistance",
+      "B": "A good measure of fuel economy",
+      "C": "Indifferent"
+    },
+    "explicacion_en": "The aerodynamic drag generated by the wind inside the cabin expends more fuel than the air conditioner."
+  },
+  {
+    "nro_pregunta": 1568,
+    "source_hash": "a4e982e9846d7e2b963876f0fc43c89e435ece5211a65ba3fab63f4d61a25f3e",
+    "texto_en": "Fuel filters fulfil the essential function of:",
+    "alternativas_en": {
+      "A": "Prevent impurities or contaminants from reaching the injection circuit",
+      "B": "Avoid black smoke",
+      "C": "Avoid drowning"
+    },
+    "explicacion_en": "They retain particles to protect injectors and fuel pumps."
+  },
+  {
+    "nro_pregunta": 1569,
+    "source_hash": "4b59b69e4662e341449a19ded2a92213707a788f85a0937704b6633c9a3d832a",
+    "texto_en": "When carrying extra heavy cargo in the car, you should:",
+    "alternativas_en": {
+      "A": "Increase the tire air pressure according to manual directions",
+      "B": "Use higher-strength tires if loading is usual",
+      "C": "Reduce tire pressure below what is indicated to increase comfort."
+    },
+    "explicacion_en": "Additional loading requires higher inflation pressure to prevent deformation or popping."
+  },
+  {
+    "nro_pregunta": 1570,
+    "source_hash": "91f1ff66d5d7b31e267eca4923db0ce48f115fcdbe598cfd2bbc4a3f8d741ee0",
+    "texto_en": "If you notice steering wheel vibrations and uneven tire wear when driving, the cause is:",
+    "alternativas_en": {
+      "A": "Front train misaligned",
+      "B": "Unadjusted gearbox",
+      "C": "Faulty clutch"
+    },
+    "explicacion_en": "Steering misalignment produces rolling vibration and asymmetrical wear."
+  },
+  {
+    "nro_pregunta": 1574,
+    "source_hash": "5a31d08ac8d29e14e5d14130a6881bcb20d74ead69a31f32f43b092e7a7e4432",
+    "texto_en": "When following the footprints left by other cars in the snow, you should be careful to:",
+    "alternativas_en": {
+      "A": "Do not damage the lower parts of the vehicle with the snow mounds accumulated in the center",
+      "B": "Accelerate thoroughly on them",
+      "C": "Avoid them always"
+    },
+    "explicacion_en": "Hard or accumulated snow in the center of the skids can hit the crankcase or escape."
+  },
+  {
+    "nro_pregunta": 1578,
+    "source_hash": "1b86a09fba4929cfa048e2af185e1aca7eed30fff1c1322f87b58c3b12ac9a37",
+    "texto_en": "If the brake pedal feels elastic or spongy when pressed, indicate that:",
+    "alternativas_en": {
+      "A": "There is a breakdown in the system (possible ingress of air or leakage of liquid)",
+      "B": "The brakes are new.",
+      "C": "It is the normal operation of ABS."
+    },
+    "explicacion_en": "A spongy feel = air bubbles in the hydraulic circuit or loss of pressure."
+  },
+  {
+    "nro_pregunta": 1579,
+    "source_hash": "ab85202211f0e04259c7d71e86561f29a2df3da1f2db372c89697148b235f93c",
+    "texto_en": "It is permissible to overtake another vehicle by the RIGHT in the following situation:",
+    "alternativas_en": {
+      "A": "When the target vehicle is making or about to make a left turn",
+      "B": "When the front is slow on the road in a lane",
+      "C": "Anytime without restriction"
+    },
+    "explicacion_en": "Legal exception for overtaking on the right."
+  },
+  {
+    "nro_pregunta": 1580,
+    "source_hash": "1e62f1057ac6e00f8ec4e8967b72b2164e6e9a7493c55cf4411f6ef50be9379c",
+    "texto_en": "With regard to bicycles and rear-view mirrors, it should be considered that:",
+    "alternativas_en": {
+      "A": "They do not have rear-view mirrors, so their driver cannot see what is coming from behind.",
+      "B": "They have mandatory panoramic mirrors",
+      "C": "It has the same visibility as a car."
+    },
+    "explicacion_en": "Bicycles do not carry factory mirrors; the motorist must foresee that the cyclist does not look back."
+  },
+  {
+    "nro_pregunta": 1581,
+    "source_hash": "0d1f60852bda9330e1bf04a3fe609c65a1878554e2b0b1c1fb5f22d6e48ab301",
+    "texto_en": "If on a curve the car loses traction, takes a 180° turn and continues to advance in tail, the probable cause is:",
+    "alternativas_en": {
+      "A": "Poorly distributed excess cargo at the rear of the vehicle",
+      "B": "High pressure ahead",
+      "C": "Use of high gears"
+    },
+    "explicacion_en": "Overloading the tail results in severe spin oversteer."
+  },
+  {
+    "nro_pregunta": 1583,
+    "source_hash": "aa395aad997d5b6bdd407e08ce914bfeda227fde8a6563c2ebf0e2bb3e131854",
+    "texto_en": "If in constant rain the direction feels very light (aquaplaning), the immediate action is:",
+    "alternativas_en": {
+      "A": "Gently release the accelerator pedal",
+      "B": "Stopping dry",
+      "C": "Move the steering wheel from side to side"
+    },
+    "explicacion_en": "Lift your foot off the accelerator without sudden braking to resume contact with the asphalt."
+  },
+  {
+    "nro_pregunta": 1584,
+    "source_hash": "7ef6e4dccf361fa4198e2715985e7b2656b662a6ea7a9684fa9aa79903114a1a",
+    "texto_en": "How should the trailer brakes be activated if the trailer is detached from the towing vehicle?",
+    "alternativas_en": {
+      "A": "Automatically",
+      "B": "Manually",
+      "C": "Not activated"
+    },
+    "explicacion_en": "The safety disengagement device automatically operates the trailer brakes."
+  },
+  {
+    "nro_pregunta": 1590,
+    "source_hash": "9dd79324a3605be7ee0ebda947ed73690bffebdd313ce695f82b3484864bc240",
+    "texto_en": "Which of the following is an active protection system?",
+    "alternativas_en": {
+      "A": "The brake system",
+      "B": "The seat belt",
+      "C": "The Bumper"
+    },
+    "explicacion_en": "Brakes prevent accidents (active safety)."
+  },
+  {
+    "nro_pregunta": 1594,
+    "source_hash": "d81137f5c4e1756eb6e28b0eb3a6b140bc5bd3aad0d0cf03a7356284f09ec131",
+    "texto_en": "What is the main function of the airbag system?",
+    "alternativas_en": {
+      "A": "Dampen the impact and protect the head and thorax of the occupants",
+      "B": "Avoid wearing a seat belt",
+      "C": "Increase speed in shock"
+    },
+    "explicacion_en": "Dampens violent decelerations by protecting head and chest."
+  },
+  {
+    "nro_pregunta": 1595,
+    "source_hash": "86f7cfef0c8fd59f4cdcb1dd0d920535ee2a319535cb5b7c3318a1eb13985884",
+    "texto_en": "What advantage does the ABS system offer during emergency braking?",
+    "alternativas_en": {
+      "A": "Allows the wheels to continue to turn without locking, retaining control of the steering",
+      "B": "Allows the wheels to lock to brake in fewer meters always",
+      "C": "Disconnect the address"
+    },
+    "explicacion_en": "ABS prevents blocking and maintains the possibility of dodging obstacles."
+  },
+  {
+    "nro_pregunta": 1598,
+    "source_hash": "57f366dc4f45ee445700418203cc777937e36640d3069e7a179cb1f07ef55f6d",
+    "texto_en": "When and how is it advisable to monitor the air pressure of the tires?",
+    "alternativas_en": {
+      "A": "Periodically, with cold tires and following the manufacturer’s guidelines",
+      "B": "Only after long hot rides",
+      "C": "Once a year"
+    },
+    "explicacion_en": "Always measure cold regularly."
+  },
+  {
+    "nro_pregunta": 1601,
+    "source_hash": "fd9038e4b94d7b404425e3759de5fa44a7117c28459dc63bb6e5f4edfd40880c",
+    "texto_en": "What behavior tends to present a vehicle with the center of gravity located in the front when taking a curve?",
+    "alternativas_en": {
+      "A": "It moves unpredictably",
+      "B": "Tends to follow in a straight line (understeer)",
+      "C": "Touring more than expected"
+    },
+    "explicacion_en": "A vehicle with the weight concentrated at the front tends to turn less than expected (understeer), looking to continue the trajectory in a straight line."
+  },
+  {
+    "nro_pregunta": 1602,
+    "source_hash": "ce03dc087be7509b52c927fb0774723f63848b09ce9c7fd475a46dd2bf4ff530",
+    "texto_en": "What precautions should you take if you have children in the vehicle?",
+    "alternativas_en": {
+      "A": "Make sure the doors are locked and with child locks on so they can’t be opened from the inside",
+      "B": "Allow children to open the doors while the vehicle is moving if they wish.",
+      "C": "Leave the doors open for ventilation"
+    },
+    "explicacion_en": "When transporting children, child locks must be activated on the rear doors to prevent them from being accidentally opened from the inside."
+  },
+  {
+    "nro_pregunta": 1604,
+    "source_hash": "15395438c75c8bed63bd325e9b6eadf7563d3a18095b14d0fc30295975ded155",
+    "texto_en": "What mechanical factor directly influences a vehicle to turn more or less than expected on a curve?",
+    "alternativas_en": {
+      "A": "The color of the body",
+      "B": "The air pressure in your tires",
+      "C": "The brand of the car"
+    },
+    "explicacion_en": "Inadequate air pressures on the tires alter the deformation and tread of the rubber, modifying the turning response of the vehicle."
+  },
+  {
+    "nro_pregunta": 1606,
+    "source_hash": "111abf0f3d5acdedcf6a6d71bdd758ca7221ff81de4ae8c1766b3cd229e8c616",
+    "texto_en": "Why is it important to use the right fuel octane for your vehicle’s engine?",
+    "alternativas_en": {
+      "A": "To reduce engine noise",
+      "B": "To ensure optimal operation and prevent mechanical damage from premature detonation",
+      "C": "To improve the maximum speed"
+    },
+    "explicacion_en": "Respecting the octane set by the manufacturer avoids out-of-time detonations that can destroy pistons and valves."
+  },
+  {
+    "nro_pregunta": 1608,
+    "source_hash": "9c304f697d876b8ca502dc355629c8a612b2309f9f56f95553838cab7a5d44b0",
+    "texto_en": "What is the main virtue that a person must have when driving a vehicle on public roads?",
+    "alternativas_en": {
+      "A": "Competitiveness",
+      "B": "Speed and agility",
+      "C": "Solidarity"
+    },
+    "explicacion_en": "Solidarity fosters empathy, giving way and community protection on public roads."
+  },
+  {
+    "nro_pregunta": 1609,
+    "source_hash": "300b7da723fae8e86c486e4a73642d3e04ecfb3a791ff4b48427822197876d36",
+    "texto_en": "What kind of attitude should be avoided while driving?",
+    "alternativas_en": {
+      "A": "Transform driving into a time of annoyance, distress, or aggression",
+      "B": "Drive calmly and patiently",
+      "C": "Enjoy the trip"
+    },
+    "explicacion_en": "Negative emotions such as distress or irritation cloud judgment and increase errors behind the wheel."
+  },
+  {
+    "nro_pregunta": 1613,
+    "source_hash": "abf2b5e37f6fb1ab5727d31f3d59ef691764c6b000ff5ea7b945b18c3bac861b",
+    "texto_en": "What is the ultimate goal of Road Safety and the ‘Vision Zero’ philosophy?",
+    "alternativas_en": {
+      "A": "Total elimination of fatalities and serious injuries in traffic accidents",
+      "B": "Reduce top speed to 20 km/h everywhere",
+      "C": "Increase traffic fines"
+    },
+    "explicacion_en": "Vision Zero seeks to ensure that no mistake in traffic costs a person’s life or serious health."
+  },
+  {
+    "nro_pregunta": 1615,
+    "source_hash": "fcf7178656e0295c5b05542d518d1fd6c5501a5ac87214f068a0fd314995c563",
+    "texto_en": "What risk factors can cause the loss of control of the vehicle? (Select several)",
+    "alternativas_en": {
+      "A": "Alcohol, drugs, inappropriate speed and distractions",
+      "B": "Fatigue, tiredness, sleepiness, or drowsiness",
+      "C": "Use of certain drugs"
+    },
+    "explicacion_en": "These are all direct risk factors that impair the vehicle’s ability to control."
+  },
+  {
+    "nro_pregunta": 1617,
+    "source_hash": "26e5b40f37114eb9d8784f9be49159494620b014e5b20e3ac15225389b890a2d",
+    "texto_en": "What is the risk of driving under the influence of some antihistamines (allergy medicines)?",
+    "alternativas_en": {
+      "A": "Does not present any risk",
+      "B": "It’s equivalent to driving sober.",
+      "C": "Similar to the risk of driving with a BAC of 0.5 g/L to 0.8 g/L"
+    },
+    "explicacion_en": "Common antihistamines cause drowsiness and inattention comparable to driving under the influence of alcohol."
+  },
+  {
+    "nro_pregunta": 1618,
+    "source_hash": "7187011cfbfc02fe71b95b84c8d4e14b93454f20e509993639ffb40a9faa2bb7",
+    "texto_en": "When comparing experienced drivers versus inexperienced drivers, it is RIGHT that:",
+    "alternativas_en": {
+      "A": "Experienced drivers often better anticipate risky situations.",
+      "B": "The newbie always reacts faster",
+      "C": "The experienced take longer to slow down"
+    },
+    "explicacion_en": "Continuous practice gives the experienced driver a greater ability to read ahead of the environment."
+  },
+  {
+    "nro_pregunta": 1621,
+    "source_hash": "889e24e4373aea54127c53fc681788a0000687a4f1667757fb2c6df4de9f95e5",
+    "texto_en": "Why do experienced drivers take better advantage of their peripheral vision compared to novices?",
+    "alternativas_en": {
+      "A": "Because they have a more systematic visual localization technique",
+      "B": "Because they focus only on what is in front of them.",
+      "C": "Because they look only at the floor"
+    },
+    "explicacion_en": "Experienced drivers scan the road dynamically, integrating central and side information."
+  },
+  {
+    "nro_pregunta": 1623,
+    "source_hash": "a84334f46feb14720564f5d2d49fe7fbe74103cf66f510670d9ff48d2c084b15",
+    "texto_en": "What situations or conditions can lead to fatigue while driving?",
+    "alternativas_en": {
+      "A": "Driving on a road with heavy traffic, poor condition or adverse weather",
+      "B": "Driving a sunny day without traffic on a short trip",
+      "C": "Driving on a known road in optimal conditions"
+    },
+    "explicacion_en": "Extra effort on congested, run-down, or bad-weather roads accelerates physical and mental exhaustion."
+  },
+  {
+    "nro_pregunta": 1625,
+    "source_hash": "3dcd9e1119ec73ab7bb6a0ffff4fca20c63d243729ae0350073a78e83a945a13",
+    "texto_en": "How can depression influence a person’s abilities when driving?",
+    "alternativas_en": {
+      "A": "Improves reflexes",
+      "B": "The person may be delayed in detecting risky situations by being immersed in his thoughts.",
+      "C": "Eliminates drowsiness"
+    },
+    "explicacion_en": "Mood disorders cause inattention by isolating the driver in their worries."
+  },
+  {
+    "nro_pregunta": 1626,
+    "source_hash": "81cbf56fc4bb94b6b1693f9013bf872f7e168d7ede3a0d4f599489985a618f66",
+    "texto_en": "How does sleeping fewer hours than usual affect the level of drowsiness while driving?",
+    "alternativas_en": {
+      "A": "It can cause severe sleepiness, especially if you sleep less than half the required rest.",
+      "B": "It does not affect at all",
+      "C": "It only produces mild fatigue that does not influence"
+    },
+    "explicacion_en": "Sleep deprivation accumulates sleep debt and induces microsleeps."
+  },
+  {
+    "nro_pregunta": 1627,
+    "source_hash": "c36a1a7ac770e5fdbc552ae6851ac15feddd6132ac0e2c55a148f269ec95bed8",
+    "texto_en": "What behavior increases the risk of loss according to the concept of need of 'validation'?",
+    "alternativas_en": {
+      "A": "Driving defensively",
+      "B": "Try to constantly demonstrate your own driving skill in front of the escorts",
+      "C": "Respect for cyclists"
+    },
+    "explicacion_en": "Trying to impress or demonstrate skills leads to reckless behavior."
+  },
+  {
+    "nro_pregunta": 1629,
+    "source_hash": "e8b619073779d9bc016aa07e6ed118146c8b09dea281bbf3d661aca2853144f1",
+    "texto_en": "What conditions or circumstances of the vehicle may contribute to the occurrence of fatigue while driving?",
+    "alternativas_en": {
+      "A": "Poor ventilation, high temperatures and an unergonomic seat design",
+      "B": "Good ventilation and comfortable seat",
+      "C": "Use of air conditioning"
+    },
+    "explicacion_en": "Heat, air vice and uncomfortable postures quickly deplete the driver."
+  },
+  {
+    "nro_pregunta": 1630,
+    "source_hash": "716d600b195e76aecd0582bd02f04f92671275d8b2fe016891025601b6cc89f4",
+    "texto_en": "What should drivers with respiratory allergies do about self-medication?",
+    "alternativas_en": {
+      "A": "Always consult a doctor before taking medication if you are going to drive",
+      "B": "Take any over-the-counter medication",
+      "C": "Follow advice from friends"
+    },
+    "explicacion_en": "Various antiallergics generate severe drowsiness; the doctor should be consulted beforehand."
+  },
+  {
+    "nro_pregunta": 1631,
+    "source_hash": "7cb8cddfcda2b1c44c00afdea5ae6a2a95f66b72db4f2c121616ca00e24565d5",
+    "texto_en": "What effects does ecstasy have on a person who drives?",
+    "alternativas_en": {
+      "A": "Sensitivity to light, optical illusions, blurred vision and aggressive behaviors",
+      "B": "Improves concentration",
+      "C": "Increases physical endurance without risk"
+    },
+    "explicacion_en": "Hallucinogenic/stimulatory drugs distort vision and judgment causing fatal maneuvers."
+  },
+  {
+    "nro_pregunta": 1632,
+    "source_hash": "127027a2aff28e97b71d60065024cd9154645bd8865ffb16f2aea92fae6d04ee",
+    "texto_en": "How does a high level of stress affect the driver?",
+    "alternativas_en": {
+      "A": "May cause impulsive/aggressive reactions and reduce the field of visual attention",
+      "B": "Increases mental flexibility",
+      "C": "Improves reaction speed"
+    },
+    "explicacion_en": "Stress generates irritability, hasty decisions and tunnel vision."
+  },
+  {
+    "nro_pregunta": 1634,
+    "source_hash": "0bd4f38dc9885bf0704cf86df433efa13200b4eef6561da79044ddee03f836d2",
+    "texto_en": "What circumstances seriously increase the risk of driver fatigue?",
+    "alternativas_en": {
+      "A": "Driving for long periods without adequate rest",
+      "B": "Take breaks every 2 hours",
+      "C": "Drive at moderate speed"
+    },
+    "explicacion_en": "Uninterrupted driving exhausts physical endurance and attention."
+  },
+  {
+    "nro_pregunta": 1637,
+    "source_hash": "e085bf3460c7b7e0f6c6d9122c034bc3b6e2c3cb81d5d5641bb6b6f897492dc7",
+    "texto_en": "What should you do if you have taken any type of drug and should drive?",
+    "alternativas_en": {
+      "A": "Do not drive under any circumstances",
+      "B": "Have a coffee or shower",
+      "C": "Wait 30 minutes"
+    },
+    "explicacion_en": "Absolute prohibition; drugs seriously alter psychomotor skills."
+  },
+  {
+    "nro_pregunta": 1638,
+    "source_hash": "97aa1962a96aa39f6705a6a9f363a144a146b829460274075869e1c2cefd3f24",
+    "texto_en": "What is the relationship between fatigue and drowsiness while driving?",
+    "alternativas_en": {
+      "A": "Fatigue can lead to drowsiness, and sleepiness intensifies fatigue",
+      "B": "They are independent phenomena that do not interact",
+      "C": "They only appear after 12 hours."
+    },
+    "explicacion_en": "Both feed back increasing the danger of microsleeps at the wheel."
+  },
+  {
+    "nro_pregunta": 1641,
+    "source_hash": "651e3d4f9f399f0bd861c9622f962cc7744094537f53e320eb9b873cd577d10c",
+    "texto_en": "What caution should you take when opening the car door near a bike path or cycle stream?",
+    "alternativas_en": {
+      "A": "Look at mirrors and turn your head to check that a cyclist does not come before opening",
+      "B": "Tap the speaker and open quickly",
+      "C": "Open at once"
+    },
+    "explicacion_en": "Visually checking before opening prevents door impact accidents."
+  },
+  {
+    "nro_pregunta": 1642,
+    "source_hash": "a96e313b1a2ef8bbb707e1d6fcfedea53b2418345fa3a4e057625a2443208970",
+    "texto_en": "Why can a child go unnoticed behind a parked vehicle?",
+    "alternativas_en": {
+      "A": "Because of his short physical height",
+      "B": "Because they always wear dark clothes",
+      "C": "Because they are immobile"
+    },
+    "explicacion_en": "Their smaller height causes them to be covered by the body of parked cars."
+  },
+  {
+    "nro_pregunta": 1643,
+    "source_hash": "bec1e974148ff1e6a311f7ddfe1c46186cbec22544084546e13f33c0a6b95428",
+    "texto_en": "In what unique case is a child under 12 allowed to ride in the front seat?",
+    "alternativas_en": {
+      "A": "Only in single-cabin vehicles without rear seats",
+      "B": "If you wear a belt",
+      "C": "If you are in a baby chair"
+    },
+    "explicacion_en": "Only in single-cabin vehicles (no rear row of seats) is front transport authorized with SRI."
+  },
+  {
+    "nro_pregunta": 1648,
+    "source_hash": "89516cd4111d032044219831a73edc639196d0201fe211f9c95adce76b1336eb",
+    "texto_en": "What main factors should you consider when selecting a child restraint system (CRS)?",
+    "alternativas_en": {
+      "A": "The weight, height and level of development of the girl or boy",
+      "B": "Color and aesthetic design",
+      "C": "Only age"
+    },
+    "explicacion_en": "Weight, size and development determine the right SRI."
+  },
+  {
+    "nro_pregunta": 1650,
+    "source_hash": "aefd73d47bc10ab0363d8fa021b8e440161fb7bab7d79d45055f80ea86b1ac19",
+    "texto_en": "What attitude should you take if you suspect a nearby pedestrian has mobility or hearing problems?",
+    "alternativas_en": {
+      "A": "Reduce speed, drive carefully and show consideration by granting time",
+      "B": "Honk the horn repeatedly",
+      "C": "Accelerate before you cross"
+    },
+    "explicacion_en": "Drive at low speed and give crossing time to users with mobility or reduced hearing."
+  },
+  {
+    "nro_pregunta": 1651,
+    "source_hash": "6189729c5130f5140b5b3e7b364fb05a486b2d1782af197b5c13f420e26e9e72",
+    "texto_en": "Why are cyclists more vulnerable in a traffic accident compared to motorists?",
+    "alternativas_en": {
+      "A": "Because they do not have a protective body that absorbs the energy of the impact",
+      "B": "Because they do not know how to brake",
+      "C": "Because they go faster"
+    },
+    "explicacion_en": "The cyclist's body directly receives the impact forces without a metal frame."
+  },
+  {
+    "nro_pregunta": 1652,
+    "source_hash": "629c6db84cd58d38c15f8ad1bb1c15e2c78c0c8e8cc2f9cad3d02ba23e0ffe72",
+    "texto_en": "If you drive in the left lane and see a stopped car in the right lane before a zebra crossing, you should:",
+    "alternativas_en": {
+      "A": "Slow down and prepare to stop for crosswalks",
+      "B": "Accelerate to pass first",
+      "C": "Keeping the speed constant"
+    },
+    "explicacion_en": "Presumably the stopped car gives way to a pedestrian hidden in his sight."
+  },
+  {
+    "nro_pregunta": 1654,
+    "source_hash": "3fc175cabd4e3a12740574038df449a3acf7638be2c01c7200748679f6f2f829",
+    "texto_en": "If you are riding behind a bicyclist and approaching an intersection or intersection, you should:",
+    "alternativas_en": {
+      "A": "Keep attention and do not overtake it at the crossing, foreseeing that it can turn without signaling",
+      "B": "Fast forward to the corner.",
+      "C": "Blowing his horn"
+    },
+    "explicacion_en": "Avoid locking up or overtaking a cyclist before a turn or crossing."
+  },
+  {
+    "nro_pregunta": 1656,
+    "source_hash": "376c378ccae7bd4099501455c9c25c14f9a0004088b98bc86454f52b5482fc62",
+    "texto_en": "If a car turns right and a cyclist approaches on the next cycle path, the car must:",
+    "alternativas_en": {
+      "A": "Give way to the cyclist, wait for him to cross safely and then turn around.",
+      "B": "Speed up to spin before",
+      "C": "Playing the horn"
+    },
+    "explicacion_en": "The cyclist on the bike path has preference; the car must give way before crossing the bike path."
+  },
+  {
+    "nro_pregunta": 1657,
+    "source_hash": "9a2e6bca1328f15e510b48701b7e87694df6450cb174590610f67e8ef85462c3",
+    "texto_en": "What important safety measures should be applied when carrying children in the rear seats?",
+    "alternativas_en": {
+      "A": "Activating child locks on rear doors to avoid openings from the inside",
+      "B": "Let them play with the handle",
+      "C": "Allow them to pull out their arms."
+    },
+    "explicacion_en": "Child rear door lock prevents falls in motion."
+  },
+  {
+    "nro_pregunta": 1661,
+    "source_hash": "8e16423a965ed6ed33849bc2ccc5ad9de8b95a19bc4f3ac114ef5023df09a992",
+    "texto_en": "When driving in a row of vehicles, they are correct behaviors:",
+    "alternativas_en": {
+      "A": "Leave enough distance for another overtaking vehicle to be incorporated",
+      "B": "Looking beyond through the windows of the cars ahead to foresee braking",
+      "C": "Stay very close to the front vehicle to prevent others from getting in."
+    },
+    "explicacion_en": "Prudent separation distance and visual exploration of the front flow."
+  },
+  {
+    "nro_pregunta": 1662,
+    "source_hash": "cbc0b7abdf2f9e10743c224658c27ebd567e9bd03f252ee535aafe8cfe6b0b1a",
+    "texto_en": "What should you do when approaching a signal?",
+    "alternativas_en": {
+      "A": "Slow down and stop if a vehicle comes preferentially on the other track",
+      "B": "Always stop in the dry",
+      "C": "Accelerate"
+    },
+    "explicacion_en": "Reduce your speed and yield to traffic traveling on the road with priority."
+  },
+  {
+    "nro_pregunta": 1663,
+    "source_hash": "e6bba304b7048cc50983f8b1978ae823088e9a8e27548fadf1046ff4946c6a21",
+    "texto_en": "Demarcations of symbols and legends on the pavement serve to:",
+    "alternativas_en": {
+      "A": "Guide permitted maneuvers, point out obligations, and warn of hazards on the track",
+      "B": "Only indicate speed limits",
+      "C": "Decorate the road"
+    },
+    "explicacion_en": "Horizontal signage that orders traffic directions and warnings."
+  },
+  {
+    "nro_pregunta": 1664,
+    "source_hash": "ad3f0c43d4bb66df74b5bedd4ae77b2f1d043a10a3ada4d86484e3dd8240f956",
+    "texto_en": "If a traffic light has a general red light and a green arrow to the right on, you can:",
+    "alternativas_en": {
+      "A": "turn right cautiously yielding to pedestrians and vehicles",
+      "B": "Follow direct",
+      "C": "turn left"
+    },
+    "explicacion_en": "The green arrow allows exclusive turning in that sense with caution."
+  },
+  {
+    "nro_pregunta": 1665,
+    "source_hash": "563f8bcd2e09eb85a289866b97e2b7f80e5a8b54a6def1ca8ad8f912ae6e9c9c",
+    "texto_en": "What does the continuous white line across the road indicate at a traffic light?",
+    "alternativas_en": {
+      "A": "The stop line before which the vehicle must stop",
+      "B": "The center of the pedestrian crossing",
+      "C": "The speed limit"
+    },
+    "explicacion_en": "Stop line where cars must be stopped before zebra crossing."
+  },
+  {
+    "nro_pregunta": 1666,
+    "source_hash": "0dad1a3c02bb30447bbe32c7b47653bcc5f889342b0f478cef479ea4f745d3d8",
+    "texto_en": "In what cases is it appropriate to drive in the left lane?",
+    "alternativas_en": {
+      "A": "For overtaking, when the right lane is hindered or on multi-lane urban roads",
+      "B": "Whenever the driver prefers it",
+      "C": "To go faster than the limit"
+    },
+    "explicacion_en": "Use the left lane for overtaking or left turns."
+  },
+  {
+    "nro_pregunta": 1668,
+    "source_hash": "e31d4e3b4623dd2967ca5959fb1e7a961777aebd39ee539ab0d7c6843350d97e",
+    "texto_en": "If you suspect a driver is falling asleep in the opposite direction, you should:",
+    "alternativas_en": {
+      "A": "Move well to the right edge of your driveway and slow down",
+      "B": "Sticking to the central axis",
+      "C": "Accelerate"
+    },
+    "explicacion_en": "Sticking to the right maximizes the evasive margin against a lane invasion."
+  },
+  {
+    "nro_pregunta": 1670,
+    "source_hash": "841b74abbe267b1e83586dc7a6342bd14611e65885e0b7c2f065173f05f1146f",
+    "texto_en": "If a Carabineros police officer holds one arm straight up at an intersection, it means:",
+    "alternativas_en": {
+      "A": "Warning: Those who are detained prepare to move forward and those who move forward stop.",
+      "B": "Free passage for all",
+      "C": "Follow the fast march"
+    },
+    "explicacion_en": "Equals the yellow color of the traffic light (flow change warning)."
+  },
+  {
+    "nro_pregunta": 1677,
+    "source_hash": "94f4f53afd7c3fc6637d9a289f943496c81780a0fee3a18af0aacc3d4996cca7",
+    "texto_en": "In addition to spotlights, what element makes it possible to distinguish large vehicles or cycles in the dark?",
+    "alternativas_en": {
+      "A": "Pigeons and retro-reflective tapes",
+      "B": "Metallic paint",
+      "C": "The sound of the engine"
+    },
+    "explicacion_en": "Retroreflective materials return the light of the foci warning presence."
+  },
+  {
+    "nro_pregunta": 1678,
+    "source_hash": "75c6f262affdf74c0183f875e732ce99dd670b3657a870a1270f24aadb2cc4ea",
+    "texto_en": "If a stop or deadlock occurs inside a tunnel, you should:",
+    "alternativas_en": {
+      "A": "Turn on emergency lights and keep safety distance",
+      "B": "Turn off all the lights",
+      "C": "Blowing the horn continuously"
+    },
+    "explicacion_en": "Activate emergency lights to warn the rear vehicles."
+  },
+  {
+    "nro_pregunta": 1682,
+    "source_hash": "95af4bbdd764d80b519a1048eaa4e605920ec189d564ba621981a806fd06109f",
+    "texto_en": "When parking on a street without lighting at night, you must:",
+    "alternativas_en": {
+      "A": "Leave the parking lights on",
+      "B": "Turn off all the lights",
+      "C": "Leave the high beams on"
+    },
+    "explicacion_en": "Active parking lights to warn of the presence of the stopped car."
+  },
+  {
+    "nro_pregunta": 1683,
+    "source_hash": "d505e342608c4a56ff8d76cbb75b3d05a6b0488dad08afe1e6407869b5637036",
+    "texto_en": "In addition to lights, what element helps identify vehicles or cycles in the dark?",
+    "alternativas_en": {
+      "A": "Tapes and retroreflective elements",
+      "B": "Side mirrors",
+      "C": "The Metalized Patent"
+    },
+    "explicacion_en": "Fencing and reflectors return the light of spotlights at night."
+  },
+  {
+    "nro_pregunta": 1685,
+    "source_hash": "1074a2792cf4bc9aafcb451ef718db56e05006f766cc8a4abc0f7cd4bcae0583",
+    "texto_en": "When entering a tunnel with your vehicle you must:",
+    "alternativas_en": {
+      "A": "Close windows and activate recirculation/ventilation system",
+      "B": "Open all windows",
+      "C": "Lower the driver’s window a little."
+    },
+    "explicacion_en": "Close windows to avoid inhaling polluting gases."
+  },
+  {
+    "nro_pregunta": 1686,
+    "source_hash": "02ec9920fbd3a791e183c2d285072d49e6f2e7c4144b53e50d3ee80d2e0e3ca9",
+    "texto_en": "When is it mandatory to bring the lights of the vehicle on?",
+    "alternativas_en": {
+      "A": "From half an hour after sunset to half an hour before sunrise and when visibility conditions require it",
+      "B": "Only when it's night closed",
+      "C": "Only if there is fog"
+    },
+    "explicacion_en": "Legal and visibility time rule for the use of lights."
+  },
+  {
+    "nro_pregunta": 1687,
+    "source_hash": "dfe646ce815487ac877dcdb7009537567d0c91b3d86dca65cee68462bea86667",
+    "texto_en": "If you see a vehicle stopped in the middle of the highway without being able to reach the roadside, you must:",
+    "alternativas_en": {
+      "A": "Promptly notify Carabineros or highway assistance",
+      "B": "Stop in the middle of the highway to watch",
+      "C": "Ignore it"
+    },
+    "explicacion_en": "Communicate to authorities from a safe place for SOS assistance."
+  },
+  {
+    "nro_pregunta": 1688,
+    "source_hash": "268e00797acb45079a38c437dbf792ab4338529177b86286c9e4f848917e906e",
+    "texto_en": "If you notice that a truck drops some of the load on the road, the right thing to do is:",
+    "alternativas_en": {
+      "A": "Give notice through an SOS phone or Carabineros",
+      "B": "Get off to pick up the load in the middle of the street",
+      "C": "To continue without warning"
+    },
+    "explicacion_en": "Notify the dealer or police for removal of the obstacle."
+  },
+  {
+    "nro_pregunta": 1689,
+    "source_hash": "f2b7a7b67c5e2e7586b6c4e1789c56e3db1df4022f5bbfede7a6f04b7fa5a57a",
+    "texto_en": "When is parking allowed on a highway?",
+    "alternativas_en": {
+      "A": "Never, except in a proven emergency",
+      "B": "To board passengers",
+      "C": "To rest a moment on the shoulder"
+    },
+    "explicacion_en": "Parking strictly prohibited unless damage/emergency on the roadside."
+  },
+  {
+    "nro_pregunta": 1693,
+    "source_hash": "e5d8f42b47d13cc7829b0a60136f33a12f30eae7dbab0a907a97a82aa8c49b18",
+    "texto_en": "Maintaining an adequate minimum distance with the car in front serves to:",
+    "alternativas_en": {
+      "A": "Avoid collisions or collisions by range",
+      "B": "Avoid braking and continuous acceleration saving fuel",
+      "C": "It allows braking and accelerating continuously without increasing fuel consumption."
+    },
+    "explicacion_en": "Prudent distance prevents range collisions and saves fuel by smoothing the pace."
+  },
+  {
+    "nro_pregunta": 1696,
+    "source_hash": "cad96ff7354a90e3de28088f7fc9060fe43e8bcde3c32a30dca5cd583890b0cb",
+    "texto_en": "When carrying luggage on the roof grille, the driver’s responsibility is:",
+    "alternativas_en": {
+      "A": "Ensure that the load is very well fastened without exceeding weight or dimensions",
+      "B": "Let her loose",
+      "C": "Just tie it with wool"
+    },
+    "explicacion_en": "Firm grip to avoid dangerous landslides on the road."
+  },
+  {
+    "nro_pregunta": 1698,
+    "source_hash": "073193fde707c9732f7a3c5dec67243ae79669fd315f864cc9b8ca14bbad6f8c",
+    "texto_en": "Which of the following constitutes a VERY SERIOUS traffic violation concerning a driver's license?",
+    "alternativas_en": {
+      "A": "Driving a motor vehicle without ever obtaining a driver’s license",
+      "B": "Driving with license expired 2 days ago",
+      "C": "Do not carry the physical card in the wallet"
+    },
+    "explicacion_en": "Driving without a license is very serious."
+  },
+  {
+    "nro_pregunta": 1699,
+    "source_hash": "9ac73f7b7163bb565e2e2af75cc4bfa41c2f1c3b6cee490394c2aa07bf55d401",
+    "texto_en": "If you need to tow an electric vehicle by crane, you should:",
+    "alternativas_en": {
+      "A": "Follow the specific procedure in the manufacturer's manual (e.g. platform crane)",
+      "B": "Dragging it with any string",
+      "C": "Push it."
+    },
+    "explicacion_en": "See specific guidelines; turning drive wheels on electrics would damage the battery/motor."
+  },
+  {
+    "nro_pregunta": 1700,
+    "source_hash": "90bca581961a7abb51e79d1a8f8990fc8b9da7cd21edfb99223aa4f3bb987101",
+    "texto_en": "Under the No Chat Act, how can the driver receive indications from GPS or geo-referencing in motion?",
+    "alternativas_en": {
+      "A": "Receiving instructions via audio only",
+      "B": "Looking at the screen continuously",
+      "C": "Writing on the screen while driving"
+    },
+    "explicacion_en": "Scheduled route before departure; voice assistance only underway."
+  },
+  {
+    "nro_pregunta": 1701,
+    "source_hash": "dd361583ff33e9d79eb87396b398a8e6fab173f10a3483d72a80820f8b1eddf6",
+    "texto_en": "In Chile, the legal consequence of not using a suitable SRI for the transfer of children is:",
+    "alternativas_en": {
+      "A": "Suspension of the driver’s license between 5 and 45 days and very serious fine",
+      "B": "Mild sanction without suspension",
+      "C": "Suspension for 3 years"
+    },
+    "explicacion_en": "Very serious violation sanctioned with fine and license suspension from 5 to 45 days."
+  },
+  {
+    "nro_pregunta": 1706,
+    "source_hash": "4a0b634c89692c6b9bcfb197081b07a91a3e63da66ab440900a17e0e30c05999",
+    "texto_en": "Under the No Chat Act, where and when should the driver schedule his route on the GPS?",
+    "alternativas_en": {
+      "A": "With the vehicle parked in a safe place before starting the trip",
+      "B": "Driving slowly in the street",
+      "C": "At the red lights"
+    },
+    "explicacion_en": "Set up GPS with your car parked before you hit the road."
+  },
+  {
+    "nro_pregunta": 1709,
+    "source_hash": "4e51133a9e48022234e5866bd524145abd76b169bdbbc40ce38e1e7cd7a4e41a",
+    "texto_en": "Parking or parking is called the place where the authority allows parking",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Legal definition of parking area."
+  },
+  {
+    "nro_pregunta": 1710,
+    "source_hash": "b4574d4e162e50ec5cd62dba8dfacff6d22eab134e0318409571d47b9faff9a8",
+    "texto_en": "How do you define a cycleway or a cycle track?",
+    "alternativas_en": {
+      "A": "It is the space intended for the exclusive use of tricycles and bicycles",
+      "B": "Roadway for all types of vehicle",
+      "C": "Imaginary Street Belt"
+    },
+    "explicacion_en": "Exclusive road space for cycle circulation."
+  },
+  {
+    "nro_pregunta": 1713,
+    "source_hash": "1d30475d291fce88bcb0d598b3372c47bfa09b5ecebbabcae137cfc7d01cc46e",
+    "texto_en": "How is a railroad crossing defined?",
+    "alternativas_en": {
+      "A": "Intersection on a road or street with a railway track through which there is train traffic",
+      "B": "A Zebra Step",
+      "C": "A street with traffic lights"
+    },
+    "explicacion_en": "Road intersection level with the railway track."
+  },
+  {
+    "nro_pregunta": 1714,
+    "source_hash": "a2b5251706082fa981b88578bd4fdac4796b8fffb24e480da7ecff316449453f",
+    "texto_en": "What characterizes an Intercity Bus?",
+    "alternativas_en": {
+      "A": "Bus designed for intercity service with seats and no space for standing passengers",
+      "B": "Bus with space for standing passengers",
+      "C": "Articulated Bus"
+    },
+    "explicacion_en": "On intercity routes it is not allowed to transport standing passengers."
+  },
+  {
+    "nro_pregunta": 1717,
+    "source_hash": "ca4efae354e688ad29f9b70a32e6c1fe2bbcf82155b15bbff608a411f6d88ea3",
+    "texto_en": "How is a car defined according to the law?",
+    "alternativas_en": {
+      "A": "Motor vehicle primarily intended for the transport of passengers and their luggage, being able to tow a trailer",
+      "B": "Vehicle with 18 or more seats",
+      "C": "A small truck"
+    },
+    "explicacion_en": "Official definition of automobile in Law No. 18,290."
+  },
+  {
+    "nro_pregunta": 1719,
+    "source_hash": "3a62b82c98ef7f89f557f0564cba8ccf17df991c5917c82c66373243685eb05c",
+    "texto_en": "How is a highway defined?",
+    "alternativas_en": {
+      "A": "High-speed track with separate roads for each direction of traffic and controlled access",
+      "B": "A neighborhood street",
+      "C": "A dirt road"
+    },
+    "explicacion_en": "High speed track with separate roads without level crossings."
+  },
+  {
+    "nro_pregunta": 1720,
+    "source_hash": "59f232863ea7b50c8d65c7d0a0bcddf2999fd1797177bf4b31aa2d5e8f06295a",
+    "texto_en": "Which institution annually grants Vehicle Driving Permits?",
+    "alternativas_en": {
+      "A": "The Municipalities of Chile",
+      "B": "Carabineros de Chile (Chilean national police)",
+      "C": "The Ministry of Public Works"
+    },
+    "explicacion_en": "The traffic permit is an annual tax collected by the municipalities."
+  },
+  {
+    "nro_pregunta": 1722,
+    "source_hash": "2aafead363b6eb77c4b7ac353751472958971c26fff2d55cfbc7169cc29d6dea",
+    "texto_en": "How does the law define a pedestrian?",
+    "alternativas_en": {
+      "A": "Anyone who walks on a public road",
+      "B": "Who Drives a Motorcycle",
+      "C": "To the co-pilot of a car"
+    },
+    "explicacion_en": "Any person who walks on public roads."
+  },
+  {
+    "nro_pregunta": 1723,
+    "source_hash": "d70e38bbc94d175027470ecbd05ec8aa97de9daf410b2fa25ba6f5da0789d2aa",
+    "texto_en": "Bus: A motor vehicle designed to transport passengers with 18 or more seats including the driver’s seat.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Legal definition of bus (18 or more seats)."
+  },
+  {
+    "nro_pregunta": 1726,
+    "source_hash": "08f45519e3e13f2a4769f0b693d8748308ae5b2851713d95daca6afd27b52d21",
+    "texto_en": "They are 'Golden Rules' for driving in Chile: (Select several)",
+    "alternativas_en": {
+      "A": "1st rule: comply with SPEED limits",
+      "B": "2nd rule: Zero alcohol when driving",
+      "C": "3rd Rule: Always Use Safety Belt",
+      "D": "4th Rule: Use BABY/SRI CHAIR"
+    },
+    "explicacion_en": "Fundamental Principles for Road Mortality Prevention."
+  },
+  {
+    "nro_pregunta": 1727,
+    "source_hash": "3c5bf2810a00d0518691cce413dbe2ca8e1cfa69b47b4af46dbd7b734f8b91c6",
+    "texto_en": "How is a sidewalk defined?",
+    "alternativas_en": {
+      "A": "It is the part of the road intended for the use of pedestrians (vereda)",
+      "B": "The road of cars",
+      "C": "The road shoulder"
+    },
+    "explicacion_en": "A section of the road reserved for pedestrian traffic."
+  },
+  {
+    "nro_pregunta": 1730,
+    "source_hash": "ccfeb5a7f9041a0a5777d6f7dde5c9c1d277531410cc968e7ccdc55c95353bf9",
+    "texto_en": "A fire truck is: (Select several)",
+    "alternativas_en": {
+      "A": "An emergency vehicle",
+      "B": "A vehicle with pump and fire water printers/pond",
+      "C": "A vehicle with rescue teams"
+    },
+    "explicacion_en": "They are all features of a fire truck."
+  },
+  {
+    "nro_pregunta": 1731,
+    "source_hash": "25c9fd2850351d6a9d0fcf128cf5e82855735d606840c31078fcf7637d48fe01",
+    "texto_en": "What is meant by rural area?",
+    "alternativas_en": {
+      "A": "The geographical area contrary to urban areas, intended for agriculture, livestock, etc.",
+      "B": "A roundabout",
+      "C": "A central avenue"
+    },
+    "explicacion_en": "Area outside the urban boundary."
+  },
+  {
+    "nro_pregunta": 1735,
+    "source_hash": "7a795932d1a066699b2df97b4eb635fe18fb5b43e5fa73f67fc97cee155cae04",
+    "texto_en": "School transport vehicle: motor vehicle built for the transport of 7 or more passengers sitting to/from school.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Legal definition of school transportation vehicle."
+  }
+]

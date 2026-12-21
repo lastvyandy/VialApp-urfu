@@ -1,0 +1,1052 @@
+[
+  {
+    "nro_pregunta": 593,
+    "source_hash": "2e8c9c7536e4c0c07ac462802e23394ce5c29f07179f97597da31de01fba7891",
+    "texto_en": "In what situation should the hazard warning flashing lights be activated?",
+    "alternativas_en": {
+      "A": "When the vehicle is in lockstep or stopped for an emergency hindering traffic",
+      "B": "To park in double row",
+      "C": "To indicate a turn"
+    },
+    "explicacion_en": "Exclusive to indicate arrest for failure or latent danger on the road."
+  },
+  {
+    "nro_pregunta": 594,
+    "source_hash": "7f963e41e34933a658de3d30a66cef50683c80038d0af3bf81fd77457638d8dd",
+    "texto_en": "A train running at 100 km/h will require a distance of between:",
+    "alternativas_en": {
+      "A": "800 to 1,000 meters",
+      "B": "100 to 200 meters",
+      "C": "400 to 500 meters"
+    },
+    "explicacion_en": "By inertia and mass, a train at 100 km/h needs almost 1 kilometer to brake."
+  },
+  {
+    "nro_pregunta": 595,
+    "source_hash": "762368b9b04dd9a6324a4377a874ebbc18bfec7c2b166728fafd122b216877a2",
+    "texto_en": "When taking the exit lane of a highway, the driver must:",
+    "alternativas_en": {
+      "A": "Control the speedometer and progressively reduce the speed within the deceleration lane",
+      "B": "Keep 120 km/h on the exit curve",
+      "C": "Braking sharply in the center lane"
+    },
+    "explicacion_en": "Slow down within the exit lane while riding the speedometer."
+  },
+  {
+    "nro_pregunta": 598,
+    "source_hash": "c46124715153a9f258a9a3e7df65f473a98ac4fcd2e1f6cbbdd8695b635803de",
+    "texto_en": "With regard to rail crossings, which of the following statements is FALSE?",
+    "alternativas_en": {
+      "A": "It is allowed to overtake another vehicle at the crossing or less than 200 meters from it.",
+      "B": "Prohibited to stop on the tracks",
+      "C": "Prohibited to park within 20 meters"
+    },
+    "explicacion_en": "Claiming that overtaking is permitted near or at the railway crossing is FALSE; it is expressly prohibited."
+  },
+  {
+    "nro_pregunta": 599,
+    "source_hash": "213609dbcfcae8fca95ea4c7bc3c9d8a545d896e2853ca5df9f277d4239c3709",
+    "texto_en": "In urban areas, what is the maximum speed limit allowed for light vehicles?",
+    "alternativas_en": {
+      "A": "50 km/h",
+      "B": "60 km/h",
+      "C": "40 km/h"
+    },
+    "explicacion_en": "General maximum urban speed limit in Chile = 50 km/h."
+  },
+  {
+    "nro_pregunta": 600,
+    "source_hash": "f727316310d3fa5d6b5144d8a3e0a0a4bf72df9fa9a28d6104febb759d120afd",
+    "texto_en": "What time of day is it most critical to turn on the lights to see and be seen on the road?",
+    "alternativas_en": {
+      "A": "Between sunset and sunrise (and when visibility is reduced)",
+      "B": "Only at noon",
+      "C": "3 p.m."
+    },
+    "explicacion_en": "Night and twilight hours require mandatory use of lights to ensure visibility."
+  },
+  {
+    "nro_pregunta": 601,
+    "source_hash": "759ecf414f0e18ff4e6e852ff387b13a7209a0a09a7cfb71f00f3da1b7d53b24",
+    "texto_en": "A lower load on the vehicle requires less engine effort. Does this directly translate into lower fuel consumption?",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Lower weight requires less engine power, directly decreasing fuel consumption."
+  },
+  {
+    "nro_pregunta": 607,
+    "source_hash": "9a4f1d38bbc40c6633142bed95f88b03f34d62782b5392636a5668adb99cddd2",
+    "texto_en": "It is to be considered as 'reasonable and prudent speed' that which contemplates:",
+    "alternativas_en": {
+      "A": "Risks and hazards present and possible on the road",
+      "B": "Only the state of the road",
+      "C": "The ambient temperature"
+    },
+    "explicacion_en": "It is the one that allows you to maintain control of the vehicle and brake before any unforeseen event."
+  },
+  {
+    "nro_pregunta": 608,
+    "source_hash": "4b8bee6f1efd06500afcab00f231a2bff78f8ecafdd47415f3fe586af7a23859",
+    "texto_en": "When approaching a sharp curve to the left without visibility, what unforeseen events should you expect?",
+    "alternativas_en": {
+      "A": "With the presence of a sharp curve and the possibility that there is a vehicle stopped just when leaving it",
+      "B": "With a curve to the right",
+      "C": "Pedestrians crossing in the center"
+    },
+    "explicacion_en": "Anticipate that behind a curve without visibility there may be obstacles or immobilized cars."
+  },
+  {
+    "nro_pregunta": 609,
+    "source_hash": "b510419a5946564bd5feaa6b148214281d7549a61cf82c1b39f1c4aefa3a664f",
+    "texto_en": "When facing a corner area without visibility, which action is safer?",
+    "alternativas_en": {
+      "A": "Stay well to the right of your lane and slow down before entering the curve",
+      "B": "Increase speed and play the horn",
+      "C": "Move to the center of the driveway"
+    },
+    "explicacion_en": "Slow down straight before the turn and stay to the right so as not to invade the opposite lane."
+  },
+  {
+    "nro_pregunta": 611,
+    "source_hash": "64e96dc3751defd27ac0d7423fe5d938711d06154acba921873c5e5195347412",
+    "texto_en": "Which of the following effects on the body can NOT be caused by drug use?",
+    "alternativas_en": {
+      "A": "Continuous improvement in mental performance and concentration",
+      "B": "Increased reaction time",
+      "C": "Overvaluation of own capacities"
+    },
+    "explicacion_en": "Drugs never improve abilities or concentration; they severely impair brain functions."
+  },
+  {
+    "nro_pregunta": 613,
+    "source_hash": "5b2e5849aae37f0f19e13ab1e6e1e3fc85841ad13d690bdb4e64399c91062090",
+    "texto_en": "What is the 'Principle of Trust' within road coexistence?",
+    "alternativas_en": {
+      "A": "In assuming that other road users will comply with traffic rules",
+      "B": "Not trusting anyone",
+      "C": "Driving without looking at the signs"
+    },
+    "explicacion_en": "It is based on the collective premise that all users will respect the rules of the road."
+  },
+  {
+    "nro_pregunta": 614,
+    "source_hash": "e0f679b849c86d23ad6e91504e5032c230fd6a972707d56ed1a0c267c77bc858",
+    "texto_en": "How is ‘energy efficiency’ applied to driving defined?",
+    "alternativas_en": {
+      "A": "Doing the same old thing by spending less energy and fuel",
+      "B": "Do the same by spending more",
+      "C": "Make less by spending less"
+    },
+    "explicacion_en": "Optimize routes and driving techniques to make the same journeys consuming fewer resources."
+  },
+  {
+    "nro_pregunta": 615,
+    "source_hash": "d52cf5c43c1232e89732d87626ff69f27d25a55dcf980120132e923d1a59bd39",
+    "texto_en": "A society's 'transit culture' depends primarily on:",
+    "alternativas_en": {
+      "A": "How each individual assumes their role and responsibility as a driver or road user",
+      "B": "The car model you have.",
+      "C": "Power of the engine"
+    },
+    "explicacion_en": "It reflects the moral commitment and respect of each person in the face of norms and others."
+  },
+  {
+    "nro_pregunta": 616,
+    "source_hash": "1b58f2da77489c8a3de3fbf450d0bcc4e36c721bdfbf3ac4f9f8ad50b098b5d5",
+    "texto_en": "Which of the following behaviors demonstrates a high degree of personal maturity in a driver?",
+    "alternativas_en": {
+      "A": "Don’t overestimate your abilities and have a good self-knowledge of your limitations",
+      "B": "Having the Fastest Car",
+      "C": "Knowing the laws by heart without practicing them"
+    },
+    "explicacion_en": "Recognizing one’s limitations and not taking reckless risks is a sign of maturity."
+  },
+  {
+    "nro_pregunta": 618,
+    "source_hash": "448a23e16282a49a03060b920c67e64fb5217264ca8b7fcbbb620e43e82be117",
+    "texto_en": "Regarding human factors in driving, they are TRUE: (Select several)",
+    "alternativas_en": {
+      "A": "Discussing or paying attention to radio increases the risk of overlooking road hazards",
+      "B": "Lack of attention to traffic conditions is a major cause of accidents",
+      "C": "The human factor is the main cause of risk situations in transit",
+      "D": "Drivers tend to underestimate the risks."
+    },
+    "explicacion_en": "These are all true claims backed up by road safety studies."
+  },
+  {
+    "nro_pregunta": 620,
+    "source_hash": "2c77b7773c9eba5120b0eb1bc25e98b763cee96c2ffce3be108c4aab338b84fc",
+    "texto_en": "If you start to feel tired during a road trip, what should you do?",
+    "alternativas_en": {
+      "A": "Stop to rest in a safe place and sleep 20 to 30 minutes",
+      "B": "Keep driving fast to get there soon",
+      "C": "Eat a hearty meal"
+    },
+    "explicacion_en": "A short nap of 20-30 minutes in a rest area is the only effective solution against sleep."
+  },
+  {
+    "nro_pregunta": 621,
+    "source_hash": "7603dd0036fbd3a1ced9239617d93209c6e271b50cb3bf96f8361a8f9a8a9b68",
+    "texto_en": "When walking along a road with trees where the sun suddenly rises between the branches, it is RIGHT to state that:",
+    "alternativas_en": {
+      "A": "The constant change between light and shadow makes it difficult to perceive other road users in time",
+      "B": "Facilitates the calculation of distances",
+      "C": "No need to adjust the speed"
+    },
+    "explicacion_en": "Intermittent glare reduces the eyes' ability to adapt and can make pedestrians or cyclists difficult to see."
+  },
+  {
+    "nro_pregunta": 622,
+    "source_hash": "a5043093fc088a2f5957dd06b8991fa5efcfd26f4316052c573b79a79b4bf5e7",
+    "texto_en": "The consumption of certain classic antihistamines produces in driving effects equivalent to:",
+    "alternativas_en": {
+      "A": "Driving under the influence of alcohol (0.5 to 0.8 g/l)",
+      "B": "Being under a state of severe drunkenness",
+      "C": "Does not produce any effect"
+    },
+    "explicacion_en": "They cause drowsiness and slowness of reflexes equivalent to 0.5 - 0.8 g / l of alcohol."
+  },
+  {
+    "nro_pregunta": 623,
+    "source_hash": "48faa56b2563952c3c2ada7fe289f8460b56677d933c4a384a678c2254269a36",
+    "texto_en": "The Emilia Law sanctions as serious crimes: (Select several)",
+    "alternativas_en": {
+      "A": "Unjustifiably refusing to perform the alcohol test",
+      "B": "Run away without help after a traffic accident",
+      "C": "Cause very serious injury or death while driving while intoxicated"
+    },
+    "explicacion_en": "All are criminal conduct typified and hardened by the Emilia Law."
+  },
+  {
+    "nro_pregunta": 624,
+    "source_hash": "ea8bfe7cc17c0d94863093917a507a44860f92b56d9a745467642b93cc076a3e",
+    "texto_en": "Regarding the difference between the Zero Tolerance Law and the Emilia Law, it is RIGHT to state that:",
+    "alternativas_en": {
+      "A": "Both statements are correct",
+      "B": "Zero Tolerance Act reduced permitted grams of alcohol and increased license suspension",
+      "C": "Emilia Law punishes with effective imprisonment of at least 1 year for very serious injuries or death in drunkenness"
+    },
+    "explicacion_en": "Zero Tolerance lowered the limits and raised fines; Emilia Law set effective imprisonment of 1 year for death/serious injuries."
+  },
+  {
+    "nro_pregunta": 627,
+    "source_hash": "7507207989b256835b797b0c3b8c52abe061b530e3b334570676ca121114e566",
+    "texto_en": "What kind of vision do we clearly recognize and identify objects on the road?",
+    "alternativas_en": {
+      "A": "Direct vision",
+      "B": "Peripheral vision",
+      "C": "Indirect vision"
+    },
+    "explicacion_en": "Direct (focal) vision allows for clear recognition of the object."
+  },
+  {
+    "nro_pregunta": 628,
+    "source_hash": "cd65de467336d1fbf3f826e0fe042858b52da11e3b87140ec8350b283b41491f",
+    "texto_en": "The phenomenon called 'tunnel vision' consists of the narrowing of the visual field as speed increases.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The higher the speed the side-view angle is lost."
+  },
+  {
+    "nro_pregunta": 629,
+    "source_hash": "2c8eee95f6ea240a72bc23f934b7e6cb5a4f741ec0da08ea4243b53eaf514c86",
+    "texto_en": "With regard to drug use while driving, it is TRUE that:",
+    "alternativas_en": {
+      "A": "Its negative effects on the body are aggravated if combined with alcohol.",
+      "B": "Improves reflexes",
+      "C": "Increased concentration"
+    },
+    "explicacion_en": "Combining drugs with alcohol enhances cognitive and motor impairment."
+  },
+  {
+    "nro_pregunta": 630,
+    "source_hash": "acf196c2d8440fd831a35483317dfe1fe72f62c7db33fc3b8225ff01fe1b7971",
+    "texto_en": "What are the first signs or symptoms of fatigue when driving?",
+    "alternativas_en": {
+      "A": "Lack of interest in driving and the appearance of the first yawns",
+      "B": "Aggressiveness",
+      "C": "Losing direction"
+    },
+    "explicacion_en": "Indolence, lack of interest and isolated yawns mark the onset of fatigue."
+  },
+  {
+    "nro_pregunta": 631,
+    "source_hash": "4aeadf526b4dd9748b7ca35a2b226d385ca66d3fd6dccefdde57befaa31b41e1",
+    "texto_en": "Illegal drugs generate both physical and psychological dependence.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. They generate psychological and physical addiction by altering health and driving."
+  },
+  {
+    "nro_pregunta": 632,
+    "source_hash": "c59ca739aa473a71d08c0d2f9e80ab6371f6ef96ee198c5a0e0d9a69078d4464",
+    "texto_en": "Marijuana is pharmacologically classified as a substance of type:",
+    "alternativas_en": {
+      "A": "Depressant and hallucinogenic (not stimulant)",
+      "B": "Pure Stimulant",
+      "C": "Harmless tranquilizer"
+    },
+    "explicacion_en": "It is depressing and hallucinogenic; it alters the perception of time, space and distance."
+  },
+  {
+    "nro_pregunta": 636,
+    "source_hash": "63a811cf73dce8b21f7dd9d174c15f5e13bb4129a3c899b5f3718d4282b7c6b9",
+    "texto_en": "What adverse effects do antihistamines have on driving?",
+    "alternativas_en": {
+      "A": "Drowsiness, blurred vision, loss of concentration and increased reaction time",
+      "B": "Greater visual acuity",
+      "C": "Shorter reaction time"
+    },
+    "explicacion_en": "Sedative effects of antihistamines impair driving ability."
+  },
+  {
+    "nro_pregunta": 637,
+    "source_hash": "ec71dd6dd9c9f31f603d90136ed0ae4e97d8a3d47bd8bc399f111dce7b6d27c0",
+    "texto_en": "Antihistamine medications can cause an increase in driver reaction time.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. They slow down motor and cognitive responses."
+  },
+  {
+    "nro_pregunta": 638,
+    "source_hash": "99c4744c03b51b79161c65f2abda1b2fbe73073c856b77951a0fdff31cfbf314",
+    "texto_en": "With respect to a person's 'reaction time', it is RIGHT to state that:",
+    "alternativas_en": {
+      "A": "It can vary in the same person depending on their physical condition, fatigue or mood.",
+      "B": "It is always identical and immutable.",
+      "C": "Never changes"
+    },
+    "explicacion_en": "The reaction time varies depending on the subject's tiredness, substance, age or attention."
+  },
+  {
+    "nro_pregunta": 640,
+    "source_hash": "6e37ff515358680ab62bbca2fce11fe94849e4203bfd2e94e41ea1bc9ac2d9ec",
+    "texto_en": "To estimate where you will meet an oncoming vehicle, assume that it is traveling faster than it appears to be, so the point at which you pass each other will be closer to your own vehicle.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Defensive driving at the difficulty of judging the speed from the front."
+  },
+  {
+    "nro_pregunta": 653,
+    "source_hash": "b937663316ed4e51776fea3d72f3a95e1337ee6b077440f8c7256935118ff7d9",
+    "texto_en": "When exiting a tunnel into daylight the driver should be very vigilant because:",
+    "alternativas_en": {
+      "A": "The sudden change of light causes blindness or temporary maladaptation.",
+      "B": "The streets are worse.",
+      "C": "Increases speed"
+    },
+    "explicacion_en": "Heat-light contrast blinds the view for a few seconds."
+  },
+  {
+    "nro_pregunta": 654,
+    "source_hash": "f8cdb93e993ec8024e7e81a1b2fa360240bf179e0120295e2c7abab06280c828",
+    "texto_en": "During the seconds of temporary blinding by blinding, the driver’s useful visual ability decreases to:",
+    "alternativas_en": {
+      "A": "0 meters (total blindness)",
+      "B": "10 meters",
+      "C": "3 meters"
+    },
+    "explicacion_en": "Full saturation of light leaves the pilot advancing blind (0 meters of vision)."
+  },
+  {
+    "nro_pregunta": 657,
+    "source_hash": "0302200c629e90a67b69d8f4b4d1d1daa8ee5beedf30fcedba3b0528cb2034f5",
+    "texto_en": "Global surveys show that newly graduated young women tend to:",
+    "alternativas_en": {
+      "A": "Underestimating your driving capabilities",
+      "B": "Overestimate",
+      "C": "Be Aggressive"
+    },
+    "explicacion_en": "They have critical self-perception by underestimating their initial dexterity."
+  },
+  {
+    "nro_pregunta": 658,
+    "source_hash": "a448fac2d409aad9519164daffe56787358dabdc78603d4e991441b4b1e7ce3a",
+    "texto_en": "If the flasher light on the board blinks much faster than normal, indicate:",
+    "alternativas_en": {
+      "A": "A light bulb has been burned from the signposts",
+      "B": "Alternator failure",
+      "C": "Fuse failure"
+    },
+    "explicacion_en": "Altered resistance in the fused bulb relay accelerates the flash."
+  },
+  {
+    "nro_pregunta": 659,
+    "source_hash": "a9839bc06800b3fca16849e2a3594810c08c0189b0fe142a06e4ad4a01b5f1ce",
+    "texto_en": "What are the types of motorcycle helmets recognized by CONASET? (Select several)",
+    "alternativas_en": {
+      "A": "Modular Helmets",
+      "B": "Motocross Helmets",
+      "C": "Integral Helmets"
+    },
+    "explicacion_en": "Official types recognized in the motorcyclist safety guide."
+  },
+  {
+    "nro_pregunta": 660,
+    "source_hash": "98f1508b1dba57612d90e7544f88b223d54433854f44a764385cfb4b19c9b130",
+    "texto_en": "What is the MOST recommended type of helmet for providing maximum facial and cranial protection?",
+    "alternativas_en": {
+      "A": "Full-face helmet",
+      "B": "Modular Helmet",
+      "C": "Motocross Helmet"
+    },
+    "explicacion_en": "The integral helmet covers the entire face and jaw."
+  },
+  {
+    "nro_pregunta": 661,
+    "source_hash": "d95e037935e08a626b85a1dfefd10c22b6a04b7d1120d1e2c92c5a2796d67ae2",
+    "texto_en": "Regardless of the type of helmet used, this should always be fastened and well adjusted to the head.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. An unfastened helmet is fired on the first impact."
+  },
+  {
+    "nro_pregunta": 663,
+    "source_hash": "8c829a2d2ecede98f91ce0a9226d3a9ebd4fc452ca55db09ce9ada8929c2144e",
+    "texto_en": "Why is it recommended that the motorcycle helmet has ventilation holes?",
+    "alternativas_en": {
+      "A": "To prevent fogging of the visor (fog) and reduce air vibrations",
+      "B": "Just to avoid heat",
+      "C": "To listen to music"
+    },
+    "explicacion_en": "Ventilation evacuates internal moisture and stabilizes aerodynamic pressure."
+  },
+  {
+    "nro_pregunta": 664,
+    "source_hash": "05cd1811e6ac392909d811c436dc87d4b284dc8cab72f8ec7133086744b1fe3d",
+    "texto_en": "A helmet that has suffered a heavy impact in an accident should be discarded even if it does not show damage externally.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Internal polystyrene absorbs energy by deforming only once."
+  },
+  {
+    "nro_pregunta": 665,
+    "source_hash": "b2dbb4a4e662278c84b5958e8f5d617c7c050202d05861eeb1856313120db5f5",
+    "texto_en": "Is it mandatory by law in Chile to wear reflective clothing when riding a motorcycle?",
+    "alternativas_en": {
+      "A": "It is not yet required by law, but it is highly recommended to be seen",
+      "B": "Yes, day and night",
+      "C": "Only at night"
+    },
+    "explicacion_en": "Highly recommended for visibility, although it is not a single punitive requirement."
+  },
+  {
+    "nro_pregunta": 666,
+    "source_hash": "a27cb36fa4f9bb63b0d4b7cbdf7da0f6affd784c30eeae28024c0fc765a7c808",
+    "texto_en": "The use of the safety helmet on motorcycles is mandatory for:",
+    "alternativas_en": {
+      "A": "For both driver and passenger",
+      "B": "Only for the driver",
+      "C": "Only on roads"
+    },
+    "explicacion_en": "Absolute legal requirement for pilot and co-pilot in all types of road."
+  },
+  {
+    "nro_pregunta": 669,
+    "source_hash": "ac75645f29f5495094d0bc46b5551edaea3d69203865181e643627d5448eef06",
+    "texto_en": "By having a green light at the traffic light, you should NOT move forward if:",
+    "alternativas_en": {
+      "A": "Does not have at least 10 meters free past the intersection to not block the crossing",
+      "B": "You're going to turn right.",
+      "C": "A car is coming away."
+    },
+    "explicacion_en": "Do not enter the junction if the exit lane is obstructed."
+  },
+  {
+    "nro_pregunta": 673,
+    "source_hash": "fb7a5fd233332e3c698844bd5c3f476248a7e505ea70055d58bf4b2ad843552f",
+    "texto_en": "What conditions must the use of the helmet meet for the driver and his companion?",
+    "alternativas_en": {
+      "A": "It is always mandatory for driver and passenger, well adjusted and fastened",
+      "B": "Only for the driver",
+      "C": "Optional in city"
+    },
+    "explicacion_en": "Mandatory for both occupants, certified and fastened."
+  },
+  {
+    "nro_pregunta": 674,
+    "source_hash": "309bb14d1f32ea8360bc12f6bdbdec91828538651703e8801560c78759559c2e",
+    "texto_en": "Circulating on a 3-lane road, if the road studs on the left are RED and those on the right WHITE, goes by:",
+    "alternativas_en": {
+      "A": "The left lane",
+      "B": "The Middle Lane",
+      "C": "The right lane"
+    },
+    "explicacion_en": "Red road studs mark the non-passable continuous edge or axis to the left."
+  },
+  {
+    "nro_pregunta": 677,
+    "source_hash": "65bd9d1ba22910f821b2bba54ae999f9bae68f9010a2412b998306fa22b5a875",
+    "texto_en": "In addition to the red traffic light, what other light forces you to stop before entering the intersection?",
+    "alternativas_en": {
+      "A": "Fixed yellow light (not flashing)",
+      "B": "The flashing yellow light",
+      "C": "The Green Light"
+    },
+    "explicacion_en": "The fixed yellow light requires stopping before crossing (unless braking is dangerous)."
+  },
+  {
+    "nro_pregunta": 678,
+    "source_hash": "126f42c54f0e5c41b7f01853564986b3b811e75e77f8b80be10af8a0a43b48b5",
+    "texto_en": "When driving in heavy fog on a road, what precautions should you take?",
+    "alternativas_en": {
+      "A": "Turn on low lights (and fog lights) and slow down",
+      "B": "Use high beams",
+      "C": "Accelerate"
+    },
+    "explicacion_en": "Low / fog lights and reduced speed."
+  },
+  {
+    "nro_pregunta": 679,
+    "source_hash": "aaa19852b2b4afbbdf28f27546085da0ca73e938f8117e91f0ea419466a412c4",
+    "texto_en": "If you must park on the shoulder or unauthorized place due to a breakdown, it is highly recommended to put on a reflective vest.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The high visibility vest allows to be detected from a distance by other drivers."
+  },
+  {
+    "nro_pregunta": 680,
+    "source_hash": "b81ce9270a5bbaff2bf1cc3a208ebf6fc37cad8f08f6bd8cf8f11c192c9c50ea",
+    "texto_en": "What color should the side and rear reflective elements of the motorcycle be?",
+    "alternativas_en": {
+      "A": "Amber on the front sides and red on the back and back sides",
+      "B": "Green and blue",
+      "C": "White only"
+    },
+    "explicacion_en": "Reflective regulatory colors: Amber front / Red back."
+  },
+  {
+    "nro_pregunta": 681,
+    "source_hash": "a4945e2b8d84a55e8e913bd954a7e52656a8b85f96938dbd3b434b4edd2aa88d",
+    "texto_en": "In a crosswalk and traffic light for cyclists, who has preference if a car turns with green light?",
+    "alternativas_en": {
+      "A": "Cyclists who walk along the bike path with their traffic light in green",
+      "B": "The car that turns",
+      "C": "Both equally"
+    },
+    "explicacion_en": "Vulnerable users (cyclists on the road) retain the preference over the vehicle they turn."
+  },
+  {
+    "nro_pregunta": 682,
+    "source_hash": "36a90e40dee37177d61f35c11134f9833dc536bf79c1e22a3920fd8522619630",
+    "texto_en": "The urban public road divided by islands of safety and composed of two or more roads is called:",
+    "alternativas_en": {
+      "A": "Avenue",
+      "B": "Passage",
+      "C": "Motorway"
+    },
+    "explicacion_en": "The legal definition of avenue."
+  },
+  {
+    "nro_pregunta": 684,
+    "source_hash": "93d25ee5380d756c5865ef4788e519d71816ac339ccbb3e8b0f1afbbfb50bfaa",
+    "texto_en": "When a traffic light shows a red light next to a green arrow illuminated to the side, it means:",
+    "alternativas_en": {
+      "A": "Mandatory stop for all flow, EXCEPT for vehicles turning in the direction of the arrow",
+      "B": "That everyone can pass",
+      "C": "Bad traffic light"
+    },
+    "explicacion_en": "It authorizes turning in the direction of the green arrow while keeping red light for the rest."
+  },
+  {
+    "nro_pregunta": 685,
+    "source_hash": "64f610b77bdcbc14e09c4cdaab920d9cc7fe2ac294cee255c0b6228209a0879e",
+    "texto_en": "The red traffic light indicates:",
+    "alternativas_en": {
+      "A": "The vehicle must stop completely before the stop line.",
+      "B": "What can happen if there are no cars?",
+      "C": "That should stop over the zebra step"
+    },
+    "explicacion_en": "Absolute arrest warrant before the demarcated line."
+  },
+  {
+    "nro_pregunta": 687,
+    "source_hash": "e70b8b10eb01cf8177b0ee692865c47136d3381bd118a3e77b805ebd6f84d0a6",
+    "texto_en": "The flashing RED light at a traffic light is equivalent to and indicates:",
+    "alternativas_en": {
+      "A": "YIELD (slow down, yield, and proceed only if it is safe)",
+      "B": "Mandatory stop",
+      "C": "Freely follow"
+    },
+    "explicacion_en": "A flashing red light technically functions like a YIELD sign."
+  },
+  {
+    "nro_pregunta": 689,
+    "source_hash": "12f013805e68764de9cea79260dbad99a8c37b09f252f1c593478f7381a4ecf4",
+    "texto_en": "Which of the following is an element of passive security?",
+    "alternativas_en": {
+      "A": "The seat belt",
+      "B": "The brakes",
+      "C": "Tires"
+    },
+    "explicacion_en": "Passive safety: reduces the consequences of an accident that has already occurred (belt, airbag, helmet)."
+  },
+  {
+    "nro_pregunta": 690,
+    "source_hash": "019e8a1d02933851218033119e5ffa30925aa33832fa47b6e6fc2187cbcf5a1f",
+    "texto_en": "What does the green light of a traffic light indicate?",
+    "alternativas_en": {
+      "A": "STEP",
+      "B": "Prevention",
+      "C": "stopping"
+    },
+    "explicacion_en": "Indicates clearance of passage."
+  },
+  {
+    "nro_pregunta": 691,
+    "source_hash": "146bfeeb90135e9f40a6b6d44455656b622bea65b5fb988f9f8152869cce1cf7",
+    "texto_en": "The flashing YELLOW traffic light warns:",
+    "alternativas_en": {
+      "A": "DANGER (approach at reduced speed and extreme caution)",
+      "B": "Mandatory stopping",
+      "C": "Fast forward"
+    },
+    "explicacion_en": "Flashing yellow light warns danger and urges to moderate speed."
+  },
+  {
+    "nro_pregunta": 698,
+    "source_hash": "841a0cdb9962f7fc6b6d43f9a34ebc2061dd1476f9a0db2c2e29bb7635dbcf33",
+    "texto_en": "If the turn indicator flashes twice as fast on the panel, it indicates that:",
+    "alternativas_en": {
+      "A": "A flashing bulb has been burned",
+      "B": "The battery was cut.",
+      "C": "The main fuse burned."
+    },
+    "explicacion_en": "Technical notice of molten bulb in the flasher circuit."
+  },
+  {
+    "nro_pregunta": 699,
+    "source_hash": "5714a27eeb580ae99f3c150df69bc5c060d480a844c4db06fd646b62f1f6e785",
+    "texto_en": "What does the illuminated witness indicate with a red triangle inside another on the instrument panel?",
+    "alternativas_en": {
+      "A": "Activation of hazard warning flashing lights",
+      "B": "Powered hand brake",
+      "C": "High lights on"
+    },
+    "explicacion_en": "Universal emergency light activation witness."
+  },
+  {
+    "nro_pregunta": 708,
+    "source_hash": "ed431072dda83d85dff194ea794078c20955e8dd5fee5c304d5ff35be87a2eef",
+    "texto_en": "Is it safe to use or buy a used safety helmet?",
+    "alternativas_en": {
+      "A": "Not safe, because the inner shell conforms to the head of the original owner and may have invisible microfractures",
+      "B": "Yes, it is 100% safe",
+      "C": "Yes, if it is integral"
+    },
+    "explicacion_en": "Never wear used helmets; they lose original fit and may have invisible internal damage."
+  },
+  {
+    "nro_pregunta": 709,
+    "source_hash": "1bf51ec15ff5a5fbda57f110f28c216aac9e056f56ef70372b194502325ae06d",
+    "texto_en": "How often should a well-maintained helmet that has not been impacted be replaced?",
+    "alternativas_en": {
+      "A": "Approximately every 5 years (or 3 years with continuous daily use)",
+      "B": "Never if it doesn't crash",
+      "C": "Every 10 years"
+    },
+    "explicacion_en": "Materials suffer fatigue and expiration; change every 3 to 5 years maximum is advised."
+  },
+  {
+    "nro_pregunta": 712,
+    "source_hash": "cbafdd392d709f9bbb0684f0e63fd6cf1abb882c6514845116631af63c6a8cd2",
+    "texto_en": "The ultimate goal of road safety as a discipline is:",
+    "alternativas_en": {
+      "A": "Achieve the total elimination of traffic accidents and fatalities (Vision Zero)",
+      "B": "Eliminate only urban accidents",
+      "C": "Lower fines"
+    },
+    "explicacion_en": "The ultimate goal is ‘Zero Deceased’ and the total eradication of casualties."
+  },
+  {
+    "nro_pregunta": 713,
+    "source_hash": "2a5bc65404fe6a2432b3409ec601f4bde616f1dcd89294fe19615d998c679825",
+    "texto_en": "In the dark at night, what percentage of the light reflects the dark colored clothing or coat?",
+    "alternativas_en": {
+      "A": "Only 5% of the light",
+      "B": "40%",
+      "C": "80%"
+    },
+    "explicacion_en": "A dark coat reflects only 5% of the light, making the pedestrian almost invisible."
+  },
+  {
+    "nro_pregunta": 715,
+    "source_hash": "3fdd25b3ebd04563ad6844e8bfac0578f2ef9b25af51c0df2b094f4d4777e0a2",
+    "texto_en": "With regard to traffic accident statistics in Chile, it is correct to state that:",
+    "alternativas_en": {
+      "A": "The largest number of accidents occurs in urban areas, but the largest number of deaths occurs on rural roads",
+      "B": "There are more deaths in the city",
+      "C": "There are more accidents in the field"
+    },
+    "explicacion_en": "Urban areas = more collisions (80%). Highways = more deadly collisions due to speed."
+  },
+  {
+    "nro_pregunta": 716,
+    "source_hash": "c76ccf634bc2bda6b8912cfe3772582c8e254ff9d38b5247672b6141971e9e22",
+    "texto_en": "In Chile, road accidents are the second leading cause of death in the following group of people:",
+    "alternativas_en": {
+      "A": "Young people aged 15 to 29",
+      "B": "Women in their 40s",
+      "C": "Elderly aged 65 years"
+    },
+    "explicacion_en": "15-29 year olds: Casualties are their 2nd leading cause of death after suicide."
+  },
+  {
+    "nro_pregunta": 717,
+    "source_hash": "1ab5222afa494db84f0593be6b6105e5d2bd181004359f5dc03474a78e56f816",
+    "texto_en": "Regarding the public perception of traffic accidents, it is TRUE that:",
+    "alternativas_en": {
+      "A": "As a society we are not fully aware of the true magnitude of the problem.",
+      "B": "No one dies",
+      "C": "No serious injuries"
+    },
+    "explicacion_en": "There is little awareness of the social and economic drama of road accidents."
+  },
+  {
+    "nro_pregunta": 718,
+    "source_hash": "8d8d561abdfdb221637c8489a335f75bdaa025fac9559f7d804003cbd838f2c6",
+    "texto_en": "What is the highest risk human factor when riding a motorcycle?",
+    "alternativas_en": {
+      "A": "Inexperience combined with recklessness of the driver",
+      "B": "The type of helmet",
+      "C": "The motorcycle model"
+    },
+    "explicacion_en": "Inexperience and recklessness cause the overwhelming majority of motorcycle accidents."
+  },
+  {
+    "nro_pregunta": 721,
+    "source_hash": "6f0569e040ab40c7be9aa55096ad02743afadde9b0d33b35fe957e1f78643868",
+    "texto_en": "In Chile, traffic accidents are the second leading cause of death in people of the age range of:",
+    "alternativas_en": {
+      "A": "15 to 29 years",
+      "B": "30 to 39 years",
+      "C": "50 to 60 years"
+    },
+    "explicacion_en": "The highest juvenile mortality rate in the country."
+  },
+  {
+    "nro_pregunta": 724,
+    "source_hash": "7a2463601fd5d82e40572191f1c36d2b2eb4cbab3b401f50d1252f365b7166df",
+    "texto_en": "Which age group of drivers is most likely to be involved in a crash?",
+    "alternativas_en": {
+      "A": "Drivers under 29 years of age",
+      "B": "Between 36 and 45 years",
+      "C": "Over 55 years old"
+    },
+    "explicacion_en": "Drivers under the age of 29 have the highest accident rates."
+  },
+  {
+    "nro_pregunta": 725,
+    "source_hash": "58f5492a2df1d1a9b3a66de4a93e3916e571637b74f682804272f498947bfa23",
+    "texto_en": "In the event of any traffic accident in which the driver is involved, the driver is obliged to:",
+    "alternativas_en": {
+      "A": "Stop immediately, provide as much assistance as possible, and report the incident to the police.",
+      "B": "Run away fast",
+      "C": "Waiting in the car without calling anyone"
+    },
+    "explicacion_en": "Trilogy of legal obligations: stop, assist and report to Carabineros."
+  },
+  {
+    "nro_pregunta": 728,
+    "source_hash": "ca0577e356b1fd5acfa81e005f60971718e7c01273832a4bed43cf044b1a91aa",
+    "texto_en": "How many children and adolescents have died in traffic accidents in Chile in the last decade?",
+    "alternativas_en": {
+      "A": "Approximately 497 children and adolescents",
+      "B": "1,000 children",
+      "C": "2,000 children"
+    },
+    "explicacion_en": "Official figure in the statistics of the last decade in Chile."
+  },
+  {
+    "nro_pregunta": 729,
+    "source_hash": "21cb681a75eb89b91f7b5e13b3b4ef7365375bae691a4ae75562c186caee588c",
+    "texto_en": "Who are considered the MOST vulnerable users of public roads? (Select several)",
+    "alternativas_en": {
+      "A": "Children",
+      "B": "Elderly or intoxicated",
+      "C": "Motorcyclists and cyclists"
+    },
+    "explicacion_en": "All are vulnerable users because they do not have bodywork or have reduced reaction capabilities."
+  },
+  {
+    "nro_pregunta": 734,
+    "source_hash": "8257518c9f2e8ea83cd988355bf97aae0964fa61212c4aa5a893f17b423409b1",
+    "texto_en": "A large proportion of road accidents on rural roads occur:",
+    "alternativas_en": {
+      "A": "Alone (a single vehicle that loses control and misses or overturns)",
+      "B": "At noon with sun",
+      "C": "At traffic lights"
+    },
+    "explicacion_en": "Speeding on the road causes single-car crashes with no third parties involved."
+  },
+  {
+    "nro_pregunta": 735,
+    "source_hash": "064d2ae456de77f823e4d2a83e43444e769a0758812cb85b0995ce6614371938",
+    "texto_en": "In which of the following situations or locations is it MANDATORY to slow down? (select several)",
+    "alternativas_en": {
+      "A": "Approaching or entering a curve",
+      "B": "In densely populated urban areas",
+      "C": "When approaching animals on the road or road",
+      "D": "When passing through a place where a traffic accident occurred"
+    },
+    "explicacion_en": "All are situations where the Traffic Law requires mandatory speed reduction."
+  },
+  {
+    "nro_pregunta": 741,
+    "source_hash": "4668d7675b742ba0f79e24968cc4e77a8e83d50bf750b88639deb2bfec75a578",
+    "texto_en": "In any accident where material or personal damage occurs, drivers are obliged to:",
+    "alternativas_en": {
+      "A": "Stop, assist and report immediately to the nearest police authority",
+      "B": "Escape from the site",
+      "C": "Calling only your insurer"
+    },
+    "explicacion_en": "Mandatory legal mandate established in the Traffic Law No. 18,290."
+  },
+  {
+    "nro_pregunta": 742,
+    "source_hash": "c7c088fd7995926cc8dece46be1d81641221ff92559a916c528492c8fb059d9b",
+    "texto_en": "When assisting a person with bleeding in one leg, the correct maneuver for help is:",
+    "alternativas_en": {
+      "A": "Lying the injured person down and applying firm manual pressure on the wound with a clean cloth or bandage",
+      "B": "Give him hot coffee",
+      "C": "Make him walk"
+    },
+    "explicacion_en": "Direct compression and elevation of the limb to slow blood loss."
+  },
+  {
+    "nro_pregunta": 745,
+    "source_hash": "84316a9c71de717823e427c2f18cc4d925f436deb3869348847870cad37e7298",
+    "texto_en": "If you are the first person to arrive at the site of an accident, you must: (Select several)",
+    "alternativas_en": {
+      "A": "Helping occupants get out in case of imminent fire or explosion risk",
+      "B": "Turn on hazard warning lights to alert other drivers",
+      "C": "Ensure that the engines of the vehicles involved are turned off"
+    },
+    "explicacion_en": "Priority safety measures at the scene of an accident."
+  },
+  {
+    "nro_pregunta": 746,
+    "source_hash": "9eac34dfb5057b103fc57abdc0fa5d3b59bb16fa4e19c8dfb56e35d6c43ba9fa",
+    "texto_en": "When arriving as first aid to a serious injury, the first safety priority is:",
+    "alternativas_en": {
+      "A": "Turn on warning lights, turn off your engine, and ensure the engines involved are cut off",
+      "B": "Pulling out the injured",
+      "C": "Give them to drink"
+    },
+    "explicacion_en": "Secure the site and immobilize sources of ignition before attending to victims."
+  },
+  {
+    "nro_pregunta": 751,
+    "source_hash": "a2672dec40d4f1cf6b771cee2bbbb6fbe2da610ba25da23f1495cfe6305a00b3",
+    "texto_en": "Does SOAP cover only the driver of the insured vehicle?",
+    "alternativas_en": {
+      "A": "No, it covers the driver, passengers and anyone else affected in the accident.",
+      "B": "Yes, only the pilot",
+      "C": "Yes, it covers only material damage to the insured vehicle."
+    },
+    "explicacion_en": "Universally covers all victims of injury or death."
+  },
+  {
+    "nro_pregunta": 752,
+    "source_hash": "d2db247019c64e6da2594d1cae9dfde9ebd72d78de83411b64666da6f2090d1d",
+    "texto_en": "In case of death due to a traffic accident, the compensation granted by SOAP amounts to:",
+    "alternativas_en": {
+      "A": "300 Development Units (UF)",
+      "B": "150 UF",
+      "C": "500 UF"
+    },
+    "explicacion_en": "Statutory compensation for death under SOAP insurance = 300 UF."
+  },
+  {
+    "nro_pregunta": 753,
+    "source_hash": "2f8231d4dea991174061920161854b9c4fec44fabdcd73b5ea4c4b4a605ec06b",
+    "texto_en": "What document officially certifies that a vehicle has current SOAP coverage?",
+    "alternativas_en": {
+      "A": "With insurance policy certificate issued by the insurance company",
+      "B": "With the roadworthiness inspection",
+      "C": "With the vehicle registration certificate"
+    },
+    "explicacion_en": "The SOAP policy certificate is the official proof."
+  },
+  {
+    "nro_pregunta": 754,
+    "source_hash": "e0a8e68e95ccc1c43af7257fc62a14700a9199d48c0c49f8376f01b0227fd36f",
+    "texto_en": "What is compulsory personal accident insurance (SOAP)?",
+    "alternativas_en": {
+      "A": "Covers only medical expenses and compensation for injury or death of persons",
+      "B": "Cover the car arrangements",
+      "C": "Covers damage to faucets and poles"
+    },
+    "explicacion_en": "SOAP is insurance for people, not for damage to vehicles or infrastructure."
+  },
+  {
+    "nro_pregunta": 759,
+    "source_hash": "3750cbce9249a09b20942c11d5832d666408427281ae2c55163880d62bf51190",
+    "texto_en": "Which of the following is covered by SOAP Compulsory Insurance?",
+    "alternativas_en": {
+      "A": "Medical, hospital and rehabilitation expenses of injured persons",
+      "B": "The value of the destroyed car",
+      "C": "Stolen personal property"
+    },
+    "explicacion_en": "It covers only health expenses and compensation for disability/death."
+  },
+  {
+    "nro_pregunta": 761,
+    "source_hash": "7c620b562d73ff8042fa9e947b085529b1c4e0a0185fa972d5ba1883f61089d2",
+    "texto_en": "When witnessing a crash involving injuries, which action should a driver providing assistance NOT take?",
+    "alternativas_en": {
+      "A": "Moving or moving the injured in your private vehicle",
+      "B": "Reassure them",
+      "C": "Calling ambulances"
+    },
+    "explicacion_en": "Never transfer serious injuries in private cars; wait for medically equipped transport."
+  },
+  {
+    "nro_pregunta": 762,
+    "source_hash": "4d032ba8f440e61e085e4f78efe874d956605df20c45343dce85aaf07e4a7c49",
+    "texto_en": "Does SOAP cover material damage to vehicles in a collision?",
+    "alternativas_en": {
+      "A": "No, it exclusively covers risks of bodily injury and death of people",
+      "B": "Yes, 50%",
+      "C": "Yes, 25%"
+    },
+    "explicacion_en": "The SOAP categorically excludes any material damage."
+  },
+  {
+    "nro_pregunta": 764,
+    "source_hash": "5b79e69c2b2f20b2655de78c6029288120922cbf8489f3a54e9523089caca0ba",
+    "texto_en": "Does an adequate damping system contribute to preventing traffic accidents?",
+    "alternativas_en": {
+      "A": "Yes, it has a key role in keeping the wheels stuck to the asphalt and preserving the trajectory in curves and braking",
+      "B": "No, it's just comfort",
+      "C": "Doesn't help"
+    },
+    "explicacion_en": "Well-maintained shock absorbers prevent rebounds and maintain the grip of the wheels."
+  },
+  {
+    "nro_pregunta": 766,
+    "source_hash": "bd70d50b3cdfb1a8043b4e216391eb3ace769b809c196ad0acfd9fb94b7846da",
+    "texto_en": "Mandatory Personal Accident Insurance SOAP covers:",
+    "alternativas_en": {
+      "A": "Any person affected in a claim where the insured vehicle participates",
+      "B": "Only the owner",
+      "C": "Only for companions"
+    },
+    "explicacion_en": "Coverage for drivers, passengers and third parties."
+  },
+  {
+    "nro_pregunta": 769,
+    "source_hash": "9efa7f499a6b6f13192914a9851767808f5abce66cbedfb63c08e81aaa56e25f",
+    "texto_en": "If you are involved in an accident where you are injured or killed, the first thing you should do is:",
+    "alternativas_en": {
+      "A": "Stop, provide whatever assistance you can, and report the incident to Carabineros immediately.",
+      "B": "Run away",
+      "C": "Call a lawyer"
+    },
+    "explicacion_en": "Mandatory stop, assistance, and reporting to the police."
+  },
+  {
+    "nro_pregunta": 770,
+    "source_hash": "cf64f2891d94220d4db1eca4ac57e718d34ff4ce1077503cb39bab05aa345b4f",
+    "texto_en": "In the face of an injured person with severe bleeding in one leg, what action should NOT be performed?",
+    "alternativas_en": {
+      "A": "Give you to drink hot liquids or coffee",
+      "B": "Pressing on the wound",
+      "C": "Elevating the leg"
+    },
+    "explicacion_en": "Never give liquids or food to people who are at risk of suffocation or emergency surgery."
+  },
+  {
+    "nro_pregunta": 773,
+    "source_hash": "b350afab509064dbf965d8e71475b51cd70279aec50f1ac13b0df93c89fe0855",
+    "texto_en": "Is it correct to technically call traffic events \"sinisters\" and not \"accidents\"?",
+    "alternativas_en": {
+      "A": "Yes, because almost all of them are predictable and avoidable events.",
+      "B": "No, they're pure chance.",
+      "C": "Yes, they are called sinister because they are fortuitous and impossible to prevent."
+    },
+    "explicacion_en": "They are preventable events associated with human failures and risk factors."
+  },
+  {
+    "nro_pregunta": 774,
+    "source_hash": "24804d8f951d8eb011ae27b3a3657978db37907986cbad527b628f9c1d11e423",
+    "texto_en": "Which are the groups of people most vulnerable and likely to suffer traffic accidents?",
+    "alternativas_en": {
+      "A": "Children, young people and the elderly",
+      "B": "Only young adults",
+      "C": "Truck drivers"
+    },
+    "explicacion_en": "Children, youth and older adults are the three most vulnerable age groups."
+  },
+  {
+    "nro_pregunta": 776,
+    "source_hash": "a888c79f7d0bf53cc76588cc8d8b93894bc2d9eebe670e5cb6e52583f00a0403",
+    "texto_en": "Why does the WHO consider road accidents a priority public health problem?",
+    "alternativas_en": {
+      "A": "Due to the high number of deaths and serious injuries caused in the world",
+      "B": "For the fines",
+      "C": "For the tacos"
+    },
+    "explicacion_en": "More than 1.3 million deaths annually make it a public health epidemic."
+  },
+  {
+    "nro_pregunta": 779,
+    "source_hash": "9e044af30750a273fdd03adc09c8c5a6c39c25a99f53ec4610dec73a6a4bd7f3",
+    "texto_en": "With regard to the participation of the human factor in traffic accidents, it is correct to state that:",
+    "alternativas_en": {
+      "A": "Human failure accounts for about 90% of accident cases.",
+      "B": "Represents 10%",
+      "C": "Does not influence"
+    },
+    "explicacion_en": "About 90% of claims are directly caused by human failures or recklessness."
+  },
+  {
+    "nro_pregunta": 780,
+    "source_hash": "5c12b3404b579b09f974683854200b0d2317bea15e499e73bff844c7f2e8b1c8",
+    "texto_en": "How much is the economic cost of car accidents in Chile?",
+    "alternativas_en": {
+      "A": "2% of the country’s Gross Domestic Product (GDP)",
+      "B": "At 20% of GDP",
+      "C": "10% of GDP"
+    },
+    "explicacion_en": "Cost estimated at 2% of the annual GDP in Chile."
+  },
+  {
+    "nro_pregunta": 784,
+    "source_hash": "48c097c970f453dd86421ba2daaca57a3ee2ca4d72863a0d819d103bc72a5930",
+    "texto_en": "With regard to traffic fatalities in Chile, it can be stated that:",
+    "alternativas_en": {
+      "A": "The vast majority of them could have been avoided.",
+      "B": "They were inevitable",
+      "C": "Not dependent on the driver"
+    },
+    "explicacion_en": "Road tragedies are almost entirely avoidable through safe behaviors."
+  },
+  {
+    "nro_pregunta": 785,
+    "source_hash": "57d03e5f426ce7583d2f9847d5d74029658cbcb9730088802419fdcaab6b4229",
+    "texto_en": "What are high risk scenarios or situations for motorcyclists?",
+    "alternativas_en": {
+      "A": "Night driving, car turns at intersections and overtaking maneuvers",
+      "B": "Driving tomorrow",
+      "C": "Stay parked"
+    },
+    "explicacion_en": "Situations where motorists do not perceive the motorcycle causing shock."
+  }
+]

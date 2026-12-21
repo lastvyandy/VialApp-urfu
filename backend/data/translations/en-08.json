@@ -1,0 +1,1046 @@
+[
+  {
+    "nro_pregunta": 1368,
+    "source_hash": "6756f0674b16ec2c9b92b62d8da0eb5002f5c2fbd4f01665ef753a697327fab5",
+    "texto_en": "Under what age are children prohibited from riding in the front seats of a car?",
+    "alternativas_en": {
+      "A": "12 years",
+      "B": "8 years",
+      "C": "10 years"
+    },
+    "explicacion_en": "Children under 12 must be in the back seat."
+  },
+  {
+    "nro_pregunta": 1369,
+    "source_hash": "c5803d57e32a474196c4a0cd0b597e2e89e5d6fcdf51d6864859c96688e59fb7",
+    "texto_en": "When approaching a school during class departure time, you should provide that:",
+    "alternativas_en": {
+      "A": "Children can cross the road unexpectedly.",
+      "B": "Children can play or come down to the street unexpectedly.",
+      "C": "Children will always wait on the sidewalk and cross only when the driver signals them."
+    },
+    "explicacion_en": "Children are unpredictable users and require speed reduction (max 30 km/h)."
+  },
+  {
+    "nro_pregunta": 1372,
+    "source_hash": "db22dcbbf22e9c01d422a9ff22963d58c213c5281dcd9d4fb724274e4815fcd4",
+    "texto_en": "When passing a cyclist, leave a minimum lateral space of:",
+    "alternativas_en": {
+      "A": "At least 1.5 meters",
+      "B": "2.5 meters",
+      "C": "50 cm"
+    },
+    "explicacion_en": "1.5 meters is the mandatory margin of protection before wobbles."
+  },
+  {
+    "nro_pregunta": 1373,
+    "source_hash": "c4e89c74856eb205a87d5d4df5ab244cdd6e921b8e62a49c876290f365ebcb78",
+    "texto_en": "What are the most important and dangerous injuries in the event of a cyclist being hit?",
+    "alternativas_en": {
+      "A": "Head injuries (cranial trauma)",
+      "B": "Leg injuries",
+      "C": "Injuries to the waist"
+    },
+    "explicacion_en": "Head bumps are the leading cause of death and serious injury in cyclists."
+  },
+  {
+    "nro_pregunta": 1376,
+    "source_hash": "27ce794c7c3e44fa9f97193c26388cb1f103c9afefcb4e0a01bf1ce24535d5ec",
+    "texto_en": "What does the sign that shows the silhouette of an adult and a child with a backpack warn about?",
+    "alternativas_en": {
+      "A": "Proximity of school area or school",
+      "B": "Children's play area",
+      "C": "General pedestrian crossing"
+    },
+    "explicacion_en": "Preventive sign of proximity to school or school zone."
+  },
+  {
+    "nro_pregunta": 1377,
+    "source_hash": "86cc4131287e429e163e01e59f35ac2ce35bdacecb0f5f337b836192407dd5a8",
+    "texto_en": "A pedestrian shall be presumed guilty when crossing or passing through:",
+    "alternativas_en": {
+      "A": "In front of a stopped vehicle having free traffic on the respective road",
+      "B": "A zebra pedestrian crossing",
+      "C": "A cross stitched in green"
+    },
+    "explicacion_en": "Crossing in front of a stopped car blocks the view of moving vehicles in the other lane."
+  },
+  {
+    "nro_pregunta": 1378,
+    "source_hash": "1ef9ec9939f90d23ee0e2e4c05b6087cee5ace18be22a229c81d0ace1182a127",
+    "texto_en": "Where is the pedestrian presumed guilty when crossing the road?",
+    "alternativas_en": {
+      "A": "Unauthorized or prohibited place",
+      "B": "Pedestrian crossing enabled",
+      "C": "Corner with pedestrian green traffic light"
+    },
+    "explicacion_en": "Presumption of pedestrian guilt for crossing outside the authorized area."
+  },
+  {
+    "nro_pregunta": 1379,
+    "source_hash": "8a54479a50d6af387d9fbbbd20e88e54abca5755c0fad4f2646e1481f3084129",
+    "texto_en": "What precautions should you take in the presence of cyclists? (Select several)",
+    "alternativas_en": {
+      "A": "Be prepared to brake if the cyclist is on the sidewalk and enters the roadway",
+      "B": "Do not rely if the rider does not perform arm signals before turning",
+      "C": "Maintain a minimum lateral distance of 1.5 meters when passing it"
+    },
+    "explicacion_en": "All are mandatory protective behaviors against cyclists."
+  },
+  {
+    "nro_pregunta": 1380,
+    "source_hash": "98acd6db3f3c30aa2dd017e742b604979f53d458464c7961d7a7577dd41d34c9",
+    "texto_en": "Statistically, the greatest number of children hit are boys among:",
+    "alternativas_en": {
+      "A": "4 and 10 years, bursting onto the road.",
+      "B": "12 and 15 years",
+      "C": "1 and 3 years"
+    },
+    "explicacion_en": "Males aged 4 to 10 years have a higher rate of impulsivity in games."
+  },
+  {
+    "nro_pregunta": 1383,
+    "source_hash": "7feb46fc762c5be2f99e334ca1dc1fb59cb78d9e7e1634f966e51693a8fde322",
+    "texto_en": "If a pedestrian is run over at 65 km/h, the pedestrian’s chance of survival is:",
+    "alternativas_en": {
+      "A": "Very low, very likely to die",
+      "B": "Close to 90%",
+      "C": "From 50%"
+    },
+    "explicacion_en": "The energy released at 65 km/h is lethal to the human body."
+  },
+  {
+    "nro_pregunta": 1385,
+    "source_hash": "b983f2f848b06c546c452ab7c674636137341f0c7b8d88cb4ebda97428c2dbfd",
+    "texto_en": "With high beams on the road, the approximate viewing distances of a pedestrian according to their clothing are:",
+    "alternativas_en": {
+      "A": "Dark clothing 150 m, light clothing 300 m, reflective clothing 450 m",
+      "B": "Dark clothing 25 m, light clothing 65 m, reflective clothing 125 m",
+      "C": "Equal distance for all"
+    },
+    "explicacion_en": "High beam: dark 150 m, clear 300 m, reflective 450 m."
+  },
+  {
+    "nro_pregunta": 1387,
+    "source_hash": "8d2a74478482a2e6ebc56385808eb18173582f1ca2b4f0a68a6afa95017f488e",
+    "texto_en": "A pedestrian has ALREADY STARTED crossing at a signal-controlled pedestrian crossing and the light turns red while they are crossing. The pedestrian must:",
+    "alternativas_en": {
+      "A": "Continue crossing until you reach the sidewalk in front",
+      "B": "Stop in the middle of the street",
+      "C": "Returning to the initial sidewalk"
+    },
+    "explicacion_en": "The pedestrian who has already entered has a preference to finish crossing; vehicles must wait."
+  },
+  {
+    "nro_pregunta": 1389,
+    "source_hash": "9fe5dacfe3e284baacd63ecc93a02e59859d658e56cf377f20e0ceb2c496c0de",
+    "texto_en": "Which of the following statements or behaviors are harmful to efficient driving?",
+    "alternativas_en": {
+      "A": "Repeatedly brake and accelerate",
+      "B": "Keeping a short distance from the preceding vehicle",
+      "C": "Maintain a constant speed and a wide safety distance."
+    },
+    "explicacion_en": "Sticking to the car in front forces constant braking and acceleration, increasing consumption."
+  },
+  {
+    "nro_pregunta": 1390,
+    "source_hash": "d725be62575978a873b12de463098389cb42934fa100b0e0de568c762e63d233",
+    "texto_en": "If you tow a small trailer and it begins to zigzag, you should:",
+    "alternativas_en": {
+      "A": "Gently remove the foot from the accelerator and progressively slow down",
+      "B": "Dry brake thoroughly",
+      "C": "Accelerate thoroughly to stretch it"
+    },
+    "explicacion_en": "Release the accelerator gently to slow down without sudden maneuvers."
+  },
+  {
+    "nro_pregunta": 1392,
+    "source_hash": "04911fd0d833a45e9f8ba3e5fe10e816ea1dd28fa3d7e3343d4e87f8782d101f",
+    "texto_en": "When driving a vehicle with a trailer, it must have its own brakes when its load capacity is:",
+    "alternativas_en": {
+      "A": "More than 750 kilos",
+      "B": "More than 3500 kilos",
+      "C": "Less than 500 kilos"
+    },
+    "explicacion_en": "Trailers over 750 kg require own brakes regardless of the vehicle puller."
+  },
+  {
+    "nro_pregunta": 1393,
+    "source_hash": "d50cb0445c7af5065b44e1668ef15c24028e38413479e7f3f165083627b0c86c",
+    "texto_en": "What is the first aspect that must be considered in order to achieve efficient driving?",
+    "alternativas_en": {
+      "A": "Plan the route and get out with plenty of time",
+      "B": "Wash the vehicle",
+      "C": "Check the climate"
+    },
+    "explicacion_en": "Planning the route avoids unnecessary kilometers, congestion and driving in a hurry."
+  },
+  {
+    "nro_pregunta": 1394,
+    "source_hash": "cbaf2d4cb7140e24c01bde27d273b7de87822f02ac5cdd3b5c56222626ca3e0f",
+    "texto_en": "The airbag system is only fully effective when used in conjunction with:",
+    "alternativas_en": {
+      "A": "The seat belt",
+      "B": "A good sensor system",
+      "C": "Emergency lights"
+    },
+    "explicacion_en": "The seat belt holds the body in position to receive the air bag without suffering violent impacts by deployment."
+  },
+  {
+    "nro_pregunta": 1395,
+    "source_hash": "c3ec9f5f70469d7510b051e6f02fda60b419acac52f9fcddfbf8c3dfcc7cc074",
+    "texto_en": "If your vehicle carries an excessively heavy load at the front, the steering:",
+    "alternativas_en": {
+      "A": "Will tend to turn less than expected (understeer)",
+      "B": "Will tend to turn more than expected",
+      "C": "You will feel lighter"
+    },
+    "explicacion_en": "Excessive frontal weight makes steering heavy and induces understeer (turning less than required)."
+  },
+  {
+    "nro_pregunta": 1397,
+    "source_hash": "ba5e4bfb0679415ef06612d66ec1dbe9c23352651d37d06ce48d5d7dd2c4821c",
+    "texto_en": "If a rear tire bursts while driving, the correct way to recover from the skid is to steer in the direction that the rear of the vehicle is sliding.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Applying counter-wheel to the skid side of the tail stabilizes the trajectory."
+  },
+  {
+    "nro_pregunta": 1398,
+    "source_hash": "0e59805543d11fadc7fb607e2f91c83343c1f475cae8af76f12b1f41309a3bcc",
+    "texto_en": "In relation to the Class B License, it is correct to say that it authorizes you to drive vehicles that allow:",
+    "alternativas_en": {
+      "A": "Transport up to 9 people (including the driver) and tow a trailer that does not exceed the car’s tare",
+      "B": "Maximum of 6 people",
+      "C": "Drag trailers without weight limit"
+    },
+    "explicacion_en": "The B-Class authorizes up to 9 seats (including driver) and towing up to the tare weight of the car."
+  },
+  {
+    "nro_pregunta": 1399,
+    "source_hash": "163e0c4118eb06499e5b5bdaf5aad75d68986ea0e3ea473f12def76dc7c42d8b",
+    "texto_en": "The main benefits of Efficient Driving are:",
+    "alternativas_en": {
+      "A": "Lower travel costs, lower maintenance costs and increased safety",
+      "B": "Higher cost of travel",
+      "C": "Lower cost but lower security"
+    },
+    "explicacion_en": "Generates savings in fuel and spare parts, increasing road safety."
+  },
+  {
+    "nro_pregunta": 1400,
+    "source_hash": "bc49154e825fe66cc3b809cf95ec63758e9dd6a528ef0d9e6e0aa18c3e4859de",
+    "texto_en": "When parking on an upward slope (ascent), in addition to operating the handbrake, you must:",
+    "alternativas_en": {
+      "A": "Hook up in first gear and turn wheels onto the roadway",
+      "B": "Hook in reverse (reverse)",
+      "C": "Leave the vehicle neutral"
+    },
+    "explicacion_en": "On the way up: hitch first gear and turn wheels towards the road (center) against the gutter."
+  },
+  {
+    "nro_pregunta": 1402,
+    "source_hash": "fbc3b855c0afb3038d53e43a6a06f9ffc377d66abca7091b456f226287123fc1",
+    "texto_en": "A crash at 90 km/h without wearing a seat belt is equivalent to falling from an 11th floor of a building.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "True. The force of the impact at 90 km/h without restraint is equivalent to the free fall from the 11th floor of a building."
+  },
+  {
+    "nro_pregunta": 1403,
+    "source_hash": "ec4d627999ada3be1fb0d4c94c5e513bb4d1d86edd1c0e7dbc3c733a1666a48a",
+    "texto_en": "Corner is defined as the apex of the angle formed by two convergent building lines.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "True. It is the legal definition of corner set forth in the Traffic Act."
+  },
+  {
+    "nro_pregunta": 1405,
+    "source_hash": "2540c6c91f147d56174d5405367725cae744f28113036640f797ed6ac63d2ee6",
+    "texto_en": "What should a driver do when passing near a stopped bus at a stop?",
+    "alternativas_en": {
+      "A": "Slowing down, as a pedestrian might appear unexpectedly",
+      "B": "Accelerate to pass before the bus moves forward",
+      "C": "Maintaining normal speed"
+    },
+    "explicacion_en": "Slow down in anticipation that a pedestrian blocked by the bus may suddenly cross the roadway."
+  },
+  {
+    "nro_pregunta": 1407,
+    "source_hash": "bccd74d4f236b94fe4cd825ff858842885b7a27e30d32c3d2c6da25cbe349673",
+    "texto_en": "What does the yellow diamond-shaped traffic sign that shows a main road and a branch line entering from the right warn of?",
+    "alternativas_en": {
+      "A": "Later on, traffic is incorporated from the right to the main road.",
+      "B": "Indicates a permitted overtaking zone",
+      "C": "Indicates that the right lane is necessarily terminated"
+    },
+    "explicacion_en": "Preventive sign of confluence or incorporation of vehicular flow on the right side."
+  },
+  {
+    "nro_pregunta": 1408,
+    "source_hash": "adcc9860a08cb941eb9759ba954642c919eb9fe207653614dac4e001265eb5b0",
+    "texto_en": "Who is legally responsible for using Child Restraint Systems when moving children in a particular car?",
+    "alternativas_en": {
+      "A": "From the driver of the vehicle",
+      "B": "Of legal guardians only",
+      "C": "Parents, even if they don’t drive"
+    },
+    "explicacion_en": "The responsibility for minor passengers travelling with their SRI lies directly with the driver of the vehicle."
+  },
+  {
+    "nro_pregunta": 1409,
+    "source_hash": "ced42bb25d1e2d385956f5b76aa14d78854470cc5f0b0a1d96bb51818e4ea849",
+    "texto_en": "What behaviors does the No Chat Act prohibit while driving a vehicle?",
+    "alternativas_en": {
+      "A": "Handle phones or electronic devices not built-in from the factory",
+      "B": "Using the Hands-Free System",
+      "C": "Listen to the vehicle radio"
+    },
+    "explicacion_en": "The No Chat Act punishes tampering with factory-unintegrated cell phones or digital screens while driving."
+  },
+  {
+    "nro_pregunta": 1412,
+    "source_hash": "e7d53780d1fd77c0d17f34b59bd1b01098a7976bcd46c998c401a7f5bf55fe69",
+    "texto_en": "How should the front wheels be oriented when parking a vehicle on a GROUND slope?",
+    "alternativas_en": {
+      "A": "Turns to the center of the road (roadway)",
+      "B": "Turned to the gutter",
+      "C": "Parallels in a straight line"
+    },
+    "explicacion_en": "In ascent the front wheels are turned towards the center of the roadway so that the rear edge of the wheel abuts the gutter."
+  },
+  {
+    "nro_pregunta": 1413,
+    "source_hash": "093bb9a36293b650306482a0abb028d99a0185852cd4f69e4c0f6cdae99107cd",
+    "texto_en": "How should the right Child Restraint System (CRS) be selected for a child?",
+    "alternativas_en": {
+      "A": "Considering the child's weight, height and age",
+      "B": "Considering only height and age",
+      "C": "Considering weight, height and sex of the child"
+    },
+    "explicacion_en": "The SRI is chosen according to the stage of development, weight, size and age of the girl or boy."
+  },
+  {
+    "nro_pregunta": 1415,
+    "source_hash": "2f8b1913df50abf7521d4f8fa2427577225760fc64551e5446bfa3bcf9d1de8c",
+    "texto_en": "The effectiveness of the airbag is associated with the mandatory use of the seat belt.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The airbag is a complementary system that requires the belt to not violently hit the occupant."
+  },
+  {
+    "nro_pregunta": 1416,
+    "source_hash": "f633a8f8021f2c9eb149344029143e6d58bfc72e3a5e4345e35cccdef4eb2870",
+    "texto_en": "Before starting the vehicle you should make sure: (Select several)",
+    "alternativas_en": {
+      "A": "Adjust seat, backrest and rearview mirrors",
+      "B": "Take the steering wheel with slightly flexed arms and put the belt on",
+      "C": "All passengers must have their seat belts fastened."
+    },
+    "explicacion_en": "All are essential checks of posture and security before commencing the displacement."
+  },
+  {
+    "nro_pregunta": 1417,
+    "source_hash": "bf01620439abf1ca7f3134a70b096044e67e54dc9574cb29d1f51f91a9f9ca2c",
+    "texto_en": "At night on the road you should keep your lights on, unless:",
+    "alternativas_en": {
+      "A": "Your vehicle is stopped or on the sidewalk",
+      "B": "Drive less than 50 km/h",
+      "C": "Keep the cabin lights on"
+    },
+    "explicacion_en": "If you are stopped on the road shoulder, turn off the main headlights and keep the parking lights and hazard warning lights on."
+  },
+  {
+    "nro_pregunta": 1419,
+    "source_hash": "8ccd2bb4ffacf08eebfbca965313aa1682e414812b4b29946ababfbe1313a5c8",
+    "texto_en": "What should you consider when buying a Child Restraint System (CRS)?",
+    "alternativas_en": {
+      "A": "Suitable for the child's age, height, weight and compatible with the car's anchorage system (ISOFIX/LATCH/Belt)",
+      "B": "Exclusively the commercial price",
+      "C": "Be the same color as the tapestry"
+    },
+    "explicacion_en": "The physical structure of the child, the type-approval of the SRI and the compatibility of the anchorage with the car must be evaluated."
+  },
+  {
+    "nro_pregunta": 1420,
+    "source_hash": "4328600ffb64ed644b44ce01be28a779d7a26e9a305f557a521b609260ec03e6",
+    "texto_en": "If your vehicle swerves to the side when you brake, the most likely cause is:",
+    "alternativas_en": {
+      "A": "Improperly adjusted or worn brakes",
+      "B": "Excessive tire pressure",
+      "C": "Powered hand brake"
+    },
+    "explicacion_en": "An asymmetric braking force between wheels of the same axle deflects the car’s path to the side that brakes the most."
+  },
+  {
+    "nro_pregunta": 1421,
+    "source_hash": "dab8bc5153b8c1b96da09933f93c4d3d1b3c23cdc392629563ec0ada397fabd6",
+    "texto_en": "Driving at higher speeds gives better fuel efficiency because the engine works at lower RPM.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Lower revolutions per minute mean lower energy consumption and less wear."
+  },
+  {
+    "nro_pregunta": 1425,
+    "source_hash": "45c9b3d4bcd64c3ac8f5c591bd49262ee3917134a9903ac8fa6a536eac32fc55",
+    "texto_en": "How should a child under the age of 8 travel in a private vehicle?",
+    "alternativas_en": {
+      "A": "In the back seat in a certified Child Restraint System",
+      "B": "In the front seat with adult seat belt",
+      "C": "In the back seat without a chair"
+    },
+    "explicacion_en": "Up to and including 8 years (or 135 cm / 33 kg) the obligation to travel in the back seat in SRI governs."
+  },
+  {
+    "nro_pregunta": 1426,
+    "source_hash": "3be70f0552535b6f09f57feb84400c28cac06893fe04108b3a0518930da4612b",
+    "texto_en": "What statement about seat belt use is wrong?",
+    "alternativas_en": {
+      "A": "For those in the back seat, the seat belt does not provide greater safety.",
+      "B": "An adult should not carry a child in his lap sharing a belt.",
+      "C": "Belt reduces the chances of serious injury"
+    },
+    "explicacion_en": "To say that the rear does not provide security is totally false; the rear belt prevents the ejected exit of the vehicle or hitting other occupants."
+  },
+  {
+    "nro_pregunta": 1427,
+    "source_hash": "34e94a1d1873fe624a49759f929228b27b8a4831d4548062799e9bc62b3b606e",
+    "texto_en": "It is advisable to use very thick garments or bulky coats to improve the effectiveness of the seat belt.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. Bulky clothing creates dangerous slacks by preventing the belt from being tightened to the body."
+  },
+  {
+    "nro_pregunta": 1431,
+    "source_hash": "64a0b0fc96940f8444e472ed3e8ae7453e76e2f0f19496d1d73c41f25019b310",
+    "texto_en": "Before you start driving a vehicle that carries a trailer, you should check: (Select several)",
+    "alternativas_en": {
+      "A": "That the load is well distributed and the pressure on the sphere is adequate",
+      "B": "Have the trailer parking brake loose",
+      "C": "Have the support legs fixed and bolted",
+      "D": "All taillights are clean and operational"
+    },
+    "explicacion_en": "All are mandatory safety checks prior to commencing with a trailer."
+  },
+  {
+    "nro_pregunta": 1440,
+    "source_hash": "8903fd7e9b23373f209d316b1f0d12ef4f53a6b2d0c6ff0ab8e1f9ba540eaaa3",
+    "texto_en": "Regarding child vehicle safety laws, they are TRUE: (Select several)",
+    "alternativas_en": {
+      "A": "Not carrying children protected in SRI is a very serious offense with a fine of 1.5 to 3 UTM and license suspension.",
+      "B": "Children 12 years and older can go in the front seat with a belt.",
+      "C": "The driver is responsible for the use of the SRI in private vehicles"
+    },
+    "explicacion_en": "All are current provisions of the child safety regulations in Chile."
+  },
+  {
+    "nro_pregunta": 1445,
+    "source_hash": "733ae60a5a164ded31f49de7cc8a7a043a3ba3ca9efcaf77adb54a7e01d801aa",
+    "texto_en": "When driving through a tunnel, you should: (Select several)",
+    "alternativas_en": {
+      "A": "Take off your sunglasses",
+      "B": "Close windows and turn on lights",
+      "C": "Be alert to variable message signals"
+    },
+    "explicacion_en": "Road safety signs inside tunnels."
+  },
+  {
+    "nro_pregunta": 1446,
+    "source_hash": "35bf670ab34eb04c01f079ac5f6cd0eccf8ca0ab090aad491d193f59bc8d2a75",
+    "texto_en": "If Carabineros inspects a vehicle and the child restraint system does not have the Chilean accreditation label, will the driver be fined?",
+    "alternativas_en": {
+      "A": "No, the responsibility for certifying the product is the merchant/importer",
+      "B": "Yes, necessarily",
+      "C": "Yes, the lack of a label makes the driver automatically responsible for certifying the product."
+    },
+    "explicacion_en": "The fine is for not carrying SRI or misinstalling it; technical approval is required for commercial sale."
+  },
+  {
+    "nro_pregunta": 1448,
+    "source_hash": "b25691a8d488c82249175328046efd8195c6e863229ae82df6ad9fc4d906bd82",
+    "texto_en": "When braking on a wet road without ABS, the car starts skating. What should you do first?",
+    "alternativas_en": {
+      "A": "Release the brake pedal completely to regain traction",
+      "B": "Tighten the brake more strongly",
+      "C": "Pull the handbrake"
+    },
+    "explicacion_en": "Release the pedal immediately so the unlocked wheels roll and pull again."
+  },
+  {
+    "nro_pregunta": 1449,
+    "source_hash": "4d9f5fcadfc1d62d65dbb17dc6071442ffc614635ba14c02024a5997c77c0b8a",
+    "texto_en": "When very strong side wind blows, why should you leave extra side space when overtaking a motorcyclist?",
+    "alternativas_en": {
+      "A": "Because the motorcyclist could stagger or see his path deviated by the gusts of wind",
+      "B": "Because the bike is going to brake dry.",
+      "C": "Because the bike's going to turn left."
+    },
+    "explicacion_en": "The side wind easily destabilizes 2-wheeled vehicles."
+  },
+  {
+    "nro_pregunta": 1450,
+    "source_hash": "a42317eaa7ccfff8f4a2839576b6ee6237a9932f828acaaeb405a9b3b3fd382b",
+    "texto_en": "If you are overtaking and you see in the mirror that another car behind also intends to overtake you, you should:",
+    "alternativas_en": {
+      "A": "Return to the right lane after safely completing overtaking",
+      "B": "Accelerating to close the step",
+      "C": "Stopping dry"
+    },
+    "explicacion_en": "Complete the overtaking maneuver if you have already started it and rejoin it in an orderly manner to the right."
+  },
+  {
+    "nro_pregunta": 1451,
+    "source_hash": "ed25c9c9decadb163558743b145df4195a58735993321f08d3d095c8755254c6",
+    "texto_en": "A child weighing between 29 and 40 kg must use an armchair or lifter with a 3-point belt.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Lifters or booster seats are the protection required for that body stage."
+  },
+  {
+    "nro_pregunta": 1452,
+    "source_hash": "93d8295328aa509b71318c04f7e230f564dc2c83c749277c1cb8133221a8a2ba",
+    "texto_en": "Can a child ride in the arms of an adult in a vehicle?",
+    "alternativas_en": {
+      "A": "Never",
+      "B": "Yes, in the city",
+      "C": "Yes, at low speed"
+    },
+    "explicacion_en": "Never. Impact forces make it impossible to hold a child in your arms."
+  },
+  {
+    "nro_pregunta": 1454,
+    "source_hash": "5bb045cdb0755bf59a2e4d60f4c864a91843620b20fd1444a350af130197ca36",
+    "texto_en": "What elements of your vehicle should you always keep clean? (Select several)",
+    "alternativas_en": {
+      "A": "Front and rear lights",
+      "B": "The rear-view mirrors",
+      "C": "Glasses and windshields"
+    },
+    "explicacion_en": "Keeping spotlights, mirrors and glass clean is key to seeing and being seen on the road."
+  },
+  {
+    "nro_pregunta": 1456,
+    "source_hash": "6b84a9cb211cb6526a80844fdb0908fde4c37652bccf595bb3ebe77adbb2916f",
+    "texto_en": "In which of the following ways of braking is it possible to save fuel?",
+    "alternativas_en": {
+      "A": "Programming and anticipating braking in advance",
+      "B": "Braking hard at the last minute",
+      "C": "Braking and accelerating often"
+    },
+    "explicacion_en": "Anticipating the stop releases the throttle in time by cutting off the fuel injection."
+  },
+  {
+    "nro_pregunta": 1461,
+    "source_hash": "b18b667bc765aec4799f64349b1261fdc375f488f934d667d8753c04f4f5c13f",
+    "texto_en": "In what situation can you back up with your vehicle inside a junction or intersection?",
+    "alternativas_en": {
+      "A": "Only if you receive an express indication from a Carabinero",
+      "B": "At no time under any conditions",
+      "C": "If you passed the zebra pass"
+    },
+    "explicacion_en": "It is forbidden to go back at intersections unless directly ordered by Carabinero."
+  },
+  {
+    "nro_pregunta": 1462,
+    "source_hash": "ece2d2e958de9225a31dad036f47de0b45cb0033f68e2065ed6bff3f1f5a96ae",
+    "texto_en": "It is advisable to turn off the engine when it is going to be stopped for a long time (more than 1 minute).",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. In long stops, fuel is saved and pollution is reduced by turning off the engine."
+  },
+  {
+    "nro_pregunta": 1463,
+    "source_hash": "27bf1902a29deb72614f5c49b3377a3b1e2513b4a050d9bf3d75aa5ac78c6793",
+    "texto_en": "The more cargo carried in the vehicle, the greater the force required to move it and the greater the fuel consumption.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. More weight requires more mechanical effort and more energy consumption."
+  },
+  {
+    "nro_pregunta": 1464,
+    "source_hash": "97a3713809f032b3b3b119dc5a9f76fc5632d97fef227724502c66ba357662ff",
+    "texto_en": "How should a vehicle be parked on a downhill slope (LOW)?",
+    "alternativas_en": {
+      "A": "Driving the handbrake and turning the front wheels towards the gutter",
+      "B": "Only with handbrake",
+      "C": "Leaving wheels facing the center"
+    },
+    "explicacion_en": "Downhill: handbrake + reverse hitch + wheels turned to the gutter."
+  },
+  {
+    "nro_pregunta": 1465,
+    "source_hash": "cba1570e939670dce44f32c785cbc5102bf7892bea7010b31ff1ac8d2777f403",
+    "texto_en": "If you are driving normally and the vehicle is swerving to the side when braking, you should:",
+    "alternativas_en": {
+      "A": "Take the vehicle to check with a mechanic as soon as possible",
+      "B": "Pumping the pedal every time it brakes",
+      "C": "Brake only with the handbrake"
+    },
+    "explicacion_en": "Detour when braking indicates imbalance in the braking system; requires immediate overhaul."
+  },
+  {
+    "nro_pregunta": 1467,
+    "source_hash": "7fd990d9bd7f5443b01bd86e59c6f6006f1a3aad2ae632952afa7e7766220413",
+    "texto_en": "What health effects do nitric oxides emitted by engines cause?",
+    "alternativas_en": {
+      "A": "Mucosal irritation and respiratory system conditions",
+      "B": "Cold sweating",
+      "C": "Deafness"
+    },
+    "explicacion_en": "NOx is corrosive to the respiratory tract and eyes."
+  },
+  {
+    "nro_pregunta": 1468,
+    "source_hash": "3435dc14902fae5687e4b4cf6975caf4ccb15bb7c402ebf95ce26dc41cb1ebc1",
+    "texto_en": "The brake booster works only with the engine running. If the engine suddenly shuts down, it will happen that:",
+    "alternativas_en": {
+      "A": "The system will continue to brake, but will require pressing the pedal much harder.",
+      "B": "The car will brake abruptly by itself.",
+      "C": "The car will not stop at all."
+    },
+    "explicacion_en": "When the engine vacuum is lost, the hydraulic/pneumatic assistance of the brake booster is lost and the pedal hardens."
+  },
+  {
+    "nro_pregunta": 1469,
+    "source_hash": "f03ccf9a1b33fe17394de6baee45a91cb19e29b62bbee0afae0c54006365ac5a",
+    "texto_en": "Why should a car's roof rack not be overloaded?",
+    "alternativas_en": {
+      "A": "Because it can affect vehicle stability by elevating the center of gravity",
+      "B": "Because the structural strength of the roof may be affected",
+      "C": "Because the load lowers the center of gravity and improves vehicle stability."
+    },
+    "explicacion_en": "Overloading the roof alters the stability in curves and can damage the bodywork."
+  },
+  {
+    "nro_pregunta": 1470,
+    "source_hash": "a65d21915ed172d0af5c2cc2aedaf77ff0697b40a989d4990909d3bfd73b757f",
+    "texto_en": "What reference should be taken to properly regulate the height of the headrest?",
+    "alternativas_en": {
+      "A": "The top of the headrest should be aligned with the top of the head.",
+      "B": "At the neck",
+      "C": "At the shoulder level"
+    },
+    "explicacion_en": "Its top edge should match the top of the head to avoid the whiplash effect."
+  },
+  {
+    "nro_pregunta": 1471,
+    "source_hash": "8382db5e4b7044a9f5fb3e567e16e7317f9780847ab45a5b3b335fbbb8db2cf6",
+    "texto_en": "Rear fog lights are useful to be seen by those behind, but should be used only:",
+    "alternativas_en": {
+      "A": "When fog is very thick (extremely reduced visibility)",
+      "B": "With mild fog",
+      "C": "Always at night"
+    },
+    "explicacion_en": "Because of their high intensity they dazzle those who come behind; they should only be used in very dense fog."
+  },
+  {
+    "nro_pregunta": 1472,
+    "source_hash": "2681bc1614282339ecded8f90985b63cbc3f1559b7eb752b020bed877944815c",
+    "texto_en": "Applying efficient driving techniques can reduce fuel consumption by 10% to 15%.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Estimated fuel savings through efficiency techniques."
+  },
+  {
+    "nro_pregunta": 1477,
+    "source_hash": "deae390868f61d55b30c7232abf7a7c4478c45529cccdf1a530cc680d9dff612",
+    "texto_en": "How much does air conditioning use increase in fuel consumption?",
+    "alternativas_en": {
+      "A": "10% on average, can reach 20% in maximum use",
+      "B": "1% to 5%",
+      "C": "30% to 50%"
+    },
+    "explicacion_en": "The air conditioning demands engine power raising consumption by 10% to 20%."
+  },
+  {
+    "nro_pregunta": 1479,
+    "source_hash": "f101d7fc7d46d2df154d5ebd4ccda9f7bd65975c716a861e9e019c2a9263444c",
+    "texto_en": "With regard to the parking brake (handbrake), it is TRUE that:",
+    "alternativas_en": {
+      "A": "Acts normally on the rear wheels",
+      "B": "Keeps the vehicle immobilised when parking",
+      "C": "It should be left unoperated when parking to avoid forcing the mechanism."
+    },
+    "explicacion_en": "Mechanical mechanism that locks the rear wheels for locking."
+  },
+  {
+    "nro_pregunta": 1480,
+    "source_hash": "f7f198018e4650541088849e51f2d8497497fafd9fda2e454a2879644fbd42c4",
+    "texto_en": "Is it safe to allow children to ride in the trunk or space behind the rear seats in a 3- or 5-door car?",
+    "alternativas_en": {
+      "A": "No, under no circumstances.",
+      "B": "Yes, on short trips",
+      "C": "Yes, if there are many passengers"
+    },
+    "explicacion_en": "Prohibited and unsafe; this area lacks belts and structural protection."
+  },
+  {
+    "nro_pregunta": 1485,
+    "source_hash": "d50d032fc354e30dcde92acce3820bcc43ba2e32b8988beb8fa0ceb5092f8713",
+    "texto_en": "When driving normally in motion at night, which lights should remain off?",
+    "alternativas_en": {
+      "A": "Parking lights alone",
+      "B": "The brake lights",
+      "C": "The low lights"
+    },
+    "explicacion_en": "Never drive alone with parking lights; they dazzle little but confuse about the stopped state of the car."
+  },
+  {
+    "nro_pregunta": 1486,
+    "source_hash": "9d8a87f5762ee8e51712c5dd7ddbbe8dc218c852ee78f54c9684591bd354b70d",
+    "texto_en": "With regard to the seat belt, it is TRUE that:",
+    "alternativas_en": {
+      "A": "Significantly lowers the chances of injury in an accident",
+      "B": "Airbags replace the belt",
+      "C": "In the rear seats it is not necessary"
+    },
+    "explicacion_en": "The belt reduces mortality in collisions by half."
+  },
+  {
+    "nro_pregunta": 1488,
+    "source_hash": "1c29f2d8f708f2e1329e732394a964694977bceade375412522b9763dbf98a33",
+    "texto_en": "When driving on ice you feel the direction very light. Why does this happen?",
+    "alternativas_en": {
+      "A": "Tires lose grip with the road.",
+      "B": "The tyres are soft.",
+      "C": "Because it increased the grip"
+    },
+    "explicacion_en": "The loss of friction on the icy layer causes the steering wheel to offer no resistance."
+  },
+  {
+    "nro_pregunta": 1491,
+    "source_hash": "3d5b8ad472a14613204877dcef2a7e6f24894fb64c3a4248c4238e0fb0eac5bb",
+    "texto_en": "For seat belt placement to be effective, it is required to be:",
+    "alternativas_en": {
+      "A": "Homologated, well anchored and correctly adjusted to the body without clearances",
+      "B": "As loose as possible",
+      "C": "Located on the abdomen"
+    },
+    "explicacion_en": "The belt should be firmly against the bones of the pelvis and collarbone."
+  },
+  {
+    "nro_pregunta": 1495,
+    "source_hash": "3ff9381b1371465f369caa13b134094f7e5f2719799bf8beee15dafb86aaf763",
+    "texto_en": "When parking on a steeply sloping street in BAJADA, you should:",
+    "alternativas_en": {
+      "A": "Turn the front wheels to the curb and place the handbrake",
+      "B": "Turning wheels to the center",
+      "C": "Parking on the sidewalk"
+    },
+    "explicacion_en": "When the wheels are lowered, they go to the curb to brake the vehicle if the handbrake fails."
+  },
+  {
+    "nro_pregunta": 1496,
+    "source_hash": "c7c866548d1c8c9495121f8a628d3a553f72e96b8c93af6cc002aee4cd81f8a5",
+    "texto_en": "If you get a phone call while driving and you don’t have hands-free, you should:",
+    "alternativas_en": {
+      "A": "Find a safe place to park the vehicle before answering.",
+      "B": "Respond quickly with one hand",
+      "C": "Reduce speed and answer"
+    },
+    "explicacion_en": "Stop at the permitted location before you answer the call."
+  },
+  {
+    "nro_pregunta": 1497,
+    "source_hash": "a3b86f55b56ec2061c1001e4f3f1480d353177d9e822f12450685d09cbb75ed1",
+    "texto_en": "Is it advisable to purchase a child restraint system online?",
+    "alternativas_en": {
+      "A": "You can buy it online, but it is recommended that you try the child car seat in the store and in your car beforehand.",
+      "B": "Yes, there is no downside",
+      "C": "No, it's forbidden."
+    },
+    "explicacion_en": "It is advisable to test the physical compatibility with the seat and anchors of the car before the final purchase."
+  },
+  {
+    "nro_pregunta": 1498,
+    "source_hash": "e88adee56977f018e245188ea69c7876f20badc269bddf68e286da0a628fb103",
+    "texto_en": "To prevent the vehicle from sliding on a layer of ice, you should:",
+    "alternativas_en": {
+      "A": "Drive slowly in the highest gear possible",
+      "B": "Using the hand brake",
+      "C": "Bracing vigorously"
+    },
+    "explicacion_en": "Low speed and high gait deliver smoothness and prevent skating."
+  },
+  {
+    "nro_pregunta": 1499,
+    "source_hash": "80c9fe7cdb8abd0dfe9493ec51987aeeb0a76fe5bee5c15142d3cdb3e76203b5",
+    "texto_en": "What are the benefits of child insurance on the rear doors of vehicles?",
+    "alternativas_en": {
+      "A": "Prevent doors from opening from the inside",
+      "B": "Secure belt buckles",
+      "C": "Block the glass lifts"
+    },
+    "explicacion_en": "They prevent children from accidentally opening the doors from inside while the vehicle is moving."
+  },
+  {
+    "nro_pregunta": 1501,
+    "source_hash": "fe2380116e326805f75b91a4c0f7a8cfffb4c047fb3c194071a676209d99041e",
+    "texto_en": "From what approximate speed does opening the windows produce a ‘parachute effect’ that increases fuel consumption?",
+    "alternativas_en": {
+      "A": "About 60 km/h",
+      "B": "About 30 km/h",
+      "C": "About 100 km/h"
+    },
+    "explicacion_en": "At more than 60 km/h the resistance of the air with open windows spends more than the air conditioning."
+  },
+  {
+    "nro_pregunta": 1503,
+    "source_hash": "461600e363c225004aaf62522b541a091bf3f8a08edd01bfc00dd096fa6be6a9",
+    "texto_en": "Lead historically contained in pollutant gases causes injuries in:",
+    "alternativas_en": {
+      "A": "The central nervous system",
+      "B": "The skin",
+      "C": "The Heart"
+    },
+    "explicacion_en": "Lead is a neurotoxic heavy metal."
+  },
+  {
+    "nro_pregunta": 1505,
+    "source_hash": "e9ae64d7e28283534ac42efbda5397efaa576d1998222a7987d39e7d1d77a7e9",
+    "texto_en": "How can you better control your vehicle when driving in snow?",
+    "alternativas_en": {
+      "A": "Driving slowly in the highest possible gear",
+      "B": "Driving in first place",
+      "C": "Tread the Clutch"
+    },
+    "explicacion_en": "High gait at low speed minimizes skating."
+  },
+  {
+    "nro_pregunta": 1506,
+    "source_hash": "1601d0d2ba4ffc5d603ea63cf31cbed3066723d2786efc6e7e81535adc6bc830",
+    "texto_en": "When parking on a downhill slope (LOW) with manual box, in addition to the handbrake, you must engage:",
+    "alternativas_en": {
+      "A": "The reverse (reverse)",
+      "B": "First March",
+      "C": "Dead point (neutral)"
+    },
+    "explicacion_en": "The reverse (reverse) is turned upside down."
+  },
+  {
+    "nro_pregunta": 1507,
+    "source_hash": "9d6247be3461d1453f259b205e2b0adf814dc75aef435648f3d4ebbbc47bdf69",
+    "texto_en": "Is it possible to use the handbrake smoothly and progressively in the face of total foot brake failure?",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Applied gently helps to stop the vehicle in emergencies."
+  },
+  {
+    "nro_pregunta": 1508,
+    "source_hash": "6064d9f67fb36d4080884edf98a4d50166447a1af13cde3fda25ed38b174f835",
+    "texto_en": "In case of total brake failure and imminent crash danger, what action of last resort should be attempted?",
+    "alternativas_en": {
+      "A": "Try to rub the side of the vehicle against a road, hill or ditch defense",
+      "B": "Getting out of the vehicle",
+      "C": "Close your eyes"
+    },
+    "explicacion_en": "Lateral friction decreases the friction speed of the body in extreme cases."
+  },
+  {
+    "nro_pregunta": 1510,
+    "source_hash": "a081b2e33135064b1f2d17f2aede5efb82b0f83fc108df16ce4476de3bd984c2",
+    "texto_en": "Is it allowed to install a child restraint system in the front seat of a sedan car?",
+    "alternativas_en": {
+      "A": "No, it is prohibited (only allowed in single cab vans)",
+      "B": "Yes, without restrictions",
+      "C": "Yes, as long as the child travels in the arms of an adult in the front seat."
+    },
+    "explicacion_en": "Children under the age of 12 must go back in vehicles with rear seats."
+  },
+  {
+    "nro_pregunta": 1516,
+    "source_hash": "093da9f52c779b1ac984d4d3daeaacf9e89f5dc8de312fbd58dfd3015855df05",
+    "texto_en": "In what circumstances is it permissible not to wear a seat belt?",
+    "alternativas_en": {
+      "A": "On any occasion (it is always mandatory)",
+      "B": "On 2-block city trips",
+      "C": "If the vehicle has airbags"
+    },
+    "explicacion_en": "The belt is mandatory on all journeys."
+  },
+  {
+    "nro_pregunta": 1517,
+    "source_hash": "98b30af4dffc7ce04815d7f866545ecf660bdd6ac9059373bbcee98fd1331912",
+    "texto_en": "If your vehicle has airbags, should you also wear a seat belt?",
+    "alternativas_en": {
+      "A": "Yes, because the airbag is a complementary system that works next to the belt",
+      "B": "No, replace the belt.",
+      "C": "Only on roads"
+    },
+    "explicacion_en": "Airbag + belt offer combined protection."
+  },
+  {
+    "nro_pregunta": 1518,
+    "source_hash": "cc5f7bd81014c1c5991874b649dc619182f2e2ccedf70b182608d5904add2990",
+    "texto_en": "Before completely stopping the vehicle it is advisable to press the clutch to prevent the engine from turning off for low revs.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Undocking the engine at the end of braking prevents draught."
+  },
+  {
+    "nro_pregunta": 1519,
+    "source_hash": "095b77263968530df60f40da9932859a936c586d18a50bc68a64b41338adc9dd",
+    "texto_en": "What maximum distance is allowed to reverse on the road?",
+    "alternativas_en": {
+      "A": "Only the distance strictly necessary for the maneuver (parking/clearing)",
+      "B": "Up to 100 meters",
+      "C": "Up to 50 meters"
+    },
+    "explicacion_en": "There are no authorized fixed sections; only the indispensable section to maneuver."
+  },
+  {
+    "nro_pregunta": 1520,
+    "source_hash": "0fe376e173739a8b31e6b2f26fe9e884f5ac58107a5a3335934fa860cfd1dab3",
+    "texto_en": "In the event of a total brake failure, you should: (Select several)",
+    "alternativas_en": {
+      "A": "Pumping the brake pedal repeatedly to recover pressure",
+      "B": "Reduce gears in the gearbox to use the engine brake",
+      "C": "Use the handbrake gently and progressively",
+      "D": "Close circle on the right side of the road"
+    },
+    "explicacion_en": "All are recommended actions in the event of complete loss of braking."
+  },
+  {
+    "nro_pregunta": 1521,
+    "source_hash": "2f181b6ca06a699df77c53f8a23cfe97ebaa69988d1a9c3a7766160398116436",
+    "texto_en": "Reducing speed by maintaining a gear shift reduces fuel consumption.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True (engine brake retains injection)."
+  },
+  {
+    "nro_pregunta": 1522,
+    "source_hash": "fdf7232ec6766f67baa12fbc5120269646245a8c8ba553b53f154c471ac0c1d7",
+    "texto_en": "In which trailers is an emergency break-off brake system mandatory?",
+    "alternativas_en": {
+      "A": "In trailers with a load capacity exceeding 750 kilos",
+      "B": "On all small trailers",
+      "C": "In none"
+    },
+    "explicacion_en": "Trailers above 750 kg require brakes and automatic decoupling device."
+  },
+  {
+    "nro_pregunta": 1526,
+    "source_hash": "9a9ff08e44a10a66eb6d79319c2b1b2c5ea1ae0674485ea81d286a197e917edd",
+    "texto_en": "Until at least what age is it recommended that a child use a rear-facing car seat?",
+    "alternativas_en": {
+      "A": "Until the child is 2 years old",
+      "B": "Up to 6 months",
+      "C": "Only on long journeys"
+    },
+    "explicacion_en": "Official recommendation: use a rear-facing child car seat until at least 2 years of age."
+  },
+  {
+    "nro_pregunta": 1527,
+    "source_hash": "6346591a1a2fa7103d9f5923eac8ce907005c6e9c6a527e832daaffb1d3ad815",
+    "texto_en": "When driving next to rows of parked vehicles, leave a lateral distance equivalent to:",
+    "alternativas_en": {
+      "A": "The width of an open door",
+      "B": "The width of a vehicle",
+      "C": "The width of a person"
+    },
+    "explicacion_en": "Preventive space before unexpected opening of doors."
+  },
+  {
+    "nro_pregunta": 1530,
+    "source_hash": "82e147cc746623725c2008966f6b0d21e5517da2a65f4677f614c800a2688723",
+    "texto_en": "The safety glass of a vehicle must allow:",
+    "alternativas_en": {
+      "A": "Perfect visibility to and from inside the vehicle",
+      "B": "Visibility only from within",
+      "C": "Relative Visibility"
+    },
+    "explicacion_en": "Legal requirement: transparency to and from the cabin."
+  },
+  {
+    "nro_pregunta": 1532,
+    "source_hash": "765626c2abf9cddee45c43ce21196652bef992890ebb764b6aa9a573c13184d2",
+    "texto_en": "If you carry a very heavy load in your vehicle, what should you do with tire pressure?",
+    "alternativas_en": {
+      "A": "Increase it according to the manufacturer's recommendations for loading",
+      "B": "Keep it the same",
+      "C": "Decrease it"
+    },
+    "explicacion_en": "Increase the pressure to the manufacturer-indicated figure for heavy load."
+  },
+  {
+    "nro_pregunta": 1535,
+    "source_hash": "c95d30b6c90052400f036570498639f9c302d4c6e76d439546d337b4e9d97a2d",
+    "texto_en": "The ISOFIX or LATCH anchors allow the child seat to be fixed directly without the need for a seat belt.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. They anchor the child car seat to the chassis of the car."
+  },
+  {
+    "nro_pregunta": 1537,
+    "source_hash": "4616da246e5f67fefa2be67b24cce224fbf3c2ad2628f141ff3a91e323273aea",
+    "texto_en": "After passing through a pool of deep water, you should:",
+    "alternativas_en": {
+      "A": "Dry the brakes by pressing the pedal gently and repeatedly",
+      "B": "Accelerate thoroughly",
+      "C": "Do not touch the brake"
+    },
+    "explicacion_en": "Gently operating the brake generates friction and evaporates water."
+  },
+  {
+    "nro_pregunta": 1545,
+    "source_hash": "d44ec49669fd599164bf3562c4aa92abb766dcb062cd2c3ac7f1cae969aab933",
+    "texto_en": "A misaligned front train directly affects:",
+    "alternativas_en": {
+      "A": "Vehicle stability and uneven tire wear",
+      "B": "Load capacity",
+      "C": "The electrical system"
+    },
+    "explicacion_en": "It affects linear stability and wears out the treads unevenly."
+  },
+  {
+    "nro_pregunta": 1546,
+    "source_hash": "e182dda86636e8b8f325390091af15b21842457df534e551e9928fd9c27a710d",
+    "texto_en": "Which vehicles should carry top yellow lights that indicate maximum width and height?",
+    "alternativas_en": {
+      "A": "Vehicles 2 or more meters wide",
+      "B": "All cars",
+      "C": "Motorcycles only"
+    },
+    "explicacion_en": "Requirement for heavy vehicles 2 or more meters wide."
+  },
+  {
+    "nro_pregunta": 1547,
+    "source_hash": "9d99648a46e1b15c85fa6ab12e74485417d5cea801e65b04554501c5c635ded7",
+    "texto_en": "The companion of a 17-year-old driver with a Class B license must:",
+    "alternativas_en": {
+      "A": "Sit in the front seat and hold a Class B license at least 5 years old",
+      "B": "Be over 35 years old without a license",
+      "C": "Have A1 license"
+    },
+    "explicacion_en": "Co-pilot with Class B license of 5 years or more."
+  }
+]

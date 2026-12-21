@@ -1,0 +1,1063 @@
+[
+  {
+    "nro_pregunta": 3,
+    "source_hash": "ebc2726aa17cbf3c4f1c54247f795a96638a99303109e7448052cb7d39ef3840",
+    "texto_en": "Only emergency vehicles may use special audible warning devices (sirens) while responding to an emergency. Which of the following vehicles are NOT authorized to use them?",
+    "alternativas_en": {
+      "A": "Garbage trucks",
+      "B": "Ambulances",
+      "C": "Fire trucks",
+      "D": "Police vehicles of Carabineros or PDI"
+    },
+    "explicacion_en": "Only police vehicles belonging to Carabineros and the PDI, fire service vehicles, and authorized ambulances are emergency vehicles permitted to use sirens."
+  },
+  {
+    "nro_pregunta": 5,
+    "source_hash": "c80a43e4f0809657d7bb31aee28d3bd1143af5775833e3b0b3e991a359196295",
+    "texto_en": "Which of the following is NOT an emergency vehicle?",
+    "alternativas_en": {
+      "A": "A police patrol car",
+      "B": "Tow trucks that transport broken-down vehicles",
+      "C": "A fire truck"
+    },
+    "explicacion_en": "Tow trucks are not emergency vehicles and do not have special right-of-way privileges."
+  },
+  {
+    "nro_pregunta": 7,
+    "source_hash": "ecba74353abc70d18311b75ca80309f5b2e6c08c67477dce7c414c6b90b5ce32",
+    "texto_en": "Reaction time is the time between when you perceive a danger and when you act. In an emergency, what factor directly influences your reaction time?",
+    "alternativas_en": {
+      "A": "Your state of health and psychophysical condition",
+      "B": "The mechanical condition of the brakes",
+      "C": "The speed at which the vehicle is travelling"
+    },
+    "explicacion_en": "The reaction time depends exclusively on the state of the driver (tiredness, alcohol, drugs, age, health). The speed alters the distance traveled in that time, not the reaction time itself."
+  },
+  {
+    "nro_pregunta": 9,
+    "source_hash": "09c66514a91a5bc8d3cb58b2e9c7b60b927491c42752fe0ebc0467d9a7862491",
+    "texto_en": "Gases emitted by vehicles pollute the environment and harm people’s health.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Combustion gases generate smog, greenhouse effect and respiratory/cardiovascular problems."
+  },
+  {
+    "nro_pregunta": 10,
+    "source_hash": "9f6d643e2e24d7967bafcc018b4796b3cb44e9a809180c9ee8e1c23d35dbfd9e",
+    "texto_en": "Which of the following conditions or behaviors increase fuel consumption and pollution?",
+    "alternativas_en": {
+      "A": "Get in the right gear and accelerate smoothly",
+      "B": "Filling the fuel tank",
+      "C": "Poor vehicle maintenance (inadequate lubrication, dirty filters, flat tires)"
+    },
+    "explicacion_en": "Poor maintenance and sudden accelerations increase fuel consumption and the emission of polluting gases."
+  },
+  {
+    "nro_pregunta": 11,
+    "source_hash": "cbcb88a85952219a54f2572bbdc2dca3d5eb88c4da1ce363061d3d1f07fa0f5b",
+    "texto_en": "One of the main keys to achieving a good road coexistence is:",
+    "alternativas_en": {
+      "A": "Always stop at traffic lights in green as a precaution",
+      "B": "Be considerate, empathetic and kind to other road users",
+      "C": "Avoid driving during high traffic hours"
+    },
+    "explicacion_en": "Harmonic road coexistence is based on consideration, empathy, kindness and respect among all users."
+  },
+  {
+    "nro_pregunta": 12,
+    "source_hash": "f6641ee4a0f78142c89e16a440343b8a8c9785fc1acfc61eee2b6ffd5a815df4",
+    "texto_en": "What is basically understood by the concept of Road Education?",
+    "alternativas_en": {
+      "A": "Teach only driving maneuvers to new drivers",
+      "B": "Knowing traffic signs by heart",
+      "C": "The acquisition of values and attitudes to achieve a better coexistence in the public space"
+    },
+    "explicacion_en": "Road education conveys values such as respect, solidarity and responsibility to live together safely."
+  },
+  {
+    "nro_pregunta": 13,
+    "source_hash": "76468d4701bcbcd5400094f12be56a50dbe8696224a43db54d71728932574999",
+    "texto_en": "What are the main values that Road Education conveys to us?",
+    "alternativas_en": {
+      "A": "Respect, kindness, patience, tolerance and prudence towards others",
+      "B": "Courage, daring and speed when driving",
+      "C": "Respect and prudence oriented exclusively to oneself"
+    },
+    "explicacion_en": "Respect, solidarity, understanding, forgiveness and tolerance oriented to the road environment."
+  },
+  {
+    "nro_pregunta": 15,
+    "source_hash": "2a5dd2dc261b60dae4c8efa46776aa0d6d91fd6ffea6cd3c58846810edb95194",
+    "texto_en": "When a front tire has a significantly low air pressure:",
+    "alternativas_en": {
+      "A": "The engine is overheated.",
+      "B": "The direction of the vehicle becomes heavier and tends to deviate to that side",
+      "C": "The engine loses acceleration power"
+    },
+    "explicacion_en": "Tire deflated forward hardens the steering wheel and diverts the direction towards the affected wheel."
+  },
+  {
+    "nro_pregunta": 18,
+    "source_hash": "56d8ad5ca85b5e32f1520145df36196bf2c690aaa79ffa35afbfe50d072a1dda",
+    "texto_en": "The two-stroke engine (2T), in order to generate combustion and properly lubricate, must mix:",
+    "alternativas_en": {
+      "A": "Oil and water",
+      "B": "Oil and fuel (petrol)",
+      "C": "Oil, water and fuel"
+    },
+    "explicacion_en": "2T engines lack a separate crankcase; they require gasoline-oil mixing to lubricate the piston."
+  },
+  {
+    "nro_pregunta": 19,
+    "source_hash": "f227759642eee476bfe156a397e3ce6c8539903c265745f1c94a765e6ac8d224",
+    "texto_en": "Vehicles with overly worn (smooth) treads:",
+    "alternativas_en": {
+      "A": "They cannot circulate under any circumstances.",
+      "B": "They will be able to travel only at night.",
+      "C": "They can only travel on dry days."
+    },
+    "explicacion_en": "bald tires lose grip, increase braking distance and constitute a legal violation of the Traffic Law."
+  },
+  {
+    "nro_pregunta": 21,
+    "source_hash": "2d9d69493755302d1f0a8c6e1737d25d7161acfd5841058c120b3e055d1d510a",
+    "texto_en": "Is it necessary to carry out a rolling period to the new tires installed on a motorcycle?",
+    "alternativas_en": {
+      "A": "Not necessary at all",
+      "B": "Only on high displacement motorcycles",
+      "C": "Yes it is necessary, because newly manufactured are more slippery to wear the surface protective layer",
+      "D": "Only if you are traveling by road"
+    },
+    "explicacion_en": "New motorcycle tires bring slippery molding compounds that demand a smooth ride of about 100-200 km."
+  },
+  {
+    "nro_pregunta": 22,
+    "source_hash": "f6489231e4194b02d462daa485eb7636c617aca3f60cd9b3a17584fe2261d71e",
+    "texto_en": "If driving at 60 km/h turns on the oil pressure warning light on the dashboard, you should:",
+    "alternativas_en": {
+      "A": "Stopping the engine immediately in a safe place",
+      "B": "Continue driving to the nearest gas station",
+      "C": "Drive slowly",
+      "D": "Accelerate to increase system pressure"
+    },
+    "explicacion_en": "Turn off the engine immediately; continuing to run will cause the engine to break or run."
+  },
+  {
+    "nro_pregunta": 25,
+    "source_hash": "c592f25c0e7fd547016467916c2587d8483ee8daff1bf52793532a3ddd60b591",
+    "texto_en": "If you stop in the middle of a railroad crossing and the train approach signal starts ringing, you must:",
+    "alternativas_en": {
+      "A": "Try to push the car immediately.",
+      "B": "Keep giving contact to start the engine",
+      "C": "Evacuate the vehicle and quickly get away from the tracks",
+      "D": "Run to the train to warn the driver"
+    },
+    "explicacion_en": "Faced with the imminence of the passage of the train, the only absolute priority is to evacuate and save life."
+  },
+  {
+    "nro_pregunta": 27,
+    "source_hash": "23a364002d06963aa21589b5bc560608316b413985f368a48bdc127252427741",
+    "texto_en": "Does fog or haze reduce the grip between the road and the tires?",
+    "alternativas_en": {
+      "A": "Only if the tires are worn",
+      "B": "No, it just reduces visibility",
+      "C": "Yes, because it moistens the roadway forming a thin slippery film"
+    },
+    "explicacion_en": "Fog dampens asphalt drastically reducing available friction."
+  },
+  {
+    "nro_pregunta": 30,
+    "source_hash": "638f8138ae1cc410b52ddd502539285132c9a1451caa7383fb03c9c7000ecff4",
+    "texto_en": "Before starting a long holiday trip with full load, is it advisable to lower the inflation pressure of the tires?",
+    "alternativas_en": {
+      "A": "Yes, 2 PSI below factory level",
+      "B": "Yes, 5 PSI down",
+      "C": "Yes, 10 PSI down",
+      "D": "No, the pressure must be maintained or adjusted to the values indicated by the manufacturer for heavy load"
+    },
+    "explicacion_en": "Lowering the pressure is dangerous. Heavy load demands adjusting the pressure upwards according to the manual table."
+  },
+  {
+    "nro_pregunta": 31,
+    "source_hash": "87e2f661992d4b7db6ad833f73676c24ae73a61ee0c1cb83c59c33c1cfb5a4ac",
+    "texto_en": "What legal and technical consequences does a vehicle that is running on very worn or bald tires face?",
+    "alternativas_en": {
+      "A": "A traffic ticket and refusal in the roadworthiness inspection",
+      "B": "Rejection of roadworthiness inspection and suspension of direct license",
+      "C": "Driver’s license suspension for 10 days"
+    },
+    "explicacion_en": "bald tires constitute a serious fault in the traffic control and cause for rejection in the roadworthiness inspection."
+  },
+  {
+    "nro_pregunta": 33,
+    "source_hash": "5fff1b265fbbea62aad5d8af37e2c78ce8384daef0c89da0d18de332eb2cadc2",
+    "texto_en": "The main function of the oil inside the engine is:",
+    "alternativas_en": {
+      "A": "None of the above",
+      "B": "Increase traction",
+      "C": "Reduce friction and prevent premature wear of moving parts",
+      "D": "Increase working temperature"
+    },
+    "explicacion_en": "The oil interposes a fluid film that minimizes friction and wear between metal components."
+  },
+  {
+    "nro_pregunta": 35,
+    "source_hash": "737f2d816f6537d7098d29043ccf922610ce2bbd8b0a017713cfa0f07554d7c7",
+    "texto_en": "When the tyres are running at a lower air pressure than recommended:",
+    "alternativas_en": {
+      "A": "It takes less energy to move the car.",
+      "B": "The direction feels lighter",
+      "C": "It requires more effort from the engine to move the vehicle and increases fuel consumption.",
+      "D": "Only the central part of the drawing wears out"
+    },
+    "explicacion_en": "Low pressure increases rolling resistance, requiring more engine power and increasing fuel consumption."
+  },
+  {
+    "nro_pregunta": 36,
+    "source_hash": "b64019d61556bb56f53f52322505ffe28338b89052be9896b6af5fbd4e422f4e",
+    "texto_en": "A first-time driver caught driving under the influence (without causing harm or injury) will be penalized with:",
+    "alternativas_en": {
+      "A": "License suspension for 3 to 5 years",
+      "B": "License suspension for 36 months",
+      "C": "Suspension of driver’s license for 3 months (plus fine of 1 to 5 UTM)"
+    },
+    "explicacion_en": "Under the Zero Tolerance Act, the first offense under the influence of unharmed alcohol involves 3 months of suspension."
+  },
+  {
+    "nro_pregunta": 38,
+    "source_hash": "966e0c2aadc9adca0ff625ca3092a3a6487a9248112baa9efcac37cf2f6b6ca0",
+    "texto_en": "Which of the following is a common cause why the starter fails to start the vehicle?",
+    "alternativas_en": {
+      "A": "Sulfated or poorly tightened battery terminals",
+      "B": "Dirty spark plugs",
+      "C": "Covered air filter"
+    },
+    "explicacion_en": "Sulfation at the terminals interrupts the high-intensity current needed to turn the starting motor."
+  },
+  {
+    "nro_pregunta": 46,
+    "source_hash": "c8ad7197e64b2f2f84bbcc1e50059d53e6a4dfbdc04ab8e1c3b8b2b497051739",
+    "texto_en": "What are the most common engine types present on motorcycles? (Select several)",
+    "alternativas_en": {
+      "A": "Two-stroke engine (2T)",
+      "B": "Four-stroke engine (4T)",
+      "C": "Wankel rotary engine"
+    },
+    "explicacion_en": "The standard engines on motorcycles are 2-stroke and 4-stroke."
+  },
+  {
+    "nro_pregunta": 47,
+    "source_hash": "88cdd2ec0958cf67b621430e8fe462350678040fa88e7072e8907d5b5d21c7e6",
+    "texto_en": "What liquid should a traditional battery be refilled with if the electrolyte level drops?",
+    "alternativas_en": {
+      "A": "Key water",
+      "B": "Distilled water",
+      "C": "Pure acid",
+      "D": "Refrigerating liquid"
+    },
+    "explicacion_en": "Only distilled water should be used; ordinary water has minerals that destroy metal plates."
+  },
+  {
+    "nro_pregunta": 48,
+    "source_hash": "ed09ad3937dd0240c3a256c9983216ab04e7b5e691787c468e315dac0a7b7d91",
+    "texto_en": "What are the main functions of the vehicle battery? (Select several)",
+    "alternativas_en": {
+      "A": "Powering the starting engine to start the car",
+      "B": "Feed lights and equipment with the engine off",
+      "C": "Feed emergency devices if the vehicle is stopped"
+    },
+    "explicacion_en": "The battery delivers current for the start and holds the electric charges when the alternator does not rotate."
+  },
+  {
+    "nro_pregunta": 50,
+    "source_hash": "d5ed3e02db4cd898be780aa1643c7ab03e0b3f4f39cd5741209ad7672c792f75",
+    "texto_en": "What engine cooling systems are commonly used in motorcycles?",
+    "alternativas_en": {
+      "A": "Air cooling and liquid cooling",
+      "B": "Nitrogen Cooling",
+      "C": "Refrigeration only by external oil"
+    },
+    "explicacion_en": "Main systems: air (for cooling fins) and liquid (radiator with antifreeze/water)."
+  },
+  {
+    "nro_pregunta": 52,
+    "source_hash": "11ea9a23ccebbee946c6b955a232b539260ab4dcfcc19a0a462eab44142db877",
+    "texto_en": "Is it necessary to use tires of the same manufacturer and type on both wheels of a motorcycle?",
+    "alternativas_en": {
+      "A": "Yes, it is necessary to ensure dynamic behavior and balanced grip",
+      "B": "No, types and brands can be mixed freely",
+      "C": "It gives exactly the same"
+    },
+    "explicacion_en": "Mixing compounds or manufacturers alters the rolling stability and cornering response of the motorcycle."
+  },
+  {
+    "nro_pregunta": 56,
+    "source_hash": "53763a8107fdf3369e2c1a58d349c241516e24441a813df65ee0e076d7f183bd",
+    "texto_en": "Why should tyres be kept inflated to the exact pressure set by the manufacturer?",
+    "alternativas_en": {
+      "A": "To ensure optimal grip and prevent the vehicle from slipping or rubbing",
+      "B": "So you don't touch the chassis down",
+      "C": "Not to force the transmission"
+    },
+    "explicacion_en": "The correct pressure ensures that the entire band supports pairs on the floor, keeping the grip dry and wet."
+  },
+  {
+    "nro_pregunta": 57,
+    "source_hash": "7435e9c52053070252c7b133d4c0393d169449277ab4a172ba749dca429dd5dd",
+    "texto_en": "What is the legal MINIMUM limit allowed in Chile for the depth of tread grooves of a tire?",
+    "alternativas_en": {
+      "A": "1.6 mm (mm)",
+      "B": "1.0 mm (mm)",
+      "C": "3.0 mm (mm)"
+    },
+    "explicacion_en": "The legal removal limit is 1.6 mm deep in the tire grooves."
+  },
+  {
+    "nro_pregunta": 58,
+    "source_hash": "d9d0d97356b99e9f0af2517caa5ff34662ebd09831f93d06130255afc93b38bc",
+    "texto_en": "At 50 km/h on dry pavement and in good technical conditions, the approximate total stopping distance (reaction + braking) is:",
+    "alternativas_en": {
+      "A": "Approximately 38 meters",
+      "B": "Approximately 15 meters",
+      "C": "Approximately 80 meters"
+    },
+    "explicacion_en": "At 50 km/h: reaction distance ~15 m + braking distance ~23 m = total stopping distance of about 38 meters."
+  },
+  {
+    "nro_pregunta": 59,
+    "source_hash": "935215b344d9339078f6d83c66566878a59409ca3b367738fe811179860c0577",
+    "texto_en": "Which of the following is a direct cause of engine overheating?",
+    "alternativas_en": {
+      "A": "Clogged cooling system, low coolant level or circuit leak",
+      "B": "Low battery",
+      "C": "Lack of air on the wheels"
+    },
+    "explicacion_en": "Impediments in the flow of cooling liquid cause dangerous temperature rise."
+  },
+  {
+    "nro_pregunta": 60,
+    "source_hash": "29c77e2b40a6bbe21af4ceb3536eda06c694c21ffb289c037cf0b9d434e70c98",
+    "texto_en": "How should the level of lubricating oil in the engine be checked correctly?",
+    "alternativas_en": {
+      "A": "With motor stopped (off) and flat surface",
+      "B": "With the engine running fast",
+      "C": "With the car tilted"
+    },
+    "explicacion_en": "Measure with rod, engine off and cold in horizontal terrain so that the oil descends to the crankcase."
+  },
+  {
+    "nro_pregunta": 61,
+    "source_hash": "3c8ce09e51f10f4530a64e61e889a75ea22edcbe42b83b5a5fbacfda50045241",
+    "texto_en": "Generally, where does the thermostat go in the engine cooling circuit?",
+    "alternativas_en": {
+      "A": "In the engine block, just at the outlet of the cooling liquid to the radiator",
+      "B": "In the Gas Pond",
+      "C": "On the battery cover"
+    },
+    "explicacion_en": "It is located at the outlet of the block to the radiator to regulate the passage of refrigerant according to the temperature."
+  },
+  {
+    "nro_pregunta": 63,
+    "source_hash": "38792646fc723f77600ad5f255b9cd369ca1101bcb97d1fd869d63d6d5b272c2",
+    "texto_en": "What information does the ‘load index’ printed on the side of a tyre express?",
+    "alternativas_en": {
+      "A": "The maximum weight in kilograms that the tire can withstand at the correct pressure",
+      "B": "Maximum speed in km/h",
+      "C": "The minimum inflation pressure"
+    },
+    "explicacion_en": "Numeric code that equals the limit load in kilos allowed by the tire."
+  },
+  {
+    "nro_pregunta": 71,
+    "source_hash": "8252152dd7d770d3db1944f84788ab7ef286dce329fbb6ec2c4f294f450cbd0a",
+    "texto_en": "Proper use of the gearbox allows the engine to be kept turning in its ‘economic zone’.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Higher gears at low RPM optimize the consumption curve."
+  },
+  {
+    "nro_pregunta": 72,
+    "source_hash": "5d8c6a08e1ac0778cb6b78719f2b8378ceed312dc9485d25cab7f2b8f18f0a21",
+    "texto_en": "What are common causes of tire damage and deterioration? (Select several)",
+    "alternativas_en": {
+      "A": "Deep lateral cuts by sharp objects",
+      "B": "Excessively high inflation pressure",
+      "C": "Inflation pressure too low"
+    },
+    "explicacion_en": "Side cuts and poor pressures (low or high) damage the tires."
+  },
+  {
+    "nro_pregunta": 73,
+    "source_hash": "ec125cbe5aab6465dab781939e674c9be0147af53286d9f8b608cfe7928386c3",
+    "texto_en": "In the face of the unforeseen blowout of a running tyre, the driver must:",
+    "alternativas_en": {
+      "A": "Hold the steering wheel firmly with both hands and maintain the trajectory without giving sudden braking",
+      "B": "Brake thoroughly immediately",
+      "C": "Dry turning on the side"
+    },
+    "explicacion_en": "Firm the steering wheel, decelerate gradually and avoid sudden maneuvers."
+  },
+  {
+    "nro_pregunta": 74,
+    "source_hash": "430689934b87260737478d88aea2f47214b22f7c9738d2a31da61fdefad244a2",
+    "texto_en": "When you disengage the engine while traveling downhill, you do NOT lose control of the vehicle.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. Disengaging the engine removes the effect of engine braking and reduces control of the vehicle."
+  },
+  {
+    "nro_pregunta": 75,
+    "source_hash": "8958cf46f0d39d7580077059794d824dfc31c6e6fff1a858119e659b5da50ec2",
+    "texto_en": "What are the negative effects of disengaging the engine when lowering a slope?",
+    "alternativas_en": {
+      "A": "The driver loses control and retention of the engine",
+      "B": "The vehicle gains excessive speed quickly by inertia.",
+      "C": "The engine increases retention and reduces vehicle speed."
+    },
+    "explicacion_en": "Disengaging the engine reduces control of speed and removes the engine braking effect."
+  },
+  {
+    "nro_pregunta": 86,
+    "source_hash": "c9a6d2d2d32049576c0b64fefc09903103c42ce1d14f6e25b960c0a3c9d33738",
+    "texto_en": "Significantly low air pressure on the front wheels causes steering to:",
+    "alternativas_en": {
+      "A": "Feels heavier when turning the steering wheel",
+      "B": "Feels lighter",
+      "C": "Increase performance"
+    },
+    "explicacion_en": "Increases the deformation surface of the rubber, hindering the steering wheel turn."
+  },
+  {
+    "nro_pregunta": 90,
+    "source_hash": "3a27695fcc3074754257425709d01af15e7c5e065ed486a5ce601e9947cb99c7",
+    "texto_en": "The braking distance depends directly on the condition of the road, tyres, brakes and speed.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. All are mechanical and environmental factors that determine braking distance."
+  },
+  {
+    "nro_pregunta": 91,
+    "source_hash": "73a6185c4fb0e6ec311c80a3cedebdfb8a58b2b4a4cc5b62da247b3b3f10ca70",
+    "texto_en": "If a driver has a tyre burst at full speed, the correct control manoeuvre is:",
+    "alternativas_en": {
+      "A": "Firmly hold the steering wheel while keeping the trajectory straight",
+      "B": "Apply handbrake immediately",
+      "C": "Turn abruptly to the shoulder"
+    },
+    "explicacion_en": "Hold the steering wheel firmly with two hands and decelerate progressively."
+  },
+  {
+    "nro_pregunta": 92,
+    "source_hash": "8e6f1bfe5a98fae5e465f08a51a76c13cc7f43d78c32a41822d8ed023950972a",
+    "texto_en": "In emergency braking on a motorcycle, the clutch must be pressed to prevent the engine from continuing to push the wheel.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Undocking the engine prevents the motive force from countering the controlled brake lock."
+  },
+  {
+    "nro_pregunta": 95,
+    "source_hash": "59b72c99d862a414a74649f1c22aaf8795f3c6005dc815f138107a78bfec9595",
+    "texto_en": "Why should you NOT disengage your engine when driving a motorcycle or car?",
+    "alternativas_en": {
+      "A": "Because it makes it impossible to use the engine brake and takes control of the vehicle.",
+      "B": "Because it breaks the box",
+      "C": "Because it makes the handlebars shake"
+    },
+    "explicacion_en": "The effect of engine braking is lost, causing the brakes to overheat and reducing stability."
+  },
+  {
+    "nro_pregunta": 96,
+    "source_hash": "547d0696043b42b2753294b5b70b876c681e81dc6f8575ec78bef38179f1519d",
+    "texto_en": "In ideal dry lane conditions at 70 km/h, what is the estimated total stopping distance?",
+    "alternativas_en": {
+      "A": "Approximately 50 to 56 meters",
+      "B": "25 meters",
+      "C": "15 meters",
+      "D": "100 meters"
+    },
+    "explicacion_en": "At 70 km/h, reaction distance is 21 m + braking distance of 35 m = ~56 meters in total."
+  },
+  {
+    "nro_pregunta": 99,
+    "source_hash": "cfbab2be4eb79ce69d13e7b3585cfc4faaa64f103e4b2412e8ca9ed18404415c",
+    "texto_en": "What is the minimum legal depth allowed for tread grooves on a tire?",
+    "alternativas_en": {
+      "A": "1.6 mm",
+      "B": "2.6 mm",
+      "C": "0.5 mm"
+    },
+    "explicacion_en": "Minimum legal limit = 1.6 mm (it is recommended not to go below 3.0 mm)."
+  },
+  {
+    "nro_pregunta": 102,
+    "source_hash": "12a02b743fc8c887faf97881434a6ca20a4949962d5da1ed5aa3c8cb2d7f5cf2",
+    "texto_en": "Depression is a mood-altering illness that severely impairs the ability to drive safely.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Produces drowsiness, inattention and slowness of reaction."
+  },
+  {
+    "nro_pregunta": 104,
+    "source_hash": "714cd4dc4d667cb011ceeee4ca38a92ba1d55f94678fc2b40554d4ac251e43b9",
+    "texto_en": "Group pressure on driving can have consequences:",
+    "alternativas_en": {
+      "A": "Both negative and positive",
+      "B": "Exclusively negative",
+      "C": "Exclusively positive"
+    },
+    "explicacion_en": "It can be negative (inciting speed) or positive (reinforcing self-care behaviors)."
+  },
+  {
+    "nro_pregunta": 106,
+    "source_hash": "15636d44b4cb0f28b7edd7cff5f86ca814d74bce2c38084d4a81468cf9d66ff4",
+    "texto_en": "When it comes to alcoholism after consuming exactly the same amount of alcohol on different occasions, what statement is FALSE?",
+    "alternativas_en": {
+      "A": "If the amount ingested is the same, the blood alcohol level will always be exactly the same.",
+      "B": "It will depend on the amount of food eaten",
+      "C": "It will depend on the time of intake"
+    },
+    "explicacion_en": "Claiming that it will always be identical is false; breathalyzer varies by food, time, weight and health."
+  },
+  {
+    "nro_pregunta": 107,
+    "source_hash": "1ea2fec8cc9e8f86b49cff3a05676d79b17d4682841de65bf15f85c31e212c80",
+    "texto_en": "What effect does 'linear perspective' have on visual perception of distance?",
+    "alternativas_en": {
+      "A": "Converging lines seem to be at a point farther away from the real thing.",
+      "B": "Makes you see closer objects",
+      "C": "Does not affect"
+    },
+    "explicacion_en": "The convergence of parallel lines on the horizon gives an illusion of remoteness."
+  },
+  {
+    "nro_pregunta": 113,
+    "source_hash": "73dcb62f1586131c5b232a65a805fe245e0d991e00c990de60f94171daeaa6a0",
+    "texto_en": "The consumption of a small dose of alcohol produces the following effects: (Select several)",
+    "alternativas_en": {
+      "A": "Driving more dangerously or recklessly",
+      "B": "Delay in reaction times",
+      "C": "General decrease in psychomotor abilities"
+    },
+    "explicacion_en": "Even in minimal doses, alcohol disrupts psychomotor faculties and risk perception."
+  },
+  {
+    "nro_pregunta": 117,
+    "source_hash": "9d4c6b8dc5fe78d13dc1c73ebf09fec77b7241f0ce6d78cc125456850a0a0967",
+    "texto_en": "With regard to alcohol produced by drinking on two different occasions, what statement is FALSE?",
+    "alternativas_en": {
+      "A": "Nothing makes it vary; as long as the alcohol intake is identical the breathalyzer will be exactly the same",
+      "B": "It will depend on the food eaten.",
+      "C": "It will depend on the time of intake"
+    },
+    "explicacion_en": "Claiming that it does not vary is false; alcoholism depends on food, speed of intake, fatigue, etc."
+  },
+  {
+    "nro_pregunta": 118,
+    "source_hash": "8660a88f41d351c361a81edf1ee2e2f099b46767bd1f266e4d0cc8a7b7a1c3a9",
+    "texto_en": "What effect does ‘relative size’ have on the visual perception of objects?",
+    "alternativas_en": {
+      "A": "The most distant objects appear smaller even though they have the same dimension as the nearby ones.",
+      "B": "Distant objects seem larger.",
+      "C": "Does not affect"
+    },
+    "explicacion_en": "Optical effect where the brain interprets the smaller size as an indication of distance."
+  },
+  {
+    "nro_pregunta": 119,
+    "source_hash": "9d940adb5c4f57966c74c8e7ff28d1f0aaf3a2b56bc78108f4bb548f0336a8fd",
+    "texto_en": "When transporting an underage passenger on a motorcycle, the motorcycle must always go:",
+    "alternativas_en": {
+      "A": "In the rear (behind the driver) with footrest and appropriate helmet",
+      "B": "Between the pond and the conductor",
+      "C": "Sitting on the side"
+    },
+    "explicacion_en": "The companion should straddle behind the rider by resting both feet on the pedals."
+  },
+  {
+    "nro_pregunta": 120,
+    "source_hash": "23707c56e5ac5046b0562353e6f105dcba027378c2d1dd649191013966a89dd4",
+    "texto_en": "When on a motorcycle the fall is inevitable, it is advisable to release the motorcycle to avoid burns or blows against the chassis.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Release of the vehicle minimizes injury from entrapment or exhaust burns."
+  },
+  {
+    "nro_pregunta": 121,
+    "source_hash": "86be0965129e963ebca050f6c141862ec7e9db4d6feed42d0f6752de02085e7c",
+    "texto_en": "Driving drowsiness may occur even after sufficient sleep, due to circadian biological rhythms.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. There are physiological valleys of drowsiness (3-5 am and 14-16 pm)."
+  },
+  {
+    "nro_pregunta": 122,
+    "source_hash": "302bf1c186de057f57a168b7cbeea276d7455978d83c8cad7f8aa762a5e25842",
+    "texto_en": "If a person drinks alcohol, what are the likely effects on their driving?",
+    "alternativas_en": {
+      "A": "Your judgment and decision-making will get worse",
+      "B": "Your self-confidence will be falsely increased",
+      "C": "Your coordination and reaction time will be reduced.",
+      "D": "All of those mentioned"
+    },
+    "explicacion_en": "Alcohol worsens judgment, decreases coordination, and inflates self-confidence."
+  },
+  {
+    "nro_pregunta": 123,
+    "source_hash": "4a14f8cf9525c99469e99e68483625eaf241006be566644da737e86400405f88",
+    "texto_en": "Another direct negative effect of alcohol on the body is that:",
+    "alternativas_en": {
+      "A": "Disturbs mood and slows the central nervous system",
+      "B": "Makes the reaction faster",
+      "C": "Improved coordination"
+    },
+    "explicacion_en": "It depresses the nervous system, retards responses and alters emotions."
+  },
+  {
+    "nro_pregunta": 126,
+    "source_hash": "7c17d69dc71d249635c4f6bae515751bf471eb9709af495269549518c76d699d",
+    "texto_en": "How many hours should it take for an organism with 1.0 g/l of alcohol to be completely free of alcohol?",
+    "alternativas_en": {
+      "A": "Around 7 to 10 hours",
+      "B": "1 hour",
+      "C": "2 hours",
+      "D": "5 hours"
+    },
+    "explicacion_en": "Eliminating 1.0 g/l of alcohol takes between 7 and 10 hours (metabolization 0.10 to 0.15 g/l per hour)."
+  },
+  {
+    "nro_pregunta": 128,
+    "source_hash": "0f9b25e2638f56131e6a8546146b6c432e744b6afe5e38553ed62bde74cab9da",
+    "texto_en": "What environmental or road circumstance favors the premature onset of fatigue?",
+    "alternativas_en": {
+      "A": "Driving at night or under adverse weather conditions",
+      "B": "Good ventilation and pleasant climate",
+      "C": "Short and clear road"
+    },
+    "explicacion_en": "Dark roads, rain or fog demand greater concentration and accelerate fatigue."
+  },
+  {
+    "nro_pregunta": 129,
+    "source_hash": "6d7106ef0c76e145d0db73c0d5c0166edbbd584a80cdc2a65faeef4ca6cfe3b6",
+    "texto_en": "What happens in the body after ingesting small doses of alcohol?",
+    "alternativas_en": {
+      "A": "The ability to react is immediately affected",
+      "B": "Motor coordination ability is impaired",
+      "C": "Alcohol temporarily improves motor coordination and shortens reaction time."
+    },
+    "explicacion_en": "Minimal doses of alcohol impair coordination and reaction time."
+  },
+  {
+    "nro_pregunta": 131,
+    "source_hash": "374cfe4fd416e1fe220f9d0391bded2e6c62cf913e7ad4628866bc35eb3ce83a",
+    "texto_en": "What is the only real and infallible method to recover sobriety after drinking alcohol?",
+    "alternativas_en": {
+      "A": "Just the passage of time",
+      "B": "Drinking well-charged coffee",
+      "C": "A cold shower"
+    },
+    "explicacion_en": "Only time allows the liver to metabolize and eliminate alcohol."
+  },
+  {
+    "nro_pregunta": 132,
+    "source_hash": "fef14d8abcc7147b66f73748936ce18f5e95af8fff4e704f87a2f831f7c9da5e",
+    "texto_en": "Alcohol is detected in the blood within 5 minutes of drinking it, reaching its MAXIMUM level on average:",
+    "alternativas_en": {
+      "A": "About 1 hour after drinking",
+      "B": "At 5 minutes",
+      "C": "At 4 o'clock"
+    },
+    "explicacion_en": "Peak breathalyzer levels are recorded about 60 minutes after consumption."
+  },
+  {
+    "nro_pregunta": 134,
+    "source_hash": "8d02f45953005465a5aae506c7b6eeb1004777c12f062196e65dd804b099caee",
+    "texto_en": "In Chile, the Traffic Law defines that a driver is ‘under the influence of alcohol’ when presenting:",
+    "alternativas_en": {
+      "A": "Between 0.31 and 0.79 grams of alcohol per liter of blood",
+      "B": "0.80 grams or more",
+      "C": "0,10 grams"
+    },
+    "explicacion_en": "From 0.31 to 0.79 g/l is driving 'under the influence of alcohol'."
+  },
+  {
+    "nro_pregunta": 138,
+    "source_hash": "f4ce7cdfa029111a14380768fa02fd44b8c1d0e909912eed105414ef12a0eb11",
+    "texto_en": "What happens in the body when alcohol is consumed mixed with carbonated (gaseous) beverages?",
+    "alternativas_en": {
+      "A": "Alcohol passes faster into the bloodstream",
+      "B": "Absorbs slower",
+      "C": "It is neutralized"
+    },
+    "explicacion_en": "The gas from carbonated drinks accelerates the passage of alcohol into the intestine and into the blood."
+  },
+  {
+    "nro_pregunta": 139,
+    "source_hash": "ebe1d83efe7b2a76d8edb9cb0853d1507f1f919076cf03e1dce2686ef55607fa",
+    "texto_en": "People under the age of 18 and over 65 are most affected by the effects of alcohol on their blood.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Physiological immaturity in young people and metabolic changes in older adults increase sensitivity to alcohol."
+  },
+  {
+    "nro_pregunta": 141,
+    "source_hash": "8d8da02c7c879bf72a7b96bf9fdb4a9e119c03aa17aeed171faf7bc563315847",
+    "texto_en": "Driving fatigue produces impairing effects on reflexes equivalent to an blood alcohol concentration of:",
+    "alternativas_en": {
+      "A": "0.5 grams per liter of blood",
+      "B": "1.5 grams per liter of blood",
+      "C": "0.1 grams per liter of blood"
+    },
+    "explicacion_en": "Tired driving alters coordination and reaction identically to 0.5 g/l of alcohol."
+  },
+  {
+    "nro_pregunta": 143,
+    "source_hash": "ac9028889dcb7c23f0867031fc7b3ff9c796e22c93979ea27d4d4d4687320a70",
+    "texto_en": "Which of the following statements about alcohol consumption is a MYTH (false)?",
+    "alternativas_en": {
+      "A": "Drinking loaded coffee or showering speeds up the elimination of alcohol in the blood",
+      "B": "Drinking on an empty stomach accelerates absorption",
+      "C": "Even a glass of wine affects driving skills"
+    },
+    "explicacion_en": "Drinking coffee or showering does NOT remove alcohol from the blood (myth denied)."
+  },
+  {
+    "nro_pregunta": 144,
+    "source_hash": "443e553dbeb52014bcd8fd88dd43168fea32111c6f8a071c02f0a21fef59902f",
+    "texto_en": "If a drunk person causes the death of another person in an accident, the penalty under the Emilia Law includes:",
+    "alternativas_en": {
+      "A": "Presidio effective (minimum 1 year), fine and perpetual disqualification from driving",
+      "B": "License suspension for 2 years",
+      "C": "Fine only"
+    },
+    "explicacion_en": "Legal sanction: perpetual disqualification, effective imprisonment and fines."
+  },
+  {
+    "nro_pregunta": 145,
+    "source_hash": "b3bc09a8035ec0471f403f2e54f33a3f4e6f6b25884ab518f5264be0b1b99b7a",
+    "texto_en": "In Chile, driving under the influence of alcohol is determined from:",
+    "alternativas_en": {
+      "A": "0.31 grams of alcohol per liter of blood",
+      "B": "0.80 grams of alcohol per liter of blood",
+      "C": "0.50 grams of alcohol per liter of blood"
+    },
+    "explicacion_en": "From 0.31 g/l to 0.79 g/l is driving under the influence of alcohol."
+  },
+  {
+    "nro_pregunta": 147,
+    "source_hash": "a4ab7aeffdfbba53637652d13deeac3cdf8fc27a68480b061d07f4be4c58dfa5",
+    "texto_en": "The consumption of small doses of alcohol can lead the driver to:",
+    "alternativas_en": {
+      "A": "Driving Riskily and Recklessly by Increasing Your Self-Confidence",
+      "B": "React faster",
+      "C": "Improve vision"
+    },
+    "explicacion_en": "It diminishes prudence and self-criticism leading to undue risk taking."
+  },
+  {
+    "nro_pregunta": 149,
+    "source_hash": "81896f485906a69d30148ec4059c6d6aa83f9581575d684301d9e8e752ec24ec",
+    "texto_en": "What does it legally mean for a driver to record 0.31 g/l of blood alcohol?",
+    "alternativas_en": {
+      "A": "Driving under the influence of alcohol",
+      "B": "Driving while intoxicated",
+      "C": "That's in order"
+    },
+    "explicacion_en": "0.31 g/l is the initial threshold of 'under the influence of alcohol'."
+  },
+  {
+    "nro_pregunta": 154,
+    "source_hash": "df725bc0d1697ba5a2de275356bc624656b9b2a81cb9f640b21a4482854a738b",
+    "texto_en": "If drinking a glass of wine produces an average of 0.40 g/l of alcohol, the person is left:",
+    "alternativas_en": {
+      "A": "Under the influence of alcohol (doubling your risk of an accident)",
+      "B": "In a state of drunkenness",
+      "C": "Completely sober"
+    },
+    "explicacion_en": "0.40 g/l sets up driving under the influence of alcohol, raising the risk."
+  },
+  {
+    "nro_pregunta": 156,
+    "source_hash": "6ca15f20c70bb11790f614c93d543184c13be4ab4624b567bbef107a8bacfe7d",
+    "texto_en": "In accordance with the regulations on the use of lights, you may not drive with:",
+    "alternativas_en": {
+      "A": "Parking lights on as a running light",
+      "B": "High lights in rural area",
+      "C": "Low day lights"
+    },
+    "explicacion_en": "It is prohibited to drive using only parking lights; these are exclusive for stopped vehicles."
+  },
+  {
+    "nro_pregunta": 159,
+    "source_hash": "9ce71f2e09b1a10054227f82ca19c2faaeaf38f90d0a84e709fa64b4726de766",
+    "texto_en": "Which of the following pictograms correspond to Service Signals: (Select several)",
+    "alternativas_en": {
+      "A": "Hospital / First Aid",
+      "B": "Airport / Service Station",
+      "C": "Avalanche zone"
+    },
+    "explicacion_en": "Informational signs of services (hospital, airport, gasoline, etc.). Avalanches is warning of danger."
+  },
+  {
+    "nro_pregunta": 161,
+    "source_hash": "e60f1bdc154b655cdc8fd52d62a5fbb2fefc03a8545628782434c770ab446384",
+    "texto_en": "As a general rule of the Traffic Law, which side of the road should you drive with your vehicle?",
+    "alternativas_en": {
+      "A": "On the right side of the road",
+      "B": "In the centre",
+      "C": "On the left"
+    },
+    "explicacion_en": "Basic legal rule (art. 116): always walk on the right half of the road."
+  },
+  {
+    "nro_pregunta": 162,
+    "source_hash": "4d5da9e06875fd76cb3a4bc274ec0543a9052e24bce1e87c99bf973caad84e9f",
+    "texto_en": "As a rule, how should you park your vehicle on the street?",
+    "alternativas_en": {
+      "A": "On the right side in the direction of traffic, on the roadway and parallel to the gutter",
+      "B": "On the sidewalk",
+      "C": "With two wheels on the sidewalk"
+    },
+    "explicacion_en": "Regular parking: right side, direction of traffic, over the roadway and attached to the gutter."
+  },
+  {
+    "nro_pregunta": 163,
+    "source_hash": "ede2fa990cbcbb41efea4f5dfacdb9b1c4d04d73f9ade74473ebc2224e25f991",
+    "texto_en": "To manually signal a turn to the LEFT with the arm, the left arm is placed:",
+    "alternativas_en": {
+      "A": "Extending horizontally outward",
+      "B": "Right Angle Up",
+      "C": "Down"
+    },
+    "explicacion_en": "Horizontally extended left arm indicates left turn."
+  },
+  {
+    "nro_pregunta": 164,
+    "source_hash": "33b6a747e0b76a5b817562aa6143d4ec163af7f732e9f53bd8756e36d3a816bf",
+    "texto_en": "To manually signal the decrease in speed or stop, position:",
+    "alternativas_en": {
+      "A": "Right Angle Down Left Arm",
+      "B": "Right-angled left arm up",
+      "C": "Horizontal extended arm"
+    },
+    "explicacion_en": "Left arm at right angle downward indicates stop or decrease in speed."
+  },
+  {
+    "nro_pregunta": 165,
+    "source_hash": "743d078f0160e2a087a61a7578357909804706c8ad3e6d98d3beeceba9c5ae7e",
+    "texto_en": "In what unique case is parking allowed on the left side of the roadway?",
+    "alternativas_en": {
+      "A": "When the official signage expressly allows it",
+      "B": "When there is no room on the right",
+      "C": "When there are no policemen"
+    },
+    "explicacion_en": "Only allowed if there is the regulatory sign 'E' that authorizes parking on the left."
+  },
+  {
+    "nro_pregunta": 166,
+    "source_hash": "71b97b29bc0389d098b582476d55580e270f4e696139ff941168e5d88203f847",
+    "texto_en": "What is the maximum distance that the wheels of the vehicle must remain from the curb when parking?",
+    "alternativas_en": {
+      "A": "30 centimeters",
+      "B": "60 centimeters",
+      "C": "10 centimeters"
+    },
+    "explicacion_en": "Maximum 30 cm distance to the gutter."
+  },
+  {
+    "nro_pregunta": 167,
+    "source_hash": "5ad0c8175de66f99e1c6b5bf266ff6344877efa7548e3f52fda6e3d983f6a5b9",
+    "texto_en": "What is the minimum distance to be left between vehicles when parking in a row?",
+    "alternativas_en": {
+      "A": "60 centimeters",
+      "B": "30 centimeters",
+      "C": "10 centimeters"
+    },
+    "explicacion_en": "Minimum 60 cm separation between the bumpers of parked vehicles."
+  },
+  {
+    "nro_pregunta": 168,
+    "source_hash": "0362d73e408de72bcc0d3d0b93d7a0801696d7d2ab8e14010a4973d2d18e0942",
+    "texto_en": "What do the three signs shown mean from left to right?",
+    "alternativas_en": {
+      "A": "PARE, Left corner area and Roundabout proximity",
+      "B": "Give way and right curve",
+      "C": "PARE and slippery pavement"
+    },
+    "explicacion_en": "STOP sign (regulatory), left corner area (warning) and roundabout proximity (warning)."
+  },
+  {
+    "nro_pregunta": 170,
+    "source_hash": "cfda4807ea05bb13a30e44a597b3cb9b7446bec9648290c2f5ef24d7829ba195",
+    "texto_en": "When you reach a junction, the traffic light is red, but a police officer tells you to go forward. What are you doing?",
+    "alternativas_en": {
+      "A": "Move forward, because Carabineros orders prevail over traffic lights",
+      "B": "Stop by the red light",
+      "C": "Wait for it to turn green"
+    },
+    "explicacion_en": "Verbal/gesture orders from Carabineros de Chile take precedence over any signage installed."
+  },
+  {
+    "nro_pregunta": 172,
+    "source_hash": "c065520ff58a4e5aad422c0ae8cb8d4ac91c677aebd5d2e529b35609be254141",
+    "texto_en": "When two vehicles are going to cross at an intersection without signage, who should yield?",
+    "alternativas_en": {
+      "A": "The vehicle approaching the left of the other.",
+      "B": "The vehicle coming from the right",
+      "C": "The smallest car"
+    },
+    "explicacion_en": "The car arriving on the left must give preference to the one on the right."
+  },
+  {
+    "nro_pregunta": 174,
+    "source_hash": "b071596eb8c2550d226b1f4c4094be0867be766bf7872147553a97a1284a15d0",
+    "texto_en": "How many meters from a corner should not be parked?",
+    "alternativas_en": {
+      "A": "Less than 10 meters",
+      "B": "Less than 5 meters",
+      "C": "Less than 20 meters"
+    },
+    "explicacion_en": "Parking less than 10 m from the corners is prohibited."
+  },
+  {
+    "nro_pregunta": 175,
+    "source_hash": "467a95a29ab71cbee072d49d318bf4b72da32e1f3c9c0f0a483c13ac20534101",
+    "texto_en": "As a general rule of the Traffic Law, you should NEVER park at: (Select several)",
+    "alternativas_en": {
+      "A": "In a bridge, tunnel or elevated structure",
+      "B": "Less than 10 meters from a corner",
+      "C": "On a crosswalk or sidewalk",
+      "D": "At a collective locomotion stop"
+    },
+    "explicacion_en": "All are expressly prohibited parking locations."
+  },
+  {
+    "nro_pregunta": 176,
+    "source_hash": "65731b646459b059f63a8fb88ab6efc56261ce84aefccc4c119f14c5178fefaa",
+    "texto_en": "What does the preventive sign that shows silhouettes of children walking warn of?",
+    "alternativas_en": {
+      "A": "Possible presence of schoolchildren / school area",
+      "B": "From an amusement park",
+      "C": "From a square"
+    },
+    "explicacion_en": "It warns of proximity to school or frequent passage of schoolchildren."
+  },
+  {
+    "nro_pregunta": 177,
+    "source_hash": "4e718252c644c58e85015e997e3f5852853b6a21c9b72120e102e72bddf37f83",
+    "texto_en": "If there is heavy fog and the vehicle behind seems to be going too close, you should:",
+    "alternativas_en": {
+      "A": "Continue very carefully at proper speed and without turning on emergency lights in motion",
+      "B": "Accelerate",
+      "C": "Turn on emergency flashers while walking"
+    },
+    "explicacion_en": "Increase your own distance from the car in front and continue to be smooth; do not use emergency running lights."
+  },
+  {
+    "nro_pregunta": 183,
+    "source_hash": "e2d22c371bb1b23864508940019eef94dd59907b37652d18e7201006a6affb33",
+    "texto_en": "In an urban area without special signage, which of the following speed limit claims is FALSE?",
+    "alternativas_en": {
+      "A": "Buses and trucks can travel at 60 km/h in an urban area",
+      "B": "Automobiles must run at no more than 50 km/h",
+      "C": "Motorcycles must circulate at no more than 50 km/h",
+      "D": "School transport must not be more than 50 km/h"
+    },
+    "explicacion_en": "To say that buses/trucks are going 60 km/h in urban areas is FALSE; the general urban limit is 50 km/h for all vehicles."
+  },
+  {
+    "nro_pregunta": 184,
+    "source_hash": "8a06dca15f11151cf926544a3d880ecebe2cab448389dfca7daffc1f9dde625f",
+    "texto_en": "When transiting next to a row of parked cars, if possible you should leave a side margin of:",
+    "alternativas_en": {
+      "A": "At least the space equivalent to the width of an open door",
+      "B": "Not more than 10 cm",
+      "C": "3 meters"
+    },
+    "explicacion_en": "Leave the separation equivalent to a door in case an occupant opens it unexpectedly."
+  },
+  {
+    "nro_pregunta": 185,
+    "source_hash": "b82475344eac9647b6dd3de20241825bf2fc372cd21eaae9088630ae81759791",
+    "texto_en": "In what situations is it allowed to stop or park on a road or highway?",
+    "alternativas_en": {
+      "A": "When a proven mechanical or medical emergency occurs",
+      "B": "When expressly requested by a police officer",
+      "C": "To pause or check the phone, even if there is no emergency."
+    },
+    "explicacion_en": "Only real emergencies or direct control of Carabineros justify stopping on highways."
+  },
+  {
+    "nro_pregunta": 187,
+    "source_hash": "32303dd74e9300172d8e0c805500e648b1bfa2eb84acad5eba07ca52eeb06204",
+    "texto_en": "Among other traffic laws, where is parking and stopping strictly prohibited?",
+    "alternativas_en": {
+      "A": "On the side or opposite to excavations or work on the roadway",
+      "B": "Inside an intersection or crossing",
+      "C": "On public roads or roadsides of 2 or more lanes per direction",
+      "D": "All of those mentioned"
+    },
+    "explicacion_en": "All are prohibited areas for the stopping or parking of vehicles."
+  },
+  {
+    "nro_pregunta": 189,
+    "source_hash": "cc1466cebb3035c345080330d1ee4c0e5d720d424287b22e2f4dd5fe3b328464",
+    "texto_en": "How are informative guide signs identified and categorized in color?",
+    "alternativas_en": {
+      "A": "Rectangular shape: BLUE background on motorways and GREEN background on conventional roads",
+      "B": "Yellow background always",
+      "C": "Red background always"
+    },
+    "explicacion_en": "Guide signs: blue on highways/highways and green on normal roads/paths."
+  },
+  {
+    "nro_pregunta": 191,
+    "source_hash": "51d3f59977f847561c78c2c67b9318cce7f06ec907cb178b7d98ac789e362c2e",
+    "texto_en": "To whom are the traffic signs aimed to indicate the correct and safe way to use the roads?",
+    "alternativas_en": {
+      "A": "Pedestrians and drivers",
+      "B": "Only for car drivers",
+      "C": "Only for cyclists"
+    },
+    "explicacion_en": "They govern and guide the behavior of all users of public roads (drivers and pedestrians)."
+  },
+  {
+    "nro_pregunta": 193,
+    "source_hash": "129804ea8c591e380beee08eda841c025537f396c1ab2f4540bd9e97efef7801",
+    "texto_en": "Is it allowed to park or stop the vehicle over a pedestrian crossing (zebra crossing)?",
+    "alternativas_en": {
+      "A": "No, it is forbidden at all times",
+      "B": "Yes, if it's emergency.",
+      "C": "Yes, for up to 2 minutes"
+    },
+    "explicacion_en": "You can never stop or park over a zebra crossing intended for pedestrians."
+  },
+  {
+    "nro_pregunta": 195,
+    "source_hash": "7214cbfd9ac7ea76cf37e74a3c24ad15faea93ad83b53c29b1184f46e2cfe9b3",
+    "texto_en": "Why are traffic lights installed on public roads?",
+    "alternativas_en": {
+      "A": "To regulate and order traffic at intersections or intersections of high vehicular and pedestrian flow",
+      "B": "Only in places with accidents",
+      "C": "For toll collection"
+    },
+    "explicacion_en": "Alternately regulate the priority of passage at points of high traffic."
+  }
+]

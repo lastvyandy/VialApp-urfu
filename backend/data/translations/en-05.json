@@ -1,0 +1,1061 @@
+[
+  {
+    "nro_pregunta": 788,
+    "source_hash": "3398145a147d983143a6bea735a9130d9b1cb4baafe47061f29aad0a9f937572",
+    "texto_en": "What is the only truly effective measure to prevent an accident caused by fatigue or sleep?",
+    "alternativas_en": {
+      "A": "Stopping the vehicle in a safe place and sleeping",
+      "B": "Increase speed",
+      "C": "Open the window"
+    },
+    "explicacion_en": "Only rest and sleep eliminate fatigue; temporary patches are useless."
+  },
+  {
+    "nro_pregunta": 791,
+    "source_hash": "b21967529a694dbd0e6784657c4a88c644c6aa4b2f865038924887f686476183",
+    "texto_en": "When driving in heavy fog with low lights, how else do you reduce the chances of a crash?",
+    "alternativas_en": {
+      "A": "Driving at low speed and increasing the safety distance with the front vehicle",
+      "B": "Lighting high beams",
+      "C": "Sticking to the car in front"
+    },
+    "explicacion_en": "Speed reduction and distance increase tracking."
+  },
+  {
+    "nro_pregunta": 793,
+    "source_hash": "2a3b3c1db9a19540c394daa9717e8b14ca3365f39e343cfce89c4a780444cc8d",
+    "texto_en": "What type of roads are registered with the highest number of FALLECIDAS people in Chile?",
+    "alternativas_en": {
+      "A": "On interurban roads or rural roads",
+      "B": "On city streets",
+      "C": "In Passages"
+    },
+    "explicacion_en": "Most lethality/mortality occurs on interurban roads."
+  },
+  {
+    "nro_pregunta": 796,
+    "source_hash": "77b0afffeec917f2e2e00bec95fb452703da0a14cbcf3f6a055cf9374675b3fc",
+    "texto_en": "What are the three major human causes of traffic accidents?",
+    "alternativas_en": {
+      "A": "Excessive speed, disobedience to traffic signals and alcohol consumption",
+      "B": "Use of drugs alone",
+      "C": "Lights out"
+    },
+    "explicacion_en": "Trilogy of main causes in the statistics of claims of CONASET."
+  },
+  {
+    "nro_pregunta": 797,
+    "source_hash": "609fd609e084909e64159320d68bcf8c1025dae96730cd742d8f7a88b648b2fa",
+    "texto_en": "Which gender accounts for the highest number of traffic fatalities in Chile?",
+    "alternativas_en": {
+      "A": "Males, representing about 79% of the total deceased",
+      "B": "Women with 60%",
+      "C": "Both equally"
+    },
+    "explicacion_en": "Men account for about 79% of those killed on public roads."
+  },
+  {
+    "nro_pregunta": 800,
+    "source_hash": "a5d8648273f0b5a380fbc1fe6697386470911d29a46790de24f87f60e1af87e0",
+    "texto_en": "How much is the overall economic cost of traffic accidents in Chile?",
+    "alternativas_en": {
+      "A": "2% of Gross Domestic Product (GDP)",
+      "B": "At 20% of GDP",
+      "C": "10% of GDP"
+    },
+    "explicacion_en": "The cost of the losses is equivalent to 2% of the country’s GDP."
+  },
+  {
+    "nro_pregunta": 802,
+    "source_hash": "65f1d4f8a312d7d6d59a6443f6cbd10040c935a8281bb1bd0a144d037cbb95a6",
+    "texto_en": "What is the most common factor in traffic accidents?",
+    "alternativas_en": {
+      "A": "Driver Errors (Human Fault)",
+      "B": "Adverse weather conditions",
+      "C": "The poor state of streets and roads",
+      "D": "Unpredictable mechanical failures"
+    },
+    "explicacion_en": "Approximately 90% of traffic accidents with victims are caused by human failures or errors."
+  },
+  {
+    "nro_pregunta": 803,
+    "source_hash": "64898231a8d34a5de7345978b5633142b372a9b02bcd3b7bc2b0c770ddb0fb3f",
+    "texto_en": "Where on the road do most traffic accidents occur?",
+    "alternativas_en": {
+      "A": "On roads",
+      "B": "at intersections",
+      "C": "At the exit of schools",
+      "D": "On rural roads"
+    },
+    "explicacion_en": "80% of accidents occur in urban areas, with intersections being the points with the highest concentration of collisions."
+  },
+  {
+    "nro_pregunta": 806,
+    "source_hash": "09adb21782f8f18de48d87b5fe3a518ee5b74e2a0348c9b6376f5bdd5c3f78de",
+    "texto_en": "Fleeing the scene and failing to notify the police after a crash involving injuries or deaths is punishable by:",
+    "alternativas_en": {
+      "A": "Severe fines, effective jail time, and perpetual inability to drive",
+      "B": "License suspension for 30 days only",
+      "C": "Minor administrative sanctions"
+    },
+    "explicacion_en": "Fleeing from the scene of an accident involving unassisted victims is a crime and carries prison sentences and perpetual disability."
+  },
+  {
+    "nro_pregunta": 807,
+    "source_hash": "ea72c79c0bea13823f1fd9cc11bea70c4f6861dec728b6cce47bf0abfc649100",
+    "texto_en": "What percentage of traffic accidents with victims are the product of human failure?",
+    "alternativas_en": {
+      "A": "55%",
+      "B": "100%",
+      "C": "90%"
+    },
+    "explicacion_en": "About 90% of accidents with serious or fatal consequences are due to human error."
+  },
+  {
+    "nro_pregunta": 808,
+    "source_hash": "67a0ba09fd66897c76bc3fa06bd613f1996edb67ee10c66f38607273158534f6",
+    "texto_en": "According to accident statistics in Chile, which claim is correct?",
+    "alternativas_en": {
+      "A": "Most of the deaths occur on interurban or non-urban roads.",
+      "B": "Most accidents occur on Mondays.",
+      "C": "The group with the highest accident rate is young people between 18 and 20 years old."
+    },
+    "explicacion_en": "Although 80% of accidents occur in cities, most of the deaths are concentrated on interurban roads due to high speeds."
+  },
+  {
+    "nro_pregunta": 809,
+    "source_hash": "2bc51189a0563219c59f176cfd911d4922443866399cf9fa02761adc52139059",
+    "texto_en": "Regarding the statistics in Chile, the majority of traffic accident deaths occur in:",
+    "alternativas_en": {
+      "A": "Interurban or non-urban routes",
+      "B": "Urban roads",
+      "C": "Crossroads with traffic lights"
+    },
+    "explicacion_en": "Non-urban roads account for more than 50% of total road traffic fatalities in the country."
+  },
+  {
+    "nro_pregunta": 811,
+    "source_hash": "38d0c747f3e073245b3db6e28798115948e39d3ad65a7eb0100dda65420c3663",
+    "texto_en": "On which days are the most traffic accidents recorded?",
+    "alternativas_en": {
+      "A": "Weekends (normal or long)",
+      "B": "Mondays and Tuesdays",
+      "C": "Only on Sundays"
+    },
+    "explicacion_en": "On weekends they concentrate more accidentability due to alcohol consumption, speeding and night trips."
+  },
+  {
+    "nro_pregunta": 813,
+    "source_hash": "2bcf9596514e265e4dde84e969a2ccd8c8979b37463cde04bc25cc142905343e",
+    "texto_en": "Can the driver avoid an accident caused by the poor condition of the vehicle?",
+    "alternativas_en": {
+      "A": "Yes, because the maintenance and overhaul of the vehicle depend on it",
+      "B": "No, because mechanical failures are always unpredictable.",
+      "C": "No, because maintenance does not affect claims"
+    },
+    "explicacion_en": "Preventive vehicle maintenance is the responsibility of the driver/owner, so wear and tear failures are avoidable."
+  },
+  {
+    "nro_pregunta": 814,
+    "source_hash": "df1d09955d3563250b0205dbf22172f905b91e6772a3a9ef9727255ec998c823",
+    "texto_en": "Road traffic accidents are the leading cause of death in young people aged 15 to 29. Their main causes are:",
+    "alternativas_en": {
+      "A": "Overvaluation of capacities and speeding",
+      "B": "Mechanical failures of vehicles",
+      "C": "None of the alternatives listed"
+    },
+    "explicacion_en": "Low risk perception, overestimating driving skills and speeding are the predominant factors in young people."
+  },
+  {
+    "nro_pregunta": 815,
+    "source_hash": "1db5ebc6477f0e4e2579e2a7d5ce9f7925da65b871d075e8e07875567529224e",
+    "texto_en": "What types of costs can result from a traffic accident?",
+    "alternativas_en": {
+      "A": "Material damage, health, administrative and human costs",
+      "B": "Material damage primarily",
+      "C": "Material damage and health costs only"
+    },
+    "explicacion_en": "The costs of an accident cover 4 categories: materials, health, administrative (police, insurance, court) and human cost."
+  },
+  {
+    "nro_pregunta": 816,
+    "source_hash": "d3ff409915946537190a332e8b6c8e49d67091063571aa212d4527e1e932e74d",
+    "texto_en": "Regarding the statistics of accidents in Chile, which statement is correct?",
+    "alternativas_en": {
+      "A": "More than 82,000 accidents are registered annually, dying about 1,600 people (4 to 5 deaths daily)",
+      "B": "More than 70,000 accidents occur each year and 1,900 people die.",
+      "C": "Annually, 45,000 accidents and 600 people die."
+    },
+    "explicacion_en": "In Chile, there are more than 82,000 accidents annually with about 1,600 deaths, which is equivalent to between 4 and 5 deaths per day."
+  },
+  {
+    "nro_pregunta": 818,
+    "source_hash": "b269c715c12ef5dcd786fb38e6f199a377cbdcbfb1a1298748989661944dccc5",
+    "texto_en": "Is it correct to call traffic accidents ‘accidents’?",
+    "alternativas_en": {
+      "A": "No, because they can be prevented.",
+      "B": "Yes, because they do not depend on the driver.",
+      "C": "Yes, because they cannot be predicted or avoided.",
+      "D": "Sometimes"
+    },
+    "explicacion_en": "The word 'accident' implies a casual fact. Depending on human behavior, they are called 'sinisters' since they are avoidable."
+  },
+  {
+    "nro_pregunta": 823,
+    "source_hash": "c32659d136f2796a0e870f1dc180a5f7094aed65977f771fb98b447cfea7502a",
+    "texto_en": "If the level of one of these liquids is too low, which one could cause an accident?",
+    "alternativas_en": {
+      "A": "Brake fluid",
+      "B": "Antifreeze",
+      "C": "Battery water",
+      "D": "The refrigerant liquid"
+    },
+    "explicacion_en": "Brake fluid should not consume significant levels. A low indicates leakage and risk of losing braking ability."
+  },
+  {
+    "nro_pregunta": 826,
+    "source_hash": "0f331f322c009c87ad6247326e690ad907069e6226d8c37875c9c915f37b26d0",
+    "texto_en": "Motorcycle accidents generally occur by entering the curve at high speed and/or miscalculating the turning radius.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Speeding into a curve forces you to slow down inside it or get out of the lane."
+  },
+  {
+    "nro_pregunta": 829,
+    "source_hash": "fa63bca1c785c3e7e375fb21ac68727c8cb30b3085af61143e59d1a2bbff5615",
+    "texto_en": "ABS motorcycles reduce the risk of fatal accidents compared to non-ABS motorcycles by 31%.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "True. The anti-lock braking system on motorcycles prevents falls due to wheel lock, reducing deaths by 31%."
+  },
+  {
+    "nro_pregunta": 830,
+    "source_hash": "74e10b21e2d1e7c55a1ab003e37aab92a40a44ff36b54476932984664abe18d3",
+    "texto_en": "If you take the curve on a motorcycle too far in advance, you run the risk of a collision or accident upon completion.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Leaning too early causes the bike to open at the exit of the curve and invade the opposite lane."
+  },
+  {
+    "nro_pregunta": 831,
+    "source_hash": "017e40f17b8f7abdcf5f68d757befd83efd42465eabf2c69a6bf3ad4f11b559f",
+    "texto_en": "What is the most common factor in traffic accidents?",
+    "alternativas_en": {
+      "A": "The mistakes of the drivers",
+      "B": "The poor state of signals",
+      "C": "Mechanical Faults",
+      "D": "The poor conditions of the road"
+    },
+    "explicacion_en": "The human factor is responsible for the vast majority of traffic accidents."
+  },
+  {
+    "nro_pregunta": 832,
+    "source_hash": "f495b781eb35421f55a712421c11d8db6c7743c38653c5796116045b352a0246",
+    "texto_en": "What proportion of the motorcycle accidents did the other driver not see the motorcyclist?",
+    "alternativas_en": {
+      "A": "2 out of 5 claims",
+      "B": "4 out of 5 claims",
+      "C": "3 out of 5 claims",
+      "D": "In 1 out of 5 accidents"
+    },
+    "explicacion_en": "In 80% (4 out of 5) of the accidents between cars and motorcycles, the motorist did not perceive the presence of the motorcycle."
+  },
+  {
+    "nro_pregunta": 834,
+    "source_hash": "acca3ca92841bb941c9370601be2cc207185d4f8f3b4e462ae42c943a538a088",
+    "texto_en": "What color helmet is LESS recommended to reduce traffic accidents?",
+    "alternativas_en": {
+      "A": "White",
+      "B": "Red",
+      "C": "Coffee or other dark color"
+    },
+    "explicacion_en": "Dark helmets take away visibility. A white helmet reduces the risk of loss by 24% versus a dark one."
+  },
+  {
+    "nro_pregunta": 835,
+    "source_hash": "3e211723ca3e9dab97a6284c25c3762b93659a113186bb5124ebe04203ba1e79",
+    "texto_en": "In a traffic accident, the only violation committed does not necessarily determine:",
+    "alternativas_en": {
+      "A": "The offender's civil liability",
+      "B": "The material damage caused",
+      "C": "The severity of the accident"
+    },
+    "explicacion_en": "The Traffic Law states that direct cause must be proven between the infringement and the damage to determine the civil liability."
+  },
+  {
+    "nro_pregunta": 837,
+    "source_hash": "53d92de89a2e051e447a426677744317045c16154d99522524e3d29dd8d95073",
+    "texto_en": "Tiredness is a major cause of traffic accidents, registering mainly in:",
+    "alternativas_en": {
+      "A": "Roads",
+      "B": "Downtown urban areas",
+      "C": "Parking spaces"
+    },
+    "explicacion_en": "Monotony and long distances on the road favor the appearance of fatigue and microsleeps."
+  },
+  {
+    "nro_pregunta": 838,
+    "source_hash": "a304a8df05907b229c726cbffcaba7ed38d43ad73a9e5818d6ee4bc70ef72831",
+    "texto_en": "Main risk factors when riding a motorcycle are considered:",
+    "alternativas_en": {
+      "A": "Excessive or inadequate speed",
+      "B": "Fatigue, tiredness, sleepiness, or drowsiness",
+      "C": "Alcohol and drug use",
+      "D": "Distractions when driving"
+    },
+    "explicacion_en": "All of these factors impair the rider’s ability and pose a high risk of accident."
+  },
+  {
+    "nro_pregunta": 841,
+    "source_hash": "8887cad7d35788db535fd173c14dd35b6ae69fa006726d43b0fcc85849949a9d",
+    "texto_en": "According to the Emilia Law, it aggravates the penalty for an accident while drunk:",
+    "alternativas_en": {
+      "A": "Recidivism, driving with canceled or disabled license, and being a professional driver on duty",
+      "B": "Driving with the roadworthiness inspection expired for days",
+      "C": "Driving without the vehicle registration certificate"
+    },
+    "explicacion_en": "These grounds constitute qualified crimes in the Emilia Law, raising prison sentences and disqualification."
+  },
+  {
+    "nro_pregunta": 842,
+    "source_hash": "09d90465e73208a7c5e04233b9645496729698e1bc1fcc42dfb88cb09a50b063",
+    "texto_en": "The danger of driving after using drugs is that they all act on:",
+    "alternativas_en": {
+      "A": "The brain (central nervous system)",
+      "B": "The heart only",
+      "C": "Legs"
+    },
+    "explicacion_en": "Any drug modifies the cognitive and sensory abilities controlled by the brain."
+  },
+  {
+    "nro_pregunta": 843,
+    "source_hash": "3eac8af1a6b52cfc95e6c1661d9b8324fbb186b34dc1f3d79f8cb3ef1e4fb481",
+    "texto_en": "With a blood alcohol content between 0.5 and 0.8 g/l, the risk of an accident is:",
+    "alternativas_en": {
+      "A": "Five times higher than if you had not been drinking",
+      "B": "Twice as high as if you had not been drinking",
+      "C": "Ten times higher than if you had not been drinking"
+    },
+    "explicacion_en": "In the range of 0.5 to 0.8 g/l the risk of shock is multiplied by 5."
+  },
+  {
+    "nro_pregunta": 844,
+    "source_hash": "0f1aa37ba1a17f121e7107caabd03adf349675fd35a29691da70bef63101ef4c",
+    "texto_en": "Young drivers are likely to take risks because of their low perception of danger.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Inexperience and immaturity cause an underestimation of the real risk."
+  },
+  {
+    "nro_pregunta": 845,
+    "source_hash": "1b9f591a65c1dfde734ab9e6f7a61948c657c88669b8aa779bd8ad63dfa0e80f",
+    "texto_en": "Having a blood alcohol concentration between 0.5 and 0.8 g/L increases the risk of a crash ____ times.",
+    "alternativas_en": {
+      "A": "Five",
+      "B": "Two",
+      "C": "Three"
+    },
+    "explicacion_en": "The risk of suffering an accident is 5 times higher."
+  },
+  {
+    "nro_pregunta": 846,
+    "source_hash": "7b42e8bcf180b532562cac6dcc561e3e8b4ab58fd253051c772857d573a60642",
+    "texto_en": "With a blood alcohol concentration between 0.3 and 0.5 g/L, the risk of having a crash is ____ that of a sober driver.",
+    "alternativas_en": {
+      "A": "Double",
+      "B": "Triple",
+      "C": "Quadruple"
+    },
+    "explicacion_en": "A low dose of 0.3 to 0.5 g/l already doubles the likelihood of an accident."
+  },
+  {
+    "nro_pregunta": 847,
+    "source_hash": "3077d9e05e7d0f61c7ee9616cc109d22bd38b4522c56443cbe1e04da7855f667",
+    "texto_en": "With regard to allergies in drivers, point out the FRONT claim:",
+    "alternativas_en": {
+      "A": "Allergy reduces reaction time",
+      "B": "The driver will need more time to make decisions.",
+      "C": "Allergy decreases concentration"
+    },
+    "explicacion_en": "Allergies INCREASE the reaction time (make it react slower). Claiming that it 'decreases' is incorrect."
+  },
+  {
+    "nro_pregunta": 849,
+    "source_hash": "c49f0166b510df01666a102aaf7a725c34f44a60dd6345adfff8eb116437d9a1",
+    "texto_en": "What circumstances aggravate the penalties for accidents while drunk according to Emilia Law?",
+    "alternativas_en": {
+      "A": "All of the above (Recidivism, cancelled license and being a professional driver)",
+      "B": "License cancelled only",
+      "C": "Recidivism only"
+    },
+    "explicacion_en": "All of these situations are considered aggravating for jail time and penalties."
+  },
+  {
+    "nro_pregunta": 852,
+    "source_hash": "44d65dd5d9456c2e542afa57d2b791deb4d59cac9739bedd428186e485719183",
+    "texto_en": "When driving next to parked vehicles, what risk should you pay LESS immediate attention to?",
+    "alternativas_en": {
+      "A": "To the traffic at the intersection below",
+      "B": "Children who can get in between cars",
+      "C": "A car door that can be opened"
+    },
+    "explicacion_en": "The immediate risks are the doors that open or children between cars; the distant intersection requires attention but not in the direct instant."
+  },
+  {
+    "nro_pregunta": 854,
+    "source_hash": "e024f21ecf68b9164912280316cb12fcb087d24875d20798c20c53a73aaab602",
+    "texto_en": "The proper way to operate the brake controls on motorcycle is:",
+    "alternativas_en": {
+      "A": "Smoothly and progressively",
+      "B": "Quick and sudden",
+      "C": "Dodging without braking"
+    },
+    "explicacion_en": "It brakes smoothly and progressively so as not to lose stability."
+  },
+  {
+    "nro_pregunta": 855,
+    "source_hash": "471c5a876529053bdb38f9c507fd731b5f78ee571ad48ab5a57c8f14410d01ef",
+    "texto_en": "For optimal braking on a motorcycle, the braking effort must be distributed:",
+    "alternativas_en": {
+      "A": "70% front wheel and 30% rear wheel",
+      "B": "60% front wheel and 40% rear wheel",
+      "C": "30% front wheel and 70% rear wheel"
+    },
+    "explicacion_en": "70% front brake (main brake) and 30% rear brake (complement)."
+  },
+  {
+    "nro_pregunta": 858,
+    "source_hash": "6ad94035c830b02394fa30ef8483908f485ab3e9a67a1ff91cab3f5bc93a19f0",
+    "texto_en": "When Should Drivers Watch for Traffic?",
+    "alternativas_en": {
+      "A": "Always",
+      "B": "Only with rain or fog",
+      "C": "Only at night"
+    },
+    "explicacion_en": "Attention to the road is a permanent requirement at all times."
+  },
+  {
+    "nro_pregunta": 859,
+    "source_hash": "9768f0f633a460c454f6a8c0bf534846d2a069ec6e12dd1ec7b1ea72c622986a",
+    "texto_en": "What quality must drivers have to collaborate with road coexistence?",
+    "alternativas_en": {
+      "A": "Have an adequate level of Road Education",
+      "B": "Knowing the fines by heart",
+      "C": "Think only about getting there fast"
+    },
+    "explicacion_en": "Road Education brings empathy, solidarity and self-control on the road."
+  },
+  {
+    "nro_pregunta": 860,
+    "source_hash": "98cb801528d5ab9b2b6fdf6f6336f4b7a2d2a65910d029e8dc8e3aefd2ce56de",
+    "texto_en": "For recidivism 3 times in drunk driving the judge must decree the cancellation of the license?",
+    "alternativas_en": {
+      "A": "Yes",
+      "B": "No",
+      "C": "Only if it caused very serious injuries"
+    },
+    "explicacion_en": "Yes, the recidivism of 3 times authorizes the definitive cancellation of the license."
+  },
+  {
+    "nro_pregunta": 865,
+    "source_hash": "bb789b3a172400a22e20b60fe8b2b4fa3685509e3e394a8f8ebf6f26da7ddc3a",
+    "texto_en": "If you are on a wet road, the minimum temporary safety distance is:",
+    "alternativas_en": {
+      "A": "4 seconds",
+      "B": "2 seconds",
+      "C": "3 seconds"
+    },
+    "explicacion_en": "In wet weather, increase the rule from 3 seconds to 4 seconds or more."
+  },
+  {
+    "nro_pregunta": 868,
+    "source_hash": "4e92b5752c8e6143d040873b258bfc605258e3f65609d1b64e91cba2ee759642",
+    "texto_en": "When approaching a peak with poor visibility, the driver should:",
+    "alternativas_en": {
+      "A": "Mandatorily reduce speed and stay to the right",
+      "B": "Increase speed",
+      "C": "Go to the center of the road"
+    },
+    "explicacion_en": "Slow down and stay in your right lane; visibility is zero."
+  },
+  {
+    "nro_pregunta": 869,
+    "source_hash": "618b78e92d8b180ec1225ab4afb003031bcd9be4ed4fbe43c8ed0d80892d20a9",
+    "texto_en": "In what case should a driver NOT stop when the yellow light comes on?",
+    "alternativas_en": {
+      "A": "When you have already entered the crossing or are so close that braking abruptly is dangerous",
+      "B": "When I'm in a hurry",
+      "C": "When the back car comes away"
+    },
+    "explicacion_en": "If braking abruptly causes range shock or if you have already entered the crossing, continue."
+  },
+  {
+    "nro_pregunta": 872,
+    "source_hash": "0aea992f41b34c4ef4eb6aec3faf3fe73f0282a706ba39621586d2d88ed791b2",
+    "texto_en": "What sign warns of the proximity of a CURVE ZONE?",
+    "alternativas_en": {
+      "A": "Signal 3 (successive curves)",
+      "B": "Signal 1 (simple curve)",
+      "C": "Signal 2 (curve and counter-curve)"
+    },
+    "explicacion_en": "Signal 3 warns sections with continuous curves."
+  },
+  {
+    "nro_pregunta": 875,
+    "source_hash": "36cbd40c8f475e8962299dea28e2cee81a07b1951bd9d750a72731a979a832c2",
+    "texto_en": "When traveling on the street with parked cars, why should you slow down?",
+    "alternativas_en": {
+      "A": "Cars may come out or doors may open unexpectedly.",
+      "B": "To be seen by those in the opposite direction",
+      "C": "To not wear tires"
+    },
+    "explicacion_en": "Anticipate doors that open, pedestrians or cars coming out."
+  },
+  {
+    "nro_pregunta": 879,
+    "source_hash": "5063091c903bfa5e270e684d2e11475d16b6c3ba8d7c81d19bd0387eaf385577",
+    "texto_en": "When finding people on horseback on a rural road, the first thing you need to do is:",
+    "alternativas_en": {
+      "A": "Prepare to slow down",
+      "B": "Playing the horn",
+      "C": "Accelerate"
+    },
+    "explicacion_en": "Slow down so as not to scare the animal."
+  },
+  {
+    "nro_pregunta": 880,
+    "source_hash": "c0ebebaababcc44f0e776f86114491b034ceee2ca59d413daa4664c2fb78ead4",
+    "texto_en": "How should you overtake people on horseback?",
+    "alternativas_en": {
+      "A": "Slowly and leaving a wide lateral space",
+      "B": "Ringing the horn to warn",
+      "C": "At high speed"
+    },
+    "explicacion_en": "Go slowly and keep enough lateral separation."
+  },
+  {
+    "nro_pregunta": 883,
+    "source_hash": "3107d1545984645d59e840c7eda00e4ad05bd970e93f78ca26de5e6239229bdf",
+    "texto_en": "Why should you leave ample lateral space when overtaking a cyclist?",
+    "alternativas_en": {
+      "A": "Because the cyclist may stumble or unintentionally deviate",
+      "B": "Bicycles take up a lot of space.",
+      "C": "The cyclist is always fast."
+    },
+    "explicacion_en": "Factors of the road or wind can make the cyclist stagger."
+  },
+  {
+    "nro_pregunta": 886,
+    "source_hash": "24e9dd3b69552f1dc92d41e6ec12901be47b6f80585c51c1ecf7ed61685b85d4",
+    "texto_en": "Next to turn right at a junction there is a cyclist. You must:",
+    "alternativas_en": {
+      "A": "Don't overtake him and wait for him to cross before turning",
+      "B": "Passing quickly by honking",
+      "C": "Advance it by accelerating"
+    },
+    "explicacion_en": "Do not lock the cyclist in the corner; let him pass first."
+  },
+  {
+    "nro_pregunta": 887,
+    "source_hash": "726c1b375e143e200a40cca0e3d64522e528b141950c1b73441f0a8de57dd177",
+    "texto_en": "What serious illness directly compromises driving ability?",
+    "alternativas_en": {
+      "A": "Neurological diseases and heart attacks",
+      "B": "A mild cold",
+      "C": "Passive muscle discomfort"
+    },
+    "explicacion_en": "These serious pathologies can cause sudden loss of vehicle control."
+  },
+  {
+    "nro_pregunta": 890,
+    "source_hash": "1952065452b6882b12ff6c0887d21ab95d3923595b3ba5167a1f37f4efa696eb",
+    "texto_en": "To pass a cyclist next to a parked car, you must do so:",
+    "alternativas_en": {
+      "A": "Only when the cyclist has passed the car and there is 1.5 m of lateral space",
+      "B": "Before the cyclist passes the car",
+      "C": "At the same time as the cyclist dodges the car"
+    },
+    "explicacion_en": "Leave room for the rider to dodge the obstacle before overtaking it."
+  },
+  {
+    "nro_pregunta": 892,
+    "source_hash": "58e9996cdebf1ef6bcab55d2f2225a6ac21424968cb7e91d1d7aff4ed7c2577f",
+    "texto_en": "On the road, to what point should you focus attention because it is the MOST IMMEDIATE hazard?",
+    "alternativas_en": {
+      "A": "C) The pedestrian who is beginning to cross the roadway in a zebra pass",
+      "B": "A) The vehicle in the opposite direction",
+      "C": "B) The pedestrian walking on the opposite sidewalk"
+    },
+    "explicacion_en": "A pedestrian who has started crossing at a zebra crossing requires drivers to stop and yield."
+  },
+  {
+    "nro_pregunta": 893,
+    "source_hash": "d5888c830437b0c897eccb0db5ceb1eb3675882c17cfb74da3cfc21943d54eaf",
+    "texto_en": "If you see a stopped car in the right lane before a zebra crossing, you in the left lane should:",
+    "alternativas_en": {
+      "A": "Decrease speed and be prepared to stop for possible crosswalks",
+      "B": "Accelerate by being a fast lane",
+      "C": "Playing the horn"
+    },
+    "explicacion_en": "Assume that the stopped car is giving way to a pedestrian covered by its body."
+  },
+  {
+    "nro_pregunta": 894,
+    "source_hash": "6d91d7c54a749cf7d9720916907619dd8d6655c414087da6fa044d945a106f22",
+    "texto_en": "If an animal suddenly appears at 70 km/h in two directions, the correct thing is:",
+    "alternativas_en": {
+      "A": "Gradually reduce the speed in your lane without making sudden maneuvers",
+      "B": "Stopping dry and invading the other lane",
+      "C": "Accelerating to pass it"
+    },
+    "explicacion_en": "Keep your lane braking smoothly; turning over or braking dry can cause a major accident."
+  },
+  {
+    "nro_pregunta": 895,
+    "source_hash": "3102aee49201ae6d957897f50df0aa9ba4a3f8e27c2b5c368a8bc8cb426da883",
+    "texto_en": "When approaching a stopped bus at a location, you must:",
+    "alternativas_en": {
+      "A": "Reduce speed and be prepared for if pedestrians or the bus leaves",
+      "B": "Accelerate to the maximum to pass it",
+      "C": "Slow down behind him."
+    },
+    "explicacion_en": "Anticipate that the bus can rejoin or exit pedestrians covered by the machine."
+  },
+  {
+    "nro_pregunta": 897,
+    "source_hash": "cfbc348e610bea5ea37324dc3fa5bd7a28c7070cc44f08f04d330246aaa8d063",
+    "texto_en": "Which area of the road should be used exclusively for the circulation of vehicles?",
+    "alternativas_en": {
+      "A": "The roadway",
+      "B": "The sidewalk",
+      "C": "The road shoulder"
+    },
+    "explicacion_en": "The roadway is the paved strip enabled for vehicular flow."
+  },
+  {
+    "nro_pregunta": 898,
+    "source_hash": "18bee8bd4cc6684d82f9dd1d7899e7e5697bf8a83afa8ce328e0d4dc1622ba8d",
+    "texto_en": "In two senses, when crossing head-on with another car, its special obligation is:",
+    "alternativas_en": {
+      "A": "Move to the right away from the central axis",
+      "B": "Turn on the flashing lights",
+      "C": "Brake at 10 km/h"
+    },
+    "explicacion_en": "Moving away from the center axis reduces the likelihood of collision or side impact."
+  },
+  {
+    "nro_pregunta": 900,
+    "source_hash": "95d40920e4cb5991919298aeeb4669540336bd298bdd65181717a97772722f00",
+    "texto_en": "In urban street of several lanes in the same direction, to turn right you must:",
+    "alternativas_en": {
+      "A": "Place yourself in advance in the right lane, as close to the gutter as possible",
+      "B": "Turn from the center lane",
+      "C": "Turn from any lane"
+    },
+    "explicacion_en": "Position yourself in the right lane next to the gutter prior to signage."
+  },
+  {
+    "nro_pregunta": 901,
+    "source_hash": "6160539aa77922416458b6073d721382fb4753717de26974ff84a4b312e7c3a6",
+    "texto_en": "Where on the street is a U-turn allowed?",
+    "alternativas_en": {
+      "A": "Half a block, as long as it is not prohibited by signage",
+      "B": "At street intersections",
+      "C": "About the pedestrian crossings"
+    },
+    "explicacion_en": "U-turning is done half a block with visibility, never at crossings or zebra crossings."
+  },
+  {
+    "nro_pregunta": 902,
+    "source_hash": "9568176026fadd7662bf9da92483a7826fc8f7f0086936aee1ab15cf7e76af25",
+    "texto_en": "As a general rule, the overtaking maneuver is performed:",
+    "alternativas_en": {
+      "A": "On the left side of the road axis",
+      "B": "By the right shoulder",
+      "C": "Everywhere"
+    },
+    "explicacion_en": "The overtaking is done on the left side invading the opposite lane."
+  },
+  {
+    "nro_pregunta": 903,
+    "source_hash": "fb854198fc1cb8539a6b58e7ac11177e7310ccd28965cd92dda3e4b20e52c55d",
+    "texto_en": "To turn left from two-way to two-way, you must position yourself:",
+    "alternativas_en": {
+      "A": "Glued to the right side of the center axis inside your rail",
+      "B": "In the opposite lane",
+      "C": "On the right hand side"
+    },
+    "explicacion_en": "Pre-turn location: next to the central axis without invading the opposite direction."
+  },
+  {
+    "nro_pregunta": 905,
+    "source_hash": "16e5a1f35f4d8e49dc0dfdb4facebf8dd6cd9e406e899d4f3d7b4cdfcf7c7f9e",
+    "texto_en": "It is allowed to overtake another vehicle by the RIGHT when:",
+    "alternativas_en": {
+      "A": "The car in front turns left OR on urban roads with 3 or more lanes of the same direction",
+      "B": "Be in a hurry",
+      "C": "It is never allowed"
+    },
+    "explicacion_en": "They are the two legal exceptions authorized to pass on the right."
+  },
+  {
+    "nro_pregunta": 906,
+    "source_hash": "70874e1cfd855f4b6f3c79310d10def24c1521252171905fad62b41a5a8d9e84",
+    "texto_en": "It is strictly FORBIDDEN to overtake in the following situation:",
+    "alternativas_en": {
+      "A": "Approaching the top of a slope or curve",
+      "B": "Where there is segmented line",
+      "C": "When the car in front is running at normal speed"
+    },
+    "explicacion_en": "Costs and curves lack visibility, completely prohibiting overtaking."
+  },
+  {
+    "nro_pregunta": 908,
+    "source_hash": "9bc4db40e0a01c5d0f3d394bb44767f06ba88063bcb58cd6b5f616ad3ac21430",
+    "texto_en": "When starting the right turn maneuver, you should:",
+    "alternativas_en": {
+      "A": "Place yourself as close to the right edge of the road as possible",
+      "B": "Occupy the center lane",
+      "C": "Open as far to the left as possible"
+    },
+    "explicacion_en": "Position yourself next to the right gutter or floor."
+  },
+  {
+    "nro_pregunta": 909,
+    "source_hash": "6f0c2b32758bd916f995476c467f096be98a2ca068ecbdd435562af0df941fc6",
+    "texto_en": "To turn left from two-way to two-way you must:",
+    "alternativas_en": {
+      "A": "Approach the right of the axis, pass the intersection and enter the right of the axis of the new road",
+      "B": "Entering the left lane in the opposite direction",
+      "C": "Stick to the right"
+    },
+    "explicacion_en": "Axle-to-axis entry and exit respecting the right lane on both tracks."
+  },
+  {
+    "nro_pregunta": 910,
+    "source_hash": "eba8f372375f7ed3405d4648036529c47c818535a4f33cc753176ba7606ff97b",
+    "texto_en": "Overtaking is defined as the manoeuvre carried out:",
+    "alternativas_en": {
+      "A": "On the left side of the road axis",
+      "B": "By the right shoulder",
+      "C": "Within the same lane"
+    },
+    "explicacion_en": "Invading the opposite lane on the left of the axis."
+  },
+  {
+    "nro_pregunta": 912,
+    "source_hash": "b2fb8c1a4a4a461ca92097ee5b0066d2cea2faa5772ddde0dca5a21334be7a54",
+    "texto_en": "With a green light, you should NOT enter the intersection if:",
+    "alternativas_en": {
+      "A": "Not enough space on the other side to clear the crossing",
+      "B": "Pedestrians on the opposite sidewalk",
+      "C": "Two cars are coming back."
+    },
+    "explicacion_en": "It is forbidden to block the crossing even if it has a green light."
+  },
+  {
+    "nro_pregunta": 913,
+    "source_hash": "d00a846f643982868882377a9f1169f792a66dd8bc98193219bc57c9fa2849fb",
+    "texto_en": "To avoid a rear-end collision with the vehicle in front, the most important thing is:",
+    "alternativas_en": {
+      "A": "Maintaining an adequate safety distance",
+      "B": "Go at constant speed",
+      "C": "Stopping dry"
+    },
+    "explicacion_en": "Keeping safety distance avoids range collisions."
+  },
+  {
+    "nro_pregunta": 914,
+    "source_hash": "7bff2a366462aaee37f45a78daccfc1e448eec206542f5978b3208577e6f53b0",
+    "texto_en": "If a pedestrian crosses half a block outside the zebra crossing, the driver must:",
+    "alternativas_en": {
+      "A": "Continue driving slowly with caution, prepared to brake",
+      "B": "Accelerate",
+      "C": "Tap the horn and don't brake"
+    },
+    "explicacion_en": "Move slowly and prepared to slow down if the pedestrian breaks."
+  },
+  {
+    "nro_pregunta": 915,
+    "source_hash": "853230c8d2c21be1db1e5252649db285f69676a1b646e7940abc8a3a33077ef9",
+    "texto_en": "The 2 main reasons not to overtake a pedestrian on a narrow road are:",
+    "alternativas_en": {
+      "A": "Transit in the opposite direction and the possible surprise appearance of another car",
+      "B": "Let the street be clean",
+      "C": "Make it a holiday"
+    },
+    "explicacion_en": "Beware of counter flow and visibility surprises."
+  },
+  {
+    "nro_pregunta": 916,
+    "source_hash": "43d5d5676849e64b9415c6725640349cac9ae67a11855ea9c379e0b4b6a2bb56",
+    "texto_en": "At 70 km/h he sees an animal on the track and a car near the rear. What's he doing?",
+    "alternativas_en": {
+      "A": "Slow down progressively in your lane without abruptness",
+      "B": "Stopping dry",
+      "C": "Invade the left lane"
+    },
+    "explicacion_en": "Gently brake to avoid range shock."
+  },
+  {
+    "nro_pregunta": 917,
+    "source_hash": "78012e1cc94b8eb570695acb80ac7e679a47f1d11d6e25d6ef12c09577232ba2",
+    "texto_en": "When approaching a curve to the LEFT on the road, sticking to the RIGHT serves to:",
+    "alternativas_en": {
+      "A": "Get a better forward view of the road",
+      "B": "Let Fast Cars Pass",
+      "C": "Test shock absorbers"
+    },
+    "explicacion_en": "Positioning to the right widens the viewing angle of the curve to the left."
+  },
+  {
+    "nro_pregunta": 919,
+    "source_hash": "10b0fb2b49a6c30d4c9c5837d070a4bd76649cc50f86335fcd1c7f3c1f7c75a1",
+    "texto_en": "At 90 km/h the minimum safety distance is approximately:",
+    "alternativas_en": {
+      "A": "75 meters",
+      "B": "20 meters",
+      "C": "100 meters"
+    },
+    "explicacion_en": "At 90 km/h the approximate stopping distance is 75 meters."
+  },
+  {
+    "nro_pregunta": 920,
+    "source_hash": "85b898dc5c0e9e2f63cc57ce00280b5612a85ad674d293164d3550ff89081c1e",
+    "texto_en": "If you see a ball bouncing off the roadway between parked cars, you should:",
+    "alternativas_en": {
+      "A": "Slow down immediately and be prepared to stop for a child",
+      "B": "Accelerate",
+      "C": "Make bursts of light without braking"
+    },
+    "explicacion_en": "Anticipate the appearance of a child behind the ball."
+  },
+  {
+    "nro_pregunta": 925,
+    "source_hash": "b1e5cf01e4f5994292831d65771f6ab4e51b75a0deb5455d5e0c0892ed737fea",
+    "texto_en": "To turn left from SINGLE SENSE street, you must be located:",
+    "alternativas_en": {
+      "A": "Pasted to the left edge of the roadway",
+      "B": "In the center of the street",
+      "C": "On the right edge"
+    },
+    "explicacion_en": "Stand to the left on one-way roads."
+  },
+  {
+    "nro_pregunta": 926,
+    "source_hash": "5455559d0c913f8234375e69ddec68b81672de756a57ff10ec88c1987da59f39",
+    "texto_en": "To turn left from a DOUBLE SENSE track, it must be located:",
+    "alternativas_en": {
+      "A": "Just to the right of the center axis within your lane",
+      "B": "In the opposite lane",
+      "C": "In the right gutter"
+    },
+    "explicacion_en": "Next to the right of the central axis in bidirectional ways."
+  },
+  {
+    "nro_pregunta": 927,
+    "source_hash": "8af366ee30c12a422b7805832e2c8a0b99243581246ca3c1b74d68581a3d9875",
+    "texto_en": "If you are going at 90 km/h (maximum limit) and another car wants to overtake you, you must:",
+    "alternativas_en": {
+      "A": "Stay as far to the right as possible and do not accelerate",
+      "B": "Accelerating to prevent it",
+      "C": "Turn on emergency lights"
+    },
+    "explicacion_en": "Make it easy by staying to the right."
+  },
+  {
+    "nro_pregunta": 929,
+    "source_hash": "79b2c07ecc2ef96ca44afa709fb1654fb8c7ba72f95b70082f0e2102ed5ebd61",
+    "texto_en": "When making an overtake, the TRUE claim is:",
+    "alternativas_en": {
+      "A": "You have an obligation to wait for the lane in the opposite direction to be unoccupied and safe.",
+      "B": "The car against must be thrown on the shoulder",
+      "C": "The car ahead must stop at zero"
+    },
+    "explicacion_en": "The responsibility of having an unoccupied lane lies with the forward."
+  },
+  {
+    "nro_pregunta": 931,
+    "source_hash": "295dac1c82a8c31e65b7400fc1e59a18e5d57875701ea5a39e2153492f11bb39",
+    "texto_en": "Why is overtaking an articulated truck more dangerous than a car?",
+    "alternativas_en": {
+      "A": "Because the trucks are longer and require more time and space to pass them",
+      "B": "Because they're speeding.",
+      "C": "Because they don't have brake lights"
+    },
+    "explicacion_en": "The length of the truck requires more time in the opposite lane."
+  },
+  {
+    "nro_pregunta": 932,
+    "source_hash": "37a5cdc2f70bd597463dc795e67411a7d4e54450a221a06788fe0f3967b4667b",
+    "texto_en": "About to overtake a heavy vehicle on the road, the safe thing is:",
+    "alternativas_en": {
+      "A": "Staying well behind the vehicle to gain visibility before leaving",
+      "B": "Stick to your bumper",
+      "C": "Use emergency lights"
+    },
+    "explicacion_en": "Increased rear distance gives greater visibility."
+  },
+  {
+    "nro_pregunta": 934,
+    "source_hash": "1a24ee88fcd12eaf090b1c309fa0b78b8149b691de41a7df9bcf923f34be827c",
+    "texto_en": "In the city, on a 2-lane one way street with no special sign, the limit is:",
+    "alternativas_en": {
+      "A": "50 km/h",
+      "B": "60 km/h",
+      "C": "80 km/h",
+      "D": "30 km/h"
+    },
+    "explicacion_en": "General urban limit: 50 km/h."
+  },
+  {
+    "nro_pregunta": 935,
+    "source_hash": "f3cfa03e68c42a75604adb23362cefa8eac7d5a2e89a79f786323104f799f7cd",
+    "texto_en": "As a general rule, the speed before entering a closed curve must:",
+    "alternativas_en": {
+      "A": "Reduce before entering, and then accelerate smoothly on the route",
+      "B": "Increase before entering",
+      "C": "Reduce to the middle"
+    },
+    "explicacion_en": "Brake before entering the curve and gently accelerate at the exit."
+  },
+  {
+    "nro_pregunta": 940,
+    "source_hash": "193571004de81b436c1e3063e5ec9c45936cdd7eb67e720389dfffd5094e325d",
+    "texto_en": "If a vehicle is fast approaching from behind making bursts of lights, the right thing is:",
+    "alternativas_en": {
+      "A": "Allow him to overtake by moving to the right",
+      "B": "Increase speed to prevent it",
+      "C": "Braking at once"
+    },
+    "explicacion_en": "Allow the overtaking to facilitate the passage."
+  },
+  {
+    "nro_pregunta": 941,
+    "source_hash": "2347d88fb56182e52c467a8473e35df952e7fc22fd7493081a9b4ae139273ba3",
+    "texto_en": "If you drive to the speed limit and someone else tries to overtake you, should you try to avoid it?",
+    "alternativas_en": {
+      "A": "No, at no time.",
+      "B": "Yes, if the other violates the law",
+      "C": "Yes, yeah, to teach him a lesson."
+    },
+    "explicacion_en": "Never stop an overtake."
+  },
+  {
+    "nro_pregunta": 942,
+    "source_hash": "fa704c178eebe242b32423ab5e377fcb54d8906382e7d184e8d502aa000024ea",
+    "texto_en": "After an articulated truck that signals to the right but opens to the left, you must:",
+    "alternativas_en": {
+      "A": "Wait behind the truck without overtaking it on the right",
+      "B": "Go fast on the right",
+      "C": "honking"
+    },
+    "explicacion_en": "Long trucks need to open to the left to be able to turn right."
+  },
+  {
+    "nro_pregunta": 945,
+    "source_hash": "94cf96a1e8dc7ebcaf0d07d382757dbb7018e36d79b968463c44d374e9f18604",
+    "texto_en": "Regarding the use of lights on rural roads at night: (Select several)",
+    "alternativas_en": {
+      "A": "Put low lights when approaching another vehicle from behind",
+      "B": "Put low lights when crossing in front with another vehicle",
+      "C": "On the wide road the lights do not go down"
+    },
+    "explicacion_en": "Use low lights when approaching from behind or crossing in front."
+  },
+  {
+    "nro_pregunta": 946,
+    "source_hash": "9e4fe3f6f2d84c7882c5d36148930bb0aa6012e5eb61d308f6e5211433536978",
+    "texto_en": "Driving in the Rain: The True Claim",
+    "alternativas_en": {
+      "A": "At higher speed, higher risk of skating regardless of tire condition",
+      "B": "New brakes eliminate the risk",
+      "C": "The least dangerous time is when the rain starts."
+    },
+    "explicacion_en": "The risk of skating increases with speed."
+  },
+  {
+    "nro_pregunta": 949,
+    "source_hash": "053942257a4e39340264db9b1946f808d3fa3a447d8f71831c9dfcbc8b39d5ab",
+    "texto_en": "The maximum speed regulation signal (e.g. 70 km/h) indicates that:",
+    "alternativas_en": {
+      "A": "It should not exceed that speed in any case.",
+      "B": "It's a suggestion",
+      "C": "Applies only working days"
+    },
+    "explicacion_en": "This is a mandatory maximum limit."
+  },
+  {
+    "nro_pregunta": 950,
+    "source_hash": "9851e81629d680bf10175690329ad337b1471e9c9f964959faefc9061e9ca900",
+    "texto_en": "At a yellow traffic light, what sequence of lights continues next?",
+    "alternativas_en": {
+      "A": "Red light and then green light",
+      "B": "Green and then red light",
+      "C": "Red light and back to yellow"
+    },
+    "explicacion_en": "Cycle: Yellow → Red → Green."
+  },
+  {
+    "nro_pregunta": 953,
+    "source_hash": "93caccce50ffd8aa90302c2df8d0571033332471499fc5dec206f967459ec303",
+    "texto_en": "On two-way road with continuous axle, is overtaking correct?",
+    "alternativas_en": {
+      "A": "No, it is forbidden by the continuous line",
+      "B": "Yes, if it is done quickly",
+      "C": "Yes, yeah, if no cars come."
+    },
+    "explicacion_en": "Continuous axis forbids overtaking."
+  },
+  {
+    "nro_pregunta": 957,
+    "source_hash": "c173a8d9c69267123c9bb32ee441c4c548d613de8347e6d25b4521b32b16c8b1",
+    "texto_en": "Before entering a curve, the velocity should be reduced:",
+    "alternativas_en": {
+      "A": "Before you enter it",
+      "B": "In the middle of the curve",
+      "C": "When you leave her"
+    },
+    "explicacion_en": "The speed should always be reduced straight before entering the curve."
+  },
+  {
+    "nro_pregunta": 959,
+    "source_hash": "021bf90e73bb5aceb3f49cc48e05717fda667adf1e2bd5ac0519dac1888e3ae2",
+    "texto_en": "What happens to the braking distance when there is fog compared to a sunny day?",
+    "alternativas_en": {
+      "A": "Increases considerably",
+      "B": "Remains the same",
+      "C": "Decrease"
+    },
+    "explicacion_en": "The fog dampens the track by increasing the stopping distance."
+  },
+  {
+    "nro_pregunta": 962,
+    "source_hash": "57e7a3b4af6afc481d75505f67543a81a477bf95f0629bebb14daaa5b16ae49a",
+    "texto_en": "The three-second rule is essential at high speeds.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Gives the time needed to react at high speed."
+  },
+  {
+    "nro_pregunta": 964,
+    "source_hash": "f4eb30ffa882145f6126c1e9877b95e193b0e2c6f6cacc8bd0295e815965e012",
+    "texto_en": "After several kilometers on the highway at high speed, the illusion of speed occurs, by which:",
+    "alternativas_en": {
+      "A": "We believe we travel at a lower speed than the real thing.",
+      "B": "We think we're going faster",
+      "C": "We believe the road is wider."
+    },
+    "explicacion_en": "We underestimate the real speed by sensory habituation."
+  }
+]
