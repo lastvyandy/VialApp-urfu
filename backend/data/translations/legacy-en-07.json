@@ -1,0 +1,1051 @@
+[
+  {
+    "nro_pregunta": 1134,
+    "source_hash": "c8deb7de535ffe69bcbc950dda7f290440ca01f6da6a8470451d3b332cc61c39",
+    "texto_en": "What steps can you take to prevent brake system failure?",
+    "alternativas_en": {
+      "A": "Periodically check the status of discs and pads",
+      "B": "Change brake fluid according to manufacturer's deadlines",
+      "C": "Inspect hoses to rule out leaks or cracks"
+    },
+    "explicacion_en": "Preventive maintenance includes the revision of pellets, fluid and hoses."
+  },
+  {
+    "nro_pregunta": 1135,
+    "source_hash": "0995eb3ad31e23110ddeec01e94ea121dfd60f40ac8de256fa903109f40372d5",
+    "texto_en": "Does driver behaviour influence fuel consumption?",
+    "alternativas_en": {
+      "A": "Yes, it directly influences",
+      "B": "No, it depends only on the displacement.",
+      "C": "No, it depends only on the load"
+    },
+    "explicacion_en": "Driving style (acceleration, braking, gearing) determines consumption by 10-15%."
+  },
+  {
+    "nro_pregunta": 1140,
+    "source_hash": "137bdb185c0e5dc99a34ecb2b2b5134b7c5669c72e093384baa747710839b69b",
+    "texto_en": "Why not drive by holding the clutch pedal for a long time?",
+    "alternativas_en": {
+      "A": "Because it reduces vehicle control and prematurely wears the clutch",
+      "B": "Because it increases gasoline consumption",
+      "C": "Because it reduces the grip of the tires"
+    },
+    "explicacion_en": "Decoupling removes engine retention (engine brake) and burns the clutch disc."
+  },
+  {
+    "nro_pregunta": 1142,
+    "source_hash": "e336a43b47241a86d1ece73ce5da0d9c792fb39719443cec6237e91da18cb96a",
+    "texto_en": "At night on urban road near other vehicles ahead, you must carry on:",
+    "alternativas_en": {
+      "A": "The low lights",
+      "B": "The high beams",
+      "C": "Only fog lights"
+    },
+    "explicacion_en": "Low lights to not dazzle by rear-view mirrors."
+  },
+  {
+    "nro_pregunta": 1143,
+    "source_hash": "ed6ad24dfa8cd703b25f0c9cac89d2b3bb060c295c5fe87d9224db93532aae6e",
+    "texto_en": "Why is it important to slow down when driving in foggy conditions?",
+    "alternativas_en": {
+      "A": "Because it's harder to see what's ahead.",
+      "B": "Because the brakes stop working.",
+      "C": "Because the engine is cooling."
+    },
+    "explicacion_en": "Fog reduces the visibility range by increasing the risk of obstacles."
+  },
+  {
+    "nro_pregunta": 1148,
+    "source_hash": "1bea6a5607e61d92da88170f4795451a1d1387210ce7c465923f7fd88d77587a",
+    "texto_en": "Variables that directly influence braking distance:",
+    "alternativas_en": {
+      "A": "Speed, brake/tire condition and weather/pavement conditions",
+      "B": "Only the speed",
+      "C": "Street lighting"
+    },
+    "explicacion_en": "Speed, car mechanics and road condition determine braking."
+  },
+  {
+    "nro_pregunta": 1150,
+    "source_hash": "b1bd77734050150f96189dd247ff26e34e9ec0baa7d5e82904a3bf68e2604854",
+    "texto_en": "Driving safely when the roadway has ice is:",
+    "alternativas_en": {
+      "A": "More difficult, because the road is very slippery and without adhesion",
+      "B": "Easier for the direction",
+      "C": "Same as on dry floor"
+    },
+    "explicacion_en": "The ice cancels out the grip of the tyre making driving extremely difficult."
+  },
+  {
+    "nro_pregunta": 1151,
+    "source_hash": "6d9b188a502366e737246ac30550154a1609c3d93a46f27fdb05c6af42e1852b",
+    "texto_en": "On motorways, to facilitate access to vehicles entering from the acceleration lane you can: (Select several)",
+    "alternativas_en": {
+      "A": "Lighten the throttle pressure to let them through",
+      "B": "Increase speed a little if it is more convenient",
+      "C": "Switch to left lane if lane is clear"
+    },
+    "explicacion_en": "Three valid alternatives to facilitate the incorporation to highways."
+  },
+  {
+    "nro_pregunta": 1152,
+    "source_hash": "5efb9d1f21c28eefba493093855d439eb7593537a7661a8c9c20757c543369be",
+    "texto_en": "As a rule, the parking maneuver is performed:",
+    "alternativas_en": {
+      "A": "On the right side of the road in the direction of traffic",
+      "B": "Exceptionally on the left side if a signal authorizes it",
+      "C": "Always on the left side, although no sign authorizes it."
+    },
+    "explicacion_en": "To the right always, or to the left only when the signal empowers him."
+  },
+  {
+    "nro_pregunta": 1153,
+    "source_hash": "7effc875bb262d52f2c5cb0755794630ee99540dd96914f5c8ea12000554ed48",
+    "texto_en": "Is it advisable to use the engine brake (gear box) for efficient driving?",
+    "alternativas_en": {
+      "A": "Yes",
+      "B": "No",
+      "C": "No; it is convenient to put the box in neutral on the descents to save fuel."
+    },
+    "explicacion_en": "Engine brake cuts fuel injection saving energy and preserving brakes."
+  },
+  {
+    "nro_pregunta": 1154,
+    "source_hash": "ae9a5123308a91fa17b9b0b349ddb88b1de498a3164dc077a3bf5cefa698d73e",
+    "texto_en": "The shimmy effect is a violent oscillation of the motorcycle's rear train.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. The shimmy effect is a rapid oscillation of the front of the bike."
+  },
+  {
+    "nro_pregunta": 1157,
+    "source_hash": "40ae92f962ffd820f9c641182ef32c55fac3b43afe46ae49dffd79e704bfec7a",
+    "texto_en": "What mechanical failure can cause an abnormal increase in braking distance?",
+    "alternativas_en": {
+      "A": "Shock absorbers in poor condition",
+      "B": "Clutch failure",
+      "C": "Wind against"
+    },
+    "explicacion_en": "Worn shock absorbers cause the wheels to rebound and lose contact with the floor, lengthening braking."
+  },
+  {
+    "nro_pregunta": 1159,
+    "source_hash": "a77c2bad223e58fa86c92044c57580013c09149a59713166ce0a9ff5fc335fdd",
+    "texto_en": "Centrifugal force is that which tends to move the vehicle and its occupants outwards in a curve.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Inertia pushes the bodies out of the turning radius."
+  },
+  {
+    "nro_pregunta": 1161,
+    "source_hash": "8fc8a5d50bc4f076a915af2d47ff6028d5bbff44353be94fd156a3843bddfb85",
+    "texto_en": "What is the most common vision error in a novice motorcyclist?",
+    "alternativas_en": {
+      "A": "Look right in front of the front wheel",
+      "B": "Look at the mirrors",
+      "C": "Looking too far"
+    },
+    "explicacion_en": "Looking 'on the floor' in front of the wheel takes away anticipatory perspective of the route."
+  },
+  {
+    "nro_pregunta": 1162,
+    "source_hash": "1d41fdff56dfcc7f55a36de638c9d8ce391b28c4e12d836f42f123f966f768a4",
+    "texto_en": "What is the main brake on a motorcycle?",
+    "alternativas_en": {
+      "A": "Front brake",
+      "B": "Rear brake",
+      "C": "Hand brake"
+    },
+    "explicacion_en": "The front brake provides 70% of the braking power."
+  },
+  {
+    "nro_pregunta": 1164,
+    "source_hash": "9919f0bef15fd2fad71c902b4944ad75945d308f74ecb1d3b56e9b78c3cdd55d",
+    "texto_en": "On the motorcycle, the front brake is operated by hand:",
+    "alternativas_en": {
+      "A": "Right and acts on the front wheel",
+      "B": "Left and acts on the front wheel",
+      "C": "Right and acts on the rear wheel"
+    },
+    "explicacion_en": "Right handlebar lever = front brake."
+  },
+  {
+    "nro_pregunta": 1165,
+    "source_hash": "5e56c126b9a784cf6a043930c7ec115382a0ed33c5988518ec34c011ee0cbcc2",
+    "texto_en": "On motorcycles with gears, the rear brake is operated with the:",
+    "alternativas_en": {
+      "A": "Right foot and acts on the rear wheel",
+      "B": "Left foot",
+      "C": "Left hand"
+    },
+    "explicacion_en": "Right pedal = rear brake."
+  },
+  {
+    "nro_pregunta": 1166,
+    "source_hash": "21f523a9aab60e9465e8a4cecb8aec9ec68a88546ed4bd5ab32689c4ac4e6dd4",
+    "texto_en": "The rear brake of the motorcycle mainly serves to:",
+    "alternativas_en": {
+      "A": "Assist front braking and balance the forces exerted",
+      "B": "Stopping in emergencies only",
+      "C": "Spin fast"
+    },
+    "explicacion_en": "Assists stop and stabilizes chassis."
+  },
+  {
+    "nro_pregunta": 1167,
+    "source_hash": "d8318e601f02bccd0b81e515394b41e0030089996b1b14238dd9938d733bfc6a",
+    "texto_en": "It is recommended to keep constantly on the front brake handle of the motorcycle:",
+    "alternativas_en": {
+      "A": "Two fingers",
+      "B": "Five Fingers",
+      "C": "Three fingers"
+    },
+    "explicacion_en": "Two fingers on the handle reduce the braking reaction time."
+  },
+  {
+    "nro_pregunta": 1168,
+    "source_hash": "a9a675275c9202608d12890f4a452f6b6f8391ca23bdfceec4ea67932884f511",
+    "texto_en": "Braking energetically with only the front brake inside a bend can cause the rear wheel to lift.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Forward mass transfer can take off the rear wheel from the floor."
+  },
+  {
+    "nro_pregunta": 1171,
+    "source_hash": "36b819c48ce55a1ca4e682cd576e8a1dea9d5b59b2395bb847f6c36952be3e54",
+    "texto_en": "Faced with an imminent and inevitable fall on a motorcycle, the correct recommendations are: (Select several)",
+    "alternativas_en": {
+      "A": "Release the motorcycle so as not to be hit or burned by its parts",
+      "B": "Don’t try to get up until you’ve stopped completely.",
+      "C": "Keeping the body loose without rigidly supporting arms or legs"
+    },
+    "explicacion_en": "All are personal fall protection measures."
+  },
+  {
+    "nro_pregunta": 1172,
+    "source_hash": "678c6dd3e9193dad5e0085634e0d161ce4e090c5fcaa986d123cfa0f1b4a8782",
+    "texto_en": "On a rural road without night lighting, if no vehicles come against you, are you required to use high beams?",
+    "alternativas_en": {
+      "A": "Yes, on rural roads it is mandatory to drive with high beams unless it dazzles another",
+      "B": "No, high beams are always forbidden",
+      "C": "Only in tunnels"
+    },
+    "explicacion_en": "On dark rural roads, the obligation to walk with high beams governs except when there is a risk of dazzling."
+  },
+  {
+    "nro_pregunta": 1177,
+    "source_hash": "d8731fa630e3b1809ba290295abc16ec9007c4130a7a83902b050cd0d28aa8b5",
+    "texto_en": "With thick fog at night, which lights will give you better visibility?",
+    "alternativas_en": {
+      "A": "Low lights (and foggy if you have them)",
+      "B": "High Lights",
+      "C": "Parking lights only"
+    },
+    "explicacion_en": "The low lights illuminate the asphalt without creating the wall of reflection of the highs."
+  },
+  {
+    "nro_pregunta": 1180,
+    "source_hash": "5377264451158bcc5e0093493532a80096eff59fa44a50457b60316851a90bf8",
+    "texto_en": "How many more times can the braking distance increase on the icy road?",
+    "alternativas_en": {
+      "A": "Up to 10 times more than normal",
+      "B": "Up to double",
+      "C": "Up to 4 times"
+    },
+    "explicacion_en": "The ice reduces friction so much that the stopping distance can go up 10 times."
+  },
+  {
+    "nro_pregunta": 1182,
+    "source_hash": "201f88ce38023917922140d1fdf800e325195e94235fbe191d193dfd7bbc8a28",
+    "texto_en": "How should you operate the rear brake on a motorcycle?",
+    "alternativas_en": {
+      "A": "Starting with a very gentle pressure on the pedal/lever",
+      "B": "Tapping it hard at once",
+      "C": "Release it to the fullest"
+    },
+    "explicacion_en": "Smooth progressive pressure on the rear brake to not lock the wheel."
+  },
+  {
+    "nro_pregunta": 1185,
+    "source_hash": "ee81eb5961fbcb114a94dfe00ca7cd8cc1daec0a3bc028fdd3b16383b99ea341",
+    "texto_en": "Taking a curve on the inner side at high speed is advisable because inertia will get you to the center.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. Taking the curve inside at high speed will get you expedited towards the opposite lane or out of the track by centrifugal force."
+  },
+  {
+    "nro_pregunta": 1187,
+    "source_hash": "e18402e57e427998ceaa161f747795bd87282cb17f418f536db01c5afddc8444",
+    "texto_en": "The braking distance of a vehicle increases proportionally with the square of the speed.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. By doubling speed the braking distance goes up 4 times (squared)."
+  },
+  {
+    "nro_pregunta": 1189,
+    "source_hash": "a2cba3c4df8a24f11dd26c238d9cb3b5062cae6dedc3e927f9a5df53dff0c708",
+    "texto_en": "If the speed of a car is quintupled, the braking distance increases:",
+    "alternativas_en": {
+      "A": "25 times",
+      "B": "5 times",
+      "C": "10 times"
+    },
+    "explicacion_en": "5² = 25. Braking distance increases 25-fold."
+  },
+  {
+    "nro_pregunta": 1192,
+    "source_hash": "29e7fabff002e400b2774233c8ef807cdeb92979dcd76a4095a44651a78ca6d8",
+    "texto_en": "It is recommended to take the curves glued to the inner edge of them.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. It must be approached from the outside to open the angle and stay centered in the lane."
+  },
+  {
+    "nro_pregunta": 1193,
+    "source_hash": "80b9a106fb1071a0eea2bb1aeccc2a137de620ac10056bb7698e532fb48bc8a0",
+    "texto_en": "On a motorcycle, is the front brake the more powerful of the two brakes?",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. It gives about 70% of the stopping capacity."
+  },
+  {
+    "nro_pregunta": 1198,
+    "source_hash": "023b9b83d2f0cf0c0c1a80cc4ba5df4f973e5e219c038c10a3f112ed3dc9ec17",
+    "texto_en": "Failure to properly complete a curve on a motorcycle can result in a collision.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Getting out of the lane at the exit of the curve can cause collision with barriers or cars."
+  },
+  {
+    "nro_pregunta": 1204,
+    "source_hash": "afb9dee8ce62c0b28b7edddc7e92afd7a5552c8fa449c66fab2e0b84e9e65eea",
+    "texto_en": "Does the reaction time of a driver always remain the same?",
+    "alternativas_en": {
+      "A": "Yes",
+      "B": "No",
+      "C": "No, it stays the same as long as the vehicle has the brakes in good condition."
+    },
+    "explicacion_en": "No, reaction time varies depending on the driver’s condition (fatigue, age, alcohol, medication, or distractions)."
+  },
+  {
+    "nro_pregunta": 1207,
+    "source_hash": "e9c42fe451b0973597183577faec21b0f34675aa9ca879d15bf2740f22719784",
+    "texto_en": "Why, when driving on snow, is it advisable to move at low speed using the highest possible gear?",
+    "alternativas_en": {
+      "A": "To make available a low gear in case of skating",
+      "B": "To help prevent wheels from slipping",
+      "C": "To prevent the engine from running too fast"
+    },
+    "explicacion_en": "A high gear delivers lower brute force to the drive wheels, decreasing the likelihood that they will spin false and skid on snow."
+  },
+  {
+    "nro_pregunta": 1209,
+    "source_hash": "3d395f319c89fe0b2f3b918edc1ed2f414d8a6b32ae4a017e0b3f189e94b8ef4",
+    "texto_en": "What factors influence how far a vehicle needs to stop when braking?",
+    "alternativas_en": {
+      "A": "The condition of the brakes and tires",
+      "B": "The speed",
+      "C": "Weather and road conditions"
+    },
+    "explicacion_en": "The braking distance depends directly on the speed, the mechanical condition of the brake and tyre system, and the grip of the track."
+  },
+  {
+    "nro_pregunta": 1210,
+    "source_hash": "530289d45340cd104099a983fce3cebd6a9735963bcbb2aba26ac933f91a36a5",
+    "texto_en": "You are carrying a companion on the back of your motorcycle and you are encountering a stop. What statement is correct?",
+    "alternativas_en": {
+      "A": "When stopping, the companion must lower his feet to maintain balance.",
+      "B": "The passenger should lower their feet only if the driver asks them to.",
+      "C": "When stopping, the companion must keep both feet on the footpegs at all times."
+    },
+    "explicacion_en": "The rider on a motorcycle should always keep his feet on the footpegs, even when the motorcycle is completely stopped."
+  },
+  {
+    "nro_pregunta": 1211,
+    "source_hash": "e6350cd52cc625a5a42b960dde341d1be8120bc77230ba7fb03e45b1a30f88c6",
+    "texto_en": "When you hit a vehicle you want to overtake, which of the following is the most difficult to judge?",
+    "alternativas_en": {
+      "A": "The speed of the car to overtake",
+      "B": "The length of the distance required for overtaking",
+      "C": "If the width of the lane is sufficient"
+    },
+    "explicacion_en": "Calculating exactly how many free meters will be required to complete the overtaking maneuver is the most complex aspect of visually evaluating."
+  },
+  {
+    "nro_pregunta": 1212,
+    "source_hash": "952bf3b1223714687faf3e1f495a710e88a44e613aadd653cb32e16b67d0e25e",
+    "texto_en": "If a strong wind blows from the right when overtaking a truck on a motorcycle, what times are the most dangerous? (Select several)",
+    "alternativas_en": {
+      "A": "When resuming the right lane",
+      "B": "When entering the wind shadow projected by the truck",
+      "C": "Out of the truck’s wind shadow"
+    },
+    "explicacion_en": "Sudden changes in wind pressure when entering and exiting the truck’s aerodynamic shadow are the most critical moments."
+  },
+  {
+    "nro_pregunta": 1215,
+    "source_hash": "ad2390ad25842db5b664233f480bc6c1adb24158bd71b755f4ab41272c330188",
+    "texto_en": "What should the driver do when approaching a curve where visibility is reduced?",
+    "alternativas_en": {
+      "A": "Adjust speed and stick to the right edge of the roadway",
+      "B": "Circular through the center of the road",
+      "C": "Slowing down to stop"
+    },
+    "explicacion_en": "Brake before the curve to adjust speed and stay tight to the right to give traffic against safety margin."
+  },
+  {
+    "nro_pregunta": 1216,
+    "source_hash": "27ab5bd1d20c99d82683ff29616481000a1c2d2559c66ce9d5cb48d2e09fbe0c",
+    "texto_en": "If at a certain speed your reaction distance is 10 m, the braking distance 8 m and the stopping distance 18 m, what will be your stopping distance if you double the speed?",
+    "alternativas_en": {
+      "A": "78 meters",
+      "B": "64 meters",
+      "C": "52 meters",
+      "D": "46 meters"
+    },
+    "explicacion_en": "Reaction distance doubles (10 x 2 = 20 m) and braking distance quadruples (8 x 4 = 32 m). Total = 52 meters."
+  },
+  {
+    "nro_pregunta": 1217,
+    "source_hash": "2581101a9ed24157fb0bcb19143f1f38f2b6e903af42a7ad469dc3d94ea53e85",
+    "texto_en": "When there is snow on the road, why is it better to drive in the highest gear possible?",
+    "alternativas_en": {
+      "A": "To make a low gear available if you skate",
+      "B": "To quickly reduce speed",
+      "C": "To help prevent wheels from slipping",
+      "D": "Do not overturn the engine"
+    },
+    "explicacion_en": "High gears transmit the accelerating force more smoothly to the slippery pavement."
+  },
+  {
+    "nro_pregunta": 1218,
+    "source_hash": "6ff5f4d28461fc96272a147e230cc6d0df97db0b2f2eeb26fd059db2d8e757f0",
+    "texto_en": "On a bidirectional roadway with segmented axle line, is overtaking of a vehicle correct?",
+    "alternativas_en": {
+      "A": "No",
+      "B": "Yes",
+      "C": "Yes, even with poor visibility, danger or a signal that prohibits overtaking."
+    },
+    "explicacion_en": "Segmented demarcation authorizes overtaking after verification of visibility and safety."
+  },
+  {
+    "nro_pregunta": 1221,
+    "source_hash": "4476afe87f60246c92368e7863e448e433852c7963eaf18f2c5aa8d942bfc2d9",
+    "texto_en": "What is the average time it takes for a driver to react to an unforeseen event?",
+    "alternativas_en": {
+      "A": "0.5 minutes",
+      "B": "1 minute",
+      "C": "1 second",
+      "D": "0.1 minutes"
+    },
+    "explicacion_en": "The average reaction time under normal conditions is 1 second."
+  },
+  {
+    "nro_pregunta": 1223,
+    "source_hash": "5001462784f325fa8de8c5bbc3dd71a7f4890e239010e740ae71baad51d04771",
+    "texto_en": "Which of the following does NOT represent a close look or direct vision while driving?",
+    "alternativas_en": {
+      "A": "A distant junction or intersection",
+      "B": "Bad asphalt in front of the vehicle",
+      "C": "Sewer gratings or immediate potholes"
+    },
+    "explicacion_en": "Crossings or intersections are part of the focus of distant gaze to anticipate the route."
+  },
+  {
+    "nro_pregunta": 1224,
+    "source_hash": "3e8b734cc891e24e7c8ae6abb099b8439329bb1695ece3cc32f76f6b0a571394",
+    "texto_en": "When driving, peripheral vision allows you to cover a visual angle of:",
+    "alternativas_en": {
+      "A": "720°",
+      "B": "90°",
+      "C": "180°",
+      "D": "360°"
+    },
+    "explicacion_en": "Human peripheral vision encompasses approximately 180° of the frontal and lateral environment."
+  },
+  {
+    "nro_pregunta": 1227,
+    "source_hash": "ebbd09289854df3c18ca31b4fbbfab5b601cdc7efd7bac0900c1265d5ac4d4e3",
+    "texto_en": "Optimizing the way you drive through Efficient Driving allows you to save between:",
+    "alternativas_en": {
+      "A": "5% and 15% fuel",
+      "B": "10% and 15% fuel",
+      "C": "20% and 50% fuel"
+    },
+    "explicacion_en": "Efficient handling techniques generate a proven fuel savings of between 10% and 15%."
+  },
+  {
+    "nro_pregunta": 1228,
+    "source_hash": "848362208a18c0da110722d3bcc2da2fadc4086e3941f6459ffa8ea74616b1ae",
+    "texto_en": "What precautionary measure is NOT necessary during night driving?",
+    "alternativas_en": {
+      "A": "Exercising precautions in overtaking",
+      "B": "Reduce speed when crossing other vehicles on narrow roads",
+      "C": "Staying close to the car in front to see it better"
+    },
+    "explicacion_en": "Getting too close to the above vehicle is very dangerous and increases the risk of range collision."
+  },
+  {
+    "nro_pregunta": 1229,
+    "source_hash": "a7fa319fbce896f4ac6943ad24afd666dfb882227fa1459a76cf8b656177248c",
+    "texto_en": "Smoking while driving a vehicle can cause:",
+    "alternativas_en": {
+      "A": "An increase in reaction speed",
+      "B": "Immediate sleepiness",
+      "C": "Physical distractions and vision problems from smoke"
+    },
+    "explicacion_en": "Smoking distracts attention from the road, occupies the driver’s hands and smoke irritates the view."
+  },
+  {
+    "nro_pregunta": 1230,
+    "source_hash": "52ff720b0bc7499831fb6cc9960207b99072328f1190386b82d9177db4e0b3ec",
+    "texto_en": "Active vehicle safety systems help the driver to:",
+    "alternativas_en": {
+      "A": "Reduce the chances of an accident occurring",
+      "B": "Drive faster with confidence",
+      "C": "Minimize injuries after the crash"
+    },
+    "explicacion_en": "Active safety (brakes, steering, tires) acts PREVENTING the accident."
+  },
+  {
+    "nro_pregunta": 1234,
+    "source_hash": "b1459f7a7e1a2ab4df2316e635232563a99c1639c1e09d85cc58f04225718a8c",
+    "texto_en": "What should you consider when overtaking or overtaking, especially when approaching intersections in rural areas?",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. In rural areas crossings can hide vehicles or machinery that enter the road."
+  },
+  {
+    "nro_pregunta": 1236,
+    "source_hash": "2141c65498f6605666bef7a4b03271f2b2c44205b24ac9a7f9cd073213bf5377",
+    "texto_en": "When driving in the dark, the chances of discovering an obstacle in time depend on:",
+    "alternativas_en": {
+      "A": "The State of the Road",
+      "B": "The power and correct adjustment of your lights",
+      "C": "The exact time of the trip"
+    },
+    "explicacion_en": "Well-regulated and illuminated spotlights allow for greater range at night."
+  },
+  {
+    "nro_pregunta": 1239,
+    "source_hash": "67a79a6fb19423095725932ed0abff1cca93ab59c57ab40e666334b5049e8908",
+    "texto_en": "Under normal conditions on dry asphalt, what is the braking distance alone for a car at 90 km/h?",
+    "alternativas_en": {
+      "A": "20 meters",
+      "B": "45 meters",
+      "C": "70 meters"
+    },
+    "explicacion_en": "Braking distance at 90 km/h = 9 x 5 = 45 meters."
+  },
+  {
+    "nro_pregunta": 1242,
+    "source_hash": "e08e0511b7f273d3f026368bfa396d6bc420fa410aaa8759f41a02e178e9f313",
+    "texto_en": "You are about to drive but suddenly feel sick. What should I do?",
+    "alternativas_en": {
+      "A": "Do not drive the vehicle",
+      "B": "Shorten the journey by driving faster",
+      "C": "Take a remedy and leave immediately"
+    },
+    "explicacion_en": "If you are ill your psychomotor abilities are diminished; the safe decision is not to drive."
+  },
+  {
+    "nro_pregunta": 1244,
+    "source_hash": "2df00be072656a99dd231d6a789f48befa60dc6ff4fd052a8a8756e63652b75c",
+    "texto_en": "The fatigue caused by continued driving decreases:",
+    "alternativas_en": {
+      "A": "The reaction time",
+      "B": "Concentration and safety",
+      "C": "Sensitivity to glare"
+    },
+    "explicacion_en": "Fatigue impairs concentration, reduces alertness and increases response time."
+  },
+  {
+    "nro_pregunta": 1245,
+    "source_hash": "cceacce035f6ce375853d7a978eee512c785c88df5e5ee69cb1a13e95211da68",
+    "texto_en": "What characteristics distinguish a good driver? (select several)",
+    "alternativas_en": {
+      "A": "Ability to control your impulses and emotions",
+      "B": "Full awareness of responsibility behind the wheel",
+      "C": "Ability not to react aggressively to other people’s mistakes"
+    },
+    "explicacion_en": "All are essential virtues that define the maturity and responsibility of a good driver."
+  },
+  {
+    "nro_pregunta": 1252,
+    "source_hash": "f2683c73075f47118e5bc10881f0931b6e3414696fb8cde8ca663241e570b53b",
+    "texto_en": "How does stress affect a person’s ability to drive?",
+    "alternativas_en": {
+      "A": "Reduces the danger of making mistakes",
+      "B": "Make the driver more tolerant",
+      "C": "Induces fatigue and aggression"
+    },
+    "explicacion_en": "Stress causes premature tiredness, accelerates fatigue and increases aggressiveness at the wheel."
+  },
+  {
+    "nro_pregunta": 1253,
+    "source_hash": "2eb4778dbf6399ec363714cddaca2943d8217e29c9c7865a6b69b27c239b2c4b",
+    "texto_en": "How does alcohol consumption influence the abilities necessary to drive a vehicle?",
+    "alternativas_en": {
+      "A": "Decreases the driver’s ability to react",
+      "B": "Intensifies the speed of reflexes",
+      "C": "Distorts the perception of colors"
+    },
+    "explicacion_en": "Alcohol slows down brain activity, increasing reaction time to hazards."
+  },
+  {
+    "nro_pregunta": 1254,
+    "source_hash": "76e12e0131f2582b70cd8e58ff91e8f37e5c9bff1fa848fe4a06d14afee1f840",
+    "texto_en": "Which of the following is a form of defensive driving?",
+    "alternativas_en": {
+      "A": "Recovering the safety distance when a vehicle is in front",
+      "B": "Do not express discomfort at the recklessness of other drivers",
+      "C": "On highways, drive on the right respecting margins"
+    },
+    "explicacion_en": "All are preventive and defensive attitudes oriented to road coexistence."
+  },
+  {
+    "nro_pregunta": 1255,
+    "source_hash": "ee8501c86f8b63dc41a582dd37d65d197924c28b5cabf549f2b99cd44f43041b",
+    "texto_en": "If each driver respects the rules of road coexistence, it contributes to:",
+    "alternativas_en": {
+      "A": "Other drivers make unsafe decisions.",
+      "B": "Circulation is chaotic",
+      "C": "The rest of the drivers can make decisions by relying on the behavior of others (principle of trust)"
+    },
+    "explicacion_en": "Respect for the rules underpins the principle of trust, making the flow of vehicles predictable."
+  },
+  {
+    "nro_pregunta": 1257,
+    "source_hash": "e245a55c2e7f7689bb90e6781f4cdcbf665104943056ff8bf5825c4838b05e2a",
+    "texto_en": "What concrete benefit is obtained through efficient driving?",
+    "alternativas_en": {
+      "A": "Toll reduction",
+      "B": "Less maintenance and consumption costs in the vehicle",
+      "C": "Reduced protection"
+    },
+    "explicacion_en": "It reduces wear on brakes, tires, engine and decreases fuel expenditure."
+  },
+  {
+    "nro_pregunta": 1259,
+    "source_hash": "db50080ac4e496b0ab2149a128d2d057a427ef4397edbe47d16b0c00e4c9e2e1",
+    "texto_en": "To drive safely in changing situations, the most decisive thing is:",
+    "alternativas_en": {
+      "A": "Knowing all the laws by heart",
+      "B": "Existence of inspection in each block",
+      "C": "Common sense, good judgment and driver responsibility"
+    },
+    "explicacion_en": "Criterion, common sense and responsibility guide unforeseen decisions on the road."
+  },
+  {
+    "nro_pregunta": 1260,
+    "source_hash": "b7740709bf01a2a55031ab750252c5e64f840d5ae5ab2168437b2eb49835280f",
+    "texto_en": "What driving style is advisable to practice for your safety and that of others?",
+    "alternativas_en": {
+      "A": "Defensive and preventive driving",
+      "B": "Aggressive and daring driving",
+      "C": "Excessively slow and indecisive driving"
+    },
+    "explicacion_en": "Early defensive and interactive driving is the safest."
+  },
+  {
+    "nro_pregunta": 1262,
+    "source_hash": "d618286c9869e0dc5a06cc14580439b934884e19a234022a83fb87036e56fe6c",
+    "texto_en": "Why is it essential to adapt the way of driving to the climatic, environmental and condition conditions of the pavement?",
+    "alternativas_en": {
+      "A": "To save gasoline",
+      "B": "To maintain vehicle control and prevent accidents in different conditions",
+      "C": "To test the tires"
+    },
+    "explicacion_en": "Weather or adverse pavement reduce visibility and grip, requiring greater prudence."
+  },
+  {
+    "nro_pregunta": 1263,
+    "source_hash": "f27faea582a9a4579e6ed61a1ff6eef3f3ff8d7627ef95e7379c6e8dc0ef3709",
+    "texto_en": "If the blue vehicle is driving at 70 km/h and the red at 90 km/h, at what point are both drivers most likely to calculate that they will meet?",
+    "alternativas_en": {
+      "A": "The driver of the blue car estimates that this point will be 3.",
+      "B": "The driver of the red car estimates that this point will be 3",
+      "C": "They both believe it will be in point 2"
+    },
+    "explicacion_en": "The brain miscalculates vehicle crossings at different speeds, estimating the furthest point from what will actually happen."
+  },
+  {
+    "nro_pregunta": 1264,
+    "source_hash": "dccdb459459f0596fa0cf8e738531a407d47925be735362ecabea8095ef706e9",
+    "texto_en": "How long does it take, on average, for a driver to react to an unforeseen event?",
+    "alternativas_en": {
+      "A": "1 second",
+      "B": "2 seconds",
+      "C": "0.5 seconds"
+    },
+    "explicacion_en": "The standard reaction time is approximately 1 second."
+  },
+  {
+    "nro_pregunta": 1265,
+    "source_hash": "736de08c3db1e96897fb1fd41985ded84b47d1011a39f84ca7753a0e608146b5",
+    "texto_en": "Regarding the characteristics of young drivers, it is TRUE that: (Select several)",
+    "alternativas_en": {
+      "A": "Many young drivers show deficiencies in their personal maturity",
+      "B": "Those who overestimate their skills often generate risky situations.",
+      "C": "They tend to drive at excessive speeds and become more involved in accidents.",
+      "D": "Have a lower risk perception than adults"
+    },
+    "explicacion_en": "All are claims validated by the official statistics of juvenile accident."
+  },
+  {
+    "nro_pregunta": 1267,
+    "source_hash": "60bd2c10ba3dec456e4dab69229734237297a0c800d829af77d5d1b706d488a9",
+    "texto_en": "Comparing the ability to react in complex situations between young novices and experienced adults (35-50 years):",
+    "alternativas_en": {
+      "A": "Experienced adults react in a shorter and more effective time than inexperienced youth",
+      "B": "Young people always react faster.",
+      "C": "There is no difference between the two groups."
+    },
+    "explicacion_en": "In complex situations, experience allows adults to assess and respond more quickly and correctly."
+  },
+  {
+    "nro_pregunta": 1268,
+    "source_hash": "29d6c4c0e886268d9736f0e2b1e2e0e4e17bd430cf668797bbeb228211f49af0",
+    "texto_en": "What characteristics identify a driver who drives safely?",
+    "alternativas_en": {
+      "A": "It is respectful and does not hinder or disturb the rest.",
+      "B": "Drive with good judgment and prudence",
+      "C": "Be considerate and kind to other drivers and pedestrians",
+      "D": "Do everything you can to avoid accidents."
+    },
+    "explicacion_en": "All are essential qualities that define the profile of a safe driver."
+  },
+  {
+    "nro_pregunta": 1270,
+    "source_hash": "3d8204943277191a1efdd5e945e386221e2893495139c9c99440c231da599e9c",
+    "texto_en": "With regard to the presence of alcohol in the body when driving:",
+    "alternativas_en": {
+      "A": "Even small concentrations of alcohol impair the ability to react and decide",
+      "B": "Loaded coffee quickly removes alcohol",
+      "C": "Two heavy drinks do not affect an experienced driver"
+    },
+    "explicacion_en": "Even in minimal doses, alcohol disrupts psychomotor faculties and risk perception."
+  },
+  {
+    "nro_pregunta": 1271,
+    "source_hash": "831d14887180bcffdaa405414c591bbc32bc2709b649674536195642e5a8f814",
+    "texto_en": "What effects does driving at a speed of approximately 100 km/h have on vision?",
+    "alternativas_en": {
+      "A": "The visual field is drastically reduced (tunnel vision), making it difficult to perceive lateral movements",
+      "B": "Vision adapts by increasing the peripheral field",
+      "C": "Does not produce any effect"
+    },
+    "explicacion_en": "At high speed the visual focus is fixed far forward and lateral peripheral vision is lost."
+  },
+  {
+    "nro_pregunta": 1272,
+    "source_hash": "26546657dcae57834c373e813b1090fd81eb9ac0d6c35ef1def63b1926eea4ad",
+    "texto_en": "If your doctor prescribes medical treatment, why should you ask if you can drive? (Select several)",
+    "alternativas_en": {
+      "A": "Some medicines can affect vision.",
+      "B": "Because some drugs can slow down your reactions",
+      "C": "Because I would lose the compulsory insurance immediately"
+    },
+    "explicacion_en": "Many prescription drugs cause drowsiness, blurred vision, or loss of attention."
+  },
+  {
+    "nro_pregunta": 1275,
+    "source_hash": "42c30ba71c456e227d385c2159a01c276a271fba6b05d886ba68a758fccea220",
+    "texto_en": "If you need glasses to drive and you lose them before you go home, what should you do?",
+    "alternativas_en": {
+      "A": "Find a safe way to get home without driving the car",
+      "B": "Drive slowly through poorly traveled streets",
+      "C": "Borrowing glasses from a friend"
+    },
+    "explicacion_en": "Driving without the lenses indicated on the license is prohibited; look for alternative transportation."
+  },
+  {
+    "nro_pregunta": 1276,
+    "source_hash": "aa7db629bc18a35a7fb0030115fffdca8b93de04190174c4e4ed3dcf1c69b580",
+    "texto_en": "When it comes to fatigue and driving, which of the following statements is wrong?",
+    "alternativas_en": {
+      "A": "Having a companion talk to you permanently completely eliminates fatigue.",
+      "B": "Disorientation on the road is a clear symptom of tiredness",
+      "C": "Tiredness seriously worsens responsiveness"
+    },
+    "explicacion_en": "Claiming that talking eliminates fatigue is wrong; only restful rest or sleep eliminates fatigue."
+  },
+  {
+    "nro_pregunta": 1277,
+    "source_hash": "8d61e66955a5c5f951520402574eb2d7a2be8a9cc2bc8cb7956f4d649dfef0e1",
+    "texto_en": "What main preventive measure should a driver take if he or she is going to attend a social event?",
+    "alternativas_en": {
+      "A": "Avoid alcohol if you plan to drive later.",
+      "B": "Drinking a lot of coffee after drinking",
+      "C": "Drink only on a full stomach"
+    },
+    "explicacion_en": "The only effective prevention is not to drink alcohol if you are going to drive."
+  },
+  {
+    "nro_pregunta": 1278,
+    "source_hash": "3158425f793209beedb5c5dd0ea59fc05ec6dff26c1f07e77b997d4bd1357134",
+    "texto_en": "When finding on a path a herd of animals (sheep, cows, horses), you should:",
+    "alternativas_en": {
+      "A": "Leave enough lateral space, drive slowly and be prepared to stop",
+      "B": "Blowing light and blowing the horn",
+      "C": "Accelerate to pass them fast"
+    },
+    "explicacion_en": "Slow forward, without annoying noises or honking so as not to scare the cattle."
+  },
+  {
+    "nro_pregunta": 1281,
+    "source_hash": "e84933acbdd9f0e6a6b294ee709ae07e6ecd8b4004df858aa704951e9f8044db",
+    "texto_en": "A driver is legally understood to be ‘under the influence of alcohol’ when his or her breathalyzer is:",
+    "alternativas_en": {
+      "A": "More than 0.31 and less than 0.8 grams per litre of blood",
+      "B": "Greater than 0.8 grams per liter of blood",
+      "C": "Less than 0.3 grams per liter of blood"
+    },
+    "explicacion_en": "Between 0.31 g/l and 0.79 g/l the Traffic Law defines driving 'under the influence of alcohol'."
+  },
+  {
+    "nro_pregunta": 1283,
+    "source_hash": "7571b1042dd545255ab842c998ec514c630537a29963b1253aa358e9bb832e28",
+    "texto_en": "Causing the death of a person driving while intoxicated is punishable by: (Select several)",
+    "alternativas_en": {
+      "A": "Very serious economic fines",
+      "B": "Perpetual inability to drive (cancellation)",
+      "C": "Effective prison sentences according to Emilia Law"
+    },
+    "explicacion_en": "Imprisonment (minimum 1 year effective), fines and perpetual disqualification apply."
+  },
+  {
+    "nro_pregunta": 1284,
+    "source_hash": "30d91addc726b1a0c80cf8ee9840dfc8f3abade9f0fe2938686fce1e64076e8c",
+    "texto_en": "If you are caught driving under the influence of drugs or psychotropics, in which case do you exempt yourself from responsibility?",
+    "alternativas_en": {
+      "A": "Under no circumstances",
+      "B": "If the drug was prescribed by a doctor",
+      "C": "If you consumed 6 hours before"
+    },
+    "explicacion_en": "The Traffic Act does not exempt driving under the influence of substances that alter abilities from liability."
+  },
+  {
+    "nro_pregunta": 1286,
+    "source_hash": "bcac5a9a3d4d4927f39af98b86427cd65087e66c31bcee9d6199ac05b0701128",
+    "texto_en": "If a drunk driver causes the death of a person, the penalties include:",
+    "alternativas_en": {
+      "A": "Perpetual inability to drive, effective imprisonment (3 years and 1 day to 5 years) and fine of 8 to 20 UTM",
+      "B": "Suspension of the license for 6 months",
+      "C": "Community work only"
+    },
+    "explicacion_en": "Penalties defined in the Emilia Law before death caused by drunkenness."
+  },
+  {
+    "nro_pregunta": 1288,
+    "source_hash": "87378ca09f86337f5ea5a203cd53757bd30c5a1361adaa9dc7baaed66b84565e",
+    "texto_en": "After having ingested alcohol, when do the MAXIMUM POINT reach its negative effects in the body?",
+    "alternativas_en": {
+      "A": "About an hour (60 minutes) after ingesting",
+      "B": "Immediately",
+      "C": "At 3 o'clock"
+    },
+    "explicacion_en": "Blood alcohol concentration peaks about 1 hour after consumption."
+  },
+  {
+    "nro_pregunta": 1289,
+    "source_hash": "99704da87652ae4f18e9f213f70b8fe5288147a483a20ac308df33723be963e3",
+    "texto_en": "What other substances can impair your ability to drive in a similar way to alcohol?",
+    "alternativas_en": {
+      "A": "Certain medications (tranquilizers, antihistamines, etc.) and drugs",
+      "B": "Gases",
+      "C": "Tea or coffee"
+    },
+    "explicacion_en": "Psychopharmaceuticals and drugs of abuse generate effects of slowness and lack of attention comparable to alcohol."
+  },
+  {
+    "nro_pregunta": 1290,
+    "source_hash": "1beb3d44e0a79775b2fdaeabfc0fbfab73500ba71c1a686a29700d19d6776c57",
+    "texto_en": "If your doctor has prescribed medication, the main reason for asking if you can drive is that:",
+    "alternativas_en": {
+      "A": "Some medicines can slow your reactions or cause drowsiness.",
+      "B": "Lose SOAP Insurance Coverage",
+      "C": "They will increase their reflexes excessively"
+    },
+    "explicacion_en": "Many drugs alter lucidity and motor response time."
+  },
+  {
+    "nro_pregunta": 1291,
+    "source_hash": "e60c37f9f3f45c1a643d45e44548f29ccef98f6b6cb0a3b2f599c2311c301d83",
+    "texto_en": "On long journeys, how long at least should you rest every 2 hours or 200 km of driving?",
+    "alternativas_en": {
+      "A": "Between 20 and 30 minutes",
+      "B": "2 hours",
+      "C": "5 minutes"
+    },
+    "explicacion_en": "Pausing for 20 to 30 minutes every 2 hours/200 km prevents fatigue build-up."
+  },
+  {
+    "nro_pregunta": 1294,
+    "source_hash": "825981613e446325f1b3109152b038443758b5d9041b32232e4d6eb54a37c2a0",
+    "texto_en": "What is the first symptom of drowsiness that appears when driving?",
+    "alternativas_en": {
+      "A": "Lack of interest or indolence in the environment and then yawning",
+      "B": "Sudden eyelid heaviness",
+      "C": "Losing control of the steering wheel"
+    },
+    "explicacion_en": "Lack of concentration/interest and initial yawning signal the onset of sleepiness."
+  },
+  {
+    "nro_pregunta": 1295,
+    "source_hash": "ca14de4f7115043ceeb5d82fcbcc2f5753507f49fe331426f85eaf9751161de5",
+    "texto_en": "The Emilia Law punishes drivers who, while drunk, cause death or serious injuries with an effective jail term of at least 1 year.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The minimum penalty of effective imprisonment is 12 months."
+  },
+  {
+    "nro_pregunta": 1296,
+    "source_hash": "0e5d8f19b1b94ab62cd36677cd6b7f6ecfdfe5325439ed0e45a020db7f29259f",
+    "texto_en": "Unjustifiably refusing to test for alcohol (alcotest/blood alcohol concentration) without causing harm or injury is punishable by:",
+    "alternativas_en": {
+      "A": "Economic fines and suspension of driver’s license",
+      "B": "Direct imprisonment for 5 years",
+      "C": "Perpetual cancellation of the license"
+    },
+    "explicacion_en": "The refusal to take the alcohol test before the police constitutes a fault punishable by fine and suspension."
+  },
+  {
+    "nro_pregunta": 1298,
+    "source_hash": "3fbae018069d8bcc0d6febc5767041e27e67977ee8ad32f260975c5051348a94",
+    "texto_en": "The Zero Tolerance Act punishes those who drive under the influence of alcohol with:",
+    "alternativas_en": {
+      "A": "Fines from 1 to 5 UTM and license suspension",
+      "B": "Presidium and Cancellation",
+      "C": "Verbal warning only"
+    },
+    "explicacion_en": "Penalty: fine from 1 to 5 UTM and temporary license suspension."
+  },
+  {
+    "nro_pregunta": 1299,
+    "source_hash": "8b5fe6d9cbd0c3353c44800b41453fa28ef120d741f64964b2036537b7ea81d0",
+    "texto_en": "The senses are involved in the collection of information while driving. Check the incorrect statement:",
+    "alternativas_en": {
+      "A": "Sight is the least important sense when driving",
+      "B": "Smell may indicate brake or tire failure",
+      "C": "The ear allows to perceive sirens or motor revolutions",
+      "D": "Touch perceives vibrations of the pavement or side wind"
+    },
+    "explicacion_en": "Sight is the most important sense when driving (it provides more than 85% of the information)."
+  },
+  {
+    "nro_pregunta": 1300,
+    "source_hash": "b227c34bbf70fb8932eac3598ad6e145fe7960c6964ba17c10d9c674134fecc6",
+    "texto_en": "What effects does sleep have on driving? (Select several)",
+    "alternativas_en": {
+      "A": "Increased reaction time and reduced perception of stimuli",
+      "B": "Emergence of dangerous microsleeps",
+      "C": "Blurred vision, eye fatigue, and sensitivity to glare"
+    },
+    "explicacion_en": "Sleep alters vision, motor reflexes and causes microsleeps."
+  },
+  {
+    "nro_pregunta": 1303,
+    "source_hash": "508251f722bdd9e3afd887d6530974dcb92c57d738d621a481080fcdfc885b65",
+    "texto_en": "The phenomenon called 'tunnel vision' can be caused by speed and also by:",
+    "alternativas_en": {
+      "A": "A state of stress",
+      "B": "The euphoria",
+      "C": "La Joya"
+    },
+    "explicacion_en": "Stress causes reduction of the lateral visual field (tunnel vision)."
+  },
+  {
+    "nro_pregunta": 1305,
+    "source_hash": "916ac5d1403e3ad7d9368671616c803e578469e8eece718a047a092007a05013",
+    "texto_en": "Most young drivers show a high degree of personal maturity in their driving decisions.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. The statistics show deficiencies of personal maturity, impulsivity and overestimation of abilities in young people."
+  },
+  {
+    "nro_pregunta": 1306,
+    "source_hash": "34722c5e6616fa9091ee3cee5d930ad18b051991a85f6b36d490b26647da6da7",
+    "texto_en": "Young drivers overestimate their driving abilities or abilities to a greater extent than adults.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Inexperience and immaturity make them overestimate their level of control."
+  },
+  {
+    "nro_pregunta": 1307,
+    "source_hash": "598d31504214370856b64b3b6c2e8911ffda370801849d82b63ab9d81c7210e7",
+    "texto_en": "Because of their limited experience, young people on recent leave often misinterpret various traffic situations.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Inexperience limits the ability to anticipate unforeseen events on the route."
+  },
+  {
+    "nro_pregunta": 1309,
+    "source_hash": "399ae816eb4f9abfad8588aa4cc9b7e97514cb531e2a2f9356a7ce83f34ee5c5",
+    "texto_en": "An abundant meal favors the appearance of drowsiness, so it should be avoided before driving.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Heavy digestion concentrates blood circulation in the stomach inducing sleep."
+  },
+  {
+    "nro_pregunta": 1314,
+    "source_hash": "51ae1805030ee001bbd30939be0a429f6a7e3ec2a1a3393bd84891bd40fa027f",
+    "texto_en": "After a long period of driving, it is best for the driver:",
+    "alternativas_en": {
+      "A": "Perform gentle stretching exercises and walk for a few minutes",
+      "B": "Drink Energy Drinks and Travel",
+      "C": "Staying in the vehicle"
+    },
+    "explicacion_en": "Walking and stretching reactivates circulation and reduces accumulated muscle stiffness."
+  },
+  {
+    "nro_pregunta": 1315,
+    "source_hash": "a5edd9d82d8193a43207f60f17f789156ee52cf312b5ac92595712b1063d461f",
+    "texto_en": "If a driver has a respiratory allergy, during driving you must ensure:",
+    "alternativas_en": {
+      "A": "Keeping the vehicle windows closed",
+      "B": "Double the dose of antihistamines",
+      "C": "Driving with windows open for ventilation"
+    },
+    "explicacion_en": "Closing windows prevents the continuous entry of pollen and allergens into the cabin."
+  },
+  {
+    "nro_pregunta": 1316,
+    "source_hash": "09a19f2045ac6ed9ef79a2333a05fc0150490cd27dfd697253fd19028667b980",
+    "texto_en": "What is the direct effect of sleep on a driver?",
+    "alternativas_en": {
+      "A": "Increased reaction time",
+      "B": "Increased concentration",
+      "C": "Faster responses"
+    },
+    "explicacion_en": "Sleep slows down reflexes, increasing the seconds it takes to react."
+  }
+]

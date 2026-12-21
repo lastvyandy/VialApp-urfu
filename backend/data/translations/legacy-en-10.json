@@ -1,0 +1,75 @@
+[
+  {
+    "nro_pregunta": 1724,
+    "source_hash": "60bf71c418aa148b20b0a2d2a5e97f3b87117339c59dcde8019121e8d3c4d7de",
+    "texto_en": "What characterizes an urban bus?",
+    "alternativas_en": {
+      "A": "Bus designed for urban service with seating and standing passenger space",
+      "B": "Bus without standing space",
+      "C": "Bus of 2 floors interurban"
+    },
+    "explicacion_en": "City bus includes seats and authorized aisle for standing passengers."
+  },
+  {
+    "nro_pregunta": 1725,
+    "source_hash": "4099608ace95a8957119af63bb23eddc08e44acbd82e8e94800b5ee24167b2ad",
+    "texto_en": "What is a collective locomotion vehicle? (Select several)",
+    "alternativas_en": {
+      "A": "Motor vehicle",
+      "B": "Intended for public transport",
+      "C": "Intended for the paid transport of persons"
+    },
+    "explicacion_en": "Paid public transport motor vehicle."
+  },
+  {
+    "nro_pregunta": 1728,
+    "source_hash": "5ba1cf0f8eb741233d99fd0714387889696c9a02050c7477e28876a137bc1438",
+    "texto_en": "High light: light projected parallel to the roadway that allows viewing obstacles not less than 150 meters.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Long range spotlights (minimum 150 m)."
+  },
+  {
+    "nro_pregunta": 1729,
+    "source_hash": "8de676f3002d2173a16fbf0cc0bf599fe40981bea9b461d6e28f449eec1317a0",
+    "texto_en": "What is the Single Patent Plate (PPU)?",
+    "alternativas_en": {
+      "A": "Official badge that individualizes each vehicle on public roads",
+      "B": "Toll plate only",
+      "C": "A municipal permit"
+    },
+    "explicacion_en": "Unique identifier granted by the Civil Registry."
+  },
+  {
+    "nro_pregunta": 1732,
+    "source_hash": "f7a6501b6f0ae86b197060758a88659ca35606a09f5fe6a7eb5fe734ef0744a0",
+    "texto_en": "Trolleybus: bus that is electrically operated by an overhead line.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Electric vehicle powered by overhead catenary."
+  },
+  {
+    "nro_pregunta": 1733,
+    "source_hash": "d7c28ceb82551cd03787c861865b5f50d55573d9639ff7b22dcd66c026fa506a",
+    "texto_en": "lane: imaginary or demarcated strip on the roadway intended for the transit of vehicles.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Official lane definition."
+  },
+  {
+    "nro_pregunta": 1734,
+    "source_hash": "3869baed28e028b677adc8f4986dc74370e9d182ada8045fc8e86b09b239d128",
+    "texto_en": "Street or Avenue: urban area road intended for the circulation of pedestrians and vehicles.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Official definition of street/urban avenue."
+  }
+]

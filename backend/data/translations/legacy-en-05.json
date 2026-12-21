@@ -1,0 +1,1058 @@
+[
+  {
+    "nro_pregunta": 755,
+    "source_hash": "166cb64b8240d9cc91fa1a2605d85d8b2880e5bd545d9d542c9022cda6ee2a1d",
+    "texto_en": "SOAP Compulsory Insurance must be renewed and paid for frequently:",
+    "alternativas_en": {
+      "A": "Annually",
+      "B": "Quarterly",
+      "C": "Monthly"
+    },
+    "explicacion_en": "Annual renewal in March."
+  },
+  {
+    "nro_pregunta": 756,
+    "source_hash": "4da95c10e7c30dfa11df4ad2551e35ca76ecbc56e5fc8b06bf7e167d2cade152",
+    "texto_en": "In the event of an accident involving a dangerous substance transport vehicle, you must: (Select several)",
+    "alternativas_en": {
+      "A": "Take note of the number and label of the hazardous material before reporting the emergency",
+      "B": "Staying at a safe distance in the opposite direction to the wind",
+      "C": "Do not light a fire or smoke nearby"
+    },
+    "explicacion_en": "Chemical and flammable safety measures."
+  },
+  {
+    "nro_pregunta": 757,
+    "source_hash": "ea0331dc07bc3d3d3ebaf7148e8b3451ad1dc5b38f74d81eb95b3a145f520415",
+    "texto_en": "To properly assist a person who has severe bleeding in one leg, you should:",
+    "alternativas_en": {
+      "A": "Raising the affected limb whenever there is no visible fracture",
+      "B": "Apply direct, firm, manual pressure to the wound with a clean cloth and bandage",
+      "C": "Remove any embedded objects and clean the inside of the wound before containing the bleeding."
+    },
+    "explicacion_en": "Hemorrhage containment techniques in limbs."
+  },
+  {
+    "nro_pregunta": 758,
+    "source_hash": "ada37185bb837bdc408a31eebb9ac0643b81f5c3da57cc53fa600bf5469a202a",
+    "texto_en": "In the event of an injury, who can apply for SOAP coverage?",
+    "alternativas_en": {
+      "A": "Both passengers and the driver and third parties affected",
+      "B": "Only the driver",
+      "C": "Only passengers"
+    },
+    "explicacion_en": "Universal coverage for all injured victims."
+  },
+  {
+    "nro_pregunta": 760,
+    "source_hash": "18293062902b1aa0af2a403cfc53c63fdfbb07497fe69ec7dff1fece0e201bf0",
+    "texto_en": "In a traffic accident, should injured people be covered and sheltered?",
+    "alternativas_en": {
+      "A": "Yes, to prevent loss of body temperature and prevent shock state",
+      "B": "No, it's hot.",
+      "C": "Only with ice"
+    },
+    "explicacion_en": "Trauma and hemorrhage cause rapid hypothermia; sheltering is crucial."
+  },
+  {
+    "nro_pregunta": 763,
+    "source_hash": "867d556def5949345dd13e31f1a4c10971474c9b56664a35d93d1785e1f76c5a",
+    "texto_en": "In the event of a car accident, does SOAP pay for car body repairs?",
+    "alternativas_en": {
+      "A": "No, because it only protects risks of death and injury of people",
+      "B": "Yes",
+      "C": "Depends"
+    },
+    "explicacion_en": "SOAP covers only the physical integrity of human beings."
+  },
+  {
+    "nro_pregunta": 765,
+    "source_hash": "48994fa8690da08df8d107f079d2061f4f1499c6dd94b394b8a752d29e1b4714",
+    "texto_en": "If you attend a crash where a driver is seriously injured, the first aid recommendation requires:",
+    "alternativas_en": {
+      "A": "Try to move it as little as possible to avoid injury to the spine",
+      "B": "Take it by car",
+      "C": "Give it to drink"
+    },
+    "explicacion_en": "Immobility of the patient to not cause neurological or spinal damage."
+  },
+  {
+    "nro_pregunta": 767,
+    "source_hash": "5ba42fdc49bfda539b8aa7336522208762d01fdbd5ee5fff8999a8f4d3181db6",
+    "texto_en": "In traffic accidents, they constitute a legal presumption of responsibility of the driver: (Select several)",
+    "alternativas_en": {
+      "A": "Driving without a valid license or with a cancelled/counterfeit license",
+      "B": "Failure to respect the preferential right to cross pedestrians or traffic signs",
+      "C": "Driving against the sense of movement"
+    },
+    "explicacion_en": "Presumption of guilt in accidents."
+  },
+  {
+    "nro_pregunta": 768,
+    "source_hash": "b32c3f7c722962afbba6b560676693205e30356601c9ab39594b24e4353ed0ec",
+    "texto_en": "When stopping to collaborate after a disaster, to prevent collisions and subsequent fires you should: (Select several)",
+    "alternativas_en": {
+      "A": "Warning the emergency with hazard lights and installing reflective triangles",
+      "B": "Turn off your vehicle’s engine and verify that the damaged engines are off",
+      "C": "Strictly prohibit smoking on site"
+    },
+    "explicacion_en": "Secure the accident scene before boarding the victims."
+  },
+  {
+    "nro_pregunta": 771,
+    "source_hash": "4d148e7146961bb30a087e5fc89c5c700f16b8ab5ca6663b9709404ee17db5d5",
+    "texto_en": "In the case of a person with severe bleeding in the leg, the recommended measure of help is:",
+    "alternativas_en": {
+      "A": "Keep the person lying down, press firmly on the wound with a clean cloth and raise the leg if there is no fracture",
+      "B": "Give him to drink",
+      "C": "Sit her down to walk"
+    },
+    "explicacion_en": "Direct compression, lying rest and elevation of the limb."
+  },
+  {
+    "nro_pregunta": 772,
+    "source_hash": "c6e0acae71c195ba805e758fab6dd27f1f96cd82fe92858cd261b8184fea8c56",
+    "texto_en": "If you are the first driver to reach an accident, what actions should you take? (Select several)",
+    "alternativas_en": {
+      "A": "Helping people out unharmed if there is a fire risk",
+      "B": "Make sure to turn off the engines of the vehicles involved",
+      "C": "Turn on your car’s hazard warning lights"
+    },
+    "explicacion_en": "Initial safety protocols at the accident site."
+  },
+  {
+    "nro_pregunta": 775,
+    "source_hash": "b0a3184feeed6579abf02de29e08dc14d2259ba42b8bb96d3f66fce7500365f3",
+    "texto_en": "Regarding the economic cost of traffic accidents, it is TRUE that:",
+    "alternativas_en": {
+      "A": "We assume all citizens directly or indirectly through the public system and taxes",
+      "B": "Only insurance companies pay.",
+      "C": "No impact"
+    },
+    "explicacion_en": "The social and state cost is 2% of the national GDP."
+  },
+  {
+    "nro_pregunta": 777,
+    "source_hash": "e843fa9f7403c7059737089ce9c93b5c860a8b41d1ebf38e1ed1a0d8979e20ae",
+    "texto_en": "With regard to traffic accidents, it can be said that:",
+    "alternativas_en": {
+      "A": "They constitute a priority problem of the first world and national order.",
+      "B": "They are the fruit of chance.",
+      "C": "They are inevitable"
+    },
+    "explicacion_en": "Priority global problem requiring education and prevention."
+  },
+  {
+    "nro_pregunta": 778,
+    "source_hash": "dfc69dd002cf34154b8efd62a73c778c148f4c03dad65db1ff49d6e51ace9da0",
+    "texto_en": "Which of the following are the risk factors that make traffic accidents possible?",
+    "alternativas_en": {
+      "A": "Rain, drunk alcohol and night driving",
+      "B": "The model of the car",
+      "C": "The color of the painting"
+    },
+    "explicacion_en": "Adverse weather, alcohol and penumbra dramatically raise the likelihood of collision."
+  },
+  {
+    "nro_pregunta": 781,
+    "source_hash": "4246fe49f102acf801fd3e2b16b2e2657d2e682afa3946c91d85162b50053695",
+    "texto_en": "Studies show that for every person killed in a traffic accident, an average of about:",
+    "alternativas_en": {
+      "A": "100 close people (family and friends) suffer direct pain",
+      "B": "10 people",
+      "C": "2 people"
+    },
+    "explicacion_en": "About 100 people in the affective environment suffer the emotional impact for each deceased."
+  },
+  {
+    "nro_pregunta": 782,
+    "source_hash": "eef94684b1200fa73aa1fc2d6b156a41c299bf6c7d2ee3c77d1b16ea4441b143",
+    "texto_en": "Why does the Driving Manual point out that it is a conceptual error to talk about ‘accidents’ of traffic?",
+    "alternativas_en": {
+      "A": "Because they have very little unpredictable and the vast majority can be prevented.",
+      "B": "Because they are coincidences",
+      "C": "Because no one can avoid them"
+    },
+    "explicacion_en": "They are avoidable events linked to human behavior, not unpredictable events of fate."
+  },
+  {
+    "nro_pregunta": 783,
+    "source_hash": "530451b1326467ff3d3af51e7aa3438782002f751d5cb3f972549f9c8baac459",
+    "texto_en": "Which of the following factors multiplies the likelihood of getting into a car accident?",
+    "alternativas_en": {
+      "A": "Driving under the influence of alcohol or drugs",
+      "B": "Driving by day",
+      "C": "Check the air pressure"
+    },
+    "explicacion_en": "Alcohol and drugs are major catalysts of the accident."
+  },
+  {
+    "nro_pregunta": 786,
+    "source_hash": "4f0c89e198f3a91b790114efc66498e6e04fe7c6fbb2954101863ffb5bac9d45",
+    "texto_en": "Essential preventive tips to avoid motorcycle accidents: (Select several)",
+    "alternativas_en": {
+      "A": "Have rearview mirrors on both sides well regulated",
+      "B": "Wear bright or reflective clothing",
+      "C": "Choose a light-colored or high-contrast helmet to be seen from a distance"
+    },
+    "explicacion_en": "Active strategies to increase the visibility and perception of the rider."
+  },
+  {
+    "nro_pregunta": 787,
+    "source_hash": "2b9a85b613f677dc5999eb1ce665e950c9805fd0655d1209e819d1b9f427078e",
+    "texto_en": "What is the penalty for participating in an accident without injury or major damage and fleeing without warning the Carabineros?",
+    "alternativas_en": {
+      "A": "Fine from 3 to 7 UTM and suspension of driver’s license for up to 1 month",
+      "B": "1 UTM fine without suspension",
+      "C": "Verbal warning"
+    },
+    "explicacion_en": "Penalty for the serious failure to leave the place of accident without injuries."
+  },
+  {
+    "nro_pregunta": 789,
+    "source_hash": "7e17be079f8fc1fbe714f82815e259932395adf9c12b8a35867ccd3e53dc31d3",
+    "texto_en": "How many times does the risk of an accident increase for a driver with a BAC between 0.6 and 0.8 g/l?",
+    "alternativas_en": {
+      "A": "The risk is 5 times higher than for a sober person.",
+      "B": "3 times higher",
+      "C": "2 times higher"
+    },
+    "explicacion_en": "With alcohol between 0.6 and 0.8 g/l the risk of shock is multiplied by 5."
+  },
+  {
+    "nro_pregunta": 790,
+    "source_hash": "408b8a346a8027562ea3e069475aeed1b246bae155b7e207a2c6f358a874d36e",
+    "texto_en": "What are the three main risk factors that directly affect the driver?",
+    "alternativas_en": {
+      "A": "Speed, Fatigue and Alcohol",
+      "B": "Only speed and brakes",
+      "C": "Only the weather"
+    },
+    "explicacion_en": "Speed, fatigue and alcohol represent the pilot’s trilogy of risk factors."
+  },
+  {
+    "nro_pregunta": 792,
+    "source_hash": "3203699f44b38bee3275e3c4788b0bee0d15bdd22f1ca3cce1561ec31a485a03",
+    "texto_en": "If a pedestrian crosses a non-enabled place causing a loss, according to the Traffic Law:",
+    "alternativas_en": {
+      "A": "You will be presumed guilty of the accident for crossing in an unauthorized place.",
+      "B": "He's not guilty",
+      "C": "It’s always the car’s fault."
+    },
+    "explicacion_en": "Crossing over a non-enabled site gives the pedestrian a legal presumption of responsibility."
+  },
+  {
+    "nro_pregunta": 794,
+    "source_hash": "b98dae234a3d0a44738f33fc5b0a310dc9dec335f0829d489ea2c8a47ef29cf1",
+    "texto_en": "In what environment does the greatest amount of traffic accidents occur in Chile (frequency)?",
+    "alternativas_en": {
+      "A": "On roads or urban areas (approximately 80%)",
+      "B": "In the field",
+      "C": "On interurban highways"
+    },
+    "explicacion_en": "80% of accidents occur in urban areas due to flow and intersections."
+  },
+  {
+    "nro_pregunta": 795,
+    "source_hash": "eef98dcf052b27d168859045c936ba461fcaff9f4d56dd37859641c9ec0fe699",
+    "texto_en": "How many people die on average every day in Chile due to traffic accidents?",
+    "alternativas_en": {
+      "A": "Between 4 and 5 people daily",
+      "B": "Between 10 and 15 people",
+      "C": "60 people"
+    },
+    "explicacion_en": "An annual average of ~1,600 fatalities is equivalent to 4 to 5 deaths per day."
+  },
+  {
+    "nro_pregunta": 798,
+    "source_hash": "e28179b8310e759db6532a603b4715ee8ed70ce68aec9780b7ced9e68b4239c5",
+    "texto_en": "How many people die in Chile annually as a result of traffic accidents?",
+    "alternativas_en": {
+      "A": "Approximately 1,600 people a year",
+      "B": "5,000 people",
+      "C": "12,000 people"
+    },
+    "explicacion_en": "Recorded average of ~1,600 fatalities per year in Chile."
+  },
+  {
+    "nro_pregunta": 799,
+    "source_hash": "8c3af14eebbf08b9f0ab084e5599c59b22cd5427b830f421a846345d6e9812e5",
+    "texto_en": "Studies show that for every person killed in a traffic accident, the number of people close to you who suffer pain is around:",
+    "alternativas_en": {
+      "A": "100 people",
+      "B": "150 people",
+      "C": "20 people"
+    },
+    "explicacion_en": "About 100 people in the affective environment suffer the emotional impact for each deceased."
+  },
+  {
+    "nro_pregunta": 801,
+    "source_hash": "2119f66cbcabc69098161dd6d8e0144801e2df9634471fccfc14552444de25c9",
+    "texto_en": "Of the following factors that occur in road accidents, which are the most common on the road in single-vehicle accidents?",
+    "alternativas_en": {
+      "A": "Tiredness, alcohol, overestimating abilities and speeding",
+      "B": "Only the lack of a driver's license",
+      "C": "Only the use of prescribed medications"
+    },
+    "explicacion_en": "Tiredness, alcohol, overestimation of abilities and speeding are the most common human factors in single-vehicle overturns and slippage."
+  },
+  {
+    "nro_pregunta": 804,
+    "source_hash": "3c396c07003650ccf31a4e9feb251b598cb5d79ecf7906011f4294718b8599c8",
+    "texto_en": "In Chile, what is the type of accident that causes the largest number of deaths?",
+    "alternativas_en": {
+      "A": "The abuses",
+      "B": "The dumps",
+      "C": "Collisions between two or more vehicles",
+      "D": "Shocks against fixed obstacles"
+    },
+    "explicacion_en": "The accidents represent about 28% of the total deaths on the roads, being the accident with the highest lethality."
+  },
+  {
+    "nro_pregunta": 805,
+    "source_hash": "56d5ab6dcc429153564fd5cc577e49cc4fd18441c02ffcc848adb4f0f522137a",
+    "texto_en": "When a car accident occurs, what is most likely?",
+    "alternativas_en": {
+      "A": "That the accident could have been avoided",
+      "B": "Have always been seriously injured",
+      "C": "It is due to mechanical failures",
+      "D": "The driver must be stopped in all cases."
+    },
+    "explicacion_en": "By relying on 90% of human failures, the accidents are not chance events and most of them could be avoided."
+  },
+  {
+    "nro_pregunta": 810,
+    "source_hash": "433786727c7de6b51b0b2b8325434554edcfeeeedb4c4f22aaa11ddf8b6586a2",
+    "texto_en": "What type of traffic accident causes the most deaths in Chile?",
+    "alternativas_en": {
+      "A": "The abuses",
+      "B": "Falling asleep at the wheel",
+      "C": "Vehicle Fires"
+    },
+    "explicacion_en": "The accident causes about 450 deaths a year in Chile, being the type of accident with the highest number of deaths."
+  },
+  {
+    "nro_pregunta": 812,
+    "source_hash": "730855101a721e735a3b392d5f25484ce007d0d659aef06cc1d8e1cd3617c4e9",
+    "texto_en": "A traffic accident directly affects:",
+    "alternativas_en": {
+      "A": "All citizens of society",
+      "B": "Only the family and friends of those involved",
+      "C": "Only insurance companies"
+    },
+    "explicacion_en": "The losses generate human, health, material and administrative costs that represent about 2% of GDP, affecting the entire society."
+  },
+  {
+    "nro_pregunta": 817,
+    "source_hash": "d762ecbcf1b5579de8c34861db4194f753abc2e3ffdac685fb73e8e46a3e41dc",
+    "texto_en": "Currently, in relation to traffic accidents, which of the following statements is correct?",
+    "alternativas_en": {
+      "A": "Most can be prevented by learning to avoid them and minimizing their consequences.",
+      "B": "Most are random, due to chance and chance.",
+      "C": "Most are inevitable, so we can do nothing to prevent them."
+    },
+    "explicacion_en": "Casualties do not happen by chance; they are due to identifiable human factors and can therefore be prevented."
+  },
+  {
+    "nro_pregunta": 819,
+    "source_hash": "9501e6088d829e743f210ae60781f4f18f3dc069c3d57f86cdfedea6d3737dc1",
+    "texto_en": "The administrative costs of a claim include:",
+    "alternativas_en": {
+      "A": "Insurance management, police and fire intervention, and legal or judicial costs",
+      "B": "Exclusively the value of vehicle repairs",
+      "C": "Emergency medical care only"
+    },
+    "explicacion_en": "Administrative costs include police, fire, insurance and court system expenses."
+  },
+  {
+    "nro_pregunta": 820,
+    "source_hash": "a42121e3441c8078b58969bbe803bb97468323f4c38bf24ee5e82784f9828795",
+    "texto_en": "Regarding the accident figures in Chile, it can be said that:",
+    "alternativas_en": {
+      "A": "Between 4 and 5 people die every day, 1,600 die every year and about 82,000 annual losses are recorded.",
+      "B": "There are only 10,000 claims per year",
+      "C": "All deaths occur in central areas of cities."
+    },
+    "explicacion_en": "In Chile there are about 82,000 accidents a year, causing the death of 1,600 people (average of 4 to 5 daily)."
+  },
+  {
+    "nro_pregunta": 821,
+    "source_hash": "85e22b85bc121ae1f2df46fcbe4f7e595190e2eabbc69c053be2c4314aa3bbde",
+    "texto_en": "Which of the following statements is TRUE according to the Book for Driving in Chile?",
+    "alternativas_en": {
+      "A": "WHO calls road traffic accidents a priority public health problem",
+      "B": "Accidents are the leading cause of death in older adults",
+      "C": "Most people are aware of the true magnitude of the problem."
+    },
+    "explicacion_en": "The World Health Organization (WHO) recognizes road accidents as a priority global public health problem."
+  },
+  {
+    "nro_pregunta": 822,
+    "source_hash": "bcaba26dda9e113bd0022ca26b9184047bca95d57c878f3f55f40e895e65bb7a",
+    "texto_en": "How can you prevent the risk of a fire in your vehicle?",
+    "alternativas_en": {
+      "A": "Checking the vehicle for any strange smell of fuel",
+      "B": "Avoiding driving with a full pond",
+      "C": "Using unleaded gasoline exclusively",
+      "D": "Keeping the water level above the maximum"
+    },
+    "explicacion_en": "Any strong smell of fuel requires you to immediately stop the vehicle and inspect the system before proceeding."
+  },
+  {
+    "nro_pregunta": 824,
+    "source_hash": "3c5bc70e16fd72dc77f7093ce4902a3f68c85ca04c74d3746a92df12fb6c2a04",
+    "texto_en": "The vehicle body performs both active safety and passive safety functions.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "True: Active by its weight, height and stability en route; Passive by deforming programmed to absorb impacts."
+  },
+  {
+    "nro_pregunta": 825,
+    "source_hash": "5f24a9d0f986664ebbd3ef66a6b037b235cc3c5457b5767494cbb4ff5693df62",
+    "texto_en": "What is the risk of a driver overtaking on a road with slippery pavement?",
+    "alternativas_en": {
+      "A": "Impacting the other vehicle due to poor grip when braking or accelerating",
+      "B": "Let the slow-moving vehicle go off the road by itself",
+      "C": "Don’t let the vehicle turn on again"
+    },
+    "explicacion_en": "The lack of grip on slippery ground makes it difficult to control and increases the braking distance if an unforeseen event arises when overtaking."
+  },
+  {
+    "nro_pregunta": 827,
+    "source_hash": "3a2f42752dc3a554ee9b09fb38fb30462833563e0e757628eb83e80acf09c040",
+    "texto_en": "Rain, snow or ice on the roadway increase the risk of slippage due to less adherence to the pavement.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. These atmospheric conditions decrease the friction between the rubber and the pavement."
+  },
+  {
+    "nro_pregunta": 828,
+    "source_hash": "3577aa65bcb46c56c11ff633326860de07e24b5d07692b61751e4112f33cf506",
+    "texto_en": "When the motorcycle wind blows from the front or rear, it usually does not involve a direct risk of destabilization.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Side wind is dangerous; the front or rear affects consumption but does not abruptly destabilize."
+  },
+  {
+    "nro_pregunta": 833,
+    "source_hash": "967260fa9a385555ab05aa866b8c875b2d4287717a89e42739f3a148782ee7eb",
+    "texto_en": "To prevent motorcycle accidents by increasing visibility, use:",
+    "alternativas_en": {
+      "A": "Light and brightly colored clothing with reflective elements",
+      "B": "Dark brown clothing",
+      "C": "Completely dark clothing"
+    },
+    "explicacion_en": "Wearing light clothing and reflective bands is vital to compensate for the small visual size of the bike."
+  },
+  {
+    "nro_pregunta": 836,
+    "source_hash": "302fb089ee124260fa438e6e9d48306a0fbbf3648e1d1912e71f772858bbd1b8",
+    "texto_en": "In which of the following circumstances is there a HIGH risk of misinterpreting the reality of driving?",
+    "alternativas_en": {
+      "A": "Driving very tired, especially at night",
+      "B": "Driving on winding roads with poor visibility",
+      "C": "Driving on the road in dense fog"
+    },
+    "explicacion_en": "Tiredness, lack of light, twisting paths and fog distort visual stimuli and deceive perception."
+  },
+  {
+    "nro_pregunta": 839,
+    "source_hash": "5cccd4e00d4bff4de6c5253316981c858d9c8903e746209f970e1fa1d39451c4",
+    "texto_en": "If you are involved in a casualty with minor injuries, do you have to report it to the police?",
+    "alternativas_en": {
+      "A": "Yes, you must report to the police authority immediately.",
+      "B": "No, only if the injuries are serious.",
+      "C": "No, the injured person decides"
+    },
+    "explicacion_en": "Faced with any level of injury, the law requires you to stop, succour and immediately inform the police."
+  },
+  {
+    "nro_pregunta": 840,
+    "source_hash": "acf6355a237f36abc3c60e1da71ff414c99625b65cc8394922e1aa4f93db140a",
+    "texto_en": "To prevent accidents, the best way to plan a trip is:",
+    "alternativas_en": {
+      "A": "Always having plenty of time",
+      "B": "Installing sports brakes",
+      "C": "Driving at night"
+    },
+    "explicacion_en": "Having enough time eliminates the urge to speed up or take risks in a hurry."
+  },
+  {
+    "nro_pregunta": 848,
+    "source_hash": "84cb2ca8c1105692be92fece7cc5eda74d4986efc23ccac06457d18982b66068",
+    "texto_en": "The criminal penalty for causing very serious injury or death while intoxicated and fleeing includes:",
+    "alternativas_en": {
+      "A": "Perpetual inability to drive",
+      "B": "License suspension for 90 days",
+      "C": "License suspension for one year"
+    },
+    "explicacion_en": "The Emilia Law punishes escape with serious injury or death with perpetual disqualification."
+  },
+  {
+    "nro_pregunta": 850,
+    "source_hash": "09e32e3feadd0416c30fcaeec926e061de72b67fe91f96c539d0831fd1b0aea2",
+    "texto_en": "Considering the willingness to take risks in driving, which age group is more willing to take them?",
+    "alternativas_en": {
+      "A": "Young people",
+      "B": "Drivers of work vehicles",
+      "C": "Experienced seniors"
+    },
+    "explicacion_en": "Young drivers are the most willing to take dangerous risks behind the wheel."
+  },
+  {
+    "nro_pregunta": 851,
+    "source_hash": "29096b6daa22a533df3ad20e74be387936d28b6e716df1c8ccde19ca97e4c84c",
+    "texto_en": "With an alcohol rate between 0.3 and 0.5 g/l, the risk of a casualty is:",
+    "alternativas_en": {
+      "A": "Twice as much as if I hadn't drunk",
+      "B": "Five times older",
+      "C": "There is no risk"
+    },
+    "explicacion_en": "In the range of 0.3 to 0.5 g/l, the risk of shock is doubled."
+  },
+  {
+    "nro_pregunta": 853,
+    "source_hash": "73725495cc075cc0d44ead222a242e4d909fc6005ed97ec31ae4f94af4e5f26e",
+    "texto_en": "Why do young drivers tend to take greater risks when driving?",
+    "alternativas_en": {
+      "A": "They have a low perception of risk",
+      "B": "They did not learn the rules.",
+      "C": "They dominate the car perfectly."
+    },
+    "explicacion_en": "Their poor perception of the real danger motivates them to perform dangerous actions."
+  },
+  {
+    "nro_pregunta": 856,
+    "source_hash": "7c16b64769b2b5bac5bb7137a8211696ebe2ca85afaa39d8864d727080b7f0fa",
+    "texto_en": "Two-stage braking on a motorcycle improves effectiveness and reduces slippage.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "True. The first stage accommodates the suspension and the second brakes firmly."
+  },
+  {
+    "nro_pregunta": 857,
+    "source_hash": "24c94d39b6555dc6aa238e73d947b083219d71709b92af6cd3b0596faea418a6",
+    "texto_en": "When overtaking a vehicle, the motorcyclist should primarily consider that:",
+    "alternativas_en": {
+      "A": "The driver of the vehicle may not have seen it.",
+      "B": "You must make constant change of lights",
+      "C": "You must sound the horn during the maneuver"
+    },
+    "explicacion_en": "Motorcycles are easily hidden in the blind spots of cars."
+  },
+  {
+    "nro_pregunta": 861,
+    "source_hash": "11febd05368278c17626fab7787b9ebf415bf3250eefb2132c1cc1ca0a1b086b",
+    "texto_en": "You can use your vehicle’s horn to:",
+    "alternativas_en": {
+      "A": "Preventing a casualty, if strictly necessary",
+      "B": "Hurry to the car in front",
+      "C": "Warn you will park"
+    },
+    "explicacion_en": "The horn is an exclusive device to avoid accidents and unforeseen events."
+  },
+  {
+    "nro_pregunta": 862,
+    "source_hash": "c13c2bd2f2bdc186b330f3078bbc97430f353f3ca844cf223470535ace418e95",
+    "texto_en": "In front of a 'Stop' sign, the driver must obligatorily:",
+    "alternativas_en": {
+      "A": "Stop",
+      "B": "Slow down if no cars come.",
+      "C": "Turn on high beams"
+    },
+    "explicacion_en": "PARE requires a complete stop of the vehicle."
+  },
+  {
+    "nro_pregunta": 863,
+    "source_hash": "f27d4db3c38a7520a8e232a95ddea3a60711f72abe7d67d83bb38b3a295119a3",
+    "texto_en": "Facing pedestrians and another car on a narrow road, you should:",
+    "alternativas_en": {
+      "A": "Wait and let the vehicle pass first against, and then continue to overtake pedestrians",
+      "B": "Signaling lights so the car stops.",
+      "C": "Accelerate to pass sooner"
+    },
+    "explicacion_en": "Wait for the car against to pass to have free space when overtaking pedestrians."
+  },
+  {
+    "nro_pregunta": 864,
+    "source_hash": "73bfddefc94f74a6c09a1add0829ca9ff5fb8de14ba57a57463768cbd98a5c8f",
+    "texto_en": "At 90 km/h the road is suddenly obstructed by a turning truck. The first thing it does is:",
+    "alternativas_en": {
+      "A": "Braking firmly",
+      "B": "Move to the left lane without braking",
+      "C": "Horn and keep the speed"
+    },
+    "explicacion_en": "Apply immediate firm braking to lose as much speed as possible."
+  },
+  {
+    "nro_pregunta": 866,
+    "source_hash": "7053ec71fb24957c1dcfbf26a31c876e56f7caee8e77b6d961b4f78e1299a609",
+    "texto_en": "It is defined as 'advancing' the maneuver carried out:",
+    "alternativas_en": {
+      "A": "On the left side of the roadway axis to be in front of another vehicle",
+      "B": "Without crossing the axis of the road",
+      "C": "By the right shoulder"
+    },
+    "explicacion_en": "Overtaking always involves invading the opposite direction lane on the left of the road axis."
+  },
+  {
+    "nro_pregunta": 867,
+    "source_hash": "855b08b0cdd557de3e3f61367dc5e004391a9606a1af9ddf0381ee7e06b4ddf7",
+    "texto_en": "Why passing on a good pavement straight and low traffic can be dangerous?",
+    "alternativas_en": {
+      "A": "Because the speed of the vehicle coming in the opposite direction is often underestimated",
+      "B": "Because there is no danger",
+      "C": "Because the car ahead will slow down."
+    },
+    "explicacion_en": "It is often miscalculated (underestimated) the speed with which traffic approaches."
+  },
+  {
+    "nro_pregunta": 870,
+    "source_hash": "597bb81ddf4e10d3c1613f6038caecd7e3f785508745b8247799791437ec078e",
+    "texto_en": "If you are stopped inside a crossing when changing the traffic light to red, you must:",
+    "alternativas_en": {
+      "A": "Continue with caution until the crossing is cleared.",
+      "B": "Back off immediately",
+      "C": "Turn off the engine in the center"
+    },
+    "explicacion_en": "Move forward gently to clear the intersection."
+  },
+  {
+    "nro_pregunta": 871,
+    "source_hash": "a6fe4a97cf4cd9823215a33d5ae285d6733bf6801f01b48fa997ab0b8db20b48",
+    "texto_en": "Is it allowed to drive on public roads a vehicle of a different type than the license you hold?",
+    "alternativas_en": {
+      "A": "Under no circumstances",
+      "B": "Yes, for short sections",
+      "C": "Yes, in rural areas"
+    },
+    "explicacion_en": "It is forbidden in all cases to drive a vehicle without the corresponding license."
+  },
+  {
+    "nro_pregunta": 873,
+    "source_hash": "0a35cd8130a0bb71550e625f39b5bf540f63124b312be57544db893231d371c1",
+    "texto_en": "In complex reactions, what is the difference between inexperienced young people and experienced adults?",
+    "alternativas_en": {
+      "A": "Experienced people react more quickly and effectively.",
+      "B": "Young people always react faster.",
+      "C": "No difference"
+    },
+    "explicacion_en": "Experienced drivers interpret complex situations better."
+  },
+  {
+    "nro_pregunta": 874,
+    "source_hash": "8dca32cc095c8fa31a590901ba61a8b05ae671eaaf3987407b1ab8bf8645a1fb",
+    "texto_en": "When overtaking or overtaking animals on the road, you must NOT:",
+    "alternativas_en": {
+      "A": "Speed up the engine strongly or blow the horn",
+      "B": "Reduce speed",
+      "C": "Leave some lateral space"
+    },
+    "explicacion_en": "Noise scares animals and causes unpredictable reactions."
+  },
+  {
+    "nro_pregunta": 876,
+    "source_hash": "07ac7f0236588fc6b3aee2fcb72fbb662c8198a9b2fc4f97c52e4a3e71fb2a5b",
+    "texto_en": "On the narrow road, where is it more difficult to see a rider going forward?",
+    "alternativas_en": {
+      "A": "On a curve to the right",
+      "B": "On a curve to the left",
+      "C": "Down a straight hill"
+    },
+    "explicacion_en": "The riders go on the right; a curve on the right hides the vision after the turn."
+  },
+  {
+    "nro_pregunta": 877,
+    "source_hash": "3210fe5699ea0c77cd045a66d4ea009c33bcc754c4da2ca4528889c623e6780f",
+    "texto_en": "Be especially careful when crossing a stopped bus because:",
+    "alternativas_en": {
+      "A": "Pedestrians may cross in front of or behind the bus.",
+      "B": "The bus will always go back.",
+      "C": "The bus is damaged"
+    },
+    "explicacion_en": "The bus hides the sight of pedestrians crossing surprisingly."
+  },
+  {
+    "nro_pregunta": 878,
+    "source_hash": "3d7683d967f5c7c03b30b267a34bf3f56ac4c1835fec29d01cedf17a9193c790",
+    "texto_en": "Next to a junction you will turn right and ahead there is a cyclist. You must:",
+    "alternativas_en": {
+      "A": "Stay behind the cyclist until you have passed the intersection",
+      "B": "Fast forward before the corner",
+      "C": "Lock him up by honking"
+    },
+    "explicacion_en": "Do not go ahead to a cyclist if you are going to turn right immediately."
+  },
+  {
+    "nro_pregunta": 881,
+    "source_hash": "cf68cb1c7e49496957bf1223c4ae9e4f1c242cd134b6f618f6725c83075dbe85",
+    "texto_en": "When following a car driven by an older adult, you should consider that:",
+    "alternativas_en": {
+      "A": "Their reaction times may be slower.",
+      "B": "The car will stop for no reason.",
+      "C": "Must stick to your bumper"
+    },
+    "explicacion_en": "Keep more distance; your reactions may be slower."
+  },
+  {
+    "nro_pregunta": 882,
+    "source_hash": "46eee899803acd9e83cc0c94e5fb68e0572c3f42c49ebc3e361fcd2647622e43",
+    "texto_en": "You should NEVER try to pass a cyclist:",
+    "alternativas_en": {
+      "A": "Just before turning right",
+      "B": "On smooth pavement",
+      "C": "Passed a clear crossing"
+    },
+    "explicacion_en": "Never go ahead if you are going to turn right; it will cut you off."
+  },
+  {
+    "nro_pregunta": 884,
+    "source_hash": "140fa5aec91974d30ee51ef0fad2f3d234e2809e5b81e40b3c2a13335a2fa6af",
+    "texto_en": "Being a defensive and considerate driver means:",
+    "alternativas_en": {
+      "A": "Anticipate risk situations and have other people’s mistakes",
+      "B": "Always ask for preference",
+      "C": "Worry only about your own car."
+    },
+    "explicacion_en": "Defensive driving is anticipating dangers and counting on the faults of others."
+  },
+  {
+    "nro_pregunta": 885,
+    "source_hash": "5546cab1d811a5469fb58fd2d1f7f2b2252d8a5057130ba48f60f2eb1adbb5c8",
+    "texto_en": "If a ball rolls into the driveway in a residential neighborhood, it must:",
+    "alternativas_en": {
+      "A": "Slow down immediately and prepare to brake",
+      "B": "Accelerate to pass sooner",
+      "C": "Ignoring the ball"
+    },
+    "explicacion_en": "Slow down and be prepared to slow down; a child is likely to come out behind."
+  },
+  {
+    "nro_pregunta": 888,
+    "source_hash": "73bda212335c71aba7913a8ec5334de74c519e54184718130e8f76be73e0333f",
+    "texto_en": "If a pedestrian crosses a half-block through an unenable location, you should:",
+    "alternativas_en": {
+      "A": "Continue slowly and with extreme caution to avoid running over it",
+      "B": "Speed up to scare you",
+      "C": "Trying to get past him"
+    },
+    "explicacion_en": "Even if it is missing, the protection of human life prevails."
+  },
+  {
+    "nro_pregunta": 889,
+    "source_hash": "8a335b7ce0560ff6df60ee6750893b14248a2b2eb3385c73c88af71b9eb81e7b",
+    "texto_en": "Affected abilities in older people to drive are:",
+    "alternativas_en": {
+      "A": "All of the above (Vision, hearing and reaction time)",
+      "B": "Only the vision",
+      "C": "Only the audition"
+    },
+    "explicacion_en": "Vision, hearing, and response times are diminished with age."
+  },
+  {
+    "nro_pregunta": 891,
+    "source_hash": "6471c2a1dd6775ccc95599e583e66ae27d42e509110f323634614642c76150bb",
+    "texto_en": "Next to parked cars, where is MORE IMPORTANT to look at that moment?",
+    "alternativas_en": {
+      "A": "C) To the car where a passenger can open the door or descend to the roadway",
+      "B": "A) The distant car ahead",
+      "C": "B) The pedestrian who has already crossed the bottom"
+    },
+    "explicacion_en": "Opening parked car doors is an immediate direct danger."
+  },
+  {
+    "nro_pregunta": 896,
+    "source_hash": "54e9fc142394ddb17b526bde262fe7de32866ca87a3bff4a9aa158046c122713",
+    "texto_en": "Why leave at least 1.5 m lateral space when overtaking a cyclist?",
+    "alternativas_en": {
+      "A": "Because the cyclist can stagger or deviate due to potholes or wind",
+      "B": "The bike is wide.",
+      "C": "The cyclist will always turn left."
+    },
+    "explicacion_en": "The 1.5 meters are the margin of protection against involuntary deviations of the cyclist."
+  },
+  {
+    "nro_pregunta": 899,
+    "source_hash": "ebebd9a60197160c05e32869135703579f60058da42346deb845385c428bf6da",
+    "texto_en": "When your vehicle is being advanced by another, you should:",
+    "alternativas_en": {
+      "A": "Maintaining speed or slowing it down to facilitate maneuvering",
+      "B": "Speed up so they don’t pass",
+      "C": "Braking at once"
+    },
+    "explicacion_en": "It is forbidden to increase the speed while you are overtaking it; facilitate the action."
+  },
+  {
+    "nro_pregunta": 904,
+    "source_hash": "58d901d0a5011706ebb2a77bfe109a09a6e7ae9c094de4310e54ba84da503b14",
+    "texto_en": "At night in urban areas with street lighting, you must circulate with:",
+    "alternativas_en": {
+      "A": "Low lights",
+      "B": "High Lights",
+      "C": "Parking lights only"
+    },
+    "explicacion_en": "In lighted cities the use of low lights governs."
+  },
+  {
+    "nro_pregunta": 907,
+    "source_hash": "c031a963035933711789d2c81f97684e1ab4e01e1b14ed757cebade9984211f4",
+    "texto_en": "In the city, what safety distance should you keep from the car in front?",
+    "alternativas_en": {
+      "A": "A reasonable and prudent distance",
+      "B": "100 exact meters",
+      "C": "2 meters"
+    },
+    "explicacion_en": "Prudent distance adapted to traffic and braking of the place."
+  },
+  {
+    "nro_pregunta": 911,
+    "source_hash": "ff1bc349bb465ad5598bb0b2dbf321d268d49e3d949054182740d008ee9799f6",
+    "texto_en": "At a 'GIVE THE STEP' sign, the driver must:",
+    "alternativas_en": {
+      "A": "Slow down and stop if necessary to give preference",
+      "B": "Accelerate to pass sooner",
+      "C": "Stopping in all cases"
+    },
+    "explicacion_en": "Slow down and stop only if someone is traveling with a preference."
+  },
+  {
+    "nro_pregunta": 918,
+    "source_hash": "bc0f24bedac856bc41ce8a253c59110e631d925782bc8693028492f61215a162",
+    "texto_en": "On the fast track in good condition, the recommended safety distance is:",
+    "alternativas_en": {
+      "A": "I walk in 3 seconds (3-second rule)",
+      "B": "A long car",
+      "C": "1 second"
+    },
+    "explicacion_en": "The 3-second rule for high-speed roads."
+  },
+  {
+    "nro_pregunta": 921,
+    "source_hash": "71f3684e2d811e8de5852a3dd997a26f0d754d90f33ec5e67e5e5a992d1e16e6",
+    "texto_en": "When passing near parked cars, keep an eye out for: (Select several)",
+    "alternativas_en": {
+      "A": "People who open car doors",
+      "B": "Cars leaving the parking lot",
+      "C": "Pedestrians that appear between cars"
+    },
+    "explicacion_en": "Pay attention to the 3 unexpected situations."
+  },
+  {
+    "nro_pregunta": 922,
+    "source_hash": "0dc6dc8bee95b928850997b0a389b3a2cf3ececb1947360207024eb5b90a632d",
+    "texto_en": "If turning in a corner a pedestrian crosses by zebra crossing, you should:",
+    "alternativas_en": {
+      "A": "Waiting for the pedestrian to cross completely",
+      "B": "Passing by the back",
+      "C": "Shout at him"
+    },
+    "explicacion_en": "Give preference to the pedestrian in cross enabled."
+  },
+  {
+    "nro_pregunta": 923,
+    "source_hash": "830c408ea2f2ad51a087fa7647d5d83f7bf1c8456305cb1ab49aa82666aae3fb",
+    "texto_en": "At 50 km/h when seeing a bus stop, you must:",
+    "alternativas_en": {
+      "A": "Be prepared to act if a pedestrian runs or the bus leaves",
+      "B": "Maintaining the speed",
+      "C": "Accelerate to 70 km/h"
+    },
+    "explicacion_en": "Watch for hidden pedestrians or bus reinstatement."
+  },
+  {
+    "nro_pregunta": 924,
+    "source_hash": "697ad6faff1ae2c9773737d2d129e6413e42299770d9c41cc5a74499242a2b6a",
+    "texto_en": "To overtake a long articulated truck on the road:",
+    "alternativas_en": {
+      "A": "Stay back until you have visibility and clear space",
+      "B": "Sticking to the truck bumper",
+      "C": "Overtaking in curves"
+    },
+    "explicacion_en": "Wide rear distance to gain visibility."
+  },
+  {
+    "nro_pregunta": 928,
+    "source_hash": "28748e674ef4854eb16be97396c2c779d7d2771e50c3739d3b1f41ccc984eac6",
+    "texto_en": "Being ahead on the road at 100 km/h, your duty is:",
+    "alternativas_en": {
+      "A": "Stay right and keep or slow down",
+      "B": "Increase Speed",
+      "C": "Go to the shoulder"
+    },
+    "explicacion_en": "Do not speed up while you are ahead."
+  },
+  {
+    "nro_pregunta": 930,
+    "source_hash": "bcc98dd8f74653976d9467039885c3aaba3b6c298ff13b44b6a7edc2ed02bccc",
+    "texto_en": "Why keep a wide distance behind a large truck before overtaking?",
+    "alternativas_en": {
+      "A": "For better forward visibility on the road",
+      "B": "To see the truck mirrors",
+      "C": "To play the horn"
+    },
+    "explicacion_en": "Gain forward viewing angle."
+  },
+  {
+    "nro_pregunta": 933,
+    "source_hash": "14b42e454907e690b15f425ebe750d632413e522a129999aea2d28a018abee9f",
+    "texto_en": "On rural road paved ONE lane per direction, the maximum speed for cars is:",
+    "alternativas_en": {
+      "A": "100 km/h",
+      "B": "120 km/h",
+      "C": "90 km/h",
+      "D": "50 km/h"
+    },
+    "explicacion_en": "Rural limit in one lane per direction: 100 km/h."
+  },
+  {
+    "nro_pregunta": 936,
+    "source_hash": "0572ee628d056987284e3a85146591ae830ed77c0e9e773b611ba0e8529b3f89",
+    "texto_en": "If you are driving a slow vehicle on a narrow, winding road, you should:",
+    "alternativas_en": {
+      "A": "Slow down and calmly guide to the right for easy passage",
+      "B": "Go through the center",
+      "C": "Signing with your hand to hurry"
+    },
+    "explicacion_en": "Pull to the right so as not to hinder."
+  },
+  {
+    "nro_pregunta": 937,
+    "source_hash": "3b4604f79547655b891b36c621f1d188049ff49e2d4c5f5e38961db59fa56026",
+    "texto_en": "To maintain a proper fast track distance use:",
+    "alternativas_en": {
+      "A": "The 3 second rule",
+      "B": "A length of vehicle",
+      "C": "The second rule"
+    },
+    "explicacion_en": "The 3-second rule."
+  },
+  {
+    "nro_pregunta": 938,
+    "source_hash": "df734a277f208a61b406cf29b2fdb89062942cc13a151c92683b00b5bb85e935",
+    "texto_en": "If the vehicle behind follows you too closely, you should:",
+    "alternativas_en": {
+      "A": "Stay calm, keep prudent speed within the limit and increase front distance",
+      "B": "Stopping dry",
+      "C": "Make angry gestures"
+    },
+    "explicacion_en": "Maintain stable speed and increase front space."
+  },
+  {
+    "nro_pregunta": 939,
+    "source_hash": "904acb8c22ddb63dd39710caa29fcb60b78001b2b4727964f1a7c659855b7f16",
+    "texto_en": "When driving at the maximum limit on the road and being reached by those who want to overtake:",
+    "alternativas_en": {
+      "A": "Maintains or decreases speed slightly and facilitates overtaking",
+      "B": "Speed up so they don't pass it",
+      "C": "It sticks to the car in front"
+    },
+    "explicacion_en": "Facilitate overtaking without accelerating."
+  },
+  {
+    "nro_pregunta": 943,
+    "source_hash": "27155b8776fd977393780541fa855251617ee414a05cfc2c8501d74310b3c6ca",
+    "texto_en": "A car recklessly crosses him forcing him to brake hard. What does he do?",
+    "alternativas_en": {
+      "A": "Ignore the mistake, stay calm and continue safely.",
+      "B": "Use the horn aggressively",
+      "C": "He's after you."
+    },
+    "explicacion_en": "Stay calm and act with road maturity."
+  },
+  {
+    "nro_pregunta": 944,
+    "source_hash": "1aee2bb964ffb985fbde3d487674e909d8fc4eb8d2c0f51b3ed8795ef9e6149b",
+    "texto_en": "Regarding night driving, it is correct: (Select several)",
+    "alternativas_en": {
+      "A": "Decreased ability to appreciate distances",
+      "B": "Limited vision increases risks",
+      "C": "The color of the pedestrian’s clothing influences their visibility"
+    },
+    "explicacion_en": "These are all correct statements about nighttime visibility."
+  },
+  {
+    "nro_pregunta": 947,
+    "source_hash": "ba90329c275d188dcf005268c6a96a40618aa1b4f53c5aab3ff7a20d62787300",
+    "texto_en": "With ice on the road, the stopping distance can be increased to:",
+    "alternativas_en": {
+      "A": "10 times more than the normal distance",
+      "B": "2 times",
+      "C": "5 times"
+    },
+    "explicacion_en": "The braking distance on ice rises up to 10 times."
+  },
+  {
+    "nro_pregunta": 948,
+    "source_hash": "1a76c3828563d204883c5c63eee9433da19af769d90790ee1ac504ffda0947f0",
+    "texto_en": "How to approach a curve when the roadway has ice?",
+    "alternativas_en": {
+      "A": "Slowly and gently",
+      "B": "Braking hard inside",
+      "C": "Using both brake and clutch"
+    },
+    "explicacion_en": "Drive slowly and smoothly."
+  },
+  {
+    "nro_pregunta": 951,
+    "source_hash": "261b989dd6c8465c818771da533b71f64e7fb0b6aff49d8216b3ef6f9cefef83",
+    "texto_en": "If you drive on the main road and a car leaves a dirt road, the obligation to give way is:",
+    "alternativas_en": {
+      "A": "The vehicle coming out of the dirt road",
+      "B": "Yours to come from the left",
+      "C": "Both equally"
+    },
+    "explicacion_en": "The car entering from unpaved road/land loses preference."
+  },
+  {
+    "nro_pregunta": 952,
+    "source_hash": "42af2163f0455b5143686996fadaf618e9c12b17a65beed055c95455743049e4",
+    "texto_en": "When is reverse driving allowed? (select several)",
+    "alternativas_en": {
+      "A": "When maneuver is indispensable to maintain free movement outside a crossing.",
+      "B": "To park or by explicit order of Carabinero at a junction",
+      "C": "When a highway exit failed"
+    },
+    "explicacion_en": "Reverse allowed only to clear road, park or by order of Carabinero."
+  },
+  {
+    "nro_pregunta": 954,
+    "source_hash": "c5f3fc103e08720808dc0b9bb7a38c797a3e8eaa8d9844c0f26c40f263b5b03b",
+    "texto_en": "Why passing on a straight of good pavement and little traffic is also dangerous?",
+    "alternativas_en": {
+      "A": "Because the speed of the vehicle coming in the opposite direction is often underestimated",
+      "B": "Because the car ahead will slow down.",
+      "C": "Because the straight runs out the brakes"
+    },
+    "explicacion_en": "Underestimating the speed of the front vehicle generates frontal crashes."
+  },
+  {
+    "nro_pregunta": 955,
+    "source_hash": "8b77d2ddc1f31141376d94f2a35b8604b69badc7d6a0f0dc2d2b606a9d6ad6d7",
+    "texto_en": "On the road, driving at a tracking distance of just 1 second is:",
+    "alternativas_en": {
+      "A": "High-risk irresponsibility",
+      "B": "Normal and recommended",
+      "C": "A good technique"
+    },
+    "explicacion_en": "1 second of separation is totally insufficient to react."
+  },
+  {
+    "nro_pregunta": 956,
+    "source_hash": "0ca3467e60efdafc9fa22884202357c210ba3045ac665ca8cd81e450593aa663",
+    "texto_en": "What combined maneuver can cause skating on a curve?",
+    "alternativas_en": {
+      "A": "Strong braking and high speed in wet road",
+      "B": "Driving slowly",
+      "C": "Slowly accelerate at the exit"
+    },
+    "explicacion_en": "Curving hard on wet ground causes skidding."
+  }
+]

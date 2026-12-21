@@ -1,0 +1,1056 @@
+[
+  {
+    "nro_pregunta": 1531,
+    "source_hash": "9ef17146996867db68801ae858b7d492287e233822ff47c1b0dc42036a4a3bcb",
+    "texto_en": "Under what conditions is it safe to transport children in the space behind the rear seats in a 3/5 door car?",
+    "alternativas_en": {
+      "A": "Never",
+      "B": "On short urban journeys",
+      "C": "If the seats are full"
+    },
+    "explicacion_en": "Prohibited and unsafe; this area lacks fasteners or structural resistance."
+  },
+  {
+    "nro_pregunta": 1533,
+    "source_hash": "27b1073835247be2556b4633de275062e2528ecbe879d33b8d72a091686b6921",
+    "texto_en": "When loading a trailer, what main precaution should you take?",
+    "alternativas_en": {
+      "A": "Even weight distribution",
+      "B": "Load everything forward",
+      "C": "Load it all back"
+    },
+    "explicacion_en": "Balanced load distribution prevents oscillations and detachments."
+  },
+  {
+    "nro_pregunta": 1534,
+    "source_hash": "693ba9cdfc49c54c7a793644109c318b5f31722bc978d9b06db89b31d64f0bcf",
+    "texto_en": "In a frontal crash without a belt, at what minimum speed is the impact equivalent to falling from a SECOND floor?",
+    "alternativas_en": {
+      "A": "30 km/h",
+      "B": "20 km/h",
+      "C": "40 km/h"
+    },
+    "explicacion_en": "At 30 km/h the frontal crash without a belt is equivalent to falling from a 2nd floor."
+  },
+  {
+    "nro_pregunta": 1536,
+    "source_hash": "60ecd8e3fa2c255d8b181b9249ee92e4e6019ccf25f128e96a836cc73f696c66",
+    "texto_en": "Bringing children under 12 years old or 8 years old without SRI back is legally a fault:",
+    "alternativas_en": {
+      "A": "Very serious.",
+      "B": "Grave",
+      "C": "Less severe"
+    },
+    "explicacion_en": "It is classified as a very serious fault."
+  },
+  {
+    "nro_pregunta": 1538,
+    "source_hash": "f2d22e80c88f381de07471c8139d98cfd42d277bf1488f04a49338d99c9f3836",
+    "texto_en": "Belong to a vehicle’s regulatory light system: (Select several)",
+    "alternativas_en": {
+      "A": "White or yellow fronts (high/low spots)",
+      "B": "Fixed and brake red rears",
+      "C": "Red or yellow rear turn"
+    },
+    "explicacion_en": "All are required regulatory lights in Chile."
+  },
+  {
+    "nro_pregunta": 1539,
+    "source_hash": "58adc585363906b5d739c942bb8faf1244bf0db50335608b96791970d06c61e6",
+    "texto_en": "Before a stretch of water flooded road, the appropriate measure is:",
+    "alternativas_en": {
+      "A": "Release the accelerator to reduce speed and maintain contact with the floor",
+      "B": "Accelerate Strongly",
+      "C": "Get down to measure the water"
+    },
+    "explicacion_en": "Slow down gently to avoid aquaplaning."
+  },
+  {
+    "nro_pregunta": 1540,
+    "source_hash": "df35099529098ab9d657afae8b0d3a4d2dfe7a452567fb47dcdcc3c9d9853f31",
+    "texto_en": "If drops of water fall through the exhaust pipe during a cold start, it means that:",
+    "alternativas_en": {
+      "A": "It is a normal phenomenon of condensation of water vapor from smoke.",
+      "B": "The butt is broken",
+      "C": "The engine melted."
+    },
+    "explicacion_en": "Normal condensation due to initial cold."
+  },
+  {
+    "nro_pregunta": 1541,
+    "source_hash": "9c4e23244c9a00b6480540c2026fc984ecb60b3429bfd0bed3eaeff833f6cf28",
+    "texto_en": "If the car's engine shuts down, what happens to the brakes equipped with servobrake?",
+    "alternativas_en": {
+      "A": "The car continues to brake but demands to press the pedal with much more physical force.",
+      "B": "Brake alone",
+      "C": "Losing the brakes completely"
+    },
+    "explicacion_en": "Without the motor vacuum, the assistance of the brake booster is lost and the pedal hardens."
+  },
+  {
+    "nro_pregunta": 1542,
+    "source_hash": "8369d4de4ebbc82df6826d20bed5638572ef0a32c0d4c22716756f3b14bf3a1e",
+    "texto_en": "On a clear road you notice that the temperature of the vehicle rises above normal.",
+    "alternativas_en": {
+      "A": "Break or failure of the fan belt/water pump",
+      "B": "Low oil",
+      "C": "Battery discharged"
+    },
+    "explicacion_en": "Cut strap stops the water pump causing overheating."
+  },
+  {
+    "nro_pregunta": 1543,
+    "source_hash": "6146ae79c05c4cc7fac658f686df762c5e6f8e99b01d99504908d4e5eeb8a9a8",
+    "texto_en": "Climbing a hill in an inappropriate speed change produces:",
+    "alternativas_en": {
+      "A": "Excess fuel consumption",
+      "B": "Brake failure",
+      "C": "Gearbox breakage"
+    },
+    "explicacion_en": "It requires the engine in inadequate revolutions increasing energy expenditure."
+  },
+  {
+    "nro_pregunta": 1544,
+    "source_hash": "999a26f23686643f9b33d6ebbd07ea522f3e5d79812b490e847de6e385fc3417",
+    "texto_en": "On a steep downhill slope, you should:",
+    "alternativas_en": {
+      "A": "Engage in the corresponding gear change (low gear) to use engine brake",
+      "B": "Tread the Clutch",
+      "C": "Abusing the foot brake"
+    },
+    "explicacion_en": "Low gear coupling to brake with the engine and avoid thermal fatigue of brakes."
+  },
+  {
+    "nro_pregunta": 1549,
+    "source_hash": "ea5b9fe43fe94ea67d9deb6289c6acb33d06a10ff0f0b94c6ad2d6664ea30fb7",
+    "texto_en": "What types of lights or spotlights are prohibited in vehicles?",
+    "alternativas_en": {
+      "A": "All those that lead to error or confusion in driving to other users",
+      "B": "Factory foggers",
+      "C": "The brake lights"
+    },
+    "explicacion_en": "Non-regulatory lights that disorient or dazzle."
+  },
+  {
+    "nro_pregunta": 1556,
+    "source_hash": "6fff4b03c837e7e915465b4b9c437d52c0cad0a0f662db4951574412707a5899",
+    "texto_en": "In order for the treads of the tires to wear evenly, it must be done:",
+    "alternativas_en": {
+      "A": "A periodic rotation of tires",
+      "B": "Retreading every 10,000 km",
+      "C": "Redrawing of grooves"
+    },
+    "explicacion_en": "Rotating the position of the wheels distributes even wear."
+  },
+  {
+    "nro_pregunta": 1559,
+    "source_hash": "435c78f929d1d413a29c100ac6daad2b638164ecf5fa86b357b6fb1059f1f2ba",
+    "texto_en": "For effective seat belt placement: (Select several)",
+    "alternativas_en": {
+      "A": "Must be securely fastened, not hooked or folded",
+      "B": "The lower part should not cover the abdomen, but rest on the pelvis",
+      "C": "It should not have excessive play"
+    },
+    "explicacion_en": "These are all safe belting rules."
+  },
+  {
+    "nro_pregunta": 1560,
+    "source_hash": "edd551a78eb67a5d7939fc09cb1428d472c499c671d87fa43017f69e3122a250",
+    "texto_en": "When the exhaust pipe blows out 'blue' smoke, it means that the engine is:",
+    "alternativas_en": {
+      "A": "Burning oil",
+      "B": "Bad carburetted",
+      "C": "Not knitted"
+    },
+    "explicacion_en": "Blue smoke indicates passage of lubricant into the combustion chambers."
+  },
+  {
+    "nro_pregunta": 1562,
+    "source_hash": "654dc0b2412379504d2594baf9297548607b5531aad673c9da70aa97ff926b18",
+    "texto_en": "What requirements and documents must be submitted to take the Class B license exam? (Select several)",
+    "alternativas_en": {
+      "A": "Current ID card",
+      "B": "Accrediting residency in the commune",
+      "C": "Certificate of studies equal to or greater than 8th basic degree",
+      "D": "Be over 18 years old (or 17 with driver’s license and school)"
+    },
+    "explicacion_en": "Legal requirements for accreditation to the Municipal Transit Directorate."
+  },
+  {
+    "nro_pregunta": 1565,
+    "source_hash": "598905e0633706e17b3c4eb97003933c0771ec9b5dc0d59d4377b771e4d918e8",
+    "texto_en": "If the vehicle alternator stops running:",
+    "alternativas_en": {
+      "A": "The battery will be progressively discharged until the electrical systems are turned off.",
+      "B": "The engine shuts off instantly",
+      "C": "Spark plugs wear out"
+    },
+    "explicacion_en": "The alternator powers the electricity and charges the battery; if it fails, the battery runs out."
+  },
+  {
+    "nro_pregunta": 1566,
+    "source_hash": "abf42be6cdac5b254f18ec7ebebe7890625978a6766cdffcb556a2fa90b241a5",
+    "texto_en": "Regarding the use of vehicle lights, it is correct to state that: (Select several)",
+    "alternativas_en": {
+      "A": "They light up half an hour after sunset and up to half an hour before sunrise.",
+      "B": "High beams are used only in rural areas when you don’t love them.",
+      "C": "It is advisable to bring low lights on even during the day"
+    },
+    "explicacion_en": "All are official rules and recommendations on road lighting."
+  },
+  {
+    "nro_pregunta": 1567,
+    "source_hash": "aa5c99a4dbe90676dc76564c2acf480f9af87661680c77dea005d74c041bce07",
+    "texto_en": "The lack of tension in the belt of the fan/water pump causes:",
+    "alternativas_en": {
+      "A": "Engine reheating",
+      "B": "Loss of brake power",
+      "C": "Clutch failure"
+    },
+    "explicacion_en": "Loose strap skates and does not move the water pump properly."
+  },
+  {
+    "nro_pregunta": 1571,
+    "source_hash": "65798c51603a073f99c45d6b1556a975c49948d2db20bc7a5ac0b63672631947",
+    "texto_en": "What does a red x (X) signal on a variable message signal located on a lane indicate?",
+    "alternativas_en": {
+      "A": "That the lane is closed to traffic",
+      "B": "That the lane is enabled",
+      "C": "Which should speed up"
+    },
+    "explicacion_en": "The red X indicates a prohibition to enter/transit through that lane (closed lane)."
+  },
+  {
+    "nro_pregunta": 1572,
+    "source_hash": "50147ce2ed97beb4209bf856432b7aa32f3bc0dd377301406089e841ff6367d1",
+    "texto_en": "If you want to drive at a constant and efficient speed on the road, you should prefer:",
+    "alternativas_en": {
+      "A": "Use the highest possible gear within the proper engine range",
+      "B": "Using low gears to hold the car",
+      "C": "Indifferent"
+    },
+    "explicacion_en": "High gear at constant speed minimizes RPM rate and saves fuel."
+  },
+  {
+    "nro_pregunta": 1573,
+    "source_hash": "1234a3221990dec63d5c90c39ab1dac0a11b5beae6a4eba0074539a29d461933",
+    "texto_en": "At what times should you slow down when driving?",
+    "alternativas_en": {
+      "A": "Whenever pavement, weather, visibility conditions change or you have to give way",
+      "B": "Never if you don't see a disc Stop",
+      "C": "Only when there are policemen"
+    },
+    "explicacion_en": "Continuous adaptation of speed to environmental risks."
+  },
+  {
+    "nro_pregunta": 1575,
+    "source_hash": "73feda7275f4966adba4fd5c67fe6ba2cbb9835085ff33eb90c63e62a23ef233",
+    "texto_en": "What does the obligation to yield at an intersection mean?",
+    "alternativas_en": {
+      "A": "Ensure that the preferred user does not have to change their speed or trajectory",
+      "B": "Pass quickly if the other car comes far",
+      "C": "Speed up before the other passes"
+    },
+    "explicacion_en": "Giving way is to ensure that whoever takes priority continues his or her march without altering speed or course."
+  },
+  {
+    "nro_pregunta": 1576,
+    "source_hash": "520cd242a8b3fb5cb13e1a554ccf08d87509f24d264bbf031516564bf58b0a99",
+    "texto_en": "If a trailer disengages while driving in a straight line during braking, inertia will cause:",
+    "alternativas_en": {
+      "A": "The trailer is diverted to the side of the roadway",
+      "B": "Step back immediately",
+      "C": "Go straight without diverting"
+    },
+    "explicacion_en": "Uncoupled and steerless, the trailer loses stability and deviates laterally."
+  },
+  {
+    "nro_pregunta": 1577,
+    "source_hash": "9a6db0bf71a4f0cd3e662221acf3476b8db882ccadac83f28ddcf8fb1f2d2edf",
+    "texto_en": "Is a vehicle allowed to park on the sidewalk?",
+    "alternativas_en": {
+      "A": "No time or circumstance",
+      "B": "Only by day",
+      "C": "Only at night"
+    },
+    "explicacion_en": "The sidewalk is intended for the exclusive use of pedestrians; parking on it is always prohibited."
+  },
+  {
+    "nro_pregunta": 1582,
+    "source_hash": "1aa9d52212bb243baf2cbea071c20abfa9bdb288851acedd47cd536448bcc959",
+    "texto_en": "Which of the following behaviors constitutes a VERY SERIOUS traffic offense?",
+    "alternativas_en": {
+      "A": "Driving a vehicle without a single patent plate",
+      "B": "Driving with low daytime lights",
+      "C": "Use hands-free system"
+    },
+    "explicacion_en": "Passing without patents is a very serious crime/infraction."
+  },
+  {
+    "nro_pregunta": 1585,
+    "source_hash": "34b61d45eac87ae1dbc0027458e2f09a66da2856af21e2e0e33867760b67138b",
+    "texto_en": "Why does fuel consumption increase in traffic congestion?",
+    "alternativas_en": {
+      "A": "Because the driver is forced to brake and accelerate repeatedly",
+      "B": "By moving slowly",
+      "C": "To use the first gear"
+    },
+    "explicacion_en": "Stops and continuous starts require repeated injections of gasoline into the engine."
+  },
+  {
+    "nro_pregunta": 1586,
+    "source_hash": "eeb6987bd455967e24e3a6782317bedd66a66951d0c9305a5049a2241d23130c",
+    "texto_en": "What is the safest way to get a 2- or 3-year-old in a car?",
+    "alternativas_en": {
+      "A": "In the back seat, in a suitable safety seat (SRI)",
+      "B": "In the arms of the companion",
+      "C": "In the front seat with belt"
+    },
+    "explicacion_en": "Backseat certified SRI is the safe method."
+  },
+  {
+    "nro_pregunta": 1587,
+    "source_hash": "5a1359e869379360bcba3dad7f4dc3bc7bc35a7e8f8864ac6e49183e0eaa495e",
+    "texto_en": "After passing a deep puddle, which pedal should be operated repeatedly and gently to dry the brakes?",
+    "alternativas_en": {
+      "A": "The foot brake pedal",
+      "B": "The clutch pedal",
+      "C": "The accelerator"
+    },
+    "explicacion_en": "A gentle brake 'pump' evaporates the water by friction."
+  },
+  {
+    "nro_pregunta": 1588,
+    "source_hash": "f7ae0c2fe9db407032cff1f285d48dec7d2260759fa93231b41ca7a6967d6b5e",
+    "texto_en": "Trailers with a load capacity greater than 750 kilos must have their own brakes.",
+    "alternativas_en": {
+      "A": "Yes",
+      "B": "No",
+      "C": "No, the brakes of the towing vehicle are sufficient, whatever the capacity of the trailer."
+    },
+    "explicacion_en": "Yes, the law requires its own brakes on 750 kg of cargo."
+  },
+  {
+    "nro_pregunta": 1589,
+    "source_hash": "14d43ea4180bfae857bf626dbcaf5c53219d9e0eb8fe3f5207c057a14c3ee410",
+    "texto_en": "If the engine is overheated while running, this may be due to:",
+    "alternativas_en": {
+      "A": "Clogged cooling circuit or loose/broken water pump belt",
+      "B": "Low battery",
+      "C": "Spilled brake fluid"
+    },
+    "explicacion_en": "Failures in refrigerant circulation cause overheating."
+  },
+  {
+    "nro_pregunta": 1591,
+    "source_hash": "0233643269d552893e43bb5dbc53d2fe11a9c41681a57488fff6ae1ac9b135e8",
+    "texto_en": "What does the 'Vision Zero' principle set out within the Safe System approach?",
+    "alternativas_en": {
+      "A": "Reduce to zero the number of deaths and serious injuries from traffic accidents",
+      "B": "Zero CO2 emissions",
+      "C": "Tolerating a minimum of accidents"
+    },
+    "explicacion_en": "Vision Zero: No death or severe injury is acceptable in transit."
+  },
+  {
+    "nro_pregunta": 1592,
+    "source_hash": "f4416e710e923c2926eadb497b885c631d85dec50b2c2ddb51e48785ecffee8b",
+    "texto_en": "The fundamental ethical principle of the ‘Safe System’ approach in Chile states that:",
+    "alternativas_en": {
+      "A": "Deaths and serious injuries in traffic are totally unacceptable and preventable.",
+      "B": "Drivers are the only ones to blame for every accident.",
+      "C": "Cameras should be placed at all corners."
+    },
+    "explicacion_en": "The Safe System assumes that erring is human, but dying should not be an option."
+  },
+  {
+    "nro_pregunta": 1593,
+    "source_hash": "6781ae59d250f6c106140c366551d8554af335a578236e1edafcba4cc094fa62",
+    "texto_en": "Which of the following is NOT part of the pillars of the Safe Transit System?",
+    "alternativas_en": {
+      "A": "Controlling the price of fuel",
+      "B": "Safe roads and roads",
+      "C": "Secure users and speeds"
+    },
+    "explicacion_en": "The pillars are: safe users, safe vehicles, safe roads and safe speeds."
+  },
+  {
+    "nro_pregunta": 1596,
+    "source_hash": "c2ef85eaf473cd89b8b91440384a3fd1d0c7738621a6bbdb1a62038e757ba9df",
+    "texto_en": "Which auxiliary system reduces the physical effort required to turn the steering wheel of the car?",
+    "alternativas_en": {
+      "A": "Power steering (assisted steering)",
+      "B": "The Servo Brake",
+      "C": "The Automatic Box"
+    },
+    "explicacion_en": "The steering (assisted) facilitates the rotation of wheels."
+  },
+  {
+    "nro_pregunta": 1597,
+    "source_hash": "73b70dbcb630cde4bbfdf80fc5d7825da3795e06105f8e094ab7a284640cf76d",
+    "texto_en": "The speeds obtained in each gear vary from one car to another according to its transmission and engine.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The gearbox and gearbox ratio alters the RPM according to model."
+  },
+  {
+    "nro_pregunta": 1599,
+    "source_hash": "6e34113522865b7d96a5dd051b0c8f382f7ee21e8f39dfbcc5b4b8f6d8cdaf03",
+    "texto_en": "If a traffic accident occurs, the person who is not wearing a seat belt has:",
+    "alternativas_en": {
+      "A": "300% more likely to die and 1,300% more likely to suffer spinal cord injury",
+      "B": "The same risk as with a belt.",
+      "C": "Lower risk"
+    },
+    "explicacion_en": "CONASET statistics: +300% risk of death and +1300% of spinal trauma."
+  },
+  {
+    "nro_pregunta": 1600,
+    "source_hash": "84468d47166b41c5f84521b6924c457fa7d562e7cc4f9bbd3acb39f16fb7321a",
+    "texto_en": "When a vehicle takes a curve, which of the following factors do they influence the centrifugal force?",
+    "alternativas_en": {
+      "A": "The speed of the vehicle",
+      "B": "The radius of the curve",
+      "C": "Body colour and number of passengers."
+    },
+    "explicacion_en": "Speed and radius directly determine the magnitude of the centrifugal force."
+  },
+  {
+    "nro_pregunta": 1603,
+    "source_hash": "7127739cdc37d4ba3a38d8ec7a7f3ab7d2b5b90948c29c8d2386445e2b9a704c",
+    "texto_en": "What is an advantage of a four-wheel drive vehicle (4x4) compared to other vehicles?",
+    "alternativas_en": {
+      "A": "Better handling and adhesion on difficult pavements (mud, snow, gravel)",
+      "B": "Lower fuel consumption",
+      "C": "Increased maximum load capacity"
+    },
+    "explicacion_en": "The 4x4 drive distributes torque on both axles, giving better traction on terrain or low-grip surfaces."
+  },
+  {
+    "nro_pregunta": 1605,
+    "source_hash": "0536f706ebe9734e9ad74cc9da63cc79d2edcebec0c4f4619764fa3ff7d61b90",
+    "texto_en": "Emergency braking is defined as:",
+    "alternativas_en": {
+      "A": "Full braking in the shortest possible time and distance",
+      "B": "Partial braking at high speed",
+      "C": "A total braking gradually lowering the speed"
+    },
+    "explicacion_en": "The emergency braking seeks to stop the car completely in the shortest possible stretch to avoid an accident."
+  },
+  {
+    "nro_pregunta": 1607,
+    "source_hash": "2cf6d44658b49caf13b7b8e8fe11cb633e9af2c3c69b44a2c1dfb394e91b9fc2",
+    "texto_en": "What should a person’s attitude be when driving a car?",
+    "alternativas_en": {
+      "A": "Aggressive and competitive",
+      "B": "Carefree and relaxed",
+      "C": "Of consideration and respect for others and herself"
+    },
+    "explicacion_en": "Road safety requires a respectful, conscious, calm and preventive attitude."
+  },
+  {
+    "nro_pregunta": 1610,
+    "source_hash": "85fcadfd7cad59e79ec601cba6e578e69104a380f28f8d1778f964d2dd748503",
+    "texto_en": "Which of the following risk factors can cause loss of control of the vehicle? (select several)",
+    "alternativas_en": {
+      "A": "Inadequate speed for the road",
+      "B": "Use of alcohol, drugs or sedative drugs",
+      "C": "Fatigue, tiredness, or distractions at the wheel"
+    },
+    "explicacion_en": "Excessive speed, alcohol/drugs, fatigue and distractions are the main triggers for loss of control."
+  },
+  {
+    "nro_pregunta": 1611,
+    "source_hash": "55bf726bee1ee8ebcf67d152dc52f9f6b32a14e315e27c237571f669271178f3",
+    "texto_en": "What is the main cause of fatal or serious traffic accidents?",
+    "alternativas_en": {
+      "A": "Unforeseen mechanical failures in vehicles",
+      "B": "Extreme weather conditions",
+      "C": "Human Faults and Mistakes of Drivers with Misperception of Risk"
+    },
+    "explicacion_en": "About 90% of traffic accidents are directly due to human failures and errors."
+  },
+  {
+    "nro_pregunta": 1612,
+    "source_hash": "359d99513ae06fbebd5765c4e8c3e671df14fc82612fc336cbaf08b9b7feeda7",
+    "texto_en": "What fundamental principle should guide the driving of a vehicle?",
+    "alternativas_en": {
+      "A": "The speed of arrival",
+      "B": "Caution",
+      "C": "Aggressiveness to impose the step"
+    },
+    "explicacion_en": "Caution is the cornerstone of road safety and defensive driving."
+  },
+  {
+    "nro_pregunta": 1614,
+    "source_hash": "f5ff43c95a2c2789efc06d7ef429b624d6162eecd1eb251e004873dad80dffe1",
+    "texto_en": "What is the perception of risk in most people who drive?",
+    "alternativas_en": {
+      "A": "Matches exactly the real risk",
+      "B": "It is above the real risk.",
+      "C": "It is below the actual risk."
+    },
+    "explicacion_en": "Most drivers underestimate the real dangers (perception below risk), generating false confidence."
+  },
+  {
+    "nro_pregunta": 1616,
+    "source_hash": "3a8ea78662b6bbf0fc81e7eb19599f9b18a87989df3039dbef56f042f350e765",
+    "texto_en": "What is the best defense in driving a vehicle?",
+    "alternativas_en": {
+      "A": "Driving only during the day",
+      "B": "See and be visible, using prevention as the main defense",
+      "C": "Accelerating to escape unforeseen events"
+    },
+    "explicacion_en": "Active prevention and the principle of 'seeing and being seen' constitute the best defensive shield."
+  },
+  {
+    "nro_pregunta": 1619,
+    "source_hash": "b6f3360aa7c26ec1a535bd0628895ca3e9d6f62341a31da9bf78b695f38626d1",
+    "texto_en": "Which of the following correctly describes how the body metabolizes alcohol?",
+    "alternativas_en": {
+      "A": "Can be accelerated by drinking coffee or cold showers",
+      "B": "Metabolism cannot be accelerated and occurs at a steady rate determined by the liver.",
+      "C": "Accelerates by smoking or eating sweets"
+    },
+    "explicacion_en": "Alcohol is metabolized at a fixed rate (approx. 0.1 g/l/hour) and there are no home remedies to speed it up."
+  },
+  {
+    "nro_pregunta": 1620,
+    "source_hash": "f8cb39cc81821eb65ad78bd4938593fef496a8dd871f5a4e8b604749cade2e7e",
+    "texto_en": "What does it mean to have the ability to reason and make decisions when driving?",
+    "alternativas_en": {
+      "A": "Ignoring the danger signs",
+      "B": "Evaluate complex traffic situations and make informed and safe decisions",
+      "C": "Make impulsive decisions"
+    },
+    "explicacion_en": "Good judgment at the wheel balances reflexes with prudence to solve complex scenarios."
+  },
+  {
+    "nro_pregunta": 1622,
+    "source_hash": "d18a457104eeb6cb3b0c72a03fe59308e2ebb90d01d51a6661854b04a6a46dcb",
+    "texto_en": "In order to transfer insurance to children, the child restraint system (CRS) must be chosen considering: (select several)",
+    "alternativas_en": {
+      "A": "Weight, height and stage of development of the child",
+      "B": "Official certification and accreditation held by the SRI",
+      "C": "Compatibility with the vehicle and its anchorage systems (ISOFIX/LATCH/Belt)"
+    },
+    "explicacion_en": "All are prerequisites when choosing a suitable SRI."
+  },
+  {
+    "nro_pregunta": 1624,
+    "source_hash": "5b0b9a9e28f1de2028948a0954b1ea4368f37722fa5c5085475db63a0d5f9d44",
+    "texto_en": "Why is it important to be constantly cautious about finding obstacles on the road?",
+    "alternativas_en": {
+      "A": "Because obstacles are always indicated",
+      "B": "Because in certain circumstances it can be very difficult to detect pedestrians, animals or objects in time.",
+      "C": "Animals are always easy to see."
+    },
+    "explicacion_en": "Low visibility conditions or curves can hide surprises on the road without warning."
+  },
+  {
+    "nro_pregunta": 1628,
+    "source_hash": "263bdc03d900b27c0661519a7b0c521f088a88bcae5ae741c71db5d72cbe04f7",
+    "texto_en": "Which of the following correctly describes a penalty imposed by the Emilia Law (2014)?",
+    "alternativas_en": {
+      "A": "Only apply low fines",
+      "B": "Grants temporary licenses to repeat offenders",
+      "C": "Imposes at least one year in prison for drunk drivers who cause serious injury or death"
+    },
+    "explicacion_en": "The Emilia Law requires at least 1 year of effective imprisonment in case of death or serious injury due to drunkenness."
+  },
+  {
+    "nro_pregunta": 1633,
+    "source_hash": "4ede2dca1e65433a637e12e86bc1ce5507f1c3558e5ea7f90259ddd4c1b8f11c",
+    "texto_en": "What side effect can antihistamines cause on driving ability?",
+    "alternativas_en": {
+      "A": "May cause increased drowsiness and slow reflexes",
+      "B": "Increases lucidity",
+      "C": "They have no effect"
+    },
+    "explicacion_en": "They produce drowsiness and delay in response times."
+  },
+  {
+    "nro_pregunta": 1635,
+    "source_hash": "768420a3bc0f3f08a536908b32dc7dae7c8313fd29fd47ffd775f31e38b7930a",
+    "texto_en": "What are the diseases that are most at risk for affecting your ability to drive safely?",
+    "alternativas_en": {
+      "A": "Heart, respiratory, neurological and mental disorders",
+      "B": "Mild allergies",
+      "C": "Skin problems"
+    },
+    "explicacion_en": "Severe heart, nervous system, or respiratory conditions directly compromise the control of the car."
+  },
+  {
+    "nro_pregunta": 1636,
+    "source_hash": "f478d79f584b2cbda09a9def11a2bf184bd7c850a490551a5d9077b616f777bb",
+    "texto_en": "What side effect can antihistamines cause on driving ability?",
+    "alternativas_en": {
+      "A": "May cause increased drowsiness and slow reflexes",
+      "B": "Increases lucidity",
+      "C": "They produce drowsiness and delay in response times."
+    },
+    "explicacion_en": "They produce drowsiness and delay in response times."
+  },
+  {
+    "nro_pregunta": 1639,
+    "source_hash": "1d03f3a82c7c98b6e744bfa57f62bffaa369a02b751ae60bde90008eddc7402c",
+    "texto_en": "Why should you be especially careful about blind spots in your vehicle?",
+    "alternativas_en": {
+      "A": "Because you might not see a cyclist or other vulnerable user",
+      "B": "Because they affect speed.",
+      "C": "And they turn away from the guidance."
+    },
+    "explicacion_en": "In blind spots, cyclists, motorcycles or pedestrians may be invisible."
+  },
+  {
+    "nro_pregunta": 1640,
+    "source_hash": "c3a0efa35a420b801094a975f73539fb538ea8220e9f0f2d0c2d7eb0014d292a",
+    "texto_en": "What actions can you NOT perform on a bike path as a motor vehicle driver?",
+    "alternativas_en": {
+      "A": "Neither moving nor stopping at them",
+      "B": "Parking Only",
+      "C": "Only circular"
+    },
+    "explicacion_en": "The bicycle lanes are exclusively for use for cycles; it is forbidden to walk or stop on them."
+  },
+  {
+    "nro_pregunta": 1644,
+    "source_hash": "9806390567f5449e3520e1264618ed1edee8e95f85d219274ab254f61765e3d3",
+    "texto_en": "At a non-semaphorized crossing, a vehicle will turn left and a pedestrian will cross by zebra crossing. Who has preference?",
+    "alternativas_en": {
+      "A": "The pedestrian crossing the zebra crossing",
+      "B": "The vehicle that will turn",
+      "C": "Both advance at the same time."
+    },
+    "explicacion_en": "The pedestrian in zebra crossing has absolute preference over the vehicle that turns."
+  },
+  {
+    "nro_pregunta": 1645,
+    "source_hash": "345c52d311e65d0aaa47ed523cb7d6e9825830afc9a6f35c41ab817bfb001d3f",
+    "texto_en": "What special risk does it increase for seniors when driving in complex traffic situations?",
+    "alternativas_en": {
+      "A": "They suffer more risk of accidents due to a slower processing of environmental information",
+      "B": "They are not at risk",
+      "C": "They have faster reactions than young people"
+    },
+    "explicacion_en": "Brain processing of multiple information becomes more leisurely in older people."
+  },
+  {
+    "nro_pregunta": 1646,
+    "source_hash": "b494e2f2964e7401b7a56b0fa797efb3c183e502e5b8d4b54deafd7cb0b39df8",
+    "texto_en": "What should you do in the vicinity of a cyclist walking on the sidewalk?",
+    "alternativas_en": {
+      "A": "Keep attention and slow down, as it could unexpectedly enter the roadway",
+      "B": "Ignore it",
+      "C": "Accelerate"
+    },
+    "explicacion_en": "Anticipate the cyclist’s entry into the street."
+  },
+  {
+    "nro_pregunta": 1647,
+    "source_hash": "ccf691bb8b73d44abefd8d1d62b177054db6d526b7fb11989bb9c958b73f611a",
+    "texto_en": "If a cyclist is in a traffic accident, what should you do with their helmet?",
+    "alternativas_en": {
+      "A": "Do not remove the helmet unless there is a vital risk or ordered by rescue personnel.",
+      "B": "Take it out immediately to air it out",
+      "C": "Adjust it tighter"
+    },
+    "explicacion_en": "Do not remove the helmet to an injured person so as not to aggravate possible cervical injuries."
+  },
+  {
+    "nro_pregunta": 1649,
+    "source_hash": "af1fcd8c39d26e468c1c99a5b915f0150826bab95cd440c0a7874fef32b72164",
+    "texto_en": "How does the traffic regulations define a ‘cyclist’?",
+    "alternativas_en": {
+      "A": "Anyone who uses a cycle (bike, scooter, skates, etc.) to transport themselves",
+      "B": "Only those who use a sports bike",
+      "C": "Pedestrians with skateboards"
+    },
+    "explicacion_en": "Any person in charge of driving a cycle (bicycle, fine electric scooter, etc.)."
+  },
+  {
+    "nro_pregunta": 1653,
+    "source_hash": "db2a003bda28170f40da7d149c34528b92c315cc0ce4eee8afb4401c099cefed",
+    "texto_en": "What is the main safety element for a cyclist that decreases by up to 3 times head injuries?",
+    "alternativas_en": {
+      "A": "The safety helmet",
+      "B": "The Reflective Vest",
+      "C": "The gloves"
+    },
+    "explicacion_en": "The helmet reduces the severity of head trauma 3 times."
+  },
+  {
+    "nro_pregunta": 1655,
+    "source_hash": "cbfa1fea1212c8c820ed031c2359c30757c8c9f49a7f534c1bdf52beafc78158",
+    "texto_en": "Up to what age or size is the use of Child Restraint Systems (CRS) mandatory in Chile?",
+    "alternativas_en": {
+      "A": "Up to and including 8 years old (one day before age 9) or less than 135 cm tall and 33 kg in weight",
+      "B": "Up to 12 years",
+      "C": "Up to 5 years"
+    },
+    "explicacion_en": "Child restraint system required up to and including age 8 (or ≤ 135 cm / 33 kg)."
+  },
+  {
+    "nro_pregunta": 1658,
+    "source_hash": "aac18fadbe53dd1e70f8ccc8678ba775e9e84cdd9f353fad158b195b01b0e2fb",
+    "texto_en": "Why should you slow down near an ice cream or candy cart?",
+    "alternativas_en": {
+      "A": "Children can run excitedly to the car without looking at traffic.",
+      "B": "Because cars occupy the street.",
+      "C": "Because they move fast"
+    },
+    "explicacion_en": "Infantile impulsivity near candy carts generates surprising road crossings."
+  },
+  {
+    "nro_pregunta": 1659,
+    "source_hash": "90b0540e10583ea28dd7a866836c792cc83477155ffe28e1927989467dd19562",
+    "texto_en": "If you are pregnant, how should you NOT wear a seat belt?",
+    "alternativas_en": {
+      "A": "Passing the lower band directly over the bulging belly",
+      "B": "Placing the lower band tightly over the pelvis/thigh",
+      "C": "Passing the diagonal band between the breasts towards the shoulder"
+    },
+    "explicacion_en": "Never rest the strap directly on your belly; the pelvic band should go down on your hips."
+  },
+  {
+    "nro_pregunta": 1660,
+    "source_hash": "1bb0e541db3d3c3d5a8612e85f185fc4e375bd3ac1b670e09c7bca1d8ccf91d5",
+    "texto_en": "When driving near pedestrians, you should be aware that:",
+    "alternativas_en": {
+      "A": "Any pedestrian may present a visible or non-visible disability, demanding cautious driving.",
+      "B": "Everyone sees and hears perfectly.",
+      "C": "Only the elderly have problems."
+    },
+    "explicacion_en": "Hearing or cognitive disabilities are not always physically noticeable."
+  },
+  {
+    "nro_pregunta": 1667,
+    "source_hash": "9387489c3012733c0a40c7f14a66d32bf3c6a7cd1d168def44f9871f5616e90b",
+    "texto_en": "Before turning on the indicator to change lanes, you should:",
+    "alternativas_en": {
+      "A": "Verify by mirrors and blind spot that the maneuver is safe",
+      "B": "Accelerate Strongly",
+      "C": "Change lanes immediately"
+    },
+    "explicacion_en": "Check the availability of space in the neighboring lane first before signaling."
+  },
+  {
+    "nro_pregunta": 1669,
+    "source_hash": "475692de19be69d5abce687f26356318949bf6430094b118708eb3f7bea4986b",
+    "texto_en": "When should you turn on the flashing emergency lights?",
+    "alternativas_en": {
+      "A": "When your vehicle has been damaged or poses an obstruction/risk",
+      "B": "To park in double row",
+      "C": "When in a hurry"
+    },
+    "explicacion_en": "Flash lights intended to warn of faults, accidents or risk obstructions."
+  },
+  {
+    "nro_pregunta": 1671,
+    "source_hash": "3883271e04298681a4cd281e1d46da289a42a1f61b1aedeef332ca4d60df481e",
+    "texto_en": "When is parking allowed on the left side of the roadway?",
+    "alternativas_en": {
+      "A": "Only when there is an official signage that expressly allows it",
+      "B": "As long as the street is one-way",
+      "C": "When there are no cars on the right"
+    },
+    "explicacion_en": "The general rule requires parking on the right; on the left only with an explicit 'E' sign."
+  },
+  {
+    "nro_pregunta": 1672,
+    "source_hash": "5c5720d82d633ff82f6424ef13251cab043cb08bb74faf0a3d4f8632b662e963",
+    "texto_en": "When facing a line of cars in the opposite direction headed by a truck, you should stay well to the right because:",
+    "alternativas_en": {
+      "A": "A vehicle in the opposite row could rush out to overtake by invading its lane",
+      "B": "The truck is going to bend.",
+      "C": "It is mandatory to go by the shoulder"
+    },
+    "explicacion_en": "Anticipate impatient cars after a slow vehicle attempting blind overtaking."
+  },
+  {
+    "nro_pregunta": 1673,
+    "source_hash": "236ef0a64a6496791dc73e768f981e493f045576a754aacfc3bc5b9825be709a",
+    "texto_en": "An inverted white triangle marked on the pavement indicates:",
+    "alternativas_en": {
+      "A": "Sign the Step",
+      "B": "Stop Sign",
+      "C": "Parking area"
+    },
+    "explicacion_en": "Horizontal demarcation equivalent to the signal GIVE THE STEP."
+  },
+  {
+    "nro_pregunta": 1674,
+    "source_hash": "cf58d7ff0af4669eedb3c929f0eec7d57a7031fa27aeed5bfd2d212f85f9b1c1",
+    "texto_en": "How much real time is saved by increasing the speed from 60 km/h to 80 km/h on a 10 km stretch?",
+    "alternativas_en": {
+      "A": "2 minutes and 30 seconds",
+      "B": "10 minutes",
+      "C": "5 minutes"
+    },
+    "explicacion_en": "The time gained at higher speed on short journeys is insignificant compared to the risk."
+  },
+  {
+    "nro_pregunta": 1675,
+    "source_hash": "0404c6509d93e6a17713c4f91ad14a1873cc89a1f6cd16cb7ccef0729253ea17",
+    "texto_en": "If your vehicle’s trailer begins to zigzag, you should:",
+    "alternativas_en": {
+      "A": "Slowly release the accelerator until stability is restored.",
+      "B": "Stopping dry",
+      "C": "Accelerate Strongly"
+    },
+    "explicacion_en": "Slow down progressively without braking."
+  },
+  {
+    "nro_pregunta": 1676,
+    "source_hash": "67b767dde711cf4260160bfc97cc8274065084cc75e9b94a87dd09a3a5a88588",
+    "texto_en": "What factor influences the possibility of discovering in time an obstacle driven in the dark?",
+    "alternativas_en": {
+      "A": "The power and correct regulation of the vehicle lights",
+      "B": "The octane of gasoline",
+      "C": "The type of tyres"
+    },
+    "explicacion_en": "Well-regulated lights increase night vision distance."
+  },
+  {
+    "nro_pregunta": 1679,
+    "source_hash": "53976396b678acf41e9e4ac725ee09f31f90b6e981173ba5e0340d3ecf846cd1",
+    "texto_en": "To improve adhesion on snowy roads it is recommended:",
+    "alternativas_en": {
+      "A": "Installing chains on the drive wheels",
+      "B": "Deflate the tires in half",
+      "C": "Always put chains only behind"
+    },
+    "explicacion_en": "Chains on the drive wheels ensure grip on snow/ice."
+  },
+  {
+    "nro_pregunta": 1680,
+    "source_hash": "7f4a15b58533cc5a57a330f9d157f021d93b6ce7ae476fa7e52b69eb84f3b184",
+    "texto_en": "Licensed Class B, what is the weight restriction for driving a car with a light trailer?",
+    "alternativas_en": {
+      "A": "That the total weight set (car + trailer) does not exceed 3,500 kg",
+      "B": "That the trailer weighs more than 5,000 kg",
+      "C": "No limit"
+    },
+    "explicacion_en": "The combined weight of the power unit plus trailer must not exceed 3,500 kg."
+  },
+  {
+    "nro_pregunta": 1681,
+    "source_hash": "b84b9cc8de76fcea3ddd640a819a92e3d0656611ae197096e5056e3e5c856e58",
+    "texto_en": "Entering a tunnel is mandatory:",
+    "alternativas_en": {
+      "A": "Turn on the vehicle lights",
+      "B": "Turn off the lights if there is lighting inside",
+      "C": "Use only parking lights"
+    },
+    "explicacion_en": "Lights are always lit inside tunnels."
+  },
+  {
+    "nro_pregunta": 1684,
+    "source_hash": "459efd902a728cf712119689a03028e830c515f5963e97333370a56cad482e78",
+    "texto_en": "What happens to the grip of the tires when the road has snow?",
+    "alternativas_en": {
+      "A": "Adhesion is drastically reduced",
+      "B": "Stays the same",
+      "C": "Increases grip"
+    },
+    "explicacion_en": "Compacted or loose snow drastically decreases grip."
+  },
+  {
+    "nro_pregunta": 1690,
+    "source_hash": "f5cb294276d2d706851029bb3490543246d121a43709ff5c3c073c219c24aa55",
+    "texto_en": "If your car breaks down in the middle of the freeway lane and you are unable to move to the curb, you must:",
+    "alternativas_en": {
+      "A": "Turn on emergency lights and stay inside with your belt on",
+      "B": "Get off to walk down the road",
+      "C": "Pushing immediately"
+    },
+    "explicacion_en": "Stay inside the belted vehicle to protect yourself."
+  },
+  {
+    "nro_pregunta": 1691,
+    "source_hash": "ce12139bcbe8aab283c227b8b909514e0cc891c53198fe9b8652d6a5f41d8ba2",
+    "texto_en": "Regarding the driving posture, which of the following is an UNRELIEF posture?",
+    "alternativas_en": {
+      "A": "Tilt of the trunk forward",
+      "B": "Slightly flexed arms",
+      "C": "Left foot resting on the floor"
+    },
+    "explicacion_en": "Leaning forward subtracts support against the backrest and increases fatigue."
+  },
+  {
+    "nro_pregunta": 1692,
+    "source_hash": "61f6855c62407f9a9f0d464b84f0866199348b00db95dece2f707c50887e3a4c",
+    "texto_en": "What action generates unnecessary fuel expenditure when starting the car?",
+    "alternativas_en": {
+      "A": "Pressing the accelerator pedal when starting the engine",
+      "B": "Turn on without stepping on the accelerator",
+      "C": "Step on the clutch pedal"
+    },
+    "explicacion_en": "Accelerating contact in injection engines wastes gasoline."
+  },
+  {
+    "nro_pregunta": 1694,
+    "source_hash": "ed7f35bec4b52d9fb85007ffd0bfb02e5a2ab5040c4a0930c85cd3492c54abc9",
+    "texto_en": "Driving with the windows down modifies the aerodynamics of the vehicle causing:",
+    "alternativas_en": {
+      "A": "An increase in fuel consumption",
+      "B": "Lower consumption",
+      "C": "No change"
+    },
+    "explicacion_en": "It increases aerodynamic drag and gas mileage."
+  },
+  {
+    "nro_pregunta": 1695,
+    "source_hash": "d6d8a98fabd01a3aa94f48f399a5a071743d99b31218a999753a203bcfa36840",
+    "texto_en": "Why is it convenient to drive in high gears at constant speed?",
+    "alternativas_en": {
+      "A": "Because the engine rotates at lower RPM and consumes less fuel",
+      "B": "To gain more strength",
+      "C": "To go faster"
+    },
+    "explicacion_en": "High gear = low engine RPM = lower fuel consumption."
+  },
+  {
+    "nro_pregunta": 1697,
+    "source_hash": "a921133d235ed0572cc78e9c46f417c02286b5365c97db772969058391e3ed0b",
+    "texto_en": "On the fast track in good condition, what is the recommended follow up distance?",
+    "alternativas_en": {
+      "A": "One equivalent to the run in 3 seconds (3-second rule)",
+      "B": "The length of 1 car",
+      "C": "The length of 3 cars"
+    },
+    "explicacion_en": "The 3-second rule provides a sufficient safety margin."
+  },
+  {
+    "nro_pregunta": 1702,
+    "source_hash": "bdc50a52a98da72c25a8caf581689e95c5ad57cc88d7c88a92e1433cc995a34d",
+    "texto_en": "Which entity grants and registers the Unique Patent Plates (PPU) in Chile?",
+    "alternativas_en": {
+      "A": "The Civil Registration and Identification Service",
+      "B": "The Ministry of Transport",
+      "C": "The Municipality"
+    },
+    "explicacion_en": "The Civil Registry and Identification grants and registers patents."
+  },
+  {
+    "nro_pregunta": 1703,
+    "source_hash": "cd0b5ee99ec7205a30f0aa78bd3d8fae5f72582e1a2f49302cf6a3bbba236d62",
+    "texto_en": "Which of the following constitutes a very serious violation of child safety?",
+    "alternativas_en": {
+      "A": "Do not use the Child Restraint System (CRS) for children up to and including 8 years old",
+      "B": "Using SRI for a Child Under 10",
+      "C": "Wearing a belt for 12-year-olds"
+    },
+    "explicacion_en": "Transporting children up to 8 years without SRI is very serious."
+  },
+  {
+    "nro_pregunta": 1704,
+    "source_hash": "d0d7086f8102b6b87d1bfb032a79a2755cb24c8e70f05fa5d14615d9ae27da8d",
+    "texto_en": "If an injured person does not respond to stimuli and their tongue obstructs the airway, they should apply:",
+    "alternativas_en": {
+      "A": "The front-mention maneuver to clear the airway",
+      "B": "Compressions in the chest right away",
+      "C": "Put a pillow"
+    },
+    "explicacion_en": "The front-mention maneuver aligns the throat by moving the tongue to allow breathing."
+  },
+  {
+    "nro_pregunta": 1705,
+    "source_hash": "a8734c88c30f8477f93b60e476fe34d9a1a029d0dffe1b7c8b734ba80bc33840",
+    "texto_en": "In an electric vehicle, what action helps prevent the deterioration of the charging cable?",
+    "alternativas_en": {
+      "A": "Have the cable correctly so that it is not exposed to stomping or wheel crushes",
+      "B": "Keep it wet",
+      "C": "Never load it"
+    },
+    "explicacion_en": "Avoid stepping on or exposing the cable to vehicle crushes during charging."
+  },
+  {
+    "nro_pregunta": 1707,
+    "source_hash": "72deded8e5988f840290674f44e86de0b9c34100d9063153a49c4130a5ae18b4",
+    "texto_en": "According to the Traffic Law, which of the following actions is a GRAVITY violation?",
+    "alternativas_en": {
+      "A": "Have a child under 12 travel in the passenger seat (except single cabin)",
+      "B": "Have a 10-year-old child ride in the back seat with a belt",
+      "C": "Have a 9-year-old child use a lifter"
+    },
+    "explicacion_en": "Carrying a child under the age of 12 in the passenger seat is a very serious offence."
+  },
+  {
+    "nro_pregunta": 1708,
+    "source_hash": "0b1cb36ce754badc4e1ed19efd26d3d157d545f5dc0805e9030bff011fd32d85",
+    "texto_en": "Under the No Chat Act, what action is considered a very serious infringement?",
+    "alternativas_en": {
+      "A": "Driving a vehicle by manipulating a mobile phone device without a hands-free system",
+      "B": "Use factory integrated GPS",
+      "C": "Use hands-free integrated"
+    },
+    "explicacion_en": "Manipulating the cell phone without hands-free or temporary detention is a very serious offense."
+  },
+  {
+    "nro_pregunta": 1711,
+    "source_hash": "9605b4a9fb647922235968d6e37f346d069e706ef27291771039337b3e89911b",
+    "texto_en": "Truck is defined as a type of cargo vehicle intended exclusively for the transport of cargo on a platform fixed to the chassis.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Definition of the Law of Transit for trucks."
+  },
+  {
+    "nro_pregunta": 1712,
+    "source_hash": "04a61762a5c63331d75d4447070166fa22851e8f516cd1b995bd81c311700bd1",
+    "texto_en": "A driver is defined as a person who:",
+    "alternativas_en": {
+      "A": "Drive, drive, or control a motor vehicle on public roads or steer chair/shooting animals",
+      "B": "Just drive an automatic car",
+      "C": "Only the owner of the vehicle"
+    },
+    "explicacion_en": "Legal definition of driver in traffic law."
+  },
+  {
+    "nro_pregunta": 1715,
+    "source_hash": "4b4e988c2a573b7c11899e3fa51c502a81265d28a44f36fdf35358600c228bba",
+    "texto_en": "Parking light: continuous or flashing light that allows the vehicle to be identified when parked.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Legal definition of parking light."
+  },
+  {
+    "nro_pregunta": 1716,
+    "source_hash": "f931f1f7f99733e13771b8942f9227330e073bdf7370a9ae5453cc6f6f6f61ca",
+    "texto_en": "How is a roundabout defined?",
+    "alternativas_en": {
+      "A": "Common area where streets/avenues converge and whose internal traffic develops in a circular way",
+      "B": "A corner",
+      "C": "A parking area"
+    },
+    "explicacion_en": "Rotating intersection where the internal transit circulates in a single direction."
+  },
+  {
+    "nro_pregunta": 1718,
+    "source_hash": "9b467615934c5400c4de423ffa9bee1cce79ba1fab950314db35f4f586810a52",
+    "texto_en": "What is meant by urban area?",
+    "alternativas_en": {
+      "A": "Geographical area delimited and marked by the competent authority for the purposes of the Traffic Law",
+      "B": "Fields and plots",
+      "C": "high speed rail"
+    },
+    "explicacion_en": "A populated area whose urban boundaries are set by authority."
+  },
+  {
+    "nro_pregunta": 1721,
+    "source_hash": "946d49880c2948c8a4ff06cac49b16699862391ed3e99f1e48757736c3cffacc",
+    "texto_en": "How is the driver’s license defined?",
+    "alternativas_en": {
+      "A": "Official document authorizing a person to drive a motor vehicle",
+      "B": "The car's owner",
+      "C": "The SOAP Insurance Certificate"
+    },
+    "explicacion_en": "Document issued by the Municipality that empowers you to drive."
+  }
+]

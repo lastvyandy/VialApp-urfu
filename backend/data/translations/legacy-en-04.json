@@ -1,0 +1,1051 @@
+[
+  {
+    "nro_pregunta": 566,
+    "source_hash": "c82b7ad5fc35f296302c736d4ee91e56a042414de14affa29057dc45361555bd",
+    "texto_en": "When traveling in a group of motorcycles, if a member is delayed, the whole group must slow down so as not to lose it.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The group must wait or slow down in coordination."
+  },
+  {
+    "nro_pregunta": 567,
+    "source_hash": "c34214c0bf77c2777c7e1d10f1031585af06e5f1d427404e66bbecca998a8f37",
+    "texto_en": "The human ability to calculate driving distances depends on the sight perceiving light contours and colors.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Darkness or fog blur outlines altering the visual calculation."
+  },
+  {
+    "nro_pregunta": 569,
+    "source_hash": "c56f60f35c7556e905b424dab56f4d9815049d4abf83abdd704e8612fb12e1bb",
+    "texto_en": "With regard to the speed of circulation, at the lower speed of the vehicle:",
+    "alternativas_en": {
+      "A": "The total required stopping distance decreases",
+      "B": "Increases braking distance",
+      "C": "More space is taken when reacting"
+    },
+    "explicacion_en": "The lower the speed, the shorter the reaction and braking distances."
+  },
+  {
+    "nro_pregunta": 572,
+    "source_hash": "54295f1379e008be8c70024efc1f76aa0039e38b9bc78b9ca999bc08edc681bf",
+    "texto_en": "In winter, in which of the following places is it LITTLE to find ice sheets on the roadway?",
+    "alternativas_en": {
+      "A": "In streets with continuous high vehicular flow",
+      "B": "About Bridges",
+      "C": "In sections that pass between forests"
+    },
+    "explicacion_en": "The constant friction of a high vehicular flow generates heat preventing the freezing of water."
+  },
+  {
+    "nro_pregunta": 573,
+    "source_hash": "c6eb9c0a4a035c919b80bba69dd53f651fa8db527433d08cc3012dcfb69e86bc",
+    "texto_en": "How practical is the distance approximately calculated in meters that a car travels in 1 second (reaction)?",
+    "alternativas_en": {
+      "A": "Multiply the first figure of the speed by 3",
+      "B": "Multiply the first number by 5",
+      "C": "Divide by 2"
+    },
+    "explicacion_en": "Rule of thumb: 1st digit of the speed x 3 = meters traveled in 1 second."
+  },
+  {
+    "nro_pregunta": 576,
+    "source_hash": "3878f1ba7f223e02fe7b3d28ebb7e6007725233e790e6a4e1b219f24418cce45",
+    "texto_en": "When riding in a motorcycle caravan, where should the less experienced riders be located?",
+    "alternativas_en": {
+      "A": "Right behind the group leader (in the lead group)",
+      "B": "In the end alone",
+      "C": "In the middle anywhere"
+    },
+    "explicacion_en": "Rookies go after the leader to be supervised and set a safe pace."
+  },
+  {
+    "nro_pregunta": 577,
+    "source_hash": "066b7031c5adfeeb0ae91c6e192083f43513625698fd5ada5ece0e03f347ec84",
+    "texto_en": "What are the dangerous effects of carrying an excessive load on the back of a motorcycle?",
+    "alternativas_en": {
+      "A": "The front wheel can be easily lifted when accelerating",
+      "B": "Increased shaking or destabilization in the direction (shimmy effect)",
+      "C": "The rear load increases the weight on the front wheel and improves stability."
+    },
+    "explicacion_en": "Excessive rear load relieves the front axle causing inadvertent horsepower and instability."
+  },
+  {
+    "nro_pregunta": 578,
+    "source_hash": "47e35bc2682fd6623d586cb850880fe47154ccdde4658573436f4d1b4531f7b2",
+    "texto_en": "How is the ‘stopping distance’ of a vehicle legally defined?",
+    "alternativas_en": {
+      "A": "It is the total distance traveled from when the driver perceives an obstacle until it stops completely (Reaction + Braking)",
+      "B": "Only distance while braking",
+      "C": "Only the reaction time"
+    },
+    "explicacion_en": "Total stopping distance = reaction distance in meters + braking distance in meters."
+  },
+  {
+    "nro_pregunta": 579,
+    "source_hash": "968f0c0ac277f31391c686cda8d00dc67656eb7b5647a9e0d3971a7099f025a8",
+    "texto_en": "The number of passengers carried on a motorcycle must never exceed the number of seats specified by the manufacturer.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Respect the approval capability of the manufacturer."
+  },
+  {
+    "nro_pregunta": 582,
+    "source_hash": "b1144832ffb831204b06760568bfe8145937da4ae455d9d0958410104a4c4798",
+    "texto_en": "In the presence of dense fog when riding a motorcycle, it is recommended: (Select several)",
+    "alternativas_en": {
+      "A": "Leave a small opening in the visor of the helmet to prevent fogging",
+      "B": "Increase precautions if fog is combined with smoke or dust",
+      "C": "Be guided visually by pavement boundaries"
+    },
+    "explicacion_en": "Official recommendations for handling motorcycles with fog."
+  },
+  {
+    "nro_pregunta": 585,
+    "source_hash": "f614302d358af1b6848f6e903839ca0d32d06d034298dd3566989e1477288d98",
+    "texto_en": "On a right turn, if the rear wheel of the motorcycle slides to the left, you should:",
+    "alternativas_en": {
+      "A": "Carefully turn the handlebars in the direction of the patina (to the left)",
+      "B": "Turn right with force",
+      "C": "Brake thoroughly"
+    },
+    "explicacion_en": "Smooth contra-flying to the side of the slide to regain verticality."
+  },
+  {
+    "nro_pregunta": 586,
+    "source_hash": "20c9a9fc54280ea1cf96cacfd9f73db4a1438760b9de7d036cf78a6a9c47d035",
+    "texto_en": "At 70 km/h, how far in metres does a vehicle travel in approximately 1 second (reaction time)?",
+    "alternativas_en": {
+      "A": "Approximately 20 to 21 meters",
+      "B": "10 meters",
+      "C": "35 meters"
+    },
+    "explicacion_en": "At 70 km/h: 7 x 3 = 21 meters per second."
+  },
+  {
+    "nro_pregunta": 587,
+    "source_hash": "55cb16d8ff2b35c620a702ccc577a4c52acfe6e53fd2ffc98493f8a83cac370d",
+    "texto_en": "What elements and irregularities present in the roadway can cause the fall or loss of control on a motorcycle? (Select several)",
+    "alternativas_en": {
+      "A": "Wet leaves or mud buildup",
+      "B": "Gravel or loose sand on asphalt",
+      "C": "Spilled oil or fuel wells",
+      "D": "Wet metal sewer covers or painted demarcations"
+    },
+    "explicacion_en": "They are all critical factors of loss of grip on two wheels."
+  },
+  {
+    "nro_pregunta": 588,
+    "source_hash": "1a303301e03f25230b16093f7f33ee9935cb7283fbc37c4fa8562442130f5c9e",
+    "texto_en": "In the presence of fog on the road, what measure should NOT be adopted in any case?",
+    "alternativas_en": {
+      "A": "Use high beams, because they are reflected in the water droplets dazzling the driver himself",
+      "B": "Use low lights",
+      "C": "Use fog lights"
+    },
+    "explicacion_en": "Never use high beams in fog because of the ‘mirror effect’ of light bounce."
+  },
+  {
+    "nro_pregunta": 590,
+    "source_hash": "c47ea347d5b0f3e3e837a50d246455f49912726382643452c2e504f44baf9cc0",
+    "texto_en": "How should cargo or luggage carried on a motorcycle be secured?",
+    "alternativas_en": {
+      "A": "Firmly tied with elastic straps or tensioners from several fixed points of the chassis",
+      "B": "Carrying it in the driver's arms",
+      "C": "With a loose rope"
+    },
+    "explicacion_en": "Tethered firmly with octopus/elastic tapes to fixed structural points."
+  },
+  {
+    "nro_pregunta": 591,
+    "source_hash": "b6b79c954eaeb889b053bd820d4152c54a80149ce957e0f99978a4a726c0a9e5",
+    "texto_en": "‘Reasonable and prudent speed’ is defined as:",
+    "alternativas_en": {
+      "A": "The one that allows you to maintain control of the vehicle and stop it in time for any unforeseen event visible",
+      "B": "Always go to the maximum limit",
+      "C": "Go to 30 km/h always"
+    },
+    "explicacion_en": "Speed adapted to the risks of the road to stop on time."
+  },
+  {
+    "nro_pregunta": 596,
+    "source_hash": "475ed2fda3486b45eeefc420628df21a20fa5be784bb9295e1f0fb9ff8544964",
+    "texto_en": "If on the road you unexpectedly encounter ice sheets on the pavement, you should:",
+    "alternativas_en": {
+      "A": "Do not brake or accelerate abruptly and drive with maximum softness of controls",
+      "B": "Accelerate thoroughly to get out fast",
+      "C": "Put the brake down thoroughly"
+    },
+    "explicacion_en": "Total smoothness of steering wheels and pedals to avoid breaking the poor grip on the ice."
+  },
+  {
+    "nro_pregunta": 597,
+    "source_hash": "bdb28c83432f4855d4602b2f74d635ca65f2983ed2ad8825d7a14c4662f48b16",
+    "texto_en": "In winter, where is it more predictable to find ice sheets on the road?",
+    "alternativas_en": {
+      "A": "Over bridges, viaducts and shady stretches between forests",
+      "B": "On busy city streets",
+      "C": "In areas of continuous sun"
+    },
+    "explicacion_en": "Continuous shade and raised structures cool quickly and retain frozen plates."
+  },
+  {
+    "nro_pregunta": 602,
+    "source_hash": "fd8b9880ca9646a5cdebda9c2dceb9160fc3d35ee1fccefbb6e81b98440e917a",
+    "texto_en": "The aerodynamic drag that air exerts on a moving vehicle mainly influences:",
+    "alternativas_en": {
+      "A": "Fuel consumption",
+      "B": "The Clutch",
+      "C": "The thermodynamic force"
+    },
+    "explicacion_en": "The thrust or resistance of the air forces the motor to exert greater effort at high speed, increasing consumption."
+  },
+  {
+    "nro_pregunta": 603,
+    "source_hash": "2f86cad0d0dd762b2a6b214a2f3a4a2d4b1776c99573058c0ed1b35f8a32be1d",
+    "texto_en": "Where on the road are you most likely to find ice sheets on the roadway during cold days?",
+    "alternativas_en": {
+      "A": "In shady, humid places (such as under bridges or tree shadows)",
+      "B": "On poorly traveled roads",
+      "C": "On recently paved roads"
+    },
+    "explicacion_en": "Sectors without direct sun retain moisture and low temperature, leading to the formation of ice."
+  },
+  {
+    "nro_pregunta": 604,
+    "source_hash": "7492270edcd7d006a91632f83e3fe703580891e3df41d9b571981de01b3d9058",
+    "texto_en": "The reaction distance can be approximated by multiplying the first figure of the velocity by 3.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Multiplying the first figure of the speed by 3 gives us the meters traveled in 1 second of reaction."
+  },
+  {
+    "nro_pregunta": 605,
+    "source_hash": "3694ddc11b2e8c114d1b4253fe815b4b9b59b716d7d826fd8363e37c8c4e43b8",
+    "texto_en": "As the circulation speed increases, the total stopping distance increases.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The faster both the reaction and braking distances grow."
+  },
+  {
+    "nro_pregunta": 606,
+    "source_hash": "ccfc4f0ddcb440195487059388b4bb26bc9edbbcb808b6dd85525360ce47f8cf",
+    "texto_en": "Not being aware of the traffic conditions legally constitutes:",
+    "alternativas_en": {
+      "A": "Presumption of driver’s liability in an accident",
+      "B": "Cause of direct cancellation of license",
+      "C": "Removal of the vehicle by Carabineros"
+    },
+    "explicacion_en": "According to the Traffic Law, not being attentive to the environment is considered a legal presumption of guilt before a claim."
+  },
+  {
+    "nro_pregunta": 610,
+    "source_hash": "fc2db666a29ef9e4da5d4b02a9085213316e5067bc97538fe4ddf698d8278802",
+    "texto_en": "On entering a highway, who has the duty to yield?",
+    "alternativas_en": {
+      "A": "The vehicle passing through the acceleration lane trying to enter",
+      "B": "Vehicles already on the highway",
+      "C": "The Lightest Car"
+    },
+    "explicacion_en": "The right of way is the vehicles that already circulate on the main road."
+  },
+  {
+    "nro_pregunta": 612,
+    "source_hash": "05445f43d1443313a3d036e13398e2c8f2b5255a41fc3f9a674d4c7b3616be8f",
+    "texto_en": "What is technically meant by ‘blind spots’ or blind spots in a vehicle?",
+    "alternativas_en": {
+      "A": "Areas around the vehicle that cannot be seen directly with rearview mirrors or peripheral vision",
+      "B": "Dark areas on the road",
+      "C": "Visible areas in the panoramic"
+    },
+    "explicacion_en": "Hidden areas outside the range of direct vision and mirrors."
+  },
+  {
+    "nro_pregunta": 617,
+    "source_hash": "ce4cbb09705e81abf5733a3dbe52ed86b6de14a3aa8253b2319203745c270063",
+    "texto_en": "Regarding how we perceive traffic situations, which of the following statements is FALSE?",
+    "alternativas_en": {
+      "A": "Several drivers who observe the same event perceive situations in exactly the same way.",
+      "B": "Experienced drivers are sometimes overlooked for important information.",
+      "C": "A rushing driver tends to underestimate the risks"
+    },
+    "explicacion_en": "It is false because perception is subjective; two people can interpret the same road fact in a different way."
+  },
+  {
+    "nro_pregunta": 619,
+    "source_hash": "6e832678cba240e68407c3523641b77accd3ebdd94386fe1872e36415ac62455",
+    "texto_en": "Regarding the sense of vision in driving, they are TRUE: (Select several)",
+    "alternativas_en": {
+      "A": "Having good vision is essential to capture traffic situations",
+      "B": "Reduced field of view prevents timely reaction to side hazards",
+      "C": "Long-term driving in difficult conditions distorts perception and leads to mistakes"
+    },
+    "explicacion_en": "(Note: young people are more sensitive to glare, not less.)"
+  },
+  {
+    "nro_pregunta": 625,
+    "source_hash": "cb45725924e476963967a27d5cfa4686f4ba0249bad697b6ed7f7a6b0d5447f6",
+    "texto_en": "The pedestrian path is an area of the roadway intended for the preferential use of pedestrians:",
+    "alternativas_en": {
+      "A": "Whether or not demarcated with paint on the roadway",
+      "B": "Only if it is painted",
+      "C": "Only if there is traffic light"
+    },
+    "explicacion_en": "It exists legally as an extension of the sidewalks in the corners even if it does not have paint."
+  },
+  {
+    "nro_pregunta": 626,
+    "source_hash": "6ecf7832cd9789e96d23c8561611fd5fcb8146c866bea1a53ec54f393d8043e9",
+    "texto_en": "With what kind of vision do we discover the presence or movement of objects on the sides?",
+    "alternativas_en": {
+      "A": "Peripheral vision",
+      "B": "Direct vision",
+      "C": "Central vision, specialized in detecting movements at the edges of the visual field."
+    },
+    "explicacion_en": "Peripheral vision detects lateral movements; direct vision focuses and recognizes the object."
+  },
+  {
+    "nro_pregunta": 633,
+    "source_hash": "e39b9caf4d49c46555ff2219b56733588cf856c7f855ab8751cbcd7b0a1d95e9",
+    "texto_en": "Regarding the effects of Ecstasy on driving, they are TRUE: (Select several)",
+    "alternativas_en": {
+      "A": "It causes difficulty concentrating, anxiety and subsequent physical and mental exhaustion.",
+      "B": "Generates optical illusions or side flashes that induce abrupt evasive maneuvers",
+      "C": "Increases sensitivity to light causing glare"
+    },
+    "explicacion_en": "All are real consequences of the consumption of ecstasy in the body."
+  },
+  {
+    "nro_pregunta": 634,
+    "source_hash": "8720fd7e0e51664339ec24ad0e7b8e7a961e7b945900fedbad372eb8d2f7366d",
+    "texto_en": "Under the effects of drugs on the body can present:",
+    "alternativas_en": {
+      "A": "Impulsive, aggressive and reckless behavior",
+      "B": "Improvement in vision",
+      "C": "Perfect calculation of time"
+    },
+    "explicacion_en": "Induce risk-taking, aggressiveness and loss of self-control."
+  },
+  {
+    "nro_pregunta": 635,
+    "source_hash": "fa6a3e724d1e9633ae8364a0d1bbba0a4a711326ea4b06eeea759d844361ba0c",
+    "texto_en": "If the road environment is very monotonous and there is little traffic around:",
+    "alternativas_en": {
+      "A": "Increases the likelihood of distractions and drowsiness at the wheel",
+      "B": "Reduce distractions",
+      "C": "Increases concentration"
+    },
+    "explicacion_en": "The shortage of changing stimuli overly relaxes the brain by inducing sleep or distractions."
+  },
+  {
+    "nro_pregunta": 639,
+    "source_hash": "5b1325ba9cef1c5586e76232b3dd6690eca310d76dc20bfecfd59c244ae1b750",
+    "texto_en": "If sedative or relaxing medications are ingested, the reaction time when driving:",
+    "alternativas_en": {
+      "A": "Increases (reacts slower)",
+      "B": "Decrease",
+      "C": "It does not alter"
+    },
+    "explicacion_en": "Relaxants depress the nervous system by increasing response time."
+  },
+  {
+    "nro_pregunta": 641,
+    "source_hash": "6954d4344cb9025ad41d7105fe7df0ea50f2884eaf4496431bada714aff93dc2",
+    "texto_en": "When driving in a situation of high congestion or heavy traffic:",
+    "alternativas_en": {
+      "A": "Increases driver fatigue and stress",
+      "B": "Reduces fatigue",
+      "C": "Decreased reaction time"
+    },
+    "explicacion_en": "The constant concentration in traffic jams generates accelerated tiredness."
+  },
+  {
+    "nro_pregunta": 642,
+    "source_hash": "5d7dbaf7714e702ced25a5047ac96134dfc95238a6b1e7c94aab0ba02aafebab",
+    "texto_en": "What are characteristic manifestations of the phases of fatigue while driving? (Select several)",
+    "alternativas_en": {
+      "A": "Lack of initial interest and first yawning",
+      "B": "Feeling cold, dry mouth, constant blinking and irregular speed driving",
+      "C": "Appearance of microsleeps, neck relaxation and naps in the critical phase"
+    },
+    "explicacion_en": "These are all evolutionary stages of fatigue to involuntary sleep."
+  },
+  {
+    "nro_pregunta": 643,
+    "source_hash": "232f83ae95a2b7ce268f4d10896fe95abf37b3e6a3e1d1f4e71e7e0fd5c2a4b4",
+    "texto_en": "How are ‘Psychodrugs’ Defined?",
+    "alternativas_en": {
+      "A": "Medications indicated to treat mental disorders (depression, anxiety) that may alter driving ability",
+      "B": "Cold Remedies",
+      "C": "Vitamins"
+    },
+    "explicacion_en": "Psychiatric drugs that depress or disrupt the central nervous system."
+  },
+  {
+    "nro_pregunta": 644,
+    "source_hash": "d1a9c9d752e023769cc16b1066bc9fe355f82fad963bde19e0bb65ad2de20d7b",
+    "texto_en": "Under what circumstances does the phenomenon of ‘tunnel vision’ trigger?",
+    "alternativas_en": {
+      "A": "When the driver increases speed significantly",
+      "B": "When you turn on fog lights",
+      "C": "When you wear glasses"
+    },
+    "explicacion_en": "As the speed increases, the visual focus is fixed to the center by reducing the peripheral angle."
+  },
+  {
+    "nro_pregunta": 645,
+    "source_hash": "9503c373ab2e3806e868740699c1f67853626e66ebad2944266c3402df36c55d",
+    "texto_en": "Which of the following factors may reduce or affect the driver’s visual ability?",
+    "alternativas_en": {
+      "A": "All of those mentioned",
+      "B": "Excessive speed (tunnel vision)",
+      "C": "Physical limits of the vehicle (body pillars)",
+      "D": "Use of alcohol, drugs or medicines"
+    },
+    "explicacion_en": "Mechanical, physical, and chemical factors impair the visual field."
+  },
+  {
+    "nro_pregunta": 646,
+    "source_hash": "179c1a7147fb76f389aab0a30fccff41a252592aa525bbfea9dc7ec20e4dbaec",
+    "texto_en": "What are the main effects caused by COCAINE consumption when driving?",
+    "alternativas_en": {
+      "A": "All of those mentioned",
+      "B": "Overestimation of capabilities and commission of serious errors",
+      "C": "Aggressive and competitive behavior",
+      "D": "Alteration of the perception of the environment and lower concentration"
+    },
+    "explicacion_en": "Cocaine is a stimulant that generates overconfidence, aggressiveness and inattention."
+  },
+  {
+    "nro_pregunta": 647,
+    "source_hash": "a6f3bcffec15ea321853d9fea4314f40ac672c7124e11b0bc400d1e379d4ac0a",
+    "texto_en": "Regarding the development of morale and conduct in driving, they are TRUE: (Select several)",
+    "alternativas_en": {
+      "A": "Morality is not innate, it is learned and can change.",
+      "B": "During childhood there is a natural egocentrism that is overcome when maturing.",
+      "C": "Driving behavior reflects the level of moral development and respect for others"
+    },
+    "explicacion_en": "Psychosocial Principles of Driving Maturity and Empathy"
+  },
+  {
+    "nro_pregunta": 648,
+    "source_hash": "86bf8c1b74fab68f155c9783ca5109437feb3f2ccbbb127a1583a035563a9272",
+    "texto_en": "With regard to driver behavior, which of the following statements is FALSE?",
+    "alternativas_en": {
+      "A": "A rushing driver tends to overestimate the risks.",
+      "B": "Talking or listening to the radio increases distractions.",
+      "C": "Inattention is a leading cause of accidents"
+    },
+    "explicacion_en": "False because the driver in a hurry underestimates the risks (not overestimates them)."
+  },
+  {
+    "nro_pregunta": 649,
+    "source_hash": "bd6bf6d96741f8812bff196c25d6b696198c58e68b9688320280168f197de272",
+    "texto_en": "In the visual illusion of 'Guide Density', the elements or lines that appear closer together make believe that:",
+    "alternativas_en": {
+      "A": "They are at a greater distance (further away)",
+      "B": "They're closer",
+      "C": "They are higher"
+    },
+    "explicacion_en": "Greater concentration of lines makes it seem falsely that the object is distant."
+  },
+  {
+    "nro_pregunta": 650,
+    "source_hash": "abed0f67d1c8dcd7f4b379ea4fdb5f0976fd9bb505909d114cda8974a6e9da03",
+    "texto_en": "When driving, you should be wary of visual perspectives because:",
+    "alternativas_en": {
+      "A": "In general, they deceive the human eye at distances greater than 50 meters.",
+      "B": "They are always accurate",
+      "C": "No distortion"
+    },
+    "explicacion_en": "At more than 50 meters stereoscopic vision loses accuracy and is based on misleading indications."
+  },
+  {
+    "nro_pregunta": 651,
+    "source_hash": "73948b608254aac7cbaf67d5be17e3cafc4c8bf283d86d3359456ef048e9e558",
+    "texto_en": "To maintain control of the vehicle, the steering wheel must be worn:",
+    "alternativas_en": {
+      "A": "Always held firmly with both hands",
+      "B": "With a free hand",
+      "C": "Left hand alone"
+    },
+    "explicacion_en": "Always hold the steering wheel with both hands to react to unforeseen events."
+  },
+  {
+    "nro_pregunta": 652,
+    "source_hash": "6d172e227a86bb6726b376325a2b10338117ec0d6e75a8b40a842b90b988d5fd",
+    "texto_en": "A driver may experience a ‘partial blindness’ or glare effect by:",
+    "alternativas_en": {
+      "A": "Directly look at the headlights of a car in the opposite direction",
+      "B": "Look at the mirrors",
+      "C": "Wearing glasses"
+    },
+    "explicacion_en": "Light saturation of the retina by opposing high beams."
+  },
+  {
+    "nro_pregunta": 655,
+    "source_hash": "2000007acaf9fa339ebb6da47a32dedd766422a6580307907bc5b7fb94fec247",
+    "texto_en": "When you cross paths with a car in the opposite direction, the brain mistakenly assumes that:",
+    "alternativas_en": {
+      "A": "Both vehicles are moving at exactly the same speed.",
+      "B": "The other goes slower.",
+      "C": "The other is standing"
+    },
+    "explicacion_en": "Subconsciously the crossing is calculated in half as if the speeds were identical."
+  },
+  {
+    "nro_pregunta": 656,
+    "source_hash": "b746ff6b635808d2401a76049747032814ca988338b15d8db5f78cf8df4b46f0",
+    "texto_en": "In front of a car coming straight ahead, the mind calculates the crossing point in the middle of the distance, ignoring the actual meeting point.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Perceptual illusion of equidistant crossing."
+  },
+  {
+    "nro_pregunta": 662,
+    "source_hash": "202b08119f3a162b0c7eaf4fa1d5e610e8262dea7da3ccaecbb398bd738f87a9",
+    "texto_en": "When is a safety helmet technically considered to be in BAD state?",
+    "alternativas_en": {
+      "A": "When there are breaks, cracks or cracks in its structure or straps",
+      "B": "When the visor is blurred",
+      "C": "When it is dark in color"
+    },
+    "explicacion_en": "Damaged cracks or straps invalidate helmet protection."
+  },
+  {
+    "nro_pregunta": 667,
+    "source_hash": "8f9fb1ef43c871c002b03feeca79432b2ed7cfae567f7b4a7162081a26c9df3d",
+    "texto_en": "Sleep disorders (such as insomnia) generate daytime sleepiness, which negatively affects road safety.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Lack of nighttime sleep induces daytime microsleeps."
+  },
+  {
+    "nro_pregunta": 668,
+    "source_hash": "4d8f8c8f29649368aa3c359f0216f944bc32c9c8fe271072496169cbbed75ec4",
+    "texto_en": "In what case is it allowed to pass a red light?",
+    "alternativas_en": {
+      "A": "In none (except express order of a Carabinero or authorized turn signal)",
+      "B": "If it's a bus",
+      "C": "If no one comes"
+    },
+    "explicacion_en": "Red light is absolute stopping except for 'turn right with red light' or police order signs."
+  },
+  {
+    "nro_pregunta": 670,
+    "source_hash": "71c2bb345d6153527ab8ffd326994ee7ce578bc0f2eddedf44b1484d8af6ebe0",
+    "texto_en": "If a motorcyclist suffers an accident and remains pulled with the helmet on, you should:",
+    "alternativas_en": {
+      "A": "Do not remove the helmet under any circumstances (except medical personnel)",
+      "B": "Take it off to breathe",
+      "C": "Getting it into a car"
+    },
+    "explicacion_en": "Never remove a helmet from a crash because of a fatal spinal/cervical injury."
+  },
+  {
+    "nro_pregunta": 671,
+    "source_hash": "58018cddae3b8c3f5de61915df87a33b38754c320a529f341906541c999ce641",
+    "texto_en": "Regarding the use of the roadside, it is correct to state that:",
+    "alternativas_en": {
+      "A": "It is a safety zone that should not be moved.",
+      "B": "Used when there is taco",
+      "C": "It is for fast cars."
+    },
+    "explicacion_en": "The shoulder is exclusively for emergencies; it is forbidden to walk on it."
+  },
+  {
+    "nro_pregunta": 672,
+    "source_hash": "a198194e8620ba25a34e15d7dd6e5d06f5d6a41cfef01b5e62c34f1f90eaa105",
+    "texto_en": "Motorcycles must have reflective elements located in:",
+    "alternativas_en": {
+      "A": "Front axle (amber), rear side axle (red) and rear rear axle (red)",
+      "B": "Only on the handlebars",
+      "C": "Only forward"
+    },
+    "explicacion_en": "Regulatory arrangement of reflectors on motorcycles."
+  },
+  {
+    "nro_pregunta": 675,
+    "source_hash": "d65066bcc3515b60e19298b94a7cc7e2164a85f175df629ea62fefa7a5665f0f",
+    "texto_en": "When stopping behind another vehicle, the safety distance is appropriate if you:",
+    "alternativas_en": {
+      "A": "See the rear tires of the vehicle ahead by touching the floor.",
+      "B": "Go to the passengers",
+      "C": "See the patent"
+    },
+    "explicacion_en": "Practice rule: see the rear wheels of the car in front touching the asphalt."
+  },
+  {
+    "nro_pregunta": 676,
+    "source_hash": "53dcf30e140153a1b018eb1ced4009ba8ab84561d16ce33703438fc82b50a342",
+    "texto_en": "What are the yellow reflective road studs installed on the roadway for?",
+    "alternativas_en": {
+      "A": "Mark the road axis or edges by reinforcing lines in areas of low visibility",
+      "B": "Mark parking lots",
+      "C": "They are for cyclists"
+    },
+    "explicacion_en": "They reinforce the visibility of axes or edges on dark or foggy roads."
+  },
+  {
+    "nro_pregunta": 683,
+    "source_hash": "ca092f15afd13779b32927512c6742968689d978b6aae4488b15a77ec109110b",
+    "texto_en": "The fixed yellow traffic light indicates:",
+    "alternativas_en": {
+      "A": "Prevention (warning that red light will appear)",
+      "B": "Free pass",
+      "C": "Give in"
+    },
+    "explicacion_en": "Yellow light is prevention of imminent change to red."
+  },
+  {
+    "nro_pregunta": 686,
+    "source_hash": "96a52f000702da544544bc3583433c92418e2ef97a71ff656dd6df002035438b",
+    "texto_en": "The green light of the traffic light authorizes to advance:",
+    "alternativas_en": {
+      "A": "Whenever your exit lane is expedited past the crossing and respecting pedestrians",
+      "B": "Speed up without looking",
+      "C": "Blocking the intersection"
+    },
+    "explicacion_en": "Authorized passage subject to the lane being free and respecting preferences."
+  },
+  {
+    "nro_pregunta": 688,
+    "source_hash": "25fecb47c8cc0964a3a8c8e8b58c3ee577c02e03f7b1753ff43480e567cdc338",
+    "texto_en": "If the fuel warning light on the dashboard is turned on, it warns that:",
+    "alternativas_en": {
+      "A": "Fuel level is nearing completion (entered reserve zone)",
+      "B": "It's full.",
+      "C": "That's right."
+    },
+    "explicacion_en": "Critical fuel level alert in the reserve."
+  },
+  {
+    "nro_pregunta": 692,
+    "source_hash": "d356f818c493312b3bbcd463b1545c809cd7cb679e6332ad00e4cf09e36acc22",
+    "texto_en": "The 'Active Safety' or primary of a vehicle comprises:",
+    "alternativas_en": {
+      "A": "The systems designed to prevent an accident from occurring (brakes, lights, steering)",
+      "B": "The elements that cushion shocks when colliding",
+      "C": "The belt"
+    },
+    "explicacion_en": "Systems designed to prevent the accident before it occurs."
+  },
+  {
+    "nro_pregunta": 693,
+    "source_hash": "337e158f88bb5d695be6ad26e239f5bdf7a9f1c4b7386a63d9c37607cd46a0f6",
+    "texto_en": "The 'Passive Security' or secondary of a vehicle aims to:",
+    "alternativas_en": {
+      "A": "Minimize the consequences and injuries once the accident has occurred",
+      "B": "Preventing the collision from occurring",
+      "C": "Prevent skidding"
+    },
+    "explicacion_en": "It protects the human body during and after the crash."
+  },
+  {
+    "nro_pregunta": 694,
+    "source_hash": "622b5bc05df521e553e8318ed712ca601dcfec20a58a33b39a1b518709a90c4e",
+    "texto_en": "Which of the following is a secondary or passive safety element?",
+    "alternativas_en": {
+      "A": "Safety belt",
+      "B": "ABS Brakes",
+      "C": "Power steering"
+    },
+    "explicacion_en": "Belt is passive safety element."
+  },
+  {
+    "nro_pregunta": 695,
+    "source_hash": "596960de8dbbe7ac8fbabc7a7ba081827565b3082da2b9f194eac9ae99249b58",
+    "texto_en": "To choose a safe and suitable motorcycle helmet, you need to check: (Select several)",
+    "alternativas_en": {
+      "A": "Allows for adequate peripheral vision",
+      "B": "Covering the forehead above the eyebrows without tightening or becoming loose",
+      "C": "Have international accreditation or certification (DOT, ECE, JIS)"
+    },
+    "explicacion_en": "All are official guidelines for the safe choice of a helmet."
+  },
+  {
+    "nro_pregunta": 696,
+    "source_hash": "8189ea415311e0edd0cbfaebbb3cf767e43203d11f885d1a52f9283025db7970",
+    "texto_en": "On a motorcycle, AMBAR color reflective elements must be located on:",
+    "alternativas_en": {
+      "A": "Both sides of the front axle",
+      "B": "The back",
+      "C": "The exhaust pipe"
+    },
+    "explicacion_en": "Amber reflectors go on the front sides."
+  },
+  {
+    "nro_pregunta": 697,
+    "source_hash": "1a71aebe7cb0ea4844c6b38ef2908117ba049225db0a1a436b8bebe01011b889",
+    "texto_en": "With regard to the use of the safety helmet on motorcycle, which of the following statements is INCORRECT?",
+    "alternativas_en": {
+      "A": "No need to buckle or adjust helmet on short urban journeys",
+      "B": "Must have good ventilation",
+      "C": "Must be the right size"
+    },
+    "explicacion_en": "To say that it is not necessary to fasten it on short journeys is WRONG; it must always be fastened."
+  },
+  {
+    "nro_pregunta": 700,
+    "source_hash": "bb613e7e23150992c3bf37aa5f9cc6a51c56f7f261c76db0c0b1dfe6aa4c03da",
+    "texto_en": "If the visor of the helmet is wet and dirty, cleaning it with a dirty glove will worsen visibility.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Rubbing mud or grime will scratch the visor and further block vision."
+  },
+  {
+    "nro_pregunta": 701,
+    "source_hash": "6ba20c3f21375db3f137c396ea4f88fc0fa5bbaae323263eee0aa48c1a5bacb3",
+    "texto_en": "If the helmet does not have an anti-fog system and the visor is fully closed, air condensation and fogging increase.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Open the visor to renew the air."
+  },
+  {
+    "nro_pregunta": 702,
+    "source_hash": "5435fbd6584d6c805e9e9525e41fc6e6b5cdffa23d84d84c7bd091f738ec39e1",
+    "texto_en": "The white light on the signage of a railway crossing indicates:",
+    "alternativas_en": {
+      "A": "Not approaching a train at that moment (pass with caution)",
+      "B": "A train is coming",
+      "C": "Mandatory stopping"
+    },
+    "explicacion_en": "White light indicates free railway track, but demands to look and listen before crossing."
+  },
+  {
+    "nro_pregunta": 703,
+    "source_hash": "f1792644ee90dc4a3f47ecab2bf01eedc04dc13708d13272ee088acb307294bb",
+    "texto_en": "When buying or selecting a motorcycle helmet, you should check that you have: (Select several)",
+    "alternativas_en": {
+      "A": "Mica or transparent visor without stripes",
+      "B": "Ventilation system",
+      "C": "Size and appropriate size to the skull"
+    },
+    "explicacion_en": "roadworthiness inspection of the safety helmet."
+  },
+  {
+    "nro_pregunta": 704,
+    "source_hash": "51594024be6f1b336f6e6f4b340587bf2e500df4d58d3d0bc4af4a6d60088d76",
+    "texto_en": "To increase the visibility of the motorcyclist at night, helmets must have retroreflective color material:",
+    "alternativas_en": {
+      "A": "White on the back and sides",
+      "B": "Red",
+      "C": "Blue"
+    },
+    "explicacion_en": "White retroreflective material on the sides and back of the helmet."
+  },
+  {
+    "nro_pregunta": 705,
+    "source_hash": "fc8a946d88190b840bf4fca51b8d80dbc52159c8dc60560d85439bcd2d35fdb4",
+    "texto_en": "From what maximum speed of the road is it mandatory by law to wear clothing that covers arms and legs, gloves and eye protection on motorcycle?",
+    "alternativas_en": {
+      "A": "On roads with speeds equal to or greater than 80 km/h",
+      "B": "At 120 km/h",
+      "C": "At 50 km/h"
+    },
+    "explicacion_en": "From 80 km/h the Traffic Law requires full equipment of protective clothing."
+  },
+  {
+    "nro_pregunta": 706,
+    "source_hash": "c2df5db49eccfa7b6d85af14353fd23205a72e4368ac1e9122f4277894fd8214",
+    "texto_en": "For what fundamental reasons is it vital to wear a helmet on a motorcycle? (Select several)",
+    "alternativas_en": {
+      "A": "Absorbs some of the impact by reducing acceleration of the skull",
+      "B": "Prevents direct contact of fixed objects against the head",
+      "C": "Protects the head, face and brain mass",
+      "D": "Distributes the force of the blow avoiding concentration in a single point"
+    },
+    "explicacion_en": "All are direct physical helmet protection functions."
+  },
+  {
+    "nro_pregunta": 707,
+    "source_hash": "1404ce18bbaa7853e374145124211bd6577ffda778e26ceda1feb518d6769210",
+    "texto_en": "The helmet is the most important protection element of the motorcyclist because it protects the most vital organ: the brain.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Radically reduces brain trauma deaths."
+  },
+  {
+    "nro_pregunta": 710,
+    "source_hash": "d73cc57a0704a5e627590d4d306a1f04fea502153fdbcb057e9669ba91117028",
+    "texto_en": "With regard to the motorcycle helmet, it is TRUE that:",
+    "alternativas_en": {
+      "A": "It is recommended that you have a good ventilation system to avoid fogging the visor",
+      "B": "Must be loose",
+      "C": "It is optional for the companion"
+    },
+    "explicacion_en": "Ventilation prevents the visor from fogging with breathing."
+  },
+  {
+    "nro_pregunta": 711,
+    "source_hash": "574451c41e6452745c926ac5e11fb4e6dbb40b691a60a89ccd85d80f025eebf7",
+    "texto_en": "Where should red retroreflective material be installed on the motorcycle helmet?",
+    "alternativas_en": {
+      "A": "Nowhere (helmet reflective material should always be white)",
+      "B": "Back",
+      "C": "To the sides"
+    },
+    "explicacion_en": "The regulations require white retroreflectives on the helmet, not red."
+  },
+  {
+    "nro_pregunta": 714,
+    "source_hash": "a2f11875c6c34fd35d73f97771ded63b0962023a587ca405b1c6e5553c9d016d",
+    "texto_en": "Homologated retroreflective materials reflect 90% to 98% of the light received.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. They reflect almost all of the light becoming visible at a great distance."
+  },
+  {
+    "nro_pregunta": 719,
+    "source_hash": "a6732e4a9e6813301d1f7fc1bf59b2ef3c7f978d69f794d71a8eafcbf8ed2097",
+    "texto_en": "When providing first aid in an accident, which of the following actions is NOT appropriate to perform?",
+    "alternativas_en": {
+      "A": "Remove the helmet from an injured motorcyclist",
+      "B": "Raising a bleeding leg if there is no fracture",
+      "C": "Press on the wound to contain the bleeding"
+    },
+    "explicacion_en": "Never remove a motorcycle helmet due to cervical trauma."
+  },
+  {
+    "nro_pregunta": 720,
+    "source_hash": "2e85b939279284ad57b780ba3d8f217e9c9d90c5d96f663d5b4bada389b9513e",
+    "texto_en": "If in a crash a motorcyclist is conscious but in shock, what should he do?",
+    "alternativas_en": {
+      "A": "Call emergency services and keep him warm WITHOUT removing his helmet",
+      "B": "Help him stand up",
+      "C": "Take out his helmet"
+    },
+    "explicacion_en": "Keep him immobilised, warm, without removing the helmet and call the emergency room."
+  },
+  {
+    "nro_pregunta": 722,
+    "source_hash": "7b3560ebb87dfb953e4ee67ee23b5cabac0017c568f5a417f6e4f175bde2a85f",
+    "texto_en": "How many traffic accidents are recorded annually in Chile?",
+    "alternativas_en": {
+      "A": "More than 82,000 claims per year",
+      "B": "20,000 claims",
+      "C": "45,000 claims"
+    },
+    "explicacion_en": "Annual official figure in the New Driver Book of CONASET."
+  },
+  {
+    "nro_pregunta": 723,
+    "source_hash": "0c7ae9cec7f3cb52c819474d858877559a12f14d72d9153ec57b958224b0dc17",
+    "texto_en": "There is an increased risk of drowsiness when driving because of:",
+    "alternativas_en": {
+      "A": "A monotonous and straight road with little traffic",
+      "B": "Streets with many curves",
+      "C": "Areas of dense traffic"
+    },
+    "explicacion_en": "Monotony reduces brain stimuli by facilitating numbness."
+  },
+  {
+    "nro_pregunta": 726,
+    "source_hash": "997b04d804ea43274f085a3f25763f3b5933ba6f5dc735df54d8852ebd9377a5",
+    "texto_en": "To flee and not report the incident to the Carabineros having been a participant in it constitutes:",
+    "alternativas_en": {
+      "A": "A CRIME sanctioned with imprisonment and inability to license",
+      "B": "A slight fault",
+      "C": "A violation without penalty"
+    },
+    "explicacion_en": "It is an offence of escape punishable by effective imprisonment and lifetime incapacity in serious cases."
+  },
+  {
+    "nro_pregunta": 727,
+    "source_hash": "a64dd5094ede8b85dbad5b10679dd14f14a843b5cc9de892942f4147e074793e",
+    "texto_en": "How much does wearing a safety helmet reduce the risk of serious head injury for a bicyclist or motorcyclist?",
+    "alternativas_en": {
+      "A": "Up to three times",
+      "B": "Minimum",
+      "C": "Twice"
+    },
+    "explicacion_en": "Reduces the likelihood of severe head trauma by up to 3 times (70%)."
+  },
+  {
+    "nro_pregunta": 730,
+    "source_hash": "37965e41ad02ea38cc7ce1404e8a5a57880c0ff74e27888fe16c9019140c0777",
+    "texto_en": "Which road users are most vulnerable to road accidents?",
+    "alternativas_en": {
+      "A": "Pedestrians and cyclists",
+      "B": "Motorists in SUVs",
+      "C": "The truckers"
+    },
+    "explicacion_en": "Pedestrians and cyclists directly receive the energy of the impact because they lack bodywork."
+  },
+  {
+    "nro_pregunta": 731,
+    "source_hash": "ee0b440f976d2d1ea015b7134a823aa8d7d9373e2c426dfcc19fc6659fbe1a18",
+    "texto_en": "Why do motorcyclists represent a high-risk group in traffic?",
+    "alternativas_en": {
+      "A": "Because they often approach curves with excessive speed or miscalculate their radius of rotation",
+      "B": "Because they go without a patent",
+      "C": "Because they speed up little"
+    },
+    "explicacion_en": "Getting into a curve quickly without mastering the radius is a major cause of falls and lane exits."
+  },
+  {
+    "nro_pregunta": 732,
+    "source_hash": "93f28b9f3c128ce9f20b8ce8ef170321a0751a77592509b9a686bbe313d9a7e7",
+    "texto_en": "When driving down a narrow street with cars parked on the side, what risks should you watch for?",
+    "alternativas_en": {
+      "A": "Bicyclists in the opposite direction, sudden opening of car doors and children that go between cars",
+      "B": "The Color of Cars",
+      "C": "In the Shadow of the Trees"
+    },
+    "explicacion_en": "Typical urban risks in streets with side parking lots."
+  },
+  {
+    "nro_pregunta": 733,
+    "source_hash": "f78d7eb32d17981bbd958ffd9e45967bee19bcbe16cf4811f092d6fe473d5c83",
+    "texto_en": "When it comes to road safety, driving at night compared to the day is:",
+    "alternativas_en": {
+      "A": "Less safe, because visibility is low and there is a risk of drowsiness and drowsiness",
+      "B": "Safer because there is less traffic",
+      "C": "Equally safe"
+    },
+    "explicacion_en": "Limited visibility and sleep exponentially increase nighttime risk."
+  },
+  {
+    "nro_pregunta": 736,
+    "source_hash": "6bb5f12d371581974f5b9dd2cb404fa5a1a22863b60002e68847d90c6aaf39d4",
+    "texto_en": "A lot of the accidents that occur when a vehicle is preparing to turn left are:",
+    "alternativas_en": {
+      "A": "Back or rear-end collisions",
+      "B": "Head-on shocks",
+      "C": "Overturning"
+    },
+    "explicacion_en": "Stopping on the roadway to turn left exposes the car to being rear-ended."
+  },
+  {
+    "nro_pregunta": 737,
+    "source_hash": "87feed846a60ae46404c1d6f412b4b32459498235f187d4976a09eae83fa2ab5",
+    "texto_en": "Does speed constitute a direct risk factor that generates traffic accidents?",
+    "alternativas_en": {
+      "A": "Yes, so it is essential to adapt it to each specific circumstance of the road.",
+      "B": "No, it depends only on the car.",
+      "C": "It has nothing to do with"
+    },
+    "explicacion_en": "Excessive or inadequate speed is one of the most at-risk factors for accidents."
+  },
+  {
+    "nro_pregunta": 738,
+    "source_hash": "35b5f3344c7f6952ce790a6cb00759359633b76147f5b9966e8ff98e2f8a28e1",
+    "texto_en": "If you are the first driver to arrive at the scene of a serious injury, what should you NOT do?",
+    "alternativas_en": {
+      "A": "Unwisely moving or removing injured people from inside vehicles",
+      "B": "Turn on the warning lights",
+      "C": "Call Carabineros (133)"
+    },
+    "explicacion_en": "Do not move the injured unless there is imminent danger of fire or explosion."
+  },
+  {
+    "nro_pregunta": 739,
+    "source_hash": "ee0268b32e27067e75639be47975fdff875cad424350b000991df91378384904",
+    "texto_en": "Please indicate which of the following corresponds to an EXTERNAL risk factor while driving:",
+    "alternativas_en": {
+      "A": "Pedestrians walking or walking on the roadside",
+      "B": "The accelerations of the engine",
+      "C": "Do not buckle up"
+    },
+    "explicacion_en": "Pedestrians on the shoulder are a variable of the external environment that demands caution."
+  },
+  {
+    "nro_pregunta": 740,
+    "source_hash": "ce5e30c3669092e052590adc0e150a8bc2bdd2cdec68117ae966ec79080ec615",
+    "texto_en": "Multiple accidents or chain collisions on the road are mainly caused by:",
+    "alternativas_en": {
+      "A": "Not maintaining a sufficient safety distance with the vehicle in front",
+      "B": "Low battery",
+      "C": "Lack of mirror"
+    },
+    "explicacion_en": "Lack of follow-up distance triggers multiple crashes when braking the first."
+  },
+  {
+    "nro_pregunta": 743,
+    "source_hash": "c835914567c1b450f57faab3d480b9158a0fe2114ce38bebfb11f82cda8ae92a",
+    "texto_en": "If you are involved in a crash where a passenger is slightly injured, do you need to notify the police?",
+    "alternativas_en": {
+      "A": "Yes, you must report the fact to the most immediate police authority as soon as possible.",
+      "B": "No, if it is mild it is not reported",
+      "C": "Only if the injured person asks"
+    },
+    "explicacion_en": "Any accident involving injured people (even if slight) requires immediate police report."
+  },
+  {
+    "nro_pregunta": 744,
+    "source_hash": "2d1a186a3640935135bd41900f4768b1a313de54c91f2f10b7015092cdf10bf7",
+    "texto_en": "When you stop to help in a disaster, which of the following actions is appropriate?",
+    "alternativas_en": {
+      "A": "Keeping injured people warm, comfortable and calm",
+      "B": "Make them walk",
+      "C": "Give them to drink liquids"
+    },
+    "explicacion_en": "Accompaniment, emotional restraint and shelter prevent shock."
+  },
+  {
+    "nro_pregunta": 747,
+    "source_hash": "702b05487600ac0ad6340ebfe81d0a084ce9ea4636e0c748f5c0150da448d393",
+    "texto_en": "If the accident involves a truck labeled with hazardous chemicals, before you call 133 you must:",
+    "alternativas_en": {
+      "A": "Take note of hazardous material by identifying truck labels and codes remotely",
+      "B": "Moving the truck",
+      "C": "Watering the spill"
+    },
+    "explicacion_en": "Identify the United Nations (UN) numbers and truck hazard labels at a safe distance."
+  },
+  {
+    "nro_pregunta": 748,
+    "source_hash": "842dd37a6ac8ed619a98847b06aa9d1023762553043f62bd8b7fec8531400ce1",
+    "texto_en": "If at the scene of the accident you see a conscious motorcyclist but in shock, the first thing to be sure is:",
+    "alternativas_en": {
+      "A": "That the motorcyclist does NOT retire or remove the safety helmet",
+      "B": "To give him coffee",
+      "C": "To put him on his feet"
+    },
+    "explicacion_en": "Under no circumstances remove the helmet; prevent cervical spinal injuries."
+  },
+  {
+    "nro_pregunta": 749,
+    "source_hash": "5fb8b0af5fe8d242bdeb80e29df67a642b1933e6a68acaca4e3d612a1272b398",
+    "texto_en": "Who is covered by the Personal Accident Mandatory Insurance (SOAP)?",
+    "alternativas_en": {
+      "A": "To the driver, passengers and any third party affected by an accident involving the vehicle",
+      "B": "Only the driver",
+      "C": "Only to passengers"
+    },
+    "explicacion_en": "SOAP protects all affected people (driver, occupants and pedestrians/third parties)."
+  },
+  {
+    "nro_pregunta": 750,
+    "source_hash": "db62cff331c116ad04dc328a968d343b7768c2cdc634ecf61370d0f2c8bb5954",
+    "texto_en": "If after participating in a traffic accident with damage or injury you escape the scene, legally:",
+    "alternativas_en": {
+      "A": "It will be presumed his responsibility and guilt in the accident, committing the crime of flight",
+      "B": "He will be free of guilt.",
+      "C": "It's a slight fault"
+    },
+    "explicacion_en": "Fleeing the place establishes the legal presumption of guilt and constitutes a crime."
+  }
+]

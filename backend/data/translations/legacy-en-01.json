@@ -1,0 +1,1061 @@
+[
+  {
+    "nro_pregunta": 1,
+    "source_hash": "dbcd9a9610234ef4a9566487b6e1111d9b7f922ea9af8e0ee6bc901bca7984b8",
+    "texto_en": "When providing first aid to a person injured in a casualty, what action should you prioritize?",
+    "alternativas_en": {
+      "A": "Give her something to drink to calm her down",
+      "B": "Speak calmly, give you security and not allow you to lose body heat",
+      "C": "Moving the victim to accommodate"
+    },
+    "explicacion_en": "Do not move the injured person unless there is an imminent risk of fire or being run over. Talk calmly, give him peace of mind and keep him warm to avoid shock or hypothermia."
+  },
+  {
+    "nro_pregunta": 2,
+    "source_hash": "0c59858173959870d4716799d6e5589bdc58a6da0d9b2fad4d60b79b4c8cba46",
+    "texto_en": "If you are driving in a marked priority lane and an emergency vehicle approaches from behind with its warning signals activated, what must you do?",
+    "alternativas_en": {
+      "A": "Increase your speed",
+      "B": "Leave the lane as soon as it is safe",
+      "C": "Continue driving normally",
+      "D": "Stop in the same lane"
+    },
+    "explicacion_en": "The priority lane (marked 'PISTA VEH SOS', emergency vehicle lane) must be cleared immediately and safely when an emergency vehicle on an urgent call approaches."
+  },
+  {
+    "nro_pregunta": 4,
+    "source_hash": "67ebadea126fb5066f59277dd074e798bfba3967a28a5edff186eb2459e74cb2",
+    "texto_en": "They are legally considered as emergency vehicles in Chile:",
+    "alternativas_en": {
+      "A": "The Carabineros de Chile and Investigations (PDI)",
+      "B": "Those of the Fire Department and private ambulances with permission",
+      "C": "All of those mentioned"
+    },
+    "explicacion_en": "PDI, Carabineros, Firefighters and ambulances duly authorized are considered emergency vehicles."
+  },
+  {
+    "nro_pregunta": 6,
+    "source_hash": "0a66fbb75512602713c983c19dc3b622951f69b5803c77089e6dcc9070559d7d",
+    "texto_en": "Is it mandatory to carry emergency devices in your vehicle?",
+    "alternativas_en": {
+      "A": "Yes, it is mandatory to carry a minimum of 4 safety wedges",
+      "B": "It is not mandatory, but very advisable.",
+      "C": "Yes, it is mandatory to carry signaling devices (triangles) and extinguisher for emergencies"
+    },
+    "explicacion_en": "It is legal to carry an operating extinguisher, two reflective triangles, spare tire and change tools."
+  },
+  {
+    "nro_pregunta": 8,
+    "source_hash": "bb0c4cd811f5427b9cf534aac79fa735d3733376eddda651065ec89fb3d0594d",
+    "texto_en": "Why is carbon monoxide emitted from engine exhaust so dangerous to health?",
+    "alternativas_en": {
+      "A": "Because it has no smell, is colorless and is extremely poisonous.",
+      "B": "Because it smells very strong but does not cause damage",
+      "C": "Because it looks like a dark gas in the cockpit.",
+      "D": "Because it only causes mild irritation"
+    },
+    "explicacion_en": "Carbon monoxide is odorless and colorless. It binds to hemoglobin preventing cellular oxygenation and causing deadly poisoning in poorly ventilated spaces."
+  },
+  {
+    "nro_pregunta": 14,
+    "source_hash": "67bf5680f45d2dc0e424ad82da175ebc7ee54a2cfca1cc395a24b6efb05ddabe",
+    "texto_en": "If the red oil pressure light turns on while the engine is running, what should you do?",
+    "alternativas_en": {
+      "A": "Continue the march until you reach your destination",
+      "B": "Immediately stop the vehicle and turn off the engine",
+      "C": "Continue at reduced speed"
+    },
+    "explicacion_en": "Red oil pressure light warns critical lack of lubrication; further running will melt the engine."
+  },
+  {
+    "nro_pregunta": 16,
+    "source_hash": "0868a1730a4c345e087aa1df79f30180996c1dc65f8fb154b08f83ca7b12a6c4",
+    "texto_en": "What is the main function of the air filter in the engine of a vehicle?",
+    "alternativas_en": {
+      "A": "Separate air from oil",
+      "B": "Separate the air from the fuel",
+      "C": "Retain impurities and particles from the air before they enter the combustion chamber"
+    },
+    "explicacion_en": "It filters solid particles from the incoming air avoiding abrasive wear of the cylinders."
+  },
+  {
+    "nro_pregunta": 17,
+    "source_hash": "41804ae3b457bbf7e5711858200f76ae14ae8e45efdd86025d0130024f1d80c0",
+    "texto_en": "Because of its vital function within the mechanical system, how is a motorcycle engine usually considered?",
+    "alternativas_en": {
+      "A": "The heart of the motorcycle",
+      "B": "The brain of the motorcycle",
+      "C": "A secondary component"
+    },
+    "explicacion_en": "The engine is considered the heart of the bike because it transforms fuel energy into motion."
+  },
+  {
+    "nro_pregunta": 20,
+    "source_hash": "38cd50c241ebc4d92f5a83a5aa7ff05b527c7ccc86151f08958e3e649ed98efa",
+    "texto_en": "On a motorcycle, the engine is started by:",
+    "alternativas_en": {
+      "A": "Only the battery",
+      "B": "An electrical starting system (switch) or a mechanical system (starting pedal)",
+      "C": "An auxiliary external motor",
+      "D": "Manual push only"
+    },
+    "explicacion_en": "Motorcycles use electric button start or mechanical pedal start (kick)."
+  },
+  {
+    "nro_pregunta": 23,
+    "source_hash": "366d7816cad7e9dc2ff445d18801b11551f6ef17465f51f18825c2ab0889a4f5",
+    "texto_en": "Pedestrians, cyclists and motorcyclists account for about half of the deaths from road accidents worldwide.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "True. Lacking programmed deformation or bodywork, they are very vulnerable users."
+  },
+  {
+    "nro_pregunta": 24,
+    "source_hash": "fdc6c0ba199ecc25571841b0fdab990e03d9925218c9c1a1f1a0e265d39779fe",
+    "texto_en": "Which of the following statements is NOT characteristic of a person who readily yields to peer pressure?",
+    "alternativas_en": {
+      "A": "Fear of being mocked",
+      "B": "She is very insecure about herself.",
+      "C": "Demonstrates autonomy and firmness to express their opinions"
+    },
+    "explicacion_en": "Having autonomy and self-will is the opposite trait of those who give in to pressures from others."
+  },
+  {
+    "nro_pregunta": 26,
+    "source_hash": "7304c3a07c1cac19b01cb1f4e26a45beef9f15e6d4ba48230b1f5ea4209fcfae",
+    "texto_en": "When parking a vehicle on public roads, in what case is it allowed to leave it with the engine running?",
+    "alternativas_en": {
+      "A": "If the stopping lasts less than 5 minutes",
+      "B": "Under no circumstances",
+      "C": "If there is a companion inside",
+      "D": "If the battery has a charge failure"
+    },
+    "explicacion_en": "When parking, the engine must always be shut off for safety and environmental reasons."
+  },
+  {
+    "nro_pregunta": 28,
+    "source_hash": "f3952a71abb61bbd8e28bff1e41c829504fb4417a58e51ec065a0756a6a11588",
+    "texto_en": "How close to a corner or STOP/CEDA EL PASO signal can a vehicle be parked?",
+    "alternativas_en": {
+      "A": "You can never park in corners.",
+      "B": "More than 10 meters in both cases",
+      "C": "Less than 10 meters in both cases"
+    },
+    "explicacion_en": "Parking less than 10 meters from corners or regulatory signs STOP or LET THE STEP."
+  },
+  {
+    "nro_pregunta": 29,
+    "source_hash": "3dd1e1ea598ad9e6db880cbdd0cb11e0a1385eb9fc40c5662b114468b65e4a27",
+    "texto_en": "Which of the following conduct is a very serious offense punishable by a fine and suspension of the driver’s license?",
+    "alternativas_en": {
+      "A": "Not respecting the red traffic light or a 'Stop' sign",
+      "B": "Overtaking on a curve",
+      "C": "Disobeying the signal of a Carabinero",
+      "D": "Driving with used tires"
+    },
+    "explicacion_en": "Passing the red light of the traffic light or the stop sign are very serious faults that entail temporary license suspension."
+  },
+  {
+    "nro_pregunta": 32,
+    "source_hash": "fa9602bf6e4b35e52d2b37c2a82620ea1b1dc5ef425b5209d93119d426987585",
+    "texto_en": "To ensure proper engine performance, how often should the lubricating oil be replaced?",
+    "alternativas_en": {
+      "A": "Strictly following the mileage and time guidelines indicated by the vehicle manufacturer",
+      "B": "Every 2,000 kilometers or once a month",
+      "C": "Every 5,000 km on all vehicles"
+    },
+    "explicacion_en": "The manufacturer sets the optimal maintenance pattern according to the type of oil and motorization."
+  },
+  {
+    "nro_pregunta": 34,
+    "source_hash": "f787e1111c2da9041ceec1d952584ff0bdbaf62c2ed4afe31130ebd37300695c",
+    "texto_en": "What corrosive high-hazard electrolytic liquid do lead-acid batteries contain inside?",
+    "alternativas_en": {
+      "A": "Sulfuric acid",
+      "B": "Mineral oil",
+      "C": "Key water"
+    },
+    "explicacion_en": "The electrolyte of traditional batteries is composed of a solution of sulfuric acid and distilled water."
+  },
+  {
+    "nro_pregunta": 37,
+    "source_hash": "22285962cab290a5e32ec3dca83802b80eba9c29474ce543b161099be25255d8",
+    "texto_en": "Why is it technically forbidden to disengage the engine (put neutral/clutch) while driving?",
+    "alternativas_en": {
+      "A": "Because the car will skid dry",
+      "B": "Because engine brake retardation is eliminated, losing control and overheating the brakes",
+      "C": "The engine will turn faster.",
+      "D": "Because the alternator is turned off"
+    },
+    "explicacion_en": "Unhooking loses engine retention (engine brake), loading all the effort on the mechanical brakes."
+  },
+  {
+    "nro_pregunta": 39,
+    "source_hash": "2ce814a2274e3048b826f393df192ebd1a7580b9b9245f95663f5a852c1697e6",
+    "texto_en": "An inflated tire above the recommended pressure will cause:",
+    "alternativas_en": {
+      "A": "Failures in the valve",
+      "B": "Accelerated wear on the side edges of the drawing",
+      "C": "Accelerated wear in the central tread area"
+    },
+    "explicacion_en": "Excess air bulges the center of the tire, concentrating friction and wear there."
+  },
+  {
+    "nro_pregunta": 40,
+    "source_hash": "30d2c733059ea2dcdc3b6040cf6479519420dfa7fefea4a87e9eaa0fd0cd6ec9",
+    "texto_en": "Excessive overheating of the battery during running is usually attributed to:",
+    "alternativas_en": {
+      "A": "Use of inappropriate spark plugs",
+      "B": "Faulty operation of the voltage regulator (alternator overload)",
+      "C": "Excess distilled water"
+    },
+    "explicacion_en": "A damaged voltage regulator sends excessive current boiling the battery electrolyte."
+  },
+  {
+    "nro_pregunta": 41,
+    "source_hash": "96a16a0bb96b4d9a1a1564bd47614d5ed1093b0a6faa031b2ecbb4a44d0e8436",
+    "texto_en": "Indicate the simplest and most effective way to clean the sulfation of the terminals of a battery:",
+    "alternativas_en": {
+      "A": "With concentrated sulphuric acid",
+      "B": "With petroleum-derived solvents",
+      "C": "With a solution of warm water and baking soda"
+    },
+    "explicacion_en": "The bicarbonate neutralizes the sulfuric acid salts accumulated at the terminals."
+  },
+  {
+    "nro_pregunta": 42,
+    "source_hash": "110d818bf83f8a6586d7b7c2b4db49e20c70c3eb607f3544a68d677704d883be",
+    "texto_en": "Which of the following can cause a dangerous rise in engine temperature?",
+    "alternativas_en": {
+      "A": "Excess fluid in the expansion vessel",
+      "B": "Well tensioned water pump belt",
+      "C": "An obstruction in the hoses or radiator of the cooling system"
+    },
+    "explicacion_en": "Any blockage or plug in the liquid circulation prevents thermal transfer in the radiator."
+  },
+  {
+    "nro_pregunta": 43,
+    "source_hash": "24be3e8a5f1418d18e1ef23700ab849b39a70094fd0831f6fa28b7ee75cd1752",
+    "texto_en": "What is the main function of the oil filter?",
+    "alternativas_en": {
+      "A": "Separate oil from gasoline",
+      "B": "Cool the oil",
+      "C": "Retain metal particles and lubricant impurities before they reach sensitive parts"
+    },
+    "explicacion_en": "It filters solid particles and abrasive impurities resulting from combustion and rubbing."
+  },
+  {
+    "nro_pregunta": 44,
+    "source_hash": "563cf7471a5faf0a7abd0409548e2c2d0c4087dee1656ae2925757536c089b9a",
+    "texto_en": "Driving at a lower than normal inflation pressure on tires generates:",
+    "alternativas_en": {
+      "A": "Premature wear on the side bands (sides) of the drawing",
+      "B": "Wear in the center of the drawing",
+      "C": "Exclusive damage to tires"
+    },
+    "explicacion_en": "Insufficient pressure causes the tire to rest on the side edges, wearing them out."
+  },
+  {
+    "nro_pregunta": 45,
+    "source_hash": "e81e6db580976d567fca8f67e35c030ceba8fbe6c3187f0688c0b92b55a8f07b",
+    "texto_en": "A malfunction or wear on the shock absorbers and suspension system will mainly affect:",
+    "alternativas_en": {
+      "A": "Fuel efficiency exclusively",
+      "B": "Electric power",
+      "C": "Vehicle control and stability on the roadway",
+      "D": "The tachometer"
+    },
+    "explicacion_en": "The defective suspension loses contact between the wheel and the floor, reducing the trajectory control and braking."
+  },
+  {
+    "nro_pregunta": 49,
+    "source_hash": "41993fa67f7972b691f6870bb82fd4964c6068ab5852ca5b3785ea67ab3257d9",
+    "texto_en": "In two-stroke engines, how should the technical design of the exhaust muffler be?",
+    "alternativas_en": {
+      "A": "More resistant, creating adequate back pressure to take advantage of engine power",
+      "B": "Fully open without resistance",
+      "C": "Smooth and hyperflexible"
+    },
+    "explicacion_en": "The resonator exhaust retains backpressure waves needed to keep the mixture fresh in the 2T cylinder."
+  },
+  {
+    "nro_pregunta": 51,
+    "source_hash": "b68f689dfb7c8e7fc8fb0782a0fca563aae55cdbf93dcbc66d8f16199764c59f",
+    "texto_en": "The wear state of the tires has a much greater influence on the running safety of:",
+    "alternativas_en": {
+      "A": "Motorcycles, for having only two wheels and less contact surface on the roadway",
+      "B": "18-wheel trucks",
+      "C": "4 wheeled cars"
+    },
+    "explicacion_en": "On motorcycles, the footprint of their 2 wheels completely determines balance and braking."
+  },
+  {
+    "nro_pregunta": 53,
+    "source_hash": "c1a0bfe3eeb8aa76ec4c615b51c4ebf933570bab7fa37ce49f840031ea8467e1",
+    "texto_en": "Under what technical condition should the tire air pressure be measured?",
+    "alternativas_en": {
+      "A": "When the tyres are cold (before rolling)",
+      "B": "Hot after riding on highway",
+      "C": "At noon with direct sun"
+    },
+    "explicacion_en": "Always measure cold; the running temperature expands the air and distorts the gauge reading."
+  },
+  {
+    "nro_pregunta": 54,
+    "source_hash": "68b4a2b0552f820a7c4b911b3b2ff36a699234d2410f23b1e95f1547decfba73",
+    "texto_en": "Tire pressure should preferably be checked:",
+    "alternativas_en": {
+      "A": "With cold tires",
+      "B": "Only when they are deflated with the naked eye",
+      "C": "With hot tires"
+    },
+    "explicacion_en": "The official calibration value is cold (minimum 3 hours stopped or less than 3 km traveled slowly)."
+  },
+  {
+    "nro_pregunta": 55,
+    "source_hash": "9a254a24fd6c0af3693333f481c55abe38fb0d348d5350ce893f07c86fb3b7fc",
+    "texto_en": "If pressing a corner of the front of your car bounces or oscillates several times, it indicates that:",
+    "alternativas_en": {
+      "A": "The shock absorbers are worn or expired",
+      "B": "Tires are misaligned",
+      "C": "The tyre is flat"
+    },
+    "explicacion_en": "If the body repeatedly rebounds without slowing the wobble, the hydraulic part of the shock absorber is worn out."
+  },
+  {
+    "nro_pregunta": 62,
+    "source_hash": "2b478866cbd08cd642842bd3c972c82ad1c43dfebfeaa01c813bb7eca5c4d908",
+    "texto_en": "Why is the oil constantly leaking into the engine?",
+    "alternativas_en": {
+      "A": "To remove solid particles and abrasive impurities that wear down the engine",
+      "B": "To cool the gasoline",
+      "C": "To change the color"
+    },
+    "explicacion_en": "It retains wear particles and carbon preventing them from scratching pistons, metals and cylinders."
+  },
+  {
+    "nro_pregunta": 64,
+    "source_hash": "314994a2b6f20ad0ce565654ccdfa0cbb670ed6a3e996a6aaf9dd5bb3a98b10b",
+    "texto_en": "In the inscription of a tyre '175/70 R 13', what does the number 175 represent?",
+    "alternativas_en": {
+      "A": "The width of the tire expressed in millimeters (mm)",
+      "B": "The rim diameter in inches",
+      "C": "Weight in kilos"
+    },
+    "explicacion_en": "First number = nominal tire section width in mm (175 mm)."
+  },
+  {
+    "nro_pregunta": 65,
+    "source_hash": "c90286bcde17e1e236d755c41b47ea718b15a7f68fdb45d7f3e73bad8de20a94",
+    "texto_en": "Tire tread grooves or grooves are primarily designed to:",
+    "alternativas_en": {
+      "A": "Evacuate the water accumulated on the wet roadway to avoid aquaplaning",
+      "B": "Give aesthetics to the car",
+      "C": "Increase taxi noise"
+    },
+    "explicacion_en": "The channels of the belt dislodge the water to the sides maintaining rubber contact against asphalt."
+  },
+  {
+    "nro_pregunta": 66,
+    "source_hash": "d39e5b1603322f52b071d09be6069690a8b59c1c0a3634fc4b54437352888b2b",
+    "texto_en": "Driving with excessive tire inflation pressure causes:",
+    "alternativas_en": {
+      "A": "Increased uneven wear in the central tread area",
+      "B": "Wear on the side bands",
+      "C": "Smoother braking"
+    },
+    "explicacion_en": "Overinflating arches the rubber causing the support and wear to concentrate to the center."
+  },
+  {
+    "nro_pregunta": 67,
+    "source_hash": "288eb313af26d1d55fae6f89e1bc190a6c61726138cda008815c6aaf5c09f15f",
+    "texto_en": "How often should you check the air pressure of your tires?",
+    "alternativas_en": {
+      "A": "As often as set by the manufacturer or at least every two weeks",
+      "B": "Only when it is deflated in sight",
+      "C": "Once a year"
+    },
+    "explicacion_en": "Check with pressure gauge every 15 days cold and undoubtedly before long trips."
+  },
+  {
+    "nro_pregunta": 68,
+    "source_hash": "e6541bdb7e3742da60d8ba151f0a9d9bb842289c85fda211652bde2a98832915",
+    "texto_en": "When keeping the engine of a parked motorcycle running, you should make sure:",
+    "alternativas_en": {
+      "A": "Never do it inside a closed enclosure or parking lot because of the risk of carbon monoxide poisoning",
+      "B": "Smell the gas to see if it burns well",
+      "C": "Accelerate thoroughly"
+    },
+    "explicacion_en": "Carbon monoxide builds up quickly in enclosed places causing lethal odorless poisoning."
+  },
+  {
+    "nro_pregunta": 69,
+    "source_hash": "3c0553acf3734d8a85192761371900020fa01b397b4090f48b9f095cbdf7a4a5",
+    "texto_en": "If the red oil pressure indicator is turned on on the dashboard, it indicates:",
+    "alternativas_en": {
+      "A": "Lack of oil or insufficient pressure to properly lubricate the engine",
+      "B": "Very clean oil",
+      "C": "The pressure is optimal"
+    },
+    "explicacion_en": "It warns of a critical lack of pressure in the lubrication circuit."
+  },
+  {
+    "nro_pregunta": 70,
+    "source_hash": "0ef73abc6efcccdb6c7ad0cac68e607fe64c40386526f98227672c5a1c455c27",
+    "texto_en": "What are the main components of the block and internal mechanical structure of an engine?",
+    "alternativas_en": {
+      "A": "Head, piston, connecting rod, crankshaft, block and crankcase",
+      "B": "Radiator, battery and spark plugs",
+      "C": "Gearbox and clutch"
+    },
+    "explicacion_en": "They are the architecture of the internal combustion engine."
+  },
+  {
+    "nro_pregunta": 76,
+    "source_hash": "2381605580e91e1895b3e97621cad8f3539e241f613467e6e256f8318d7ce78d",
+    "texto_en": "What is the fundamental physical function of the engine in a vehicle?",
+    "alternativas_en": {
+      "A": "Transforming chemical energy from combustion into mechanical energy (movement)",
+      "B": "Generate electrical energy for lights",
+      "C": "Accumulate compressed air"
+    },
+    "explicacion_en": "It transforms fuel energy into mechanical rotational work."
+  },
+  {
+    "nro_pregunta": 77,
+    "source_hash": "3d83d667d9ff885dbe6da682077ad4df2a50a4edbf8c37b48184aa68551a7844",
+    "texto_en": "What does it technically mean that a tire is ‘re-drawn’?",
+    "alternativas_en": {
+      "A": "That the worn grooves of the tread have been artificially deepened",
+      "B": "What is new tire",
+      "C": "That the mark was painted with white"
+    },
+    "explicacion_en": "Illegal practice of carving grooves to worn rubber, weakening the casing and exposing to blowouts."
+  },
+  {
+    "nro_pregunta": 78,
+    "source_hash": "16a7ed67f86e3f35d58e3a4062b3c582932c30c154685e033feaaf0dbcc31b4e",
+    "texto_en": "If the panel temperature indicator indicates that the engine is excessively hot during the drive, you should:",
+    "alternativas_en": {
+      "A": "Stop the vehicle immediately in a safe place and fix the problem before proceeding",
+      "B": "Keep driving normal until you get to the house",
+      "C": "Speed up to get more air in"
+    },
+    "explicacion_en": "Turn off the engine. Keep running overheated will melt gaskets and deform the cylinder head."
+  },
+  {
+    "nro_pregunta": 79,
+    "source_hash": "d17c4a61e092babf04ff724e72afc915c15bdb98ac00505c3d476d0761d59abe",
+    "texto_en": "If your car tires are running too low, which part of the tread will suffer the most wear?",
+    "alternativas_en": {
+      "A": "Both side edges of the tread",
+      "B": "The exclusive center of drawing",
+      "C": "It will not suffer wear"
+    },
+    "explicacion_en": "Low pressure supports the load on the tire side bands."
+  },
+  {
+    "nro_pregunta": 80,
+    "source_hash": "ff24117a930a1d60a01e9c47e99d8aa21b2fb9755b1e61f198f45218447def10",
+    "texto_en": "If your car’s brakes or tires are not in optimal condition, the required braking distance:",
+    "alternativas_en": {
+      "A": "It will increase",
+      "B": "Decreased",
+      "C": "It will remain exactly the same"
+    },
+    "explicacion_en": "Lower efficiency or adhesion increases the meters needed to brake."
+  },
+  {
+    "nro_pregunta": 81,
+    "source_hash": "31cb7432ba1e8ede24d07a7f27371c435c68d52875d59e074bc715c974e372ed",
+    "texto_en": "Which of the following statements about engine oil change is TRUE?",
+    "alternativas_en": {
+      "A": "If the oil change is not performed as frequently as required by the manufacturer, the engine will suffer accelerated wear and tear.",
+      "B": "Changing it more often breaks the metals",
+      "C": "Oil never degrades."
+    },
+    "explicacion_en": "The old lubricant loses viscosity and accumulates waste that destroys internal parts."
+  },
+  {
+    "nro_pregunta": 82,
+    "source_hash": "f76f70b4d40ba3238afe88d9755ef8425f7e5e3064ede8a2e0fbb60d099da2e0",
+    "texto_en": "Tires are the vehicle’s only point of contact with the road.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. All acceleration, steering and braking depend on the contact of the 4 wheels."
+  },
+  {
+    "nro_pregunta": 83,
+    "source_hash": "c8e2664937d8967e21a61531e290944c03a2253309853cad1125509330db8358",
+    "texto_en": "What is the main reason why the tyres should always be kept at the inflation pressure set by the manufacturer?",
+    "alternativas_en": {
+      "A": "To ensure maximum grip and prevent the vehicle from slipping or sliding",
+      "B": "Not to touch the ground",
+      "C": "So that the pond does not wear out"
+    },
+    "explicacion_en": "Correct pressure provides the maximum footprint on the asphalt."
+  },
+  {
+    "nro_pregunta": 84,
+    "source_hash": "96d18486b0186249aad4b36794fc5535014d0cd4d9683569135f0c76aa82f9b7",
+    "texto_en": "Through which instrument on the control panel can we know the number of revolutions per minute (RPM) of the engine?",
+    "alternativas_en": {
+      "A": "The Tachometer",
+      "B": "The Odometer",
+      "C": "The Speedometer"
+    },
+    "explicacion_en": "The tachometer shows the engine rotation rate expressed in RPM."
+  },
+  {
+    "nro_pregunta": 85,
+    "source_hash": "a89f88cb5347ffc4de44e9e3115182f67ec43dca00345dcfb7fdd20afefddcb6",
+    "texto_en": "If a front tire bursts in full gear, you should:",
+    "alternativas_en": {
+      "A": "Hold the steering wheel firmly while keeping the trajectory and brake smoothly",
+      "B": "Dry brake immediately",
+      "C": "dry turn for shoulder"
+    },
+    "explicacion_en": "Hold the steering wheel firmly to avoid drifting and slow down smoothly."
+  },
+  {
+    "nro_pregunta": 87,
+    "source_hash": "feb2f82877f425d0240ffd8ac35e40d67bf7d958ffd4449d4e0946e88a6e98ae",
+    "texto_en": "On wet pavement, does the wear state of the tire tread affect the braking distance?",
+    "alternativas_en": {
+      "A": "Yes, tire wear will cause the distance to be greater or less",
+      "B": "No, it just depends on the speed",
+      "C": "The greater the wear, the shorter the distance"
+    },
+    "explicacion_en": "Worn rubbers lose water channeling capacity, lengthening braking and inducing aquaplaning."
+  },
+  {
+    "nro_pregunta": 88,
+    "source_hash": "64ac27b775b7fcab22023b6c636a04ae6cdb49b0b79063319537a3fb0eef1b44",
+    "texto_en": "How do you prevent tires from skidding when driving on an ice-covered surface?",
+    "alternativas_en": {
+      "A": "Driving slowly in the highest possible gear",
+      "B": "Putting Neutral",
+      "C": "Constantly brake thoroughly"
+    },
+    "explicacion_en": "Reduced speed in high gears delivers smooth acceleration without skating."
+  },
+  {
+    "nro_pregunta": 89,
+    "source_hash": "146f858de78f3a4f550aa79218e4a10a0531ea41d1d3c327138202830b3ab81a",
+    "texto_en": "What is the fundamental mission of the battery in the electrical system of the vehicle?",
+    "alternativas_en": {
+      "A": "Accumulate the electrical energy produced by the alternator to deliver it when required",
+      "B": "Measuring the speed",
+      "C": "Cooling the engine"
+    },
+    "explicacion_en": "Accumulates electrical energy to start the car and power systems while off."
+  },
+  {
+    "nro_pregunta": 93,
+    "source_hash": "82131857c2b3301d5646ef6ceede2049caff0df02f28578962296171ca2bb2df",
+    "texto_en": "When driving downhill on a bend you notice an oil spill on the road. What should you do?",
+    "alternativas_en": {
+      "A": "Decrease speed before reaching the spill to avoid slipping",
+      "B": "Accelerate",
+      "C": "Dry braking in the middle of the stain"
+    },
+    "explicacion_en": "Slow down before you step on the oil and cross straight and without accelerating/braking abruptly."
+  },
+  {
+    "nro_pregunta": 94,
+    "source_hash": "c9b7810671db45265a9a374bf48c66bdcfc754b5fbdcdece67e291fc58a687ee",
+    "texto_en": "At 50 km/h on dry, flat asphalt with a well-maintained car, how much total stopping space does it require approximately?",
+    "alternativas_en": {
+      "A": "Approximately 35 to 40 meters",
+      "B": "15 meters",
+      "C": "80 meters"
+    },
+    "explicacion_en": "At 50 km/h on average between 35 and 40 total meters of stopping are needed."
+  },
+  {
+    "nro_pregunta": 97,
+    "source_hash": "c32dede6b764557806058b52a1ac1ccbf0a14f15fbaf6492b1a6ab57151e4068",
+    "texto_en": "As for the fog on the road, it is TRUE that:",
+    "alternativas_en": {
+      "A": "Reduces visibility and also decreases tire adhesion when wetting the roadway",
+      "B": "Only reduces visibility",
+      "C": "Increases adhesion"
+    },
+    "explicacion_en": "Mulches the asphalt from water in suspension reducing grip and visibility."
+  },
+  {
+    "nro_pregunta": 98,
+    "source_hash": "03cf6c6eb3c4fe6794cdc368f4c376d3fe265893b5a215b5cfa21789bd062b36",
+    "texto_en": "It is essential to check the air pressure of the tires during rainy days.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Correct wet pressure is key to draining water and avoiding aquaplaning."
+  },
+  {
+    "nro_pregunta": 100,
+    "source_hash": "09cf3095f52e0231f0a64e1af0a04a185fd6dbfb6c905d4d234491f85a867356",
+    "texto_en": "If a driver is stopped by a very large stall or congestion, is it convenient to turn off the engine?",
+    "alternativas_en": {
+      "A": "Yes, because in detentions of more than a minute consumption and pollution decreases",
+      "B": "No, you spend more when you leave",
+      "C": "It is indifferent"
+    },
+    "explicacion_en": "Switching off the engine during prolonged stops (>1 minute) saves fuel and reduces emissions."
+  },
+  {
+    "nro_pregunta": 101,
+    "source_hash": "eddfbddba5d1b41d625d406a538d2cd1381648c37b0294830cb40b8bfd0cd03a",
+    "texto_en": "What traits characterize people who readily yield to peer pressure?",
+    "alternativas_en": {
+      "A": "Personal insecurity and fear of being teased or rejected",
+      "B": "High self-esteem and firmness",
+      "C": "Independence of criteria"
+    },
+    "explicacion_en": "Personal insecurity and desperate search for external approval."
+  },
+  {
+    "nro_pregunta": 103,
+    "source_hash": "75a200eb8be321ef969b4d04401c466d4f18eb5805babc76abf592f964786c51",
+    "texto_en": "Depression generates insecurity and apathy, making it easier to make mistakes or unexpected behaviors while driving.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. It causes distraction, insecurity and attentional failures."
+  },
+  {
+    "nro_pregunta": 105,
+    "source_hash": "7e47ea0678a984fdc4d6af6ea8ba46dcccb3784c990c8d27b0d57bf8fe2ed6e7",
+    "texto_en": "What effects on driving produce psychotropic drugs indicated for mental disorders?",
+    "alternativas_en": {
+      "A": "Alteration of psychomotor abilities, wrong decision making and increased reaction time",
+      "B": "No effect",
+      "C": "Greater lucidity"
+    },
+    "explicacion_en": "They directly affect the nervous system by impairing coordination and speed of response."
+  },
+  {
+    "nro_pregunta": 108,
+    "source_hash": "84b4ae92c4215ef4b530bf69e6bd4ab3d2a25319b09370cbfaa7df60a71306fe",
+    "texto_en": "What effect does 'pattern density' have on visual perception of distances?",
+    "alternativas_en": {
+      "A": "Objects with greater density of detail are perceived to be farther away than they are.",
+      "B": "They feel closer",
+      "C": "Does not produce any effect"
+    },
+    "explicacion_en": "Abundance of details makes you misinterpret that the distance is greater."
+  },
+  {
+    "nro_pregunta": 109,
+    "source_hash": "ec09f9c3ce99c95851197563d8e75327487b87987a562717a508be6fa01b2786",
+    "texto_en": "Which of these options does NOT cause fatigue at the wheel?",
+    "alternativas_en": {
+      "A": "Take regular breaks every 2 hours and get enough sleep before driving",
+      "B": "Uncomfortable postures for hours",
+      "C": "Driving at night without stopping"
+    },
+    "explicacion_en": "Preventive breaks and restful sleep prevent fatigue."
+  },
+  {
+    "nro_pregunta": 110,
+    "source_hash": "743d2823cb778194cde9e59122e769a655f5f062450d8b9d11420eeb4c16cda4",
+    "texto_en": "Children's eyesight does not fully develop until they are 15 years old, so their field of vision is limited.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. They see peripherally less than an adult and fix the attention on only one object at a time."
+  },
+  {
+    "nro_pregunta": 111,
+    "source_hash": "a12b16f513be26e149982d9e22323edb8557d922de03e433bca0cf2b30ac4108",
+    "texto_en": "An older adult crossing the street may come back or stop unexpectedly before reaching the sidewalk.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Mobility or perception limitations can trigger unexpected crossing behaviors."
+  },
+  {
+    "nro_pregunta": 112,
+    "source_hash": "5e21dfae7f191e18c662904d09585aba3ae713b9a5875a4d9090919bdbfe8045",
+    "texto_en": "If your vehicle breaks down and is stopped in the middle of a highway, the first thing you should do is:",
+    "alternativas_en": {
+      "A": "Turn on hazard warning lights (intermittent)",
+      "B": "Go down to put the triangle",
+      "C": "Pushing the car"
+    },
+    "explicacion_en": "Immediately turn on the flashing lights to warn of obstruction to rear cars."
+  },
+  {
+    "nro_pregunta": 114,
+    "source_hash": "ddcf7e1b589306d86699ffc73e02253954507bfb1385a4f6ba29fcdce21419b8",
+    "texto_en": "What is the only truly effective remedy against fatigue and sleep while driving?",
+    "alternativas_en": {
+      "A": "Restful rest (sleeping)",
+      "B": "Drink water or coffee",
+      "C": "Open the windows"
+    },
+    "explicacion_en": "Only rest and sleep eliminate fatigue; stimulants are merely temporary patches."
+  },
+  {
+    "nro_pregunta": 115,
+    "source_hash": "3f09755a20e2ef91aff8a22302520a4d5648f82bf8b324b1972af5960ba0baad",
+    "texto_en": "Stimulant substances (coffee, energizers) generate a ‘rebound effect’ where sleep suddenly reappears after the effect ceases.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Upon overcoming the action of the stimulant, the accumulated fatigue bursts violently."
+  },
+  {
+    "nro_pregunta": 116,
+    "source_hash": "cb005cc30bd9801ef05f14c2e9eaadb0cef5e15b72707687e77b273ae4291fd8",
+    "texto_en": "With respect to alcohol testing, Chilean law provides that:",
+    "alternativas_en": {
+      "A": "If a driver unjustifiably refuses to take the test, he will be presumed to be in a state of drunkenness or under the influence of drugs.",
+      "B": "Denying has no penalties",
+      "C": "Improve mental performance"
+    },
+    "explicacion_en": "Refusal of evidence leads to a legal presumption of guilt for alcohol/drug use."
+  },
+  {
+    "nro_pregunta": 124,
+    "source_hash": "feda67eb27afdef17bb2fc933e5c5a894ccf06839ee2b2b8824284a7bea090c3",
+    "texto_en": "When driving with sleepiness or drowsiness it happens that:",
+    "alternativas_en": {
+      "A": "Increases reaction time (reacts slower)",
+      "B": "Movements are more accurate",
+      "C": "It's harder to distract"
+    },
+    "explicacion_en": "Sleep slows reflexes and dangerously increases reaction time."
+  },
+  {
+    "nro_pregunta": 125,
+    "source_hash": "1e1c7dc2f42e47db450b037c2e4df62ecb175557183e5b703b45f4ceefe08f66",
+    "texto_en": "Which of the following abilities of the individual is NOT affected by alcohol consumption?",
+    "alternativas_en": {
+      "A": "Motor coordination",
+      "B": "The judgment about speed",
+      "C": "Reaction times",
+      "D": "None of the above (all are affected)"
+    },
+    "explicacion_en": "All technical and cognitive driving skills deteriorate with alcohol."
+  },
+  {
+    "nro_pregunta": 127,
+    "source_hash": "6e781d89e496283a37be7b4fe0151a7086ca8a83576e103e8031d5864ddc0eca",
+    "texto_en": "If you smoke cigarettes before or during a breathalyzer test, will it affect the blood test result?",
+    "alternativas_en": {
+      "A": "No, because alcohol is exclusively alcohol in the sample.",
+      "B": "Yes, it alters the breathalyzer",
+      "C": "Increase the measured level"
+    },
+    "explicacion_en": "Smoking does not alter the concentration of grams of alcohol per liter of blood."
+  },
+  {
+    "nro_pregunta": 130,
+    "source_hash": "07484bdb39e69b5839dd5d035bf04b09e4339573faa89711e4be87b5aa01de8d",
+    "texto_en": "Which of the following is NOT related to the occurrence of fatigue at the wheel?",
+    "alternativas_en": {
+      "A": "Short driving periods with very fluid traffic",
+      "B": "Pathway with very congestive traffic",
+      "C": "Way in bad condition"
+    },
+    "explicacion_en": "Short trips with free-flowing cars do not induce physiological fatigue."
+  },
+  {
+    "nro_pregunta": 133,
+    "source_hash": "c03058573bf5d3b928f538dd0c483f875008e0b038662f1af4377253052266cb",
+    "texto_en": "Among the visual alterations produced by alcohol are:",
+    "alternativas_en": {
+      "A": "That peripheral vision decreases (tunnel effect)",
+      "B": "Peripheral vision increases",
+      "C": "It looks better at night"
+    },
+    "explicacion_en": "Alcohol narrows the lateral visual field, causing tunnel vision."
+  },
+  {
+    "nro_pregunta": 135,
+    "source_hash": "c2ecbca16910aa876c7dcf240937f3197abc2efd57a9d235e15706268ba7fa7b",
+    "texto_en": "Alcoholism depends on multiple factors. Please state the FALSE statement:",
+    "alternativas_en": {
+      "A": "The mood with which you drink directly determines the level of alcohol",
+      "B": "The lower the body weight, the higher the alcohol concentration",
+      "C": "At equal consumption, women tend to reach higher alcohol",
+      "D": "How fast you drink influences your concentration."
+    },
+    "explicacion_en": "The emotional state does not alter the chemical rate of grams of alcohol per liter of blood."
+  },
+  {
+    "nro_pregunta": 136,
+    "source_hash": "bed6cd5d4b5f1018c884d8636f6603ce4cd2b0ad6eea0ecd3a1f25fe6c384f49",
+    "texto_en": "How is the alcohol test defined?",
+    "alternativas_en": {
+      "A": "Chemical analysis of a blood sample to measure the exact concentration of alcohol.",
+      "B": "Measures alcohol in the stomach",
+      "C": "Visual balance test"
+    },
+    "explicacion_en": "Scientific laboratory analysis on blood sample."
+  },
+  {
+    "nro_pregunta": 137,
+    "source_hash": "b5fff3172bb4e33cfd11fa008f09ad6e565df1252f1ea028dc86589cd114a9a5",
+    "texto_en": "How soon after ingestion does alcohol start to be detectable in the blood?",
+    "alternativas_en": {
+      "A": "Within 5 minutes of being swallowed",
+      "B": "On time",
+      "C": "At 3 o'clock"
+    },
+    "explicacion_en": "It starts to enter the blood almost immediately within 5 minutes."
+  },
+  {
+    "nro_pregunta": 140,
+    "source_hash": "67174f07aea306481d091ee296edd645259fdc6f6833ef05fa1348649b747c43",
+    "texto_en": "In what unit of measure is the alcohol content legally expressed?",
+    "alternativas_en": {
+      "A": "Grams per liter of blood (g/l)",
+      "B": "Degrees per liter",
+      "C": "Percentage per kilo"
+    },
+    "explicacion_en": "It is expressed in grams of alcohol per liter of blood (g/l)."
+  },
+  {
+    "nro_pregunta": 142,
+    "source_hash": "b0f0917353b699305f12182bfa179951be0ca2142c098e1eb8d12ae971a65f11",
+    "texto_en": "Even after getting enough sleep, at what time of day does physiological somnolence usually appear more?",
+    "alternativas_en": {
+      "A": "During the early morning and early afternoon hours",
+      "B": "At exactly noon",
+      "C": "At dawn"
+    },
+    "explicacion_en": "Circadian rhythm presents sleep valleys between 3:00-5:00 am and 14:00-16:00 pm."
+  },
+  {
+    "nro_pregunta": 146,
+    "source_hash": "c9428da70e6d0750408456a0c91337c0cfb833b6885633974a805ba0f544c306",
+    "texto_en": "Is it permissible for the passenger or co-pilot to consume alcoholic beverages inside a vehicle?",
+    "alternativas_en": {
+      "A": "It is prohibited for all occupants of the vehicle by the Traffic Law.",
+      "B": "Yes, as long as the driver does not drink",
+      "C": "Yes, if they are of legal age"
+    },
+    "explicacion_en": "The consumption of alcohol in the passenger compartment by any occupant is prohibited (art. 115 A)."
+  },
+  {
+    "nro_pregunta": 148,
+    "source_hash": "6fa5ce1c967a18732f855eabbfdbbc3adbd7120280faaf37ac9d4f5a65e90052",
+    "texto_en": "What happens to a driver’s abilities when ingesting small doses of alcohol?",
+    "alternativas_en": {
+      "A": "Your ability to react and coordinate is negatively affected.",
+      "B": "They remain intact",
+      "C": "Improves reflexes"
+    },
+    "explicacion_en": "It affects the ability to react, attention and vision from minimal doses."
+  },
+  {
+    "nro_pregunta": 150,
+    "source_hash": "07315031a4a004871d4a225d60f33e4941130dca1628cf44414b3b84bea31700",
+    "texto_en": "What are the factors that favor the appearance of sleep when driving? (Select several)",
+    "alternativas_en": {
+      "A": "Poor sleep quality and monotonous journeys",
+      "B": "Sleeping less hours than usual",
+      "C": "The schedule of the day (early / late)"
+    },
+    "explicacion_en": "Lack of rest, biological downtime and monotonous pathways induce drowsiness."
+  },
+  {
+    "nro_pregunta": 151,
+    "source_hash": "c38f886f8c4ae61b7c9bc7a1536a5c88cae2757e6b47e5d46fa38f15d85ce63e",
+    "texto_en": "Which illicit drugs alter the perception of the environment and distort driving? (select several)",
+    "alternativas_en": {
+      "A": "Marijuana",
+      "B": "Cocaine",
+      "C": "Pasta base"
+    },
+    "explicacion_en": "All of these illegal substances alter the central nervous system and perception of risk."
+  },
+  {
+    "nro_pregunta": 152,
+    "source_hash": "ef49f8227b44aa000635948881d5a5b7ee9610b80c41835e51964e8112c6b5cf",
+    "texto_en": "In what age range are the effects of alcohol on the blood most strongly perceived?",
+    "alternativas_en": {
+      "A": "In children under 18 and over 65",
+      "B": "Between 25 and 40 years old",
+      "C": "Same for all ages"
+    },
+    "explicacion_en": "Under 18 and over 65 years of age have lower physiological tolerance to alcohol."
+  },
+  {
+    "nro_pregunta": 153,
+    "source_hash": "95fb2cc8a74fd5d99d745a571bf237f6ecfdbcb75f1cd72247d8e2c82c3530d9",
+    "texto_en": "If a person has ingested alcohol, which of the following effects will never occur?",
+    "alternativas_en": {
+      "A": "Make your reactions faster",
+      "B": "Reduce their coordination",
+      "C": "Increase your self-confidence"
+    },
+    "explicacion_en": "Alcohol diminishes reflexes; it never makes them faster."
+  },
+  {
+    "nro_pregunta": 155,
+    "source_hash": "1dbc116a24dc8777975f1c488ce1b8c3ce560780f4a3e12a14d1a80ab4c0c851",
+    "texto_en": "Does alcohol affect all people equally by drinking the same amount?",
+    "alternativas_en": {
+      "A": "No, its effects vary according to body constitution, age, sex and food ingested.",
+      "B": "Yes, it affects everyone identically",
+      "C": "Yes, except fasting."
+    },
+    "explicacion_en": "Metabolic factors, weight and sex substantially alter the rate of alcoholism."
+  },
+  {
+    "nro_pregunta": 157,
+    "source_hash": "e0b2c206bb9a30074679a681234bc2aee0c11b061ed13eeb4863a5c98f53bd94",
+    "texto_en": "At night in rural areas without street lighting, if you must park on the sidewalk for an emergency, you should:",
+    "alternativas_en": {
+      "A": "Always turn on your parking lights",
+      "B": "Turn off all the lights",
+      "C": "Use high beams"
+    },
+    "explicacion_en": "In dark areas, all vehicles stopped on the sidewalk must keep the parking lights on."
+  },
+  {
+    "nro_pregunta": 158,
+    "source_hash": "cffef64fc871aece1a649e99d2c66ab2003704ada1879c998eb1d3078cb8e700",
+    "texto_en": "Unless expressly authorized to park, it must be parked parallel to the ditch:",
+    "alternativas_en": {
+      "A": "Not more than 30 cm from the gutter and not less than 60 cm from other vehicles",
+      "B": "Not less than 40 cm",
+      "C": "A 1 meter"
+    },
+    "explicacion_en": "Maximum 30 cm distance to the hearth / ditch and minimum 60 cm with respect to other cars."
+  },
+  {
+    "nro_pregunta": 160,
+    "source_hash": "3a25f5ff8aec587f456c4d0926bcab29dfa83b865c1f0cc772aebc777222b9c1",
+    "texto_en": "In what cases is it authorized to drive with your vehicle on the shoulder?",
+    "alternativas_en": {
+      "A": "In none (forbidden to circulate on the shoulder except express order of authority)",
+      "B": "When there is taco",
+      "C": "To advance slowly in failure"
+    },
+    "explicacion_en": "The shoulder is not a lane; it is only occupied for emergency stopping."
+  },
+  {
+    "nro_pregunta": 169,
+    "source_hash": "b232649c717e4c7880dd86e48c20a7e0ad84d78713503929902a108d73a6d3d6",
+    "texto_en": "If you want to turn left at a junction but parked cars obstruct your vision, you should:",
+    "alternativas_en": {
+      "A": "Stop, then move slowly until you have a full visual of the crossing",
+      "B": "Tap the speaker and go fast",
+      "C": "Fast forward ready to brake"
+    },
+    "explicacion_en": "Pre-arrest and slowly pop out of the trunk until you gain full visibility."
+  },
+  {
+    "nro_pregunta": 171,
+    "source_hash": "c8397602df08ebe70f7fdb42af0f0141ff788628e8b41d6d32357d21fd66b2c8",
+    "texto_en": "As you approach an unmarked intersection, another vehicle approaches the other street. Who has the passing priority?",
+    "alternativas_en": {
+      "A": "The vehicle approaching the crossing on the right side of the other",
+      "B": "The fastest vehicle",
+      "C": "The vehicle coming from the left"
+    },
+    "explicacion_en": "In unregulated crossings the preference is always the vehicle that appears on the right."
+  },
+  {
+    "nro_pregunta": 173,
+    "source_hash": "8e5acec6f562e2283f2cdbe91748527736a2725901c4ab94e6afe0d1d94bbda1",
+    "texto_en": "If you need to park at night on an unlit, single-lane road, you must:",
+    "alternativas_en": {
+      "A": "Park on the right side so that the entire vehicle is on the shoulder",
+      "B": "Keeping parking lights on while you are standing still",
+      "C": "Leave a part of the vehicle occupying the roadway to make it more visible."
+    },
+    "explicacion_en": "Park 100% on the right side of the road and illuminate the vehicle with parking lights."
+  },
+  {
+    "nro_pregunta": 178,
+    "source_hash": "334184fe02fb5ecd235df2d674684081036672ac666d9bb25f1658c0ea7b6441",
+    "texto_en": "Driving in the right lane of a road, a sign tells you that at 800 m your lane is closed.",
+    "alternativas_en": {
+      "A": "Signal to the left and move to the lane as soon as you can safely do so",
+      "B": "Move forward to the obstacle and change at the end",
+      "C": "Stop to wait"
+    },
+    "explicacion_en": "Gradually anticipate lane change without waiting for the final choke of the track."
+  },
+  {
+    "nro_pregunta": 179,
+    "source_hash": "17201a2707eca345e408b4bbd326feef02130312ee9f1a5ce990a4500d2b9ca0",
+    "texto_en": "When crossing two vehicles at an urban intersection without priority signage, the general rule requires yielding to:",
+    "alternativas_en": {
+      "A": "The vehicle approaching the left-hand junction of the other (give in to the one on the right)",
+      "B": "The smallest car",
+      "C": "The one that goes faster"
+    },
+    "explicacion_en": "He has a right hand to the right, and he has a right hand to the left."
+  },
+  {
+    "nro_pregunta": 180,
+    "source_hash": "406c7b11aa95b25b0c43618d29ae2fbe536714479cee43b6f2c9e63cc1e5da08",
+    "texto_en": "When parking behind another car on the road, at what MINIMUM distance should you leave it with respect to the other vehicle?",
+    "alternativas_en": {
+      "A": "At least 60 centimeters",
+      "B": "At 10 cm",
+      "C": "To 30 cm"
+    },
+    "explicacion_en": "Minimum 60 cm separation between bumpers when parking in a row."
+  },
+  {
+    "nro_pregunta": 181,
+    "source_hash": "cb0a041bc5c0c40dd6ca66eaefd154cca72d47d20a2c7fa5e3de69ab12947895",
+    "texto_en": "Is it allowed to park on the shoulder of a 2-lane road in each direction?",
+    "alternativas_en": {
+      "A": "No, it is forbidden (except for real emergencies)",
+      "B": "Yes, if the shoulder is wide",
+      "C": "Yes, with lights on"
+    },
+    "explicacion_en": "No parking or stopping on the side of multi-lane roads except for emergencies."
+  },
+  {
+    "nro_pregunta": 182,
+    "source_hash": "d78d563f95dacbdf73d926b5538a3e0c36d0f8c1b255eaa075c61589c87d2c88",
+    "texto_en": "If you are driving on a 3-lane road in the same direction with no more vehicles around, is it correct to stay on the center lane?",
+    "alternativas_en": {
+      "A": "No, it must be in the right lane.",
+      "B": "Yes",
+      "C": "Yes; the center lane is the preferred way when there are three lanes."
+    },
+    "explicacion_en": "As a general rule, you must drive in the right lane, leaving the left to overstep."
+  },
+  {
+    "nro_pregunta": 186,
+    "source_hash": "3aadefa65e10179b1f7afdb016b30a03a50f50f2b74cd7f66a34aa38804042ba",
+    "texto_en": "Parking is prohibited on public roads unless: (Select several)",
+    "alternativas_en": {
+      "A": "5 meters from a fire tap",
+      "B": "10 meters from a corner or stop sign/take the step",
+      "C": "20 meters from a collective locomotion stop",
+      "D": "In sectors with a continuous yellow line next to the floor"
+    },
+    "explicacion_en": "All are legal prohibitions on parking on public roads."
+  },
+  {
+    "nro_pregunta": 188,
+    "source_hash": "af77bff0b61fa32af9142bab9dc104fd8cde73d6cad669234c18e6c2f413bd57",
+    "texto_en": "When approaching an emergency vehicle with siren and lights on, other drivers must:",
+    "alternativas_en": {
+      "A": "Give up the right-of-way by moving to the side of the road and stopping if necessary",
+      "B": "Accelerating to go forward",
+      "C": "Give way only to Carabineros"
+    },
+    "explicacion_en": "Step aside and stop if the situation demands it."
+  }
+]

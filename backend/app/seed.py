@@ -5,7 +5,7 @@ from sqlalchemy.orm import selectinload
 from app.core.database import async_session
 from app.core.exam_catalog import plan_catalog
 from app.core.local_admin import ensure_local_admin
-from app.core.question_translations import catalog_translations, matches_source
+from app.core.question_translations import find_translation, missing_translation_fields, translated_fields
 from app.models.models import Question, Exam, ExamQuestion
 
 
@@ -25,14 +25,17 @@ async def load_questions(db):
             existing.add(number)
     await db.flush()
 
-    translations = catalog_translations()
-    questions = (await db.scalars(select(Question).where(Question.texto_en.is_(None)))).all()
+    # Existing installs can contain the pre-refactor question bank as well as
+    # partially translated rows. Match the original wording before filling gaps.
+    questions = (await db.scalars(select(Question))).all()
     for question in questions:
-        row = translations.get(question.nro_pregunta)
-        if matches_source(row, question.texto, question.alternativas, question.explicacion):
-            question.texto_en = row["texto_en"]
-            question.alternativas_en = row["alternativas_en"]
-            question.explicacion_en = row["explicacion_en"]
+        source = (question.texto, question.alternativas, question.explicacion)
+        row = find_translation(question.nro_pregunta, *source)
+        if row is None:
+            continue
+        updates = missing_translation_fields(*source, translated_fields(question), row)
+        for field, value in updates.items():
+            setattr(question, field, value)
     await db.flush()
 
 

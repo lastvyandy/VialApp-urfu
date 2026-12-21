@@ -1,0 +1,1050 @@
+[
+  {
+    "nro_pregunta": 1318,
+    "source_hash": "271935c4d46bcbba17a5fc7c8fe09ab5fa496f91721a86f907889f9d08d1bc1d",
+    "texto_en": "What is the real effect of stimulating drinks (energy/coffee) on driving?",
+    "alternativas_en": {
+      "A": "Temporary short-term beneficial effects, but a dangerous ‘rebound effect’ afterwards",
+      "B": "Completely eliminate sleep",
+      "C": "They do not affect in any way"
+    },
+    "explicacion_en": "They hide tiredness momentarily; upon passing the effect, the dream reappears abruptly (rebound effect)."
+  },
+  {
+    "nro_pregunta": 1320,
+    "source_hash": "3e091f321589bb7d6fddea6ed8484565d40f15a7e18ddfdff164ec6fe2e530a6",
+    "texto_en": "Legally, a driver is 'under the influence of alcohol' when he presents:",
+    "alternativas_en": {
+      "A": "Between 0.31 and less than 0.8 grams of alcohol per liter of blood",
+      "B": "Less than 0.3 grams per liter",
+      "C": "0.8 grams per liter or more"
+    },
+    "explicacion_en": "From 0.31 to 0.79 g/l is driving 'under the influence of alcohol'."
+  },
+  {
+    "nro_pregunta": 1322,
+    "source_hash": "4ac68cceaf31a59647f7192598539dc9754bc5971c7f3cef43729ea2a8c72efa",
+    "texto_en": "A driver suffering from a chronic illness should:",
+    "alternativas_en": {
+      "A": "Recognize the first symptoms of a crisis and avoid the situations that trigger it",
+      "B": "Knowing something superficial",
+      "C": "Ignoring the disease"
+    },
+    "explicacion_en": "Knowing the pathology allows you to identify crisis warnings and stop the vehicle in time."
+  },
+  {
+    "nro_pregunta": 1324,
+    "source_hash": "35184daa6f739feb7c8e418ad7daad29b3bfea6d7ce04708e4cae86e5d505152",
+    "texto_en": "What does NOT influence the outcome of the breathalyzer test?",
+    "alternativas_en": {
+      "A": "Smoking cigarettes while using alcohol",
+      "B": "How long has it been since you drank alcohol?",
+      "C": "The person's body weight and sex"
+    },
+    "explicacion_en": "Smoking does not alter the rate of alcohol in the blood; time, weight and sex do influence."
+  },
+  {
+    "nro_pregunta": 1327,
+    "source_hash": "4324a90bfe6dd97bb61dc6e83a0a21686e1c1eddfe86b84e14d10d0740cf4d1b",
+    "texto_en": "If a driver is detected under the influence of alcohol but does not cause serious injury or death, the Zero Tolerance Act applies and not the Emilia Act.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Emilia Law defines effective imprisonment before drunkenness with very serious injuries or death."
+  },
+  {
+    "nro_pregunta": 1330,
+    "source_hash": "2205a2bbafd36fc8a4e6b2573b438c33585eee3bdfe0b8051c3afe145939dcfd",
+    "texto_en": "With regard to driving and drugs/alcohol, which of the following statements is FALSE?",
+    "alternativas_en": {
+      "A": "An alcohol rate of 0.3 g/l does NOT affect psychomotor function in young people",
+      "B": "Ecstasy can lead to aggressive behavior on the road.",
+      "C": "Having an empty stomach speeds up the absorption of alcohol."
+    },
+    "explicacion_en": "To say that 0.3 g/l does not affect young people is false; it does deteriorate their faculties."
+  },
+  {
+    "nro_pregunta": 1332,
+    "source_hash": "bfdee12c13b219b8f7ab4b21581bcd4c3a8a28c684b6266dc92f530b9e8a7692",
+    "texto_en": "According to the Traffic Law, from what alcohol level is a driver in a ‘drinking state’?",
+    "alternativas_en": {
+      "A": "Dosage equal to or greater than 0.8 grams of alcohol per liter of blood",
+      "B": "Dosage of 0.3 grams of alcohol per liter of blood",
+      "C": "Dosage of 0.5 grams of alcohol per liter of blood"
+    },
+    "explicacion_en": "From 0.8 g/l onwards the law configures the crime/drinking status."
+  },
+  {
+    "nro_pregunta": 1335,
+    "source_hash": "5634c092376b3ccfc9c4307af05a1f8e317c102ce012f13145b4f0211be50bcc",
+    "texto_en": "Fatigue impairs driving ability because: (Select several)",
+    "alternativas_en": {
+      "A": "Decreases attention, concentration and perception of stimuli",
+      "B": "Generates physical fatigue and psychic exhaustion",
+      "C": "Loss of correct perception of speed"
+    },
+    "explicacion_en": "All are direct consequences caused by fatigue at the wheel."
+  },
+  {
+    "nro_pregunta": 1336,
+    "source_hash": "6764e43b163cf458f3fd95223ce8e30b1b390f740aabfbd992841c4d34568690",
+    "texto_en": "If you drive for a very long time, fatigue can result in:",
+    "alternativas_en": {
+      "A": "Irritability and alterations in behavior",
+      "B": "Increased concentration",
+      "C": "Increased handling accuracy"
+    },
+    "explicacion_en": "Increases irritability, impatience and aggressiveness."
+  },
+  {
+    "nro_pregunta": 1339,
+    "source_hash": "80190fc55835aa347e6ab808d472b240e6ac45bf43a4872abee2e60727af10ad",
+    "texto_en": "Few hours of sleep, sedative medications, or the monotony of travel do not affect all drivers equally.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Tolerance to fatigue and drugs varies individually by age and health."
+  },
+  {
+    "nro_pregunta": 1340,
+    "source_hash": "d761b0a15a477f25ef311deed0826823416f09b1cc2ffde9b79115d1409c231c",
+    "texto_en": "Driving a long time without resting is the main cause of fatigue at the wheel.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Uninterrupted non-stop driving is the No. 1 trigger of fatigue."
+  },
+  {
+    "nro_pregunta": 1342,
+    "source_hash": "90f8b82f801877f47df360476e8496f4ede700906dabb4131eb2bfe5b41f34ba",
+    "texto_en": "Getting out of control and acting aggressively in the face of annoying maneuvers from others demonstrates:",
+    "alternativas_en": {
+      "A": "Personal immaturity and lack of self-control",
+      "B": "Ability to maintain order",
+      "C": "That the rights are enforced"
+    },
+    "explicacion_en": "Reacting with road violence reflects emotional immaturity and lack of self-control."
+  },
+  {
+    "nro_pregunta": 1343,
+    "source_hash": "e9bd679870c65b533b91d772c74a44d24a428ac00cab32a6e5c2c1ba41440f63",
+    "texto_en": "Having corrective vision problems with glasses or contact lenses does not prevent you from getting a license. It is advisable to bring a spare pair.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The license will include the restriction and it is advisable to carry a replacement."
+  },
+  {
+    "nro_pregunta": 1344,
+    "source_hash": "9c802c5229538e3209edc0e80bec95cd17f55551b67f5a9ff7b4c9d00d1b2c8d",
+    "texto_en": "If you are taking remedies that are likely to affect driving, you should:",
+    "alternativas_en": {
+      "A": "Consult your treating doctor before driving",
+      "B": "Drive only short distances",
+      "C": "Limit yourself to essential travel"
+    },
+    "explicacion_en": "Consult your doctor or pharmacist to see if the drugs impair driving ability."
+  },
+  {
+    "nro_pregunta": 1346,
+    "source_hash": "7c6abdec7012bddf0ee158f30114a52d36d76c9a54bd487dc52dd35c21b8cdd8",
+    "texto_en": "What factors can cause a vehicle to stray or roll off the road? (select several)",
+    "alternativas_en": {
+      "A": "Excessive speed for conditions",
+      "B": "A distraction at the wheel",
+      "C": "Driver fatigue or fatigue",
+      "D": "Tires worn or with poor pressure"
+    },
+    "explicacion_en": "Speed, fatigue, distractions and mechanical failures cause lane exits."
+  },
+  {
+    "nro_pregunta": 1350,
+    "source_hash": "06ce84889a236b85401b8a20e15735cf365fc02966c117872ddb1a698a6105c7",
+    "texto_en": "Which of the following does NOT correspond to an alteration in decision-making caused by fatigue?",
+    "alternativas_en": {
+      "A": "Increase reaction time to see obstacles more effectively",
+      "B": "Seriously affected reasoning and wrong decisions",
+      "C": "Decrease in the amount of information collected from the environment"
+    },
+    "explicacion_en": "Prolonged reaction time is a motor delay, not a decision that 'makes it easy to see effectively'."
+  },
+  {
+    "nro_pregunta": 1351,
+    "source_hash": "2cf48311d982128c2334c0ed296491fd0eb53cc9983b964d86704fa487f47d52",
+    "texto_en": "If a person has ingested alcohol, what effect will probably NOT happen to him?",
+    "alternativas_en": {
+      "A": "Increased awareness of the danger",
+      "B": "Impoverishment of judgment about speed",
+      "C": "Increased excessive self-confidence"
+    },
+    "explicacion_en": "Alcohol decreases the perception of danger (becomes reckless); it does not increase awareness of risk."
+  },
+  {
+    "nro_pregunta": 1352,
+    "source_hash": "ebc21bf3ae107f0cf83562914ba0aca436e81faf8a52c81610394da131b18060",
+    "texto_en": "Which of the following reasons explain why alcohol decreases the ability to react? (Select several)",
+    "alternativas_en": {
+      "A": "Inhibits the ability to distinguish between different stimuli",
+      "B": "Disturbs mood and prudence",
+      "C": "Slows down communication in the nervous system"
+    },
+    "explicacion_en": "They are all physiological and psychological explanations of alcohol’s impact."
+  },
+  {
+    "nro_pregunta": 1355,
+    "source_hash": "2da338b7e5245fee1963cf8d8a928f36448567ad810207875dd082a0a46d4be7",
+    "texto_en": "When driving fatigued or in unfavorable weather situations, perceptions of distance and depth:",
+    "alternativas_en": {
+      "A": "They should be looked at with distrust, avoiding fatigued driving",
+      "B": "They are kept intact by experience",
+      "C": "They compensate themselves."
+    },
+    "explicacion_en": "Be wary of your eyesight when you are tired and stop to rest."
+  },
+  {
+    "nro_pregunta": 1356,
+    "source_hash": "360e91f04735c074c35a6654d3c03e23dbb61e70559e1e91de1c162f4ca030fb",
+    "texto_en": "When driving is extremely dangerous:",
+    "alternativas_en": {
+      "A": "Losing concentration by doing two things at once",
+      "B": "Relax in a good way",
+      "C": "Listen to soft music"
+    },
+    "explicacion_en": "Multitasking at the wheel divides attention and multiplies accidentality."
+  },
+  {
+    "nro_pregunta": 1363,
+    "source_hash": "a5fecd53a9a02e0bf46585acb9ff1839770358f2b41c66ea13cb8090b398ec49",
+    "texto_en": "Among the human factors that help you drive carefully and responsibly are:",
+    "alternativas_en": {
+      "A": "The identity and personal maturity of the driver",
+      "B": "The power of the engine",
+      "C": "The speed reached"
+    },
+    "explicacion_en": "A strong personal identity provides the maturity required to respect boundaries."
+  },
+  {
+    "nro_pregunta": 1364,
+    "source_hash": "5ebace992b7d3c8517b13abf90f237958b8460263cd970fc616d78d0a333173e",
+    "texto_en": "A common denominator among beginning drivers is that:",
+    "alternativas_en": {
+      "A": "They are considered better drivers than average.",
+      "B": "They are considered worse than the rest",
+      "C": "They believe that accidents do not depend on them."
+    },
+    "explicacion_en": "Overvaluation of faculties is very frequent in novice drivers."
+  },
+  {
+    "nro_pregunta": 1367,
+    "source_hash": "5ea17f25d362278c4bb4cd3da62f8a60ce38184f5f42b012611d1ac2301479da",
+    "texto_en": "As a motorcyclist, to ensure you are seen on the road, where should you NOT be located?",
+    "alternativas_en": {
+      "A": "Blind Spots of Other Vehicles",
+      "B": "In the front of a car",
+      "C": "Behind another vehicle at a safe distance"
+    },
+    "explicacion_en": "Being in the blind spots prevents other drivers from noticing their presence."
+  },
+  {
+    "nro_pregunta": 1370,
+    "source_hash": "7926cac1ffb7eac6e701cc8a8825843f9e98135379a11b659f4cea694b132274",
+    "texto_en": "If you are approaching a sector with children playing on the sidewalk with your vehicle, you should:",
+    "alternativas_en": {
+      "A": "Slow down and stay prepared to brake",
+      "B": "Tap the speaker and go fast",
+      "C": "Continue at the same speed"
+    },
+    "explicacion_en": "Slow down and stay on preventive alert for road disruptions."
+  },
+  {
+    "nro_pregunta": 1371,
+    "source_hash": "bd4d15e4cb7a7c8d6700a80048b08c45bd280046545f446933b4b0960cfd89ce",
+    "texto_en": "When overtaking a cyclist on the road, what lateral space as MINIMUM should maintain with respect to him?",
+    "alternativas_en": {
+      "A": "At least 1.5 meters",
+      "B": "Only 50 cm",
+      "C": "1 meter"
+    },
+    "explicacion_en": "The minimum legal lateral distance to pass cyclists is 1.5 m."
+  },
+  {
+    "nro_pregunta": 1374,
+    "source_hash": "1792c7b26bd8405a0f29192373245c0a17fd6d29428f0cd9e3d22fdae207bd22",
+    "texto_en": "What signs should you perform when meeting animals (horses, cows, sheep) on the road?",
+    "alternativas_en": {
+      "A": "None (avoid honking or lights so as not to scare them)",
+      "B": "Acoustic signals (horn)",
+      "C": "Bursts of lights"
+    },
+    "explicacion_en": "Do not make any noisy or bright signals that may scare away livestock."
+  },
+  {
+    "nro_pregunta": 1375,
+    "source_hash": "1b54dded80d8d3d3093b63b50c3d4162c809b4b79783a88e7e27d31e18471086",
+    "texto_en": "At night you should be especially careful in areas of cyclists, because they do not always circulate with visible lights.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The lack of lights in cycles requires extreme nighttime attention."
+  },
+  {
+    "nro_pregunta": 1381,
+    "source_hash": "591a84532a6cd70fd6786fa335a98f32b00a57b3c4c35323ee77dc802af46781",
+    "texto_en": "When approaching a school at class departure time, you should consider that:",
+    "alternativas_en": {
+      "A": "Children can play distracted and come down the road surprisingly",
+      "B": "Children always respect pedestrian crossings.",
+      "C": "No need to worry"
+    },
+    "explicacion_en": "Anticipate unpredictable minor games and disruptions to the road."
+  },
+  {
+    "nro_pregunta": 1382,
+    "source_hash": "019a95610dc71351dcec8de8b37a1f16887fb6a912d5c02fef43a6ae37c8bef1",
+    "texto_en": "If a vehicle runs over a pedestrian at a speed of 65 km/h, what is the most likely consequence?",
+    "alternativas_en": {
+      "A": "The pedestrian is likely to die.",
+      "B": "High probability of surviving",
+      "C": "Minor injuries only"
+    },
+    "explicacion_en": "At 65 km/h, the probability of death is almost 100%."
+  },
+  {
+    "nro_pregunta": 1384,
+    "source_hash": "204280cd7da136be8b8ef2604ef37f020c428562ae60f75c5023eff19c353fd8",
+    "texto_en": "An impact at 65 km/h against a pedestrian produces with greater probability:",
+    "alternativas_en": {
+      "A": "Death of the pedestrian",
+      "B": "Uninjured minor injuries",
+      "C": "Braked on time"
+    },
+    "explicacion_en": "At 65 km/h the fatality rate is overwhelming."
+  },
+  {
+    "nro_pregunta": 1386,
+    "source_hash": "79098cfcf557818273136389aa41088524f582dcec84b51179830dd49c0f2a2f",
+    "texto_en": "What is the warning sign showing the figure of a bicycle?",
+    "alternativas_en": {
+      "A": "Proximity of an area with probable presence of cyclists on the road",
+      "B": "Bicycles are prohibited to circulate",
+      "C": "Exclusive cyclist lane on the right"
+    },
+    "explicacion_en": "Warn the driver about the presence of cyclists on the route."
+  },
+  {
+    "nro_pregunta": 1388,
+    "source_hash": "b0547529360f43ad89e3b4d9d5ac61e630ae6b5c9fbc61977c875b5058d0f2e6",
+    "texto_en": "A blue car at 70 km/h and a red one at 90 km/h go in the opposite direction. What point will each one estimate as a meeting junction?",
+    "alternativas_en": {
+      "A": "The driver of the red car estimates it will be point 3.",
+      "B": "The driver of the blue car estimates it will be point 3",
+      "C": "Both drivers will estimate that the encounter will be exactly at the midpoint, regardless of their speeds."
+    },
+    "explicacion_en": "Both overestimate the distance believing that the crossing will be further away (point 3)."
+  },
+  {
+    "nro_pregunta": 1391,
+    "source_hash": "28975447697fa423e13d30e7b6a08640b9bb9b629b5042171327360153f4e1ce",
+    "texto_en": "Which of the following statements represent false seat belt myths or excuses? (select several)",
+    "alternativas_en": {
+      "A": "“I’m not going to have accidents, so I don’t need to use it.”",
+      "B": "“Survival depends on luck, belt doesn’t help”",
+      "C": "“In accidents, the occupants are trapped by the belt and die from not getting out.”"
+    },
+    "explicacion_en": "All are false excuses denied by road safety statistics."
+  },
+  {
+    "nro_pregunta": 1396,
+    "source_hash": "0087bc06e2a59bf5c9c795029a6eed3435adb616a6610b35576da4c8105972f7",
+    "texto_en": "The Traffic Act expressly prohibits children under the age of:",
+    "alternativas_en": {
+      "A": "12 years of age",
+      "B": "8 years old",
+      "C": "2 years old"
+    },
+    "explicacion_en": "Children under 12 must be in the back seat."
+  },
+  {
+    "nro_pregunta": 1401,
+    "source_hash": "b0ab85a1213836c40bf3d7c8d16e2bd2bc685b1cea150104686228aabe7599a7",
+    "texto_en": "Which of the following statements about seat belt use is correct?",
+    "alternativas_en": {
+      "A": "A well-tensioned seat belt provides greater security than a less-tensioned one",
+      "B": "Seat belt reduces the chances of being injured in an accident",
+      "C": "All of those mentioned"
+    },
+    "explicacion_en": "The seat belt significantly reduces the chances of serious injury or death in a crash by keeping the occupant fixed to the seat."
+  },
+  {
+    "nro_pregunta": 1404,
+    "source_hash": "26350a4c74aa7ad6d805ce82abc0a4a345989db86b041347b7254da602ebd514",
+    "texto_en": "What legal consequences can a driver who goes on the run after participating in a traffic accident with injured people face?",
+    "alternativas_en": {
+      "A": "Perpetual inability to drive and effective jail time",
+      "B": "A warning and payment of damages",
+      "C": "A small fine without major consequences"
+    },
+    "explicacion_en": "Running away without help is a qualified crime and carries penalties of effective imprisonment and perpetual disqualification from the license."
+  },
+  {
+    "nro_pregunta": 1406,
+    "source_hash": "0e01b2927baa29ab0eb4ae3680b4ac4e4b37a9c395f5aabb5373102edce8fa30",
+    "texto_en": "Under what circumstances is reverse driving allowed? (Select several)",
+    "alternativas_en": {
+      "A": "To maintain free movement",
+      "B": "To park",
+      "C": "At a junction or intersection only by express indication of Carabinero",
+      "D": "To join the circulation"
+    },
+    "explicacion_en": "All are situations where the law exceptionally authorizes reverse."
+  },
+  {
+    "nro_pregunta": 1410,
+    "source_hash": "3f196c64286e6eaa904377d4bbe41332609ae12f54ebdc2c0552beb61d1eb7dc",
+    "texto_en": "At an unregulated intersection, which vehicle has the right of way?",
+    "alternativas_en": {
+      "A": "The vehicle C (white) approaching from the right of the rest",
+      "B": "Vehicle B (blue)",
+      "C": "Vehicle A (red)"
+    },
+    "explicacion_en": "In unmarked crossings, the general rule of giving preference to the vehicle that appears on the right prevails."
+  },
+  {
+    "nro_pregunta": 1411,
+    "source_hash": "9b5bd06ee2bdc01c78461bb263414862c1569193698ae83c8dffef7f6d6b73d9",
+    "texto_en": "What does a continuous yellow strip demarcated on the edge of the road or hearth indicate in urban area?",
+    "alternativas_en": {
+      "A": "Prohibition of parking",
+      "B": "Prohibition of Overcoming",
+      "C": "Ban on turning"
+    },
+    "explicacion_en": "Continuous yellow paint on the floor means absolute prohibition of parking."
+  },
+  {
+    "nro_pregunta": 1414,
+    "source_hash": "c3919342fff3ed718f47d54f341d51f66f1123973f99740cfcd1fb95006c6ef4",
+    "texto_en": "Why is it mandatory to wear a seat belt at all times?",
+    "alternativas_en": {
+      "A": "Because it reduces the probability of dying in an accident by almost half",
+      "B": "Replace the airbag.",
+      "C": "Only if you are traveling on the highway"
+    },
+    "explicacion_en": "Proper use of the belt decreases the chances of death in traffic accidents by about 50%."
+  },
+  {
+    "nro_pregunta": 1418,
+    "source_hash": "79dcf4761107d05c09aebb01ffe2737e668864211efd1feff15ba50981e17a89",
+    "texto_en": "The safest way to transport a child under the age of 2 in a car is:",
+    "alternativas_en": {
+      "A": "In a Child Restraint System installed in the back seat and looking back (rear-facing)",
+      "B": "In the front seat with belt",
+      "C": "In the arms of an adult"
+    },
+    "explicacion_en": "The rear-facing position protects the baby’s head, neck and spine from impacts."
+  },
+  {
+    "nro_pregunta": 1422,
+    "source_hash": "881ecdec2e1ef89731360be7358c51b86a045b461afc2e9c5ceaa328dd921e9f",
+    "texto_en": "What are common causes of misalignment in the front train? (Select several)",
+    "alternativas_en": {
+      "A": "Overloading the vehicle",
+      "B": "Falling heavily into holes or potholes",
+      "C": "Repeatedly hitting the floor when parking"
+    },
+    "explicacion_en": "Blows against screeds, potholes and overload alter the geometry of the front train."
+  },
+  {
+    "nro_pregunta": 1423,
+    "source_hash": "789f567159a055c8237575eeb2b562693ed77cb74dadc450a92bd4b3fb5a5779",
+    "texto_en": "If the seat belt warning light on the panel turns on, it indicates that:",
+    "alternativas_en": {
+      "A": "One or more occupants do not wear a seat belt",
+      "B": "All occupants have it fastened.",
+      "C": "The airbag system is defective"
+    },
+    "explicacion_en": "It is the witness who warns of the absence of a buckle in the belts of the passengers."
+  },
+  {
+    "nro_pregunta": 1424,
+    "source_hash": "db75bad1c34b38166518fb6428008a389352af65871dc7f30103c6bba0de958a",
+    "texto_en": "When should a child use a booster seat?",
+    "alternativas_en": {
+      "A": "When you do not reach the height necessary for the 3-point belt to be well located",
+      "B": "When you weigh less than 10 kg",
+      "C": "Any child under 1 year old"
+    },
+    "explicacion_en": "The lifter elevates the child's position so that the car belt crosses the shoulder/chest and hip, without touching the neck."
+  },
+  {
+    "nro_pregunta": 1428,
+    "source_hash": "35322460fc8b82085ec5a7045e0fea967d329f1f8ca29dc7c666b278996d4372",
+    "texto_en": "A child under 17 with a Class B license must drive accompanied by an adult. What requirements must the accompanying person meet?",
+    "alternativas_en": {
+      "A": "Sit in the front seat",
+      "B": "Hold a Class B license at least 5 years old",
+      "C": "The passenger may be in the back seat if they have a valid Class B license."
+    },
+    "explicacion_en": "You must be in the passenger seat and have a Class B license of at least 5 years old."
+  },
+  {
+    "nro_pregunta": 1429,
+    "source_hash": "4e324a569938009322231f63a6c79420d4adcb1bda7a673c6e054fbc019fcc82",
+    "texto_en": "A crash at 70 km/h without wearing a seat belt is equivalent to launching from a seventh floor.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The physical equivalence of the impact at 70 km/h corresponds to a fall from a 7th floor."
+  },
+  {
+    "nro_pregunta": 1430,
+    "source_hash": "d0c098406e82b46451e2f79f414dc09f56b8431d863c36a4e8e1b74b297a13c1",
+    "texto_en": "If the rear (tail) of your vehicle skids to the side, you should:",
+    "alternativas_en": {
+      "A": "Rotate the front wheels to the same side of the skate",
+      "B": "Dry brake immediately",
+      "C": "Turn the wheels to the opposite side"
+    },
+    "explicacion_en": "Accompanying the skid (counter-flying to the side that moves the tail) restores the balance of the trajectory."
+  },
+  {
+    "nro_pregunta": 1432,
+    "source_hash": "ecc6c0820f4d6181ba6ea9647a11718cc4983608cb3cf74444d31f44accfbafc",
+    "texto_en": "What is the safest way to transport a 3- or 4-year-old child in a vehicle?",
+    "alternativas_en": {
+      "A": "In the back seat, in a suitable safety seat",
+      "B": "In the skirt of an adult sharing belt",
+      "C": "In the front seat with adult seat belt"
+    },
+    "explicacion_en": "In the back seat using an SRI appropriate to your size and weight."
+  },
+  {
+    "nro_pregunta": 1433,
+    "source_hash": "681b4e934f164d9429f90e5163a72f30385ed28eaae542261eb9e04bc75de307",
+    "texto_en": "Is it necessary to press the accelerator when starting a modern vehicle?",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. Electronic injection engines regulate the mix on their own when starting; stepping on the pedal wastes fuel."
+  },
+  {
+    "nro_pregunta": 1434,
+    "source_hash": "dadc91553d977233df2001db97d6fec649518c7dddd44b293efc39cdbbba8111",
+    "texto_en": "Under what circumstances can a vehicle drive in reverse under normal conditions?",
+    "alternativas_en": {
+      "A": "Maintaining free movement, joining it or parking",
+      "B": "Walk 50 meters on the street",
+      "C": "Manoeuvre within any crossing"
+    },
+    "explicacion_en": "It applies strictly to clear the road, join the flow or park."
+  },
+  {
+    "nro_pregunta": 1435,
+    "source_hash": "4fdc0c29ec57fa10f71e5c872c490a45587622b0ec3be3229303cc0d215db38a",
+    "texto_en": "In what situations is it allowed to travel along the left lane on a track?",
+    "alternativas_en": {
+      "A": "When the urban road is marked in only one direction or there is an obstacle to the right",
+      "B": "When overtaking or overtaking another vehicle",
+      "C": "When the right lane is clear, even if there is no other authorized exception."
+    },
+    "explicacion_en": "These are the legal exceptions that allow you to travel in the left lane."
+  },
+  {
+    "nro_pregunta": 1436,
+    "source_hash": "4540eb7233bac945fbca4c974c7108c2d969d1cfa8fd795afbfc59db833da646",
+    "texto_en": "Constantly braking and accelerating in transit decreases fuel consumption.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. Repeated acceleration and braking strongly increases consumption."
+  },
+  {
+    "nro_pregunta": 1437,
+    "source_hash": "ed68cd6e11f91647d7984dd98aa0a6d9e576e1165c886994a27bd6df8cf657e3",
+    "texto_en": "What steps should the driver take to improve visibility and maintain grip when driving in fog?",
+    "alternativas_en": {
+      "A": "Turn on the low front lights",
+      "B": "Increase the safety distance to the front vehicle",
+      "C": "Use fog lights if you have them."
+    },
+    "explicacion_en": "Low lights, fog lights and greater follow-up distance are the preventive guidelines with fog."
+  },
+  {
+    "nro_pregunta": 1438,
+    "source_hash": "6d1a439b37fc7877874c7d24ed94fb6adf3e147703f5b097001b6b7a5f483474",
+    "texto_en": "Which of the following statements about tire wear is TRUE?",
+    "alternativas_en": {
+      "A": "Irregular wear may be due to misalignment or dampers",
+      "B": "1 mm deep groove is always sufficient on wet pavement",
+      "C": "Notorious central wear indicates that they have been used with very little air"
+    },
+    "explicacion_en": "Alignment problems or faulty shock absorbers wear the tires irregularly or piecewise."
+  },
+  {
+    "nro_pregunta": 1439,
+    "source_hash": "250980ed1824e48053d0487d0b1209be262191feca89b51cc81d53a7649f9770",
+    "texto_en": "If a tire bursts while driving, the correct actions are: (Select several)",
+    "alternativas_en": {
+      "A": "Turn the steering wheel to the same side to which the tail of the vehicle deviates",
+      "B": "Stop slowly and gently on the side of the road",
+      "C": "Reverse immediately"
+    },
+    "explicacion_en": "Accompany the detour with the steering wheel to stabilize and brake gently until you stop off the track."
+  },
+  {
+    "nro_pregunta": 1441,
+    "source_hash": "7542619b66d71ced9fade0622c560d353ec65dcbaa6ed5c0418aae3f3d37c35e",
+    "texto_en": "The impact on the body in a crash at 50 km/h without a seat belt is equivalent to falling from a:",
+    "alternativas_en": {
+      "A": "Fourth floor",
+      "B": "Seventh floor",
+      "C": "Second floor"
+    },
+    "explicacion_en": "Impact physics at 50 km/h is equivalent to a fall from a 4th floor."
+  },
+  {
+    "nro_pregunta": 1442,
+    "source_hash": "8fbf3a9437c8e73d486d986cfd773439d0ea7e1a635cc08b120daed259ab7080",
+    "texto_en": "What should you do if, when driving with a trailer, it starts to zigzag?",
+    "alternativas_en": {
+      "A": "Slowly release the accelerator until it regains stability",
+      "B": "Dry brake all at once",
+      "C": "Sudden acceleration"
+    },
+    "explicacion_en": "Slow down progressively without braking to restore alignment."
+  },
+  {
+    "nro_pregunta": 1443,
+    "source_hash": "283667924a3f4a7f4456f4626b483367101a4b539db1b257e72d96955e9369d7",
+    "texto_en": "What color should be the certification label of accredited child child car seats in Chile?",
+    "alternativas_en": {
+      "A": "Yellow with black letters",
+      "B": "Red with white letters",
+      "C": "Green with black letters"
+    },
+    "explicacion_en": "The Ministry of Transport / 3CV accreditation bears a yellow label with black letters."
+  },
+  {
+    "nro_pregunta": 1444,
+    "source_hash": "9d31e9ba657c58aae92e06f4525c5ec02cfa9fdcca28cabf20c461050bab8edf",
+    "texto_en": "The correct position of the hands on the steering wheel corresponds to the clockwise equivalence of:",
+    "alternativas_en": {
+      "A": "The 'ten for two' (10:10)",
+      "B": "The 'five for two'",
+      "C": "Twenty for two."
+    },
+    "explicacion_en": "Optimal steering control and arm position = 10 to 2."
+  },
+  {
+    "nro_pregunta": 1447,
+    "source_hash": "6e77a7c1afdd98ad73b96af827de215c07c5ba6890ea67a0ad39fd221b8a149f",
+    "texto_en": "Which of the following statements about the transfer of children is FALSE?",
+    "alternativas_en": {
+      "A": "The correct use of the SRI is the responsibility of the parents only and not the driver.",
+      "B": "Poorly installed SRI does not provide the necessary safety for the child",
+      "C": "It is prohibited to transport children under 12 years in front seats except single cabin"
+    },
+    "explicacion_en": "Claiming that the driver has no responsibility is false; the law gives the driver direct responsibility."
+  },
+  {
+    "nro_pregunta": 1453,
+    "source_hash": "db4eaad32e9ad22cd1e19e76f2b1b8a19c1bcb2f7646f8606d8ba51113c7c6e0",
+    "texto_en": "Where on the road should you be especially careful with motorcyclists?",
+    "alternativas_en": {
+      "A": "At street intersections and intersections",
+      "B": "At the service stations",
+      "C": "In closed parking lots"
+    },
+    "explicacion_en": "The intersections concentrate the greatest accident rate between cars and motorcycles due to lack of visibility."
+  },
+  {
+    "nro_pregunta": 1455,
+    "source_hash": "997552f743e92395e4f6ef859a13dd27592e7299c99cd6e9724b7b7d8e5379a6",
+    "texto_en": "Turning right on a slippery road, the tail of the car shifts to the left. You should:",
+    "alternativas_en": {
+      "A": "Turn the steering wheel carefully to the left (spinning direction)",
+      "B": "Stopping dry",
+      "C": "Turn sharply to the right"
+    },
+    "explicacion_en": "Turning to the same side of the tail (counter-flying) restores direction."
+  },
+  {
+    "nro_pregunta": 1457,
+    "source_hash": "3eacbe11d2cadabb4851482399bc5344a289ed2aeb33d538904bdebbd61c30a6",
+    "texto_en": "What is the safest and most appropriate way to transport a child under the age of 4 in a car?",
+    "alternativas_en": {
+      "A": "In the back seat in a suitable safety seat",
+      "B": "In the arms of an adult",
+      "C": "In the back seat only with adult seat belt"
+    },
+    "explicacion_en": "Children under 4 years old require the use of SRI in the back seat."
+  },
+  {
+    "nro_pregunta": 1458,
+    "source_hash": "4f1714a9f1e753fc9c260b9bfa4fd0410b704b4c620314f45dfba1fbfd3db10a",
+    "texto_en": "Unhook the vehicle (put neutral or press clutch in motion):",
+    "alternativas_en": {
+      "A": "Reduces control over the vehicle",
+      "B": "Increases stability",
+      "C": "Facilitates maneuvers"
+    },
+    "explicacion_en": "The engine brake and the freewheeling car are eliminated by reducing the driver's control."
+  },
+  {
+    "nro_pregunta": 1459,
+    "source_hash": "5a0ddf5899d196697921fc06382aeacf3de1c82042074b2c876389c878fe09ba",
+    "texto_en": "If the fan/water pump belt is cut:",
+    "alternativas_en": {
+      "A": "Engine overheats",
+      "B": "The engine stops immediately",
+      "C": "Works only at low speed"
+    },
+    "explicacion_en": "Without a belt, the water pump does not circulate the coolant and the engine overheats."
+  },
+  {
+    "nro_pregunta": 1460,
+    "source_hash": "c8ea90e49bf67bba562d8e209a276bde94ff2542cef921a6441c654fa9b3ecc4",
+    "texto_en": "What do ISOFIX and LATCH stand for?",
+    "alternativas_en": {
+      "A": "Child Restraint Systems (CRS) Anchor Systems",
+      "B": "Electronic braking systems",
+      "C": "Types of belts for adults"
+    },
+    "explicacion_en": "Universal anchors to install child seats directly to the car chassis."
+  },
+  {
+    "nro_pregunta": 1466,
+    "source_hash": "99fb7feb15621479a7670cc020b0589edaefa637d576731ffe9b2b71ae0b5b0d",
+    "texto_en": "What kind of legal offense is a driver exposed to when transporting children in unsafe or non-SRI conditions?",
+    "alternativas_en": {
+      "A": "Very serious foul (fine of 1.5 to 3 UTM and license suspension of 5 to 45 days)",
+      "B": "Severe foul without suspension",
+      "C": "Mild foul"
+    },
+    "explicacion_en": "Moving minors without SRI or further violates the law and constitutes a very serious offense."
+  },
+  {
+    "nro_pregunta": 1473,
+    "source_hash": "ec76b37477121fa53dd98fa71252c86a2029e26c447e5daac432b6e3e1888d24",
+    "texto_en": "Carbon dioxide (CO2) emitted by vehicles mainly produces:",
+    "alternativas_en": {
+      "A": "The Greenhouse Effect (Global Warming)",
+      "B": "Acid rain",
+      "C": "Direct damage to the ozone layer"
+    },
+    "explicacion_en": "CO2 is the main cause of the greenhouse effect."
+  },
+  {
+    "nro_pregunta": 1474,
+    "source_hash": "792f0554669e7fec642db32552954958dd1c6b53501d7270a955cf8403af41c6",
+    "texto_en": "If a child car seat has been involved in a traffic accident, can it be used again?",
+    "alternativas_en": {
+      "A": "No, it should not be used again",
+      "B": "Yes, on short trips",
+      "C": "Yes, if it is sent to repair"
+    },
+    "explicacion_en": "After an impact, its structure can suffer invisible microcracks and loses its protective capacity."
+  },
+  {
+    "nro_pregunta": 1475,
+    "source_hash": "0fd789183f04bb858ada895ee568b0c4ad3cc18b6cd5e4f1681f34c52e1b60ee",
+    "texto_en": "Uneven and uneven tread wear on front tires is usually due to:",
+    "alternativas_en": {
+      "A": "Front-end misalignment or faulty shock absorbers",
+      "B": "Excess speed in curves only",
+      "C": "Excess weight"
+    },
+    "explicacion_en": "Incorrect alignment or worn shock absorbers wear unevenly on the rubber."
+  },
+  {
+    "nro_pregunta": 1476,
+    "source_hash": "188d8e184ae253041a0c79bb7033812b88ee7b225b1c2d52523ca2d332307ebf",
+    "texto_en": "How should you act in a freeway acceleration lane?",
+    "alternativas_en": {
+      "A": "Accelerating progressively by adjusting the speed to the flow of the main track",
+      "B": "Look at mirrors and check the blind spot before you go in.",
+      "C": "Stop at the end of the acceleration lane and wait for the other vehicles to give way."
+    },
+    "explicacion_en": "Sync speed and check the blind angle before entering."
+  },
+  {
+    "nro_pregunta": 1478,
+    "source_hash": "dd4ce754c6a37270d6776bf640272bf953a1aa02e381a93a31121f370ff98af2",
+    "texto_en": "How should you correct the zigzagging of a towing RV?",
+    "alternativas_en": {
+      "A": "Slowing down gradually by gently releasing the accelerator",
+      "B": "Braking thoroughly at once",
+      "C": "Accelerating Strongly"
+    },
+    "explicacion_en": "Slow down progressively without braking to stabilize the trailer."
+  },
+  {
+    "nro_pregunta": 1481,
+    "source_hash": "ae5fcb9f4ab7c5810a0c1f51d395ef4ab622d6e5248135aa13377fc6c7d5a378",
+    "texto_en": "Before driving a trailered vehicle you should check: (Select several)",
+    "alternativas_en": {
+      "A": "Let the trailer be well hooked",
+      "B": "Keep all your lights running and clean",
+      "C": "The pressure on the coupling sphere is correct.",
+      "D": "Make the trailer brake system work"
+    },
+    "explicacion_en": "Essential mechanical and electrical checks before towing."
+  },
+  {
+    "nro_pregunta": 1482,
+    "source_hash": "6c60b5bf1554ea4c311452de89bff59ba1d53de2eab348740bf9d203241caf9f",
+    "texto_en": "Efficient driving refers to an attitude and type of handling that allows for greater energy performance of the vehicle.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Official definition of the Book of the New Driver."
+  },
+  {
+    "nro_pregunta": 1483,
+    "source_hash": "e4a18dee3daec22450e37d6bbcfc6fd187b58a0a92f56d6a70c83cae56cdde8d",
+    "texto_en": "When driving in fog in broad daylight, what lights should you turn on?",
+    "alternativas_en": {
+      "A": "Low headlights (and fog lights if available)",
+      "B": "Parking lights",
+      "C": "The high beams"
+    },
+    "explicacion_en": "Always use low lights in fog, even during the day."
+  },
+  {
+    "nro_pregunta": 1484,
+    "source_hash": "4e1772bb973d7a7d6005a200faffa4c028fc7a0a75113b4103481bd4e2853270",
+    "texto_en": "As you approach a curve to the LEFT on a one-lane road in one direction, you should:",
+    "alternativas_en": {
+      "A": "Stay as far to the right as possible to get better visuals over the curve",
+      "B": "Stay to the left",
+      "C": "Circular through the center"
+    },
+    "explicacion_en": "Positioning on the right opens the visual field on the left curve path."
+  },
+  {
+    "nro_pregunta": 1487,
+    "source_hash": "c6901aa47a2512ba700a57f9120a40f9e1eca866ecd1e7fbaab1b1a59ab2dd41",
+    "texto_en": "When the pressure on the trailer hitch sphere is too low or zero, it occurs that:",
+    "alternativas_en": {
+      "A": "Raises the rear of the car, decreases rear grip and the vehicle can meander or overturn",
+      "B": "Front suspension collapses",
+      "C": "Does not cause any change"
+    },
+    "explicacion_en": "Little vertical load on the dial lifts the car’s tail causing dangerous meandering."
+  },
+  {
+    "nro_pregunta": 1489,
+    "source_hash": "0ab012fd5ef9badee9ec3b51fd1ebcce4a2ceae709604860b0a05868aa99b1da",
+    "texto_en": "Which element of the vehicle directly reduces the risk of cervical injury (whiplash) in a collision?",
+    "alternativas_en": {
+      "A": "A properly adjusted headrest",
+      "B": "The ABS Brakes",
+      "C": "The Collapsible Steering Wheel"
+    },
+    "explicacion_en": "The well-regulated head restraint slows the violent flexion of the neck."
+  },
+  {
+    "nro_pregunta": 1490,
+    "source_hash": "f1e56149dfbab1305f4bc90aa3aa23ba959be14466cb004724ad446184d46110",
+    "texto_en": "How much fuel consumption increases when using a roof rack at road speed?",
+    "alternativas_en": {
+      "A": "Over 20% on the road",
+      "B": "5%",
+      "C": "50%"
+    },
+    "explicacion_en": "The aerodynamic drag generated by the roof bulkhead increases fuel consumption by more than 20% at high speeds."
+  },
+  {
+    "nro_pregunta": 1492,
+    "source_hash": "7f622120e1b3146610445f4cc8ec2b9e099e2cf15762c0e11bd64b5fb8288fb1",
+    "texto_en": "Carrying a heavy load on the back of the vehicle causes:",
+    "alternativas_en": {
+      "A": "The vehicle tends to turn more than expected (oversteer)",
+      "B": "Headlights dim and point upwards",
+      "C": "The rear load increases the load on the front wheels and prevents the headlights from pointing upwards."
+    },
+    "explicacion_en": "Rear load relieves the trunk of the car, induces oversteer and raises the beam of the lights."
+  },
+  {
+    "nro_pregunta": 1493,
+    "source_hash": "8157ed04ad66928aed8804b73a61116c978411d321ec5c0a2e2be5ec0f611dae",
+    "texto_en": "When driving in heavy rain you feel the direction very light (aquaplaning). To regain control you must:",
+    "alternativas_en": {
+      "A": "Gently release the accelerator",
+      "B": "Brake thoroughly",
+      "C": "Turn the wheel fast"
+    },
+    "explicacion_en": "Release the accelerator without braking or turning so that the wheels drain the water and support."
+  },
+  {
+    "nro_pregunta": 1494,
+    "source_hash": "f8331a2419e7604897c2c62c764f511711f632c69cc1fed22dce3f9bafc4afa6",
+    "texto_en": "How is the 'underwater effect' of the seat belt avoided? (Select several)",
+    "alternativas_en": {
+      "A": "Ensuring that the belt is well tensioned and free of slack",
+      "B": "Not using towels, cushions or cushions on the seat",
+      "C": "Driving in an upright and correct posture"
+    },
+    "explicacion_en": "The underwater effect (sliding under the belt band) is avoided with adjustment, upright posture and no cushions."
+  },
+  {
+    "nro_pregunta": 1500,
+    "source_hash": "e4a7eb64afb01a9f82d5f4fd300cd368ee4091706051a9771f3dea4c36bb91fa",
+    "texto_en": "On wet pavement, if a car overtakes you and is located in the safety space you were carrying, you should:",
+    "alternativas_en": {
+      "A": "Slow down slightly until the recommended safety distance is recovered",
+      "B": "Making bursts of light",
+      "C": "Advance it immediately"
+    },
+    "explicacion_en": "Slow down to re-open the safe braking margin."
+  },
+  {
+    "nro_pregunta": 1502,
+    "source_hash": "6cdc2fd6a35746212066988f247aedef43dcc2cc2809664484e346b8fea64305",
+    "texto_en": "For the seat belt to be effective, the MOST important condition is that it is:",
+    "alternativas_en": {
+      "A": "Well anchored to the structure and properly adjusted to the body",
+      "B": "Loose",
+      "C": "Located on the twine/abdomen"
+    },
+    "explicacion_en": "Solid anchorage and tight fit to the skeleton."
+  },
+  {
+    "nro_pregunta": 1504,
+    "source_hash": "7e8f3dada97118ca81d7c97e86f6b185d5282390b331a9b1ad815ca24151d15e",
+    "texto_en": "The first thing you need to do to change a wheel on the track is:",
+    "alternativas_en": {
+      "A": "Place the vehicle off the road (and the shoulder if possible) and operate the handbrake",
+      "B": "Put the cat on immediately",
+      "C": "Deflate the tyre"
+    },
+    "explicacion_en": "Secure the place out of transit of the track before handling tools."
+  },
+  {
+    "nro_pregunta": 1509,
+    "source_hash": "9859470bae40daf8d459b4091d0282f813a0b529f6ccc7a3721dfc1a05b798a7",
+    "texto_en": "Which element does NOT influence the choice of a Child Restraint System (CRS)?",
+    "alternativas_en": {
+      "A": "The sex of the child",
+      "B": "The weight of the child",
+      "C": "The height and age of the child"
+    },
+    "explicacion_en": "Sex has no technical relevance; they matter weight, size and age."
+  },
+  {
+    "nro_pregunta": 1511,
+    "source_hash": "bbfae02d579ce0cb75d5773d3be2db1abbb63ac5743066aa24ef96e931775544",
+    "texto_en": "The bumper of a vehicle constitutes a safety element:",
+    "alternativas_en": {
+      "A": "Passive (reduces damage after impact)",
+      "B": "Active",
+      "C": "of both equally"
+    },
+    "explicacion_en": "A passive element that absorbs energy in a collision."
+  },
+  {
+    "nro_pregunta": 1512,
+    "source_hash": "98c1a06f9b864469bd875e8a98243f634e11bc233b9d048776a404f7a98b4a3d",
+    "texto_en": "When parked, what should you do just before you get your vehicle moving?",
+    "alternativas_en": {
+      "A": "Look around and directly check the blind spots",
+      "B": "Adjust the radio",
+      "C": "Accelerate Strongly"
+    },
+    "explicacion_en": "Look around and check the blind angles before you go out."
+  },
+  {
+    "nro_pregunta": 1513,
+    "source_hash": "7a4cfff31a8602bc9a001083477e2919c8aefb46adae2f90fae6039d5fa8e9a2",
+    "texto_en": "What is the name of the engine speed dial (RPM)?",
+    "alternativas_en": {
+      "A": "Tachometer",
+      "B": "Speedometer",
+      "C": "Pressure gauge"
+    },
+    "explicacion_en": "The tachometer measures the RPM."
+  },
+  {
+    "nro_pregunta": 1514,
+    "source_hash": "0b0b0ff346faf8805aec7cedb07da5413af25d46fea3a58c1aaa680f5f37c32d",
+    "texto_en": "Which of the following is NOT suitable for seat belt effectiveness?",
+    "alternativas_en": {
+      "A": "Dressing in coats or very thick clothing",
+      "B": "Wearing the pelvic band over the hip",
+      "C": "Adjust it firmly to the body"
+    },
+    "explicacion_en": "Bulky clothing reduces the effectiveness of the belt by creating hollow spaces."
+  },
+  {
+    "nro_pregunta": 1515,
+    "source_hash": "9ca549c310986d1aa2179e077a48b63f00103a5218989bf63e9c513626ca20b1",
+    "texto_en": "Driving in low gears usually reduces fuel consumption.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. Oversteered low gears increase consumption."
+  },
+  {
+    "nro_pregunta": 1523,
+    "source_hash": "9064117c9d063daaed53d084ec358e3f2dcbc24bb77839fa99e8ac22e5e08195",
+    "texto_en": "The Class B License allows you to drive a car with a light trailer as long as the total combined weight does not exceed:",
+    "alternativas_en": {
+      "A": "3,500 kilos (and the trailer does not exceed the tare of the car)",
+      "B": "5,000 kilos",
+      "C": "2,000 kilos"
+    },
+    "explicacion_en": "Limit Class B: total weight set max 3,500 kg."
+  },
+  {
+    "nro_pregunta": 1524,
+    "source_hash": "611abc930363da34ba20f6a24f46c064d3eb0986bc9de1f7dc3e571a58e35af2",
+    "texto_en": "It is prohibited to transport in the front seats children under:",
+    "alternativas_en": {
+      "A": "12 years of age (except single cabin)",
+      "B": "8 years old",
+      "C": "5 years of age"
+    },
+    "explicacion_en": "It is forbidden to carry children under 12 years old."
+  },
+  {
+    "nro_pregunta": 1525,
+    "source_hash": "d81c39fad5a85dc64a206f0d700f1584b14918055e5e2b497cc45788fc4e51b7",
+    "texto_en": "Caring for the aerodynamics of the vehicle is NOT part of Efficient Driving.",
+    "alternativas_en": {
+      "A": "False",
+      "B": "True"
+    },
+    "explicacion_en": "False. The aerodynamics directly affect the fuel consumption at more than 60 km/h."
+  },
+  {
+    "nro_pregunta": 1528,
+    "source_hash": "69620e1ad4c384986f1ff3adad8cf6e4c4513ccfc328f1ef17434a9eff1fd667",
+    "texto_en": "Why should the driver keep a minimum distance of 25 cm from the steering wheel?",
+    "alternativas_en": {
+      "A": "To provide the required area for airbag deployment without causing injury",
+      "B": "To see the route better",
+      "C": "To rest the elbows"
+    },
+    "explicacion_en": "25 cm allow expansion of the airbag without direct violent blow."
+  },
+  {
+    "nro_pregunta": 1529,
+    "source_hash": "dbe27184dd4efc14d1b90d5f91ffae8b89321d1fee9d2b4536a4a2b638deda2a",
+    "texto_en": "If it is snowing and your car has fog, is it advisable to turn them on?",
+    "alternativas_en": {
+      "A": "Yes, it is recommended and safe",
+      "B": "No, it's dangerous.",
+      "C": "Only if it's night"
+    },
+    "explicacion_en": "Fog lights under the snow curtain improve vision."
+  }
+]

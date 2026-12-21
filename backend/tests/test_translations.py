@@ -6,7 +6,7 @@ from types import SimpleNamespace
 from sqlalchemy import text, select
 from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker
 
-from app.core.question_translations import catalog_translations, matches_source, snapshot_translation
+from app.core.question_translations import catalog_translations, legacy_catalog_translations, matches_source, snapshot_translation
 from app.main import initialize_schema
 from app.models.models import Question
 from app.seed import load_questions
@@ -92,3 +92,65 @@ class TranslationTests(unittest.IsolatedAsyncioTestCase):
                 self.assertIsNone(unmatched["texto_pregunta_en"])
         finally:
             await engine.dispose()
+
+    async def test_original_unillustrated_question_is_backfilled_on_restart(self):
+        engine = create_async_engine("sqlite+aiosqlite:///:memory:")
+        sessions = async_sessionmaker(engine, expire_on_commit=False)
+        try:
+            await initialize_schema(engine)
+            async with sessions() as db:
+                legacy = Question(
+                    nro_pregunta=2,
+                    texto="Si circula por una pista prioritaria demarcada y se aproxima por detrás un vehículo de emergencia con señales activadas, ¿qué debe hacer?",
+                    alternativas={"A": "Aumentar la velocidad",
+                                  "B": "Abandonar la pista tan pronto como sea seguro",
+                                  "C": "Seguir circulando normalmente",
+                                  "D": "Detenerse sobre la misma pista"},
+                    respuestas_correctas=["B"],
+                    explicacion="La pista prioritaria (demarcada 'PISTA VEH SOS') debe ser liberada de inmediato y de forma segura cuando se aproxima un vehículo de emergencia en servicio urgente.",
+                    clase_licencia="Clase C, Clase B",
+                    categoria="Siniestros de Tránsito, Factores de Riesgo y Primeros Auxilios",
+                    texto_en=" ",
+                    alternativas_en={"A": "Increase speed (reviewed)"},
+                )
+                db.add(legacy)
+                await db.flush()
+                original_id = legacy.id
+                await load_questions(db)
+                await db.commit()
+                self.assertEqual(legacy.id, original_id)
+                self.assertEqual(legacy.respuestas_correctas, ["B"])
+                self.assertIn("emergency vehicle", legacy.texto_en)
+                self.assertEqual(legacy.alternativas_en["A"], "Increase speed (reviewed)")
+                self.assertEqual(legacy.alternativas_en["B"], "Leave the lane as soon as it is safe")
+                self.assertIn("PISTA VEH SOS", legacy.explicacion_en)
+                self.assertEqual(set(legacy.alternativas_en), set(legacy.alternativas))
+                item = {"nro_pregunta": 2, "texto_pregunta": legacy.texto,
+                        "alternativas": legacy.alternativas, "explicacion": legacy.explicacion,
+                        "alternativas_en": {"C": "Continue as normal (reviewed)"}}
+                snapshot_translation(item)
+                self.assertEqual(item["texto_pregunta_en"], legacy.texto_en)
+                self.assertEqual(item["alternativas_en"]["C"], "Continue as normal (reviewed)")
+                self.assertEqual(item["alternativas_en"]["B"], legacy.alternativas_en["B"])
+                self.assertEqual(item["explicacion_en"], legacy.explicacion_en)
+                await load_questions(db)
+                self.assertEqual(legacy.alternativas_en["A"], "Increase speed (reviewed)")
+                self.assertEqual(len((await db.scalars(select(Question))).all()), 865)
+        finally:
+            await engine.dispose()
+
+    def test_historical_bank_translation_coverage(self):
+        current = catalog_translations()
+        legacy = legacy_catalog_translations()
+        self.assertEqual(len(current), 864)
+        self.assertEqual(len(legacy), 871)
+        self.assertEqual(len(set(current) | set(legacy)), 1735)
+        for row in legacy.values():
+            self.assertTrue(row["texto_en"].strip())
+            self.assertTrue(row["alternativas_en"])
+            self.assertTrue(all(v.strip() for v in row["alternativas_en"].values()))
+            if row["explicacion_en"] is not None:
+                self.assertTrue(row["explicacion_en"].strip())
+            for value in [row["texto_en"], *row["alternativas_en"].values(), row["explicacion_en"]]:
+                if value:
+                    self.assertNotRegex(value, r"[⁇�]|<unk>")

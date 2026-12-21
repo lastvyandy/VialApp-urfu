@@ -1,0 +1,1057 @@
+[
+  {
+    "nro_pregunta": 958,
+    "source_hash": "5b3e119330b4ea956c712e4c45f7b7f6fa9014ca65968a81b6a52100a6c7e4a8",
+    "texto_en": "If at a certain speed the reaction is 10m and braking 20m (total 30m), at DUPLICATE speed the total distance will be:",
+    "alternativas_en": {
+      "A": "100 meters (20m reaction + 80m braking)",
+      "B": "60 meters",
+      "C": "80 meters"
+    },
+    "explicacion_en": "Reaction distance doubles (20 m) and braking distance quadruples (80 m) = 100 m in total."
+  },
+  {
+    "nro_pregunta": 960,
+    "source_hash": "af3d109c12bac2621c16beaa807b695dfbb59dc0402df30781d84d4d51fa27a5",
+    "texto_en": "When driving in the rain, when is the most dangerous time?",
+    "alternativas_en": {
+      "A": "When it starts to rain",
+      "B": "When it has been raining for 3 hours",
+      "C": "When it stops raining"
+    },
+    "explicacion_en": "The first drops form a slippery mud with asphalt dust."
+  },
+  {
+    "nro_pregunta": 961,
+    "source_hash": "0a952517228a52de29d8d71d7ea258c20b333dbc06771ec3fc96c1feb7110e68",
+    "texto_en": "In case of damage inside a tunnel, you should: (Select several)",
+    "alternativas_en": {
+      "A": "Turn on emergency lights and get the car out of the tunnel or get right SOS",
+      "B": "Wear the reflective vest",
+      "C": "Turn off the engine and follow instructions from emergency personnel"
+    },
+    "explicacion_en": "These are the mandatory safety measures for mechanical failures in tunnels."
+  },
+  {
+    "nro_pregunta": 963,
+    "source_hash": "0abe8c503fa9bfe78e4af315d268cadb0fe0cc0f831712eda129ed678a913af7",
+    "texto_en": "On motorways it is advisable to facilitate access to vehicles entering from the acceleration lane.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. It helps fluidity and prevents accidents by forced incorporations."
+  },
+  {
+    "nro_pregunta": 966,
+    "source_hash": "605db75541247d18a49800ae4df13845ade46b23d2fe7ea3ca34f87fe2776a61",
+    "texto_en": "When it comes to driving in the dark, the REAL option is:",
+    "alternativas_en": {
+      "A": "The risk of suffering a loss is greater than daytime",
+      "B": "Risk is lower because there is less traffic.",
+      "C": "The risk is the same with good lights"
+    },
+    "explicacion_en": "Lack of natural light decreases vision and increases the risk of an accident."
+  },
+  {
+    "nro_pregunta": 967,
+    "source_hash": "13aa06e85b219f8039cdedb9e482b4e5fc91e4b1aa159fb985e3e5c91b3753cf",
+    "texto_en": "Overtaking is prohibited in the following situations: (Select several)",
+    "alternativas_en": {
+      "A": "Approaching the top of a slope or curve",
+      "B": "If the rear vehicle has already started an overtaking",
+      "C": "If there is not enough free space forward",
+      "D": "Where signs or demarcations prohibit it"
+    },
+    "explicacion_en": "All are legal prohibitions on overtaking."
+  },
+  {
+    "nro_pregunta": 971,
+    "source_hash": "a709404b2c1e5781e07182376c537347831f269a8c57fa3d62d5a2cfb26a284a",
+    "texto_en": "During the course of the overtaking you should: (Select several)",
+    "alternativas_en": {
+      "A": "Disrupt the maneuver if reverse traffic appears",
+      "B": "Maintaining a sufficient lateral distance",
+      "C": "Don’t stare at the car ahead",
+      "D": "Fast forward without exceeding the speed limit"
+    },
+    "explicacion_en": "Essential recommendations during the execution of the overrun."
+  },
+  {
+    "nro_pregunta": 974,
+    "source_hash": "caef87ef4adfbc84f9c6a5cb00452f51cd4f0f40a642e6611f4def52a36d62e0",
+    "texto_en": "If you are facing a driver who is falling asleep behind the wheel head-on, the action to take is:",
+    "alternativas_en": {
+      "A": "Immediately move away from the center axis by pulling to the right",
+      "B": "Dry braking in the middle of the track",
+      "C": "Invade the opposite lane"
+    },
+    "explicacion_en": "Pulling to the right expands the free space in front of an uncontrollable car."
+  },
+  {
+    "nro_pregunta": 977,
+    "source_hash": "83a34b7774827716f731fc602b94b719b71effa0be1809781df719799b82e9c7",
+    "texto_en": "In which of the following places is a U-turn prohibited?",
+    "alternativas_en": {
+      "A": "At intersections of streets, roads and pedestrian crossings",
+      "B": "Half a block when not prohibited",
+      "C": "In avenues with open strip separator"
+    },
+    "explicacion_en": "No U-turning at crossings, zebra crossings and peaks or curves."
+  },
+  {
+    "nro_pregunta": 978,
+    "source_hash": "0bc49809832f6ca2ab02703f888ac2623758b624b1df1da30643b97242d113c0",
+    "texto_en": "When waiting to turn left at a junction, the front wheels should be:",
+    "alternativas_en": {
+      "A": "Looking forward in a straight line",
+      "B": "Turned previously to the left",
+      "C": "Turned to the right"
+    },
+    "explicacion_en": "Keep wheels straight; if they hit you from behind, you will not be thrown into the opposite lane."
+  },
+  {
+    "nro_pregunta": 980,
+    "source_hash": "716a43f1d6ce543c5a3f756a55c14d130a4fe7884142eae7849db22b272fd75c",
+    "texto_en": "When turning right, the obligations of the driver are: (Select several)",
+    "alternativas_en": {
+      "A": "Place yourself as close to the right edge of the road as possible",
+      "B": "Signal at least 30 meters ahead",
+      "C": "Yield to pedestrians in zebra crossing",
+      "D": "Turn off the flag after completing the maneuver"
+    },
+    "explicacion_en": "All are mandatory stages to execute a right turn."
+  },
+  {
+    "nro_pregunta": 981,
+    "source_hash": "ec9da7ae9f16d82c859ed68faaefb0efa91879d3332b1226a3e2924deb7b0936",
+    "texto_en": "When two or more vehicles are driving in the same direction on the right, the distance between them must be:",
+    "alternativas_en": {
+      "A": "Enough for any other vehicle to safely overtake you and enter that space",
+      "B": "Exactly 2 meters",
+      "C": "The smallest possible to prevent other cars from getting into"
+    },
+    "explicacion_en": "The distance must allow for the safe reinstatement of overtaking vehicles."
+  },
+  {
+    "nro_pregunta": 982,
+    "source_hash": "290794c4f8675d418feed14d62cd6a7dc5874fc1731c4542f42be1da60a4c64e",
+    "texto_en": "When passing or overtaking animals or driving through a tunnel, you must NOT use:",
+    "alternativas_en": {
+      "A": "The horn",
+      "B": "The low lights",
+      "C": "The rear-view mirrors"
+    },
+    "explicacion_en": "Banned horn in tunnels and when passing animals."
+  },
+  {
+    "nro_pregunta": 983,
+    "source_hash": "b9120bab0c7e41685b59c1a44677d7de4323cb79b33c5a388a3adb853f7e18bd",
+    "texto_en": "If a driver pulls out his left arm extended at right angles to UP, he indicates that:",
+    "alternativas_en": {
+      "A": "Try to turn right",
+      "B": "Try to turn left",
+      "C": "He intends to stop"
+    },
+    "explicacion_en": "Arm up indicates right turn."
+  },
+  {
+    "nro_pregunta": 984,
+    "source_hash": "7a61eda4f92b48526ecdbba1093647937b7aeb03394989c0a7f6889bf29b3445",
+    "texto_en": "What conditions do you need to take into account to adapt the driving speed?",
+    "alternativas_en": {
+      "A": "Visibility, pavement condition, weather, traffic and vehicle/load condition",
+      "B": "Exclusively the time of day",
+      "C": "Only the car brand"
+    },
+    "explicacion_en": "The speed adapts to all climatic, mechanical and visibility factors."
+  },
+  {
+    "nro_pregunta": 985,
+    "source_hash": "250d3a41102978f2fd29d8d21cb344a331c96ea83b5d80625c0a544326d8724b",
+    "texto_en": "On a two-way street, to turn left the driver must position his vehicle:",
+    "alternativas_en": {
+      "A": "Right to the right side of the center axis or demarcated line",
+      "B": "Invading the opposite lane",
+      "C": "Attached to the right side"
+    },
+    "explicacion_en": "Location to the right of the road axis."
+  },
+  {
+    "nro_pregunta": 988,
+    "source_hash": "33a28afb9b3b5453fe40d072a64421a1c3a8f80cdd60853d64153536a1079058",
+    "texto_en": "If the road axis is continuous, can the vehicle overtake?",
+    "alternativas_en": {
+      "A": "It cannot, it is forbidden by the continuous line",
+      "B": "Yes, if you accelerate fast enough",
+      "C": "Yes, yeah, if he blows the horn"
+    },
+    "explicacion_en": "Continuous line forbids handover."
+  },
+  {
+    "nro_pregunta": 989,
+    "source_hash": "775e929d156db94f80d7c0fc412454981fefc3d12cde96c51c0586f494039331",
+    "texto_en": "At a two-lane roundabout, if a vehicle is driving in the EXTERNAL lane (right), can it turn left to turn around?",
+    "alternativas_en": {
+      "A": "No, at any time; from the right lane you can only continue straight or exit at the first exit",
+      "B": "Yes, anytime",
+      "C": "Yes, yeah, honking."
+    },
+    "explicacion_en": "Turning left in a roundabout requires you to be in the previous inner lane."
+  },
+  {
+    "nro_pregunta": 996,
+    "source_hash": "9be8b7072f01d7a66901fd356442ba149ebb4db023f0ea5847f950ea0998ad4c",
+    "texto_en": "To improve grip and prevent slippage on rainy days, the basic measure on tires is:",
+    "alternativas_en": {
+      "A": "Keep them with the right pressure and groove depth",
+      "B": "Deflate them a little",
+      "C": "Use bald tires"
+    },
+    "explicacion_en": "Proper groove and pressure ensure water drainage."
+  },
+  {
+    "nro_pregunta": 997,
+    "source_hash": "4bf8240d56b5ce03da1257df06d2eeca47d894b6bdcdd9d0228c4371e5fa0f42",
+    "texto_en": "When making a lane change, the fundamental precaution that the driver must take is:",
+    "alternativas_en": {
+      "A": "Check blind spots by turning your head slightly in addition to looking at mirrors",
+      "B": "Slow down sharply",
+      "C": "Tap the horn and enter immediately"
+    },
+    "explicacion_en": "Checking the blind spot is vital before moving the car laterally."
+  },
+  {
+    "nro_pregunta": 999,
+    "source_hash": "d9d1a3cd3aaa1de40be3a5b203cee87a76f673eab0d9a2344af9058dfc8c1043",
+    "texto_en": "In the freeway acceleration lane, if a safe space is not generated to enter the right lane, you must:",
+    "alternativas_en": {
+      "A": "Continue down the acceleration lane slowing down and stop at the end if necessary",
+      "B": "Force the entrance by blowing the horn",
+      "C": "Jump to the second lane without looking"
+    },
+    "explicacion_en": "If there is no safe gap, reduce and stop at the end of the acceleration lane."
+  },
+  {
+    "nro_pregunta": 1000,
+    "source_hash": "93c9be9c348226986836641a8767ca354c9c6d29933cc784ca5b45c14b2e0268",
+    "texto_en": "On multi-lane highways in one direction, how long is it right to drive in the left lane?",
+    "alternativas_en": {
+      "A": "Exclusively during the overtaking maneuver to other vehicles",
+      "B": "Permanently if no fast cars come behind",
+      "C": "During the entire journey if there is little traffic"
+    },
+    "explicacion_en": "Exclusive use of the left lane for overtaking."
+  },
+  {
+    "nro_pregunta": 1001,
+    "source_hash": "fd29ba5bec3a71d8cf6e5c758431f0a575cc8fa1a155da119c6fd02aa9443509",
+    "texto_en": "In which case should a driver interrupt an overtaking maneuver?",
+    "alternativas_en": {
+      "A": "When the vehicle being advanced moves slightly to the right",
+      "B": "When the vehicle being advanced turns on its emergency lights",
+      "C": "When traffic unexpectedly and dangerously appears in the opposite direction"
+    },
+    "explicacion_en": "A driver must immediately interrupt the overtaking manoeuvre if reverse traffic appears or if conditions are no longer safe."
+  },
+  {
+    "nro_pregunta": 1002,
+    "source_hash": "acd97eeb4d4b623e46b9ff2e3f967828b3ceb44e11a93f7bfa6749986d338717",
+    "texto_en": "If you drive on an urban street without signs setting the maximum allowed speed, what is the limit for car or motorcycle?",
+    "alternativas_en": {
+      "A": "50 km/h",
+      "B": "30 km/h",
+      "C": "60 km/h"
+    },
+    "explicacion_en": "In urban areas, in the absence of specific signage, the maximum permitted limit is 50 km/h."
+  },
+  {
+    "nro_pregunta": 1003,
+    "source_hash": "ded7ca2cdf24cf521ccecd9fa8aa43d5ef10ef9a74152a80393e966caadeddfe",
+    "texto_en": "When driving in a row of vehicles, what distance should you keep from the car ahead?",
+    "alternativas_en": {
+      "A": "A space that allows another vehicle to safely overtake and enter",
+      "B": "A very short distance to prevent others from entering",
+      "C": "Focus exclusively on the front car patent"
+    },
+    "explicacion_en": "When driving in a row, a prudent distance must be maintained that gives braking margin and allows another vehicle to be incorporated."
+  },
+  {
+    "nro_pregunta": 1004,
+    "source_hash": "0600a16fb288f7aee50bd0b56460552ebddd9f976a34927f287ce5400508801e",
+    "texto_en": "If the lane you are driving is unexpectedly hindered, you lack priority to switch to the adjacent lane.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Even if your lane is blocked, you must yield to vehicles that are already in the adjacent lane before changing."
+  },
+  {
+    "nro_pregunta": 1005,
+    "source_hash": "4f21ba837926bcf7077107cfb708d52d18971bb76857f6f83328656ef976d706",
+    "texto_en": "On an urban road with three or more lanes in the same direction, is it allowed to pass another vehicle on the right?",
+    "alternativas_en": {
+      "A": "Yes, it is allowed on these tracks",
+      "B": "No, just the left lane.",
+      "C": "No, because on the right there are only slow vehicles."
+    },
+    "explicacion_en": "On urban roads with three or more lanes in the same direction, overpassing is authorized on the right."
+  },
+  {
+    "nro_pregunta": 1006,
+    "source_hash": "138930c5917f3b35c1ca4418c9f0e0b09a4912169c7f9aeb7b5d117f152782b9",
+    "texto_en": "How far in advance should a turn or lane change be indicated?",
+    "alternativas_en": {
+      "A": "30 meters",
+      "B": "10 meters",
+      "C": "5 meters"
+    },
+    "explicacion_en": "All maneuvers must be signalled at least 30 meters in advance."
+  },
+  {
+    "nro_pregunta": 1007,
+    "source_hash": "3742c2c19fa847cc1b3ec6a8d7e24ad576a13bf75ac152de0c2630dc07cc452e",
+    "texto_en": "When driving at night on a rainy road, what safe distance should you keep with the vehicle in front?",
+    "alternativas_en": {
+      "A": "No special distance",
+      "B": "Twice the usual distance under normal conditions",
+      "C": "Three times the usual distance"
+    },
+    "explicacion_en": "When combining night and wet pavement, adherence decreases and the following distance should be doubled."
+  },
+  {
+    "nro_pregunta": 1008,
+    "source_hash": "b7c36fe57d22f3014858242b52c85f1358acb12d3687c2d1e0df33ef5a1efa51",
+    "texto_en": "Is overtaking allowed if the central axis demarcation is continuous?",
+    "alternativas_en": {
+      "A": "No, because the continuous line prohibits it.",
+      "B": "Yes, but at high speed",
+      "C": "Yes, as long as there are no cars ahead."
+    },
+    "explicacion_en": "The solid line prohibits the transfer of the road axis and therefore overtaking."
+  },
+  {
+    "nro_pregunta": 1009,
+    "source_hash": "67ed67554823c59eda9490499c4214bcc0fb3e7dd3512018498a0266ea4f2832",
+    "texto_en": "A car stops at the stop sign and then moves forward. Does the car behind it have to stop too?",
+    "alternativas_en": {
+      "A": "Yes, you must make your own stop before the crossing",
+      "B": "No, because the previous car already looked",
+      "C": "Only if another vehicle is approaching."
+    },
+    "explicacion_en": "The STOP signal requires the total stop of each vehicle individually."
+  },
+  {
+    "nro_pregunta": 1010,
+    "source_hash": "dfeb21655aacf7af6580239ddcb0fa2a026aef0d5bd2e584fbc2d216461d7548",
+    "texto_en": "On a single-way, two-lane urban street with no special signs, what is the maximum speed limit?",
+    "alternativas_en": {
+      "A": "60 km/h",
+      "B": "80 km/h",
+      "C": "50 km/h"
+    },
+    "explicacion_en": "The legal limit in urban areas is 50 km/h."
+  },
+  {
+    "nro_pregunta": 1012,
+    "source_hash": "f5dbc5ecd5d849c564da109634e6bd1c35772d750632d742eeb11bb1f3dd6cb9",
+    "texto_en": "What precaution is NOT recommended when driving?",
+    "alternativas_en": {
+      "A": "Staying very close to the vehicle in front",
+      "B": "Reduce speed when crossing narrow roads",
+      "C": "Exercising precautions on overtaking"
+    },
+    "explicacion_en": "Driving stuck to the front vehicle is not a precaution, but a high risk factor."
+  },
+  {
+    "nro_pregunta": 1017,
+    "source_hash": "b02efbc0e68420e7f2146e94c2afd3c0806e5c928ccdb013c7387fb93f7f671d",
+    "texto_en": "In which of the images did the driver incorrectly stop over the zebra crossing to pick up a passenger?",
+    "alternativas_en": {
+      "A": "Photo by B",
+      "B": "Photo by C",
+      "C": "Photo A"
+    },
+    "explicacion_en": "It is forbidden to stop over pedestrian crossings to take or leave passengers."
+  },
+  {
+    "nro_pregunta": 1020,
+    "source_hash": "310a78b9378b0993f91a8bc2405e2a1eb4471150f000260eab0c136c0c5d6bde",
+    "texto_en": "If a person needs optical glasses to drive and loses them before traveling, they should:",
+    "alternativas_en": {
+      "A": "Borrowing glasses from another person",
+      "B": "Find a safe way to travel without driving",
+      "C": "Driving slowly on busy streets"
+    },
+    "explicacion_en": "It is forbidden to drive without the lenses indicated on the driver’s license."
+  },
+  {
+    "nro_pregunta": 1021,
+    "source_hash": "0644eee49d23a2eb70489c3df1aa126bbc93b28ef14cf8e52104960830157aac",
+    "texto_en": "Which of the following can cause one driver to rear-end crash? (Select multiple)",
+    "alternativas_en": {
+      "A": "A violent and surprising braking of the vehicle in front",
+      "B": "Driving too close to the vehicle ahead",
+      "C": "Lack of attention to traffic"
+    },
+    "explicacion_en": "Sudden braking, lack of distance and distractions are the triggers of range shocks."
+  },
+  {
+    "nro_pregunta": 1023,
+    "source_hash": "efbf8ad0dc312623a63bdcf3f869d565855f79125e5365c191d5aeb92f74f2dd",
+    "texto_en": "When driving in a curvy rural area, what hidden dangers should you consider? (select several)",
+    "alternativas_en": {
+      "A": "A vehicle comes in the opposite direction and invades your lane",
+      "B": "It is surprising that an animal appears on the road.",
+      "C": "Behind the curve there is a vehicle stopped in corduroy."
+    },
+    "explicacion_en": "In rural curves the reduced visibility requires anticipating cars in contramano, animals or vehicles in corduroy."
+  },
+  {
+    "nro_pregunta": 1024,
+    "source_hash": "2feaeafe4557c56c254d2a8aacbf7e9b3eaa88838293789220f898286e9ea3c1",
+    "texto_en": "Before which of the signals presented must the driver stop before making a left turn?",
+    "alternativas_en": {
+      "A": "Illustration C",
+      "B": "Illustration A",
+      "C": "Illustration B"
+    },
+    "explicacion_en": "In front of the STOP signal it is mandatory to stop the gear completely."
+  },
+  {
+    "nro_pregunta": 1025,
+    "source_hash": "63cb1b2e9f5f48ddaf6eb61b41168ed49bbe98e70a00275adf88df960417afca",
+    "texto_en": "At a green traffic light crossing, if the lane is not clear, you should NOT move forward if:",
+    "alternativas_en": {
+      "A": "Past the crossing does not have at least 4 meters clear",
+      "B": "Past the crossing you do not have at least the length of your car",
+      "C": "Past the crossing you do not have at least 10 meters expedited in your lane"
+    },
+    "explicacion_en": "There should be at least 10 meters free on the other side to avoid blocking the intersection."
+  },
+  {
+    "nro_pregunta": 1026,
+    "source_hash": "30c9455769c6fe7a1e75da9eb535c1be8734fc6057a2d527f9163da7aa06eca6",
+    "texto_en": "Under what circumstances is reverse driving allowed? (Select several)",
+    "alternativas_en": {
+      "A": "At a crossing after passing the stop line",
+      "B": "To keep the circulation free",
+      "C": "To join the circulation or park"
+    },
+    "explicacion_en": "Reverse allowed only to clear the track, drive up or park; never at crossings."
+  },
+  {
+    "nro_pregunta": 1029,
+    "source_hash": "a99515917a1b364448852e69353f5ca2d82c665abc0c47411a89b0bb5afa8aa2",
+    "texto_en": "If you are getting dangerously ahead with vehicles against and the other does not abort, you should:",
+    "alternativas_en": {
+      "A": "Playing the horn",
+      "B": "Maintaining the speed",
+      "C": "Slow down by moving as far to the right as possible"
+    },
+    "explicacion_en": "Make it easy by slowing down and sticking to the right."
+  },
+  {
+    "nro_pregunta": 1032,
+    "source_hash": "358018296d24d4488e140b5e57419e4acf2ab4e5500618786914978e08074d37",
+    "texto_en": "When parking at night on a street without street lighting, you should keep the parking lights on.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. Allows to be seen by other drivers in the dark."
+  },
+  {
+    "nro_pregunta": 1033,
+    "source_hash": "d4c3aa98323ce6b45d2ed8d86fcc6bc9dd75b5b0a145665bef6b72dd849720c5",
+    "texto_en": "With no sign to prohibit it, how far from a locomotion stop can you park?",
+    "alternativas_en": {
+      "A": "15 meters",
+      "B": "20 meters",
+      "C": "10 meters"
+    },
+    "explicacion_en": "It is forbidden to park within 20 meters of a public transport stop."
+  },
+  {
+    "nro_pregunta": 1035,
+    "source_hash": "18129aeb2e14b7fdc128e2263f491f6bfc61ec324e50e8086b3fe3f784b0e65b",
+    "texto_en": "What obligation does a driver have when his vehicle is being advanced?",
+    "alternativas_en": {
+      "A": "Signal to the right",
+      "B": "Approaching the right edge of the roadway and not increasing speed",
+      "C": "None, the responsibility is on the other"
+    },
+    "explicacion_en": "It should stay right and not accelerate."
+  },
+  {
+    "nro_pregunta": 1036,
+    "source_hash": "9a91f2331912a7123fb93f2f3ade78129b291f982e7f109c04df5b909179987b",
+    "texto_en": "In a non-signposted crossing, if two vehicles are approaching simultaneously, who has passing priority?",
+    "alternativas_en": {
+      "A": "The vehicle coming from the right",
+      "B": "The Biggest Vehicle",
+      "C": "The fastest vehicle"
+    },
+    "explicacion_en": "General rule on the right: the car coming from the right has preference."
+  },
+  {
+    "nro_pregunta": 1038,
+    "source_hash": "3de9c0ded2bbb1b940c38fa9a7195eba98459384f9078aa09789c1aef6ea10d9",
+    "texto_en": "On one lane-by-way country road, the maximum speed for daytime motorcycles is:",
+    "alternativas_en": {
+      "A": "100 km/h",
+      "B": "60 km/h",
+      "C": "120 km/h"
+    },
+    "explicacion_en": "Rural speed limit on a road with 1 lane in each direction = 100 km/h."
+  },
+  {
+    "nro_pregunta": 1039,
+    "source_hash": "fbe5344b65cb708dfb88b962e8169f642d915d37f689182c9a18add8e0feee89",
+    "texto_en": "What precautions should be taken before making a lane change?",
+    "alternativas_en": {
+      "A": "Slowing down",
+      "B": "Lowering a gear change",
+      "C": "Check blind spots by turning your head slightly"
+    },
+    "explicacion_en": "Check mirrors and check the blind spot before changing lanes."
+  },
+  {
+    "nro_pregunta": 1040,
+    "source_hash": "5bea434c8abd003b19365406616e9eec1d6252d633c37eb69572459f31769c6f",
+    "texto_en": "On the highway, if you want to overtake but see that a car behind already started the lane change to pass it to you, you must:",
+    "alternativas_en": {
+      "A": "Signalling in a hurry and changing",
+      "B": "Playing the horn",
+      "C": "Wait for the other vehicle to pass and then signal"
+    },
+    "explicacion_en": "Priority for those who started the overtaking first."
+  },
+  {
+    "nro_pregunta": 1041,
+    "source_hash": "78f9886c154cd82761963449e6ff1ac6fc1efd25f2de06b919ec0a13429c4ed7",
+    "texto_en": "What should you do before a flashing red light at a traffic light?",
+    "alternativas_en": {
+      "A": "Increase Speed",
+      "B": "Give way (as a Give way) and continue when there is no risk",
+      "C": "Moving forward without looking"
+    },
+    "explicacion_en": "It's like a signal. Give in."
+  },
+  {
+    "nro_pregunta": 1042,
+    "source_hash": "f2fbe57b599eca2b81abafc0d047ab24771aa203ef82768ce9acfd652282a4f7",
+    "texto_en": "Under what conditions can cycles and motorcycles overtake other vehicles in the same lane?",
+    "alternativas_en": {
+      "A": "When vehicles are stopped and at moderate speed",
+      "B": "High speed between moving cars",
+      "C": "In any circumstance"
+    },
+    "explicacion_en": "It is allowed to filter through the same lane only when the rest of the traffic is stopped."
+  },
+  {
+    "nro_pregunta": 1043,
+    "source_hash": "1bc40f403cd8b16189be0846d95c6706c6cf078e16ade71dd7e491488ea4a19c",
+    "texto_en": "On a straight clear road, overtaking remains risky because it is usually:",
+    "alternativas_en": {
+      "A": "Underestimating the speed of the vehicle coming in the opposite direction",
+      "B": "Go very slow",
+      "C": "Spending the tires"
+    },
+    "explicacion_en": "Common visual estimation error on straight roads."
+  },
+  {
+    "nro_pregunta": 1044,
+    "source_hash": "74fe67b86976a7ba0323ff632685da8927b1fbabfc6f6b3a36e7c595cd917dad",
+    "texto_en": "It runs at 40 km/h and at 50 meters the traffic light changes to yellow. You should:",
+    "alternativas_en": {
+      "A": "Stopping and stopping safely before crossing",
+      "B": "Accelerate to pass before red",
+      "C": "Continue the same"
+    },
+    "explicacion_en": "With 50 m away at 40 km/h it is totally safe to stop."
+  },
+  {
+    "nro_pregunta": 1045,
+    "source_hash": "d2dcf32a425c866a44400a8529a91ec9913a4037b77ef1355b25e529910458c7",
+    "texto_en": "At night with high lights, if it is advanced by another vehicle, it must go down to low lights when:",
+    "alternativas_en": {
+      "A": "The overtaking vehicle appears obliquely to your left.",
+      "B": "The other turns on the flasher",
+      "C": "When I'm done passing it completely"
+    },
+    "explicacion_en": "When you stand to your left, go down to low lights so as not to dazzle you by the mirrors."
+  },
+  {
+    "nro_pregunta": 1046,
+    "source_hash": "deb9f47047cb3cb425fce379360ffab319d8385123ca7838d70fb3756e3497ac",
+    "texto_en": "What environmental effect does carbon dioxide (CO2) emitted by vehicles cause?",
+    "alternativas_en": {
+      "A": "Contributes to the greenhouse effect",
+      "B": "Destroys the ozone layer directly",
+      "C": "Causes immediate irritation"
+    },
+    "explicacion_en": "CO2 is the main greenhouse gas."
+  },
+  {
+    "nro_pregunta": 1047,
+    "source_hash": "405a99f2df8cdcbaf9a2537f15586d6e6c46d64fa9afa46a444c7f12d4cdc579",
+    "texto_en": "The way you drive is not very important in the amount of polluting gas emissions.",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "False. Efficient driving significantly reduces consumption and emission of gases."
+  },
+  {
+    "nro_pregunta": 1051,
+    "source_hash": "21c38a35038b7ec9a7aee4d8c2e3437def12b7365bad4e26898a5bfead9a610a",
+    "texto_en": "If your driver’s license was withheld for a violation, to drive temporarily you must exhibit:",
+    "alternativas_en": {
+      "A": "Court summons ballot",
+      "B": "Provisional leave granted by courts",
+      "C": "A simple photocopy of the license withheld, without a subpoena or court permit."
+    },
+    "explicacion_en": "The summons ballot or the judge’s permission temporarily replaces the license withheld."
+  },
+  {
+    "nro_pregunta": 1052,
+    "source_hash": "f5115fcac60e9b99ba16cc169f2ca65129ec52fdb189699152b749b5d2c3c240",
+    "texto_en": "Compared to aggressive driving, efficient driving saves between:",
+    "alternativas_en": {
+      "A": "10% and 15% fuel",
+      "B": "20% and 25% fuel",
+      "C": "5% fuel"
+    },
+    "explicacion_en": "Efficient driving generates proven savings of between 10% and 15%."
+  },
+  {
+    "nro_pregunta": 1054,
+    "source_hash": "34be163b97ad4b0bb01fa50d489a92cf5ad2b0770a147495a52a0ac564165a3a",
+    "texto_en": "With low night lights, how far will you discover a pedestrian in dark clothes?",
+    "alternativas_en": {
+      "A": "About 25 meters",
+      "B": "About 60 meters",
+      "C": "At about 125 meters"
+    },
+    "explicacion_en": "Dark clothing with low lights is only detected at 25 meters."
+  },
+  {
+    "nro_pregunta": 1057,
+    "source_hash": "46e9487c0218daebcbd61a74b8d5bfc77821eb3858061d0b2719b317f44b67b0",
+    "texto_en": "If a driver’s license holder changes address within the country, he or she must:",
+    "alternativas_en": {
+      "A": "Replace or register your license by changing jurisdiction in the new municipality",
+      "B": "Renew the full license again",
+      "C": "Do nothing"
+    },
+    "explicacion_en": "Update your address at the Transit Directorate of the new commune."
+  },
+  {
+    "nro_pregunta": 1062,
+    "source_hash": "bc11e1adc65ae0114e0855a87621f43462809a4ed4bf314244441cc1296735fd",
+    "texto_en": "A shortsighted driver loses his glasses before a trip. Can he drive?",
+    "alternativas_en": {
+      "A": "No, you must find another way to travel without driving",
+      "B": "Yes, if it's daytime",
+      "C": "Yes, if myopia is mild"
+    },
+    "explicacion_en": "It is forbidden to drive without the lenses indicated on the license."
+  },
+  {
+    "nro_pregunta": 1063,
+    "source_hash": "9a2edff91f417e3be62b7c65013e49dcd5421e07fb8f9e8e3879b8dac874e9ad",
+    "texto_en": "To get your driver’s license, which municipality should you go to?",
+    "alternativas_en": {
+      "A": "To the municipality corresponding to your place of residence",
+      "B": "To the place of his birth",
+      "C": "To any municipality in the country"
+    },
+    "explicacion_en": "In the commune where he resides."
+  },
+  {
+    "nro_pregunta": 1064,
+    "source_hash": "285d8a45c3adcb0f3ec6f3fc4d97a88bf690004224f4b01cc3aea542720ea23a",
+    "texto_en": "Which of the following documents must you always carry in the vehicle? (Select several)",
+    "alternativas_en": {
+      "A": "Driver's license",
+      "B": "Mandatory Driving and Insurance Permit (SOAP)",
+      "C": "Certificate of roadworthiness inspection or approval"
+    },
+    "explicacion_en": "All are mandatory documents to carry in the vehicle."
+  },
+  {
+    "nro_pregunta": 1066,
+    "source_hash": "4b84bf36601473e2f90323e97b210fa886038a8b6dabe62004010dae1bfbcb73",
+    "texto_en": "If in your lane there is a straight arrow demarcated on the roadway, it means that you can only:",
+    "alternativas_en": {
+      "A": "Go ahead",
+      "B": "Follow straight ahead or turn right",
+      "C": "Go straight ahead or turn left"
+    },
+    "explicacion_en": "Exclusive lane to continue straight."
+  },
+  {
+    "nro_pregunta": 1067,
+    "source_hash": "86cf54f1753186cfaae7f2ae3ea213fd6d6582cf7d4061ad572253ed607d7d34",
+    "texto_en": "The regulation sign 'Keep your right' imposes:",
+    "alternativas_en": {
+      "A": "Obligation to drive in the right lane",
+      "B": "Prohibition of overtaking",
+      "C": "Give way to the right"
+    },
+    "explicacion_en": "It forces you to travel in the right lane."
+  },
+  {
+    "nro_pregunta": 1068,
+    "source_hash": "264ff445f41a84250ec2b7a67938d9ce05357d5868a53a99650a7e5dddea43fa",
+    "texto_en": "What kind of signal tells the driver NOT to do something?",
+    "alternativas_en": {
+      "A": "Signs of Prohibition (Red Orla)",
+      "B": "Warning signs of danger (yellow rhomb)",
+      "C": "Information signs (blue/green)"
+    },
+    "explicacion_en": "Red-winged signs impose bans."
+  },
+  {
+    "nro_pregunta": 1070,
+    "source_hash": "95517c016b22c52c2a9f677f47a20b28967ad4856cc395663b1f76fdca7c84c7",
+    "texto_en": "What individual action of a driver indirectly affects all citizens?",
+    "alternativas_en": {
+      "A": "Driving while intoxicated",
+      "B": "Wearing the belt",
+      "C": "Respect the speed"
+    },
+    "explicacion_en": "Drunk driving creates costs and social dangers."
+  },
+  {
+    "nro_pregunta": 1072,
+    "source_hash": "23c909b2e6704360d5c4632c76dedb57faee022a1183b6738dedf638a6ddc6c0",
+    "texto_en": "How many independent brakes does a motorcycle with hydraulics have?",
+    "alternativas_en": {
+      "A": "2 independent brakes (front and rear)",
+      "B": "1 dependent brake",
+      "C": "3 brakes"
+    },
+    "explicacion_en": "Motorcycles have 2 independent brakes."
+  },
+  {
+    "nro_pregunta": 1073,
+    "source_hash": "08a7e751eb7e5be055137505b86d01f37d7572c0c61c724fed8d3cc5f43aab43",
+    "texto_en": "Variables that directly influence braking distance: (Select several)",
+    "alternativas_en": {
+      "A": "The speed",
+      "B": "The condition of brakes and tires",
+      "C": "Climatic and pavement conditions"
+    },
+    "explicacion_en": "Speed, mechanics, and pavement/climate determine braking distance."
+  },
+  {
+    "nro_pregunta": 1074,
+    "source_hash": "4b7e14b5d326c7328a83ecd733818c850aa3c15ad8bf2ba182459657c6e703a6",
+    "texto_en": "What claim about driving in fog is FALSE?",
+    "alternativas_en": {
+      "A": "With fog, the grip of the tires is increased",
+      "B": "Fog reduces visibility",
+      "C": "There is a danger of slippery road"
+    },
+    "explicacion_en": "Fog REDUCES adhesion when wetting the pavement."
+  },
+  {
+    "nro_pregunta": 1077,
+    "source_hash": "89cbebd95b55a89d4eb0c04967f71af63dcf2abbdf17c9ea8e8e7b68f3314801",
+    "texto_en": "If the ABS system fails in the vehicle, do the conventional brakes still work?",
+    "alternativas_en": {
+      "A": "True",
+      "B": "False"
+    },
+    "explicacion_en": "True. The normal hydraulic brake continues to operate but without anti-lock function."
+  },
+  {
+    "nro_pregunta": 1080,
+    "source_hash": "ca48a4e94899692fb5a5d62f793da7589aa4928330cf158bbb3e3f0486d5f1bf",
+    "texto_en": "Can a person drive under the influence of alcohol?",
+    "alternativas_en": {
+      "A": "Never",
+      "B": "Only by day",
+      "C": "Only if it feels good"
+    },
+    "explicacion_en": "Driving under the influence of alcohol is prohibited at all times."
+  },
+  {
+    "nro_pregunta": 1082,
+    "source_hash": "2685de123aed7387f9ab4b54bf636c98fabd25c7574a8f5a9520f26668994557",
+    "texto_en": "With regard to the technique of observing inexperienced drivers, it is TRUE that:",
+    "alternativas_en": {
+      "A": "Inexperienced drivers focus their gaze on nearby fixed points",
+      "B": "Observe more systematically than the experts",
+      "C": "They make better use of peripheral vision"
+    },
+    "explicacion_en": "Beginners set their sights on static points close in front of the bumper."
+  },
+  {
+    "nro_pregunta": 1085,
+    "source_hash": "eeb5ad0a86e588c02ac58c193abaea6f5101ebadbbf928a15faf3436614608e3",
+    "texto_en": "Under the Emilia Law, drunk drivers who cause death or very serious injuries face an actual prison sentence of at least ____:",
+    "alternativas_en": {
+      "A": "One year",
+      "B": "One month",
+      "C": "90 days"
+    },
+    "explicacion_en": "Minimum of 1 year in prison."
+  },
+  {
+    "nro_pregunta": 1087,
+    "source_hash": "59cd4353dffcb0e2e4092759d3d7f93e23c640c3dca604174d6ece5c4690592a",
+    "texto_en": "How does alcohol consumption affect reaction time?",
+    "alternativas_en": {
+      "A": "Increased (reacts slower) by slowing down nerve communication",
+      "B": "It decreases",
+      "C": "Does not affect it"
+    },
+    "explicacion_en": "Increasing reaction time means taking longer to respond."
+  },
+  {
+    "nro_pregunta": 1091,
+    "source_hash": "2401de25c6e3df3046335f0c8b29ee991d8df323341c7104524565d33340ea7e",
+    "texto_en": "One of the factors that prevent properly evaluating driving hazards is:",
+    "alternativas_en": {
+      "A": "Lack of experience, which makes it difficult to perceive risks in time",
+      "B": "Drive slowly",
+      "C": "High previous experience"
+    },
+    "explicacion_en": "Inexperience limits the ability to detect and anticipate danger."
+  },
+  {
+    "nro_pregunta": 1092,
+    "source_hash": "963cefe3425201e5615a347d6e73557a76438dab4f92e75e2a2521fff6c356c8",
+    "texto_en": "One factor that prevents evaluating the real risk when driving is:",
+    "alternativas_en": {
+      "A": "Overconfidence in personal ability to control the car in dangerous situations",
+      "B": "Driving in good weather",
+      "C": "Check the brakes before leaving"
+    },
+    "explicacion_en": "Believing oneself capable of controlling all risk generates excess confidence and recklessness."
+  },
+  {
+    "nro_pregunta": 1094,
+    "source_hash": "0ea34a8e92ba7344ad4087fb20b9afc73ae11987d22764c9193222850188aaf1",
+    "texto_en": "These are common problems faced by older adults as pedestrians: (Select several)",
+    "alternativas_en": {
+      "A": "Ambient noise, flow velocity and orientation problems",
+      "B": "Lower mobility, slower reactions and very wide streets to cross",
+      "C": "Lack of pedestrian crossings and poor lighting"
+    },
+    "explicacion_en": "All statements I, II and III represent difficulties of the elderly as a pedestrian."
+  },
+  {
+    "nro_pregunta": 1096,
+    "source_hash": "95081844a7c811b683ad6fd18eacb5c802634e2732fd208858c425cd5ea5a6b7",
+    "texto_en": "When overtaking a motorcyclist, the driver must:",
+    "alternativas_en": {
+      "A": "Give you the same side space you would give a car",
+      "B": "Pass it as close as possible",
+      "C": "Blowing the horn loudly"
+    },
+    "explicacion_en": "The bike should be given ample lateral space when overtaking it."
+  },
+  {
+    "nro_pregunta": 1098,
+    "source_hash": "62967ebc7135ea2791918d3ece86a0e654d965b367f4e5205625278dd4723fc2",
+    "texto_en": "If you see pedestrians waiting on the sidewalk to cross at a zebra crossing, you should:",
+    "alternativas_en": {
+      "A": "Slow down and be prepared to stop",
+      "B": "Tap the horn and accelerate",
+      "C": "Giving way only to children"
+    },
+    "explicacion_en": "Slow down and be prepared to give up the preference."
+  },
+  {
+    "nro_pregunta": 1100,
+    "source_hash": "6920325851e4bc4cb1b56a2cdee2af8409a6e5dc99d4288a326dfff3d4cf9e04",
+    "texto_en": "In front of a traffic light with red light and green arrow lit, you can:",
+    "alternativas_en": {
+      "A": "Proceed with caution only in the direction indicated by the green arrow",
+      "B": "Go straight to anywhere",
+      "C": "Rotate when the arrow changes to red"
+    },
+    "explicacion_en": "The green arrow allows turning in that specific direction giving way to pedestrians."
+  },
+  {
+    "nro_pregunta": 1105,
+    "source_hash": "28199341c79e7583bbf0d447d39d608486f4e2dbec8cba405cb699efc620ef6b",
+    "texto_en": "If a box falls on the highway from the truck ahead, you should:",
+    "alternativas_en": {
+      "A": "Continue to an SOS phone or safe place to notify the police/emergency",
+      "B": "Stop to pick up the box in the middle of the highway",
+      "C": "Chasing the truck by honking the horn"
+    },
+    "explicacion_en": "Never go down the fast lane to pick up objects; alert the authority from a safe place."
+  },
+  {
+    "nro_pregunta": 1106,
+    "source_hash": "802c08ccf6f546155d7d8305c605a95f3b4932eddb7b1588092757b6a3a77b6c",
+    "texto_en": "Regarding claims about 'traffic accidents', point out the correct ones: (Select several)",
+    "alternativas_en": {
+      "A": "Most deaths in accidents could have been prevented",
+      "B": "It is a mistake to call them ‘accidents’ because they are not random or unpredictable events.",
+      "C": "It is known where, when and why they occur",
+      "D": "To reduce risks, avoid dangerous human behavior."
+    },
+    "explicacion_en": "These are all correct statements from the official book."
+  },
+  {
+    "nro_pregunta": 1108,
+    "source_hash": "658c10bc7853f46902cf32759b98cd8c0f1097933dd3d484321e1986b77050f4",
+    "texto_en": "What is wrong with alcohol and driving?",
+    "alternativas_en": {
+      "A": "A person is drunk from 0.3 g/l in the blood",
+      "B": "It is forbidden to drive with poor faculties",
+      "C": "It is forbidden to consume alcohol inside motor vehicles"
+    },
+    "explicacion_en": "Drunkenness starts from 0.8 g/l (0.31 to 0.79 g/l is under the influence)."
+  },
+  {
+    "nro_pregunta": 1109,
+    "source_hash": "3abbc59a4c36c75408b4553e8404614d0b99b786a77d090626a1848f16ba953d",
+    "texto_en": "If you smell a strong smell of fuel while driving, you should:",
+    "alternativas_en": {
+      "A": "Stopping in a safe place and investigating the cause of the possible escape",
+      "B": "Continue because there are only a few kilometers",
+      "C": "Ignore it because it is exhaust gas."
+    },
+    "explicacion_en": "Fuel leaks pose imminent fire danger."
+  },
+  {
+    "nro_pregunta": 1111,
+    "source_hash": "beccb2d0a1efb820fa89104c22ace3867ab551c114b4392332865ffc42fd6a8a",
+    "texto_en": "The front wheel brake on the motorcycle is operated by:",
+    "alternativas_en": {
+      "A": "The right handle of the handlebar",
+      "B": "The right pedal",
+      "C": "The left handle of the handlebar"
+    },
+    "explicacion_en": "Right handlebar handle engages the front brake."
+  },
+  {
+    "nro_pregunta": 1113,
+    "source_hash": "d54e5707ed97dcba0d373b383f96a0344d95424b4da6610e7da0d4162ef4dc00",
+    "texto_en": "To check the rear brake light on motorcycle you should:",
+    "alternativas_en": {
+      "A": "Actuate both brakes at the same time or each separately",
+      "B": "Operate only front",
+      "C": "Only operate the rear"
+    },
+    "explicacion_en": "Either brake must activate the taillight."
+  },
+  {
+    "nro_pregunta": 1114,
+    "source_hash": "f79ccbe52a9f56933e41ce760c02243663e15041c4ffe131ad4a71b9b07d8a31",
+    "texto_en": "The brake fluid of the vehicle must be changed:",
+    "alternativas_en": {
+      "A": "Within the deadlines recommended by the manufacturer by specialized technical personnel",
+      "B": "Every 6 months",
+      "C": "Never"
+    },
+    "explicacion_en": "Replace all the liquid within the deadlines set by the manufacturer."
+  },
+  {
+    "nro_pregunta": 1115,
+    "source_hash": "7e04bd39c32fe73caa4871c2d4f1ca4740fd6007a703cbe10f14e4c84b363e61",
+    "texto_en": "If the brakes get wet when crossing water, to dry them you should:",
+    "alternativas_en": {
+      "A": "Operate them gently and repeatedly (pump the pedal)",
+      "B": "Dry brake all at once",
+      "C": "Accelerate thoroughly"
+    },
+    "explicacion_en": "Gently operating the brake generates heat that evaporates moisture."
+  },
+  {
+    "nro_pregunta": 1116,
+    "source_hash": "7dba81b57e2ab3a18aa3a161b08a3c79d9294770aa74d3520fd4f51e5367eeb8",
+    "texto_en": "After changing the brake pads or brake pads, how many km is it recommended to drive with maximum caution?",
+    "alternativas_en": {
+      "A": "50 km",
+      "B": "100 km",
+      "C": "5 km"
+    },
+    "explicacion_en": "During the first 50 km the newly seated tablets have less effectiveness."
+  },
+  {
+    "nro_pregunta": 1117,
+    "source_hash": "810e98458de11bb58e3fd197aed4c704ec566eae60601d967008994c39f7d269",
+    "texto_en": "What is the main function of the ABS brake system?",
+    "alternativas_en": {
+      "A": "Prevent the wheels from locking during emergency braking",
+      "B": "Connect rear brakes to front brakes",
+      "C": "Brake smoother"
+    },
+    "explicacion_en": "Its central purpose is anti-locking to maintain direction."
+  },
+  {
+    "nro_pregunta": 1119,
+    "source_hash": "1f5a7370d65b905f8e63a9cf45ffab6bfca709732f0d1a9d09b4d5e8638a04ed",
+    "texto_en": "If you smell fuel when driving, the mandatory behavior is:",
+    "alternativas_en": {
+      "A": "Stop the vehicle immediately in a safe place and investigate the problem",
+      "B": "Continue slowly",
+      "C": "Ignore it"
+    },
+    "explicacion_en": "Stop the engine and check for leaks to prevent fires."
+  },
+  {
+    "nro_pregunta": 1122,
+    "source_hash": "50a8519139075a2b259f58107798bea8812a56434f9760306d1ae59f18cc74eb",
+    "texto_en": "After crossing a flooded street, what is the first thing you should do?",
+    "alternativas_en": {
+      "A": "Check your brakes and dry them by gentle actuation",
+      "B": "Stop to check tires",
+      "C": "Turn on the wipers"
+    },
+    "explicacion_en": "Test and dry the brakes immediately after passing through water."
+  },
+  {
+    "nro_pregunta": 1123,
+    "source_hash": "426eb98fe6344b79008fee1a46bb40750318c8a3d2d17b37baa5b0f550fc03dd",
+    "texto_en": "How can you notice that there is a brake fluid leak?",
+    "alternativas_en": {
+      "A": "Because the brake pedal goes almost to the bottom when you step on it",
+      "B": "The pedal is very hard.",
+      "C": "Because the pedal has little travel"
+    },
+    "explicacion_en": "Fluid leak causes hydraulic pressure loss and the pedal goes to the bottom."
+  },
+  {
+    "nro_pregunta": 1124,
+    "source_hash": "900206b9dbbba359466fe877c0c04ccf11063cec0ffb717034fa2f359ac05c2a",
+    "texto_en": "What is the function of the ABS braking system?",
+    "alternativas_en": {
+      "A": "Prevent the wheels from locking during braking",
+      "B": "Give more braking power",
+      "C": "Relieve pedal weight"
+    },
+    "explicacion_en": "Avoid wheel locking to preserve maneuverability."
+  },
+  {
+    "nro_pregunta": 1125,
+    "source_hash": "fdd42c81ccdc2d1cf40730b23ff4fc4ea7708de9448dbe9676f19ce79d2fbabd",
+    "texto_en": "In which of these cases is it essential to check the brakes? (Select several)",
+    "alternativas_en": {
+      "A": "After the car has been washed down or flooded",
+      "B": "After being kept for a long time",
+      "C": "When buying a new used car"
+    },
+    "explicacion_en": "In all these situations, the response of the braking system must be tested."
+  },
+  {
+    "nro_pregunta": 1130,
+    "source_hash": "562aea10df52016d410de9a8e3ab616bd21b3bdc2cbdfac9cb557dc2f21ed83a",
+    "texto_en": "If the main brake system fails, what maneuvers should you perform?",
+    "alternativas_en": {
+      "A": "Reduce speed by engaging low gears in the gearbox and progressively using the handbrake",
+      "B": "Turn off the engine and go to the curb",
+      "C": "Getting out of the car"
+    },
+    "explicacion_en": "Use the engine retention (engine brake) and go down gears, next to the soft hand brake."
+  }
+]
