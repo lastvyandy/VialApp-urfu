@@ -11,7 +11,7 @@ Developed for **IT Innovations in Business — Ural Federal University (UrFU)**.
 - Timed practice exams, express exams and topic-based study with answer explanations.
 - Exam history with saved corrections and a personal progress dashboard, including category accuracy, score trends, activity and personalized mistake practice.
 - In-progress answers and the exam deadline are preserved in the current browser tab. If a question has changed, a new attempt is required instead of grading stale answers.
-- Spanish and English interface, with light and dark themes. Driving questions, answers and glossary definitions remain in Spanish.
+- Spanish and English interface and question catalog, with light and dark themes. Glossary definitions and text embedded in original illustrations remain in Spanish.
 - User registration, authentication, and Premium access with a development-only test checkout.
 - Administration panel with user management, question creation and editing, optional image uploads, filters and exam generation.
 
@@ -28,7 +28,8 @@ The application is an independent study tool. Its practice-exam scoring is not a
 ```text
 backend/
   app/                 API, models, schemas and database initialization
-  data/questions.sql   Initial illustrated question catalog
+  data/questions.sql   Original Spanish question catalog
+  data/translations/   English question catalog (offline)
   tests/               Database and exam access tests
 frontend/
   public/img/          Question image assets
@@ -68,11 +69,13 @@ The default credentials are for local coursework only. Both ports are bound to l
 
 ### Manage questions and track progress
 
-- In **Admin → Question Bank**, use **Add question** or **Edit question**. Select the license classes, category, alternatives and correct answers; an explanation is optional. Upload one PNG, JPEG or WebP illustration (up to 2 MB) or keep/remove the existing illustration. New uploads are stored in SQLite. Existing exam assignments are protected: changes that would make a question incompatible with an existing exam are rejected.
+- In **Admin → Question Bank**, use **Add question** or **Edit question**. Enter the question and answer alternatives in Spanish and English, select the license classes, category and shared correct answers. Explanations are optional, but must be entered in both languages when provided. Upload one PNG, JPEG or WebP illustration (up to 2 MB) or keep/remove the existing illustration. New uploads are stored in SQLite. Existing exam assignments are protected: changes that would make a question incompatible with an existing exam are rejected.
 - New questions are available in new express exams, topic practices and admin-generated exams. Existing exam question sets are not regenerated automatically.
 - In **Progress**, students can filter their saved exam and practice results by license and time period; view strengths, weak areas, pass rate, accuracy, score history, activity and frequently missed questions; and start a practice session based on their latest incorrect answers. Questions left unanswered count as incorrect. Previous periods are compared only when both have data.
 
-Existing SQLite databases are upgraded on startup without deleting results or replacing the original question bank. Saved results retain the question text, answers, correction and image reference from the original submission.
+Existing SQLite databases are upgraded on startup without deleting results or replacing the original question bank. The 864 initial questions have an English translation for each question, alternative and explanation. The English fields are loaded only when the original Spanish text matches, and admin edits are not overwritten on restart. Saved results retain the wording, answers, correction and image reference from the original submission in both languages; older results use a translation only when their original wording matches. A custom legacy question without a matching translation is explicitly shown in Spanish until an admin completes its English version.
+
+Translations were generated offline using the CC BY 4.0 [OPUS-MT Spanish/Catalan/Occitan to English model](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-cat_oci_spa-en) ([CTranslate2 conversion](https://huggingface.co/CristianRojaas/opus-mt-tc-big-es-en-ct2-int8)) and checked for catalog coverage, answer-letter consistency and selected driving terminology. No translation service is required at runtime. Spanish is the reference version; English is a machine-assisted translation for academic review, not a certified translation. Original image labels and glossary definitions have not been translated.
 
 ## Checks
 
@@ -80,7 +83,7 @@ For frontend dependency updates, regenerate the lockfile with `npm install --pac
 
 ```bash
 docker compose exec backend python -m unittest discover -s tests
-docker compose exec frontend node --test tests/questionImages.test.js tests/catalogImages.test.js tests/examSession.test.js
+docker compose exec frontend node --test tests/questionImages.test.js tests/catalogImages.test.js tests/examSession.test.js tests/questionLanguage.test.js
 docker compose exec frontend npm run build
 ```
 

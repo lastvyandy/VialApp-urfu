@@ -30,6 +30,8 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             questions = [Question(nro_pregunta=i * 5, texto=f"Question {i}",
                                   alternativas={"A": "One", "B": "Two"},
                                   respuestas_correctas=["A"], explicacion="Explanation",
+                                  texto_en=f"English question {i}", alternativas_en={"A": "One", "B": "Two"},
+                                  explicacion_en="English explanation",
                                   clase_licencia="Clase B, Clase C",
                                   categoria="Normas y Señalización del Tránsito")
                          for i in range(1, 11)]
@@ -110,8 +112,11 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         exam = await self.client.get(path, headers=student)
         self.assertEqual(exam.status_code, 200)
         self.assertNotIn("correct_answers", exam.json()["questions"][0])
+        self.assertNotIn("explicacion_en", exam.json()["questions"][0])
+        self.assertTrue(exam.json()["questions"][0]["texto_en"])
         study = await self.client.get(path + "?mode=study", headers=student)
         self.assertEqual(study.json()["questions"][0]["correct_answers"], ["A"])
+        self.assertEqual(study.json()["questions"][0]["explicacion_en"], "English explanation")
         premium_path = f"/api/v1/tests/{self.premium_id}"
         self.assertEqual((await self.client.get(premium_path, headers=student)).status_code, 403)
         checkout = "/api/v1/users/me/checkout"
@@ -132,6 +137,8 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         saved = await self.client.get(result_path, headers=student)
         self.assertEqual(saved.status_code, 200)
         self.assertEqual(saved.json()["detalles"][0]["correct_answers"], ["A"])
+        self.assertTrue(saved.json()["detalles"][0]["texto_pregunta_en"])
+        self.assertEqual(saved.json()["detalles"][0]["alternativas_en"], {"A": "One", "B": "Two"})
         self.assertEqual((await self.client.get(result_path, headers=other)).status_code, 404)
         quick = await self.client.post("/api/v1/tests/quick?clase_licencia=Clase%20B", headers=student)
         self.assertEqual(quick.status_code, 200, quick.text)
@@ -148,16 +155,17 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         student = await self.register("editor-test", "editor-test@example.com")
         bank = "/api/v1/admin/questions"
         payload = {
-            "texto": "New test question", "categoria": "Normas y Señalización del Tránsito",
-            "clases": ["Clase B", "Clase C"], "alternativas": {"A": "First", "B": "Second"},
-            "respuestas_correctas": ["B"], "explicacion": "New explanation",
+            "texto": "Nueva pregunta de prueba", "texto_en": "New test question", "categoria": "Normas y Señalización del Tránsito",
+            "clases": ["Clase B", "Clase C"], "alternativas": {"A": "Primera", "B": "Segunda"},
+            "alternativas_en": {"A": "First", "B": "Second"},
+            "respuestas_correctas": ["B"], "explicacion": "Nueva explicación", "explicacion_en": "New explanation",
             "image_action": "replace",
             "image_data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jxS0AAAAASUVORK5CYII=",
         }
         self.assertEqual((await self.client.post(bank, headers=student, json=payload)).status_code, 403)
         for bad in (
             {"respuestas_correctas": ["Z"]}, {"alternativas": {"A": "Only"}},
-            {"clases": []}, {"categoria": "Invented"}, {"image_data": "data:image/png;base64,YWJj"},
+            {"clases": []}, {"categoria": "Invented"}, {"texto_en": ""}, {"alternativas_en": {"A": "First"}}, {"explicacion_en": None}, {"image_data": "data:image/png;base64,YWJj"},
         ):
             response = await self.client.post(bank, headers=admin, json={**payload, **bad})
             self.assertEqual(response.status_code, 422, response.text)
@@ -172,11 +180,14 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(image.status_code, 200)
         self.assertEqual(image.headers["content-type"], "image/png")
         self.assertTrue(image.content.startswith(b"\x89PNG"))
-        update = {**payload, "texto": "Corrected question", "image_action": "remove", "image_data": None}
+        update = {**payload, "texto": "Pregunta corregida", "texto_en": "Corrected question", "image_action": "remove", "image_data": None}
         self.assertEqual((await self.client.put(f"{bank}/{question_id}", headers=student, json=update)).status_code, 403)
         self.assertEqual((await self.client.put(f"{bank}/{question_id}", headers=admin, json=update)).status_code, 200)
         found = (await self.client.get(bank + "?search=ref:51", headers=admin)).json()[0]
-        self.assertEqual(found["texto"], "Corrected question")
+        self.assertEqual(found["texto"], "Pregunta corregida")
+        self.assertEqual(found["texto_en"], "Corrected question")
+        english_search = (await self.client.get(bank + "?search=Corrected%20question", headers=admin)).json()
+        self.assertEqual([q["id"] for q in english_search], [question_id])
         self.assertEqual(found["image_ref"], "none")
         # The old image is immutable and remains available to saved results.
         self.assertEqual((await self.client.get(f"/api/v1/tests/images/{image_id}")).content, image.content)
@@ -199,8 +210,8 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         result_id = submitted.json()["test_result_id"]
         q = old[0]
         path = f"/api/v1/admin/questions/{q['id']}"
-        change = {"texto": "Updated question", "categoria": q["categoria"], "clases": ["Clase B", "Clase C"],
-                  "alternativas": q["alternativas"], "respuestas_correctas": ["B"], "explicacion": "Corrected"}
+        change = {"texto": "Pregunta actualizada", "texto_en": "Updated question", "categoria": q["categoria"], "clases": ["Clase B", "Clase C"],
+                  "alternativas": q["alternativas"], "alternativas_en": q["alternativas"], "respuestas_correctas": ["B"], "explicacion": "Corregida", "explicacion_en": "Corrected"}
         incompatible = await self.client.put(path, headers=admin, json={**change, "clases": ["Clase C"]})
         self.assertEqual(incompatible.status_code, 409)
         updated = await self.client.put(path, headers=admin, json=change)
@@ -212,8 +223,11 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(history["puntaje"], 100)
         self.assertEqual(history["detalles"][0]["correct_answers"], ["A"])
         self.assertEqual(history["detalles"][0]["texto_pregunta"], q["texto"])
+        self.assertEqual(history["detalles"][0]["texto_pregunta_en"], q["texto_en"])
         now = (await self.client.get(exam_path + "?mode=study", headers=student)).json()["questions"]
         self.assertEqual(now[0]["correct_answers"], ["B"])
+        self.assertEqual(now[0]["texto_en"], "Updated question")
+        self.assertEqual(now[0]["explicacion_en"], "Corrected")
         self.assertNotEqual(now[0]["revision"], q["revision"])
 
     async def test_progress_filters_and_personalized_mistakes(self):
