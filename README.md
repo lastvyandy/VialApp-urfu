@@ -83,6 +83,9 @@ Use the separate production Compose file on a single Docker host. It compiles Re
 serves the application through Nginx (including direct links to React routes), proxies
 the API under the same origin, and stores SQLite in a persistent named volume. The
 backend is not published directly. The local coursework Compose file remains unchanged.
+Production builds recompress large WebP files only when they save at least 15%,
+without resizing or changing their names. Source images stay untouched, and Nginx
+caches the served question images for seven days.
 
 1. Generate a private secret (e.g. `python -c "import secrets; print(secrets.token_urlsafe(48))"`).
    Put the value after `SECRET_KEY=` in the root `.env` file. Do not reuse the development

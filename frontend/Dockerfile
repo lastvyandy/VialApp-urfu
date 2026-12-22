@@ -7,6 +7,8 @@ COPY . .
 FROM dependencies AS builder
 ENV VITE_API_URL=/api/v1
 RUN npm run build
+RUN apk add --no-cache libwebp-tools \
+    && node scripts/optimize-images.mjs dist/img
 
 FROM nginx:stable-alpine AS production
 COPY nginx.conf /etc/nginx/conf.d/default.conf
